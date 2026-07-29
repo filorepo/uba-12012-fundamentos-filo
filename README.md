@@ -41,117 +41,117 @@ Fuente: [programa oficial](administracion/programa/programa.pdf) (2º cuatrimest
 
 **Obligatoria**
 
-- Blackburn, S. (2001) *Pensar. Una incitación a la filosofía*, Paidós, Barcelona, cap. 1.
-- Descartes, R. (1984) *Meditaciones metafísicas*, Trad. Manuel García Morente, Madrid, Espasa Calpe.
-- Haraway, D. (2021) “Testigo_Modesto@Segundo_Milenio” en *Testigo_Modesto@SegundoMilenio…*, Buenos Aires, Rara Avis.
-- Latour, B. (2012) “Cuarta carta” en *Cogitamus*, Buenos Aires, Paidós.
-- Turing, A. (1953) “Los aparatos de computación y la inteligencia” en Hofstadter y Dennett, *El ojo de la mente*, Buenos Aires, Sudamericana.
-- Hayles, K. (2024) *Lo impensado…*, Buenos Aires, Caja Negra, “El cognitivo no consciente y los nuevos materialismos”.
+- Blackburn, Simon (2001) *Pensar. Una incitación a la filosofía*, Paidós, Barcelona, cap. 1.
+- Descartes, René (1984) *Meditaciones metafísicas*, Trad. Manuel García Morente, Madrid, Espasa Calpe.
+- Haraway, Donna (2021) “Testigo_Modesto@Segundo_Milenio” en *Testigo_Modesto@SegundoMilenio…*, Buenos Aires, Rara Avis.
+- Latour, Bruno (2012) “Cuarta carta” en *Cogitamus*, Buenos Aires, Paidós.
+- Turing, Alan (1953) “Los aparatos de computación y la inteligencia” en Hofstadter, Douglas y Dennett, Daniel, *El ojo de la mente*, Buenos Aires, Sudamericana.
+- Hayles, N. Katherine (2024) *Lo impensado…*, Buenos Aires, Caja Negra, “El cognitivo no consciente y los nuevos materialismos”.
 
 **Materiales complementarios**
 
-- Audiovisuales: Farocki, *El fuego inextinguible* (1969); Farocki, *Imágenes del mundo e inscripción de la guerra* (1988); Wiseman, *Primate* (1974).
-- Literarios: Labatut, B. (2020) *Un verdor terrible*.
+- Audiovisuales: Farocki, Harun, *El fuego inextinguible* (1969); Farocki, Harun, *Imágenes del mundo e inscripción de la guerra* (1988); Wiseman, Frederick, *Primate* (1974).
+- Literarios: Labatut, Benjamín (2020) *Un verdor terrible*.
 
 **Complementaria**
 
-- Adorno, T. (1977) *Terminología filosófica* vol. 2, #19, #33-35, Madrid, Taurus.
-- Barad, K. (2024) *La performatividad cuir de la naturaleza*, Buenos Aires, Heckht.
-- Barad, K. (2023) “Performatividad posthumanista…” en *Cuadernos materialistas* Vol. 8.
-- Haraway, D. (2022) *Visiones primates*, Introducción, Buenos Aires, Heckt.
-- Latour, B. (2017) *Cara a cara con el planeta*, Buenos Aires, Siglo XXI.
-- Latour, B. (2018) *Sobre el culto moderno de los dioses factiches…*, “Primera parte…”, Buenos Aires, Dedalus.
-- Latour, B. (2022) *Nunca fuimos modernos*, Cap. 1, pp. 30-59, Buenos Aires, Siglo XXI.
-- Stiegler, B. (2002) “El hígado de Prometeo” en *La técnica y el tiempo I*, pp. 271-300.
-- Vega, J. (2022) “La segunda persona en epistemología”, *Teorema* Vol. XLI/2, pp. 231-248.
+- Adorno, Theodor W. (1977) *Terminología filosófica* vol. 2, #19, #33-35, Madrid, Taurus.
+- Barad, Karen (2024) *La performatividad cuir de la naturaleza*, Buenos Aires, Heckht.
+- Barad, Karen (2023) “Performatividad posthumanista…” en *Cuadernos materialistas* Vol. 8.
+- Haraway, Donna (2022) *Visiones primates*, Introducción, Buenos Aires, Heckt.
+- Latour, Bruno (2017) *Cara a cara con el planeta*, Buenos Aires, Siglo XXI.
+- Latour, Bruno (2018) *Sobre el culto moderno de los dioses factiches…*, “Primera parte…”, Buenos Aires, Dedalus.
+- Latour, Bruno (2022) *Nunca fuimos modernos*, Cap. 1, pp. 30-59, Buenos Aires, Siglo XXI.
+- Stiegler, Bernard (2002) “El hígado de Prometeo” en *La técnica y el tiempo I*, pp. 271-300.
+- Vega, Jesús (2022) “La segunda persona en epistemología”, *Teorema* Vol. XLI/2, pp. 231-248.
 
 ### Unidad 2 — Filosofía y ser con otrxs
 
 **Obligatoria**
 
-- Bataille, G. (2015) “Hegel, la muerte y el sacrificio” en *La felicidad, el erotismo y la literatura*, Buenos Aires, Adriana Hidalgo.
-- Blanchot, M. (2016) “La comunidad literaria” en *La comunidad inconfesable*, Madrid, Arena.
+- Bataille, Georges (2015) “Hegel, la muerte y el sacrificio” en *La felicidad, el erotismo y la literatura*, Buenos Aires, Adriana Hidalgo.
+- Blanchot, Maurice (2016) “La comunidad literaria” en *La comunidad inconfesable*, Madrid, Arena.
 - Platón, *Banquete*, Trad. Claudia Mársico, Buenos Aires, Miluno.
-- Despret, V. y Stengers, I. *Las que hacen historias…*, cap. 3 “Crear un nosotras”, pp. 35-39, Buenos Aires, Heckht, 2023.
-- Haraway, D. J. (2020) *Seguir con el problema*, Cap. 3, Consonni.
-- Hegel, G. W. (1992) *Fenomenología del espíritu*, B. Autoconciencia… señorío y servidumbre, pp. 117-121, Buenos Aires, FCE.
-- Sisto, D. (2022) *Posteridades digitales*, Buenos Aires, Katz.
+- Despret, Vinciane y Stengers, Isabelle *Las que hacen historias…*, cap. 3 “Crear un nosotras”, pp. 35-39, Buenos Aires, Heckht, 2023.
+- Haraway, Donna J. (2020) *Seguir con el problema*, Cap. 3, Consonni.
+- Hegel, Georg Wilhelm Friedrich (1992) *Fenomenología del espíritu*, B. Autoconciencia… señorío y servidumbre, pp. 117-121, Buenos Aires, FCE.
+- Sisto, Davide (2022) *Posteridades digitales*, Buenos Aires, Katz.
 
 **Materiales complementarios**
 
-- Audiovisuales: Eisenstein, *El acorazado Potemkin* (1927); Varda, *La felicidad* (1965); Pasolini, *Teorema* (1968); Herzog, *La cueva de los sueños olvidados* (2010).
-- Literarios: Cabezón Cámara, G. (2017) *Las aventuras de la China Iron*.
+- Audiovisuales: Eisenstein, Sergei, *El acorazado Potemkin* (1927); Varda, Agnès, *La felicidad* (1965); Pasolini, Pier Paolo, *Teorema* (1968); Herzog, Werner, *La cueva de los sueños olvidados* (2010).
+- Literarios: Cabezón Cámara, Gabriela (2017) *Las aventuras de la China Iron*.
 
 **Complementaria**
 
-- Bataille, G. (2011) *Lascaux o el nacimiento del arte*, Córdoba, Alción, pp. 17-54.
-- Galazzi, L. (2012) *Mirando conceptos…*, “Primera secuencia…”, pp. 35-72.
-- Haraway, D. (2016) *Manifiesto de las especies de compañía*, Victoria-Gasteiz, Sans soleil.
-- Lovink, G. (2019) *Tristes por diseño*, Bilbao, Consonni.
-- Lyotard, J.-F. (1984) “¿Por qué desear?” en *¿Por qué filosofar?*, Barcelona, Paidós.
-- Stiegler, B. (2015) *Lo que hace que una vida merezca ser vivida*, caps. V y VI, pp. 141-185.
-- Strawson, P. (1992) *Libertad y resentimiento*, Cuaderno de Crítica 47, UNAM.
-- Vals Plana, R. (1971) *Del yo al nosotros…*, “La dialéctica del señor y el siervo…”, pp. 115-152.
-- Wayar, M. (2021) *Furia travesti*, “Nostredad”, Buenos Aires, Paidós.
+- Bataille, Georges (2011) *Lascaux o el nacimiento del arte*, Córdoba, Alción, pp. 17-54.
+- Galazzi, Laura (2012) *Mirando conceptos…*, “Primera secuencia…”, pp. 35-72.
+- Haraway, Donna (2016) *Manifiesto de las especies de compañía*, Victoria-Gasteiz, Sans soleil.
+- Lovink, Geert (2019) *Tristes por diseño*, Bilbao, Consonni.
+- Lyotard, Jean-François (1984) “¿Por qué desear?” en *¿Por qué filosofar?*, Barcelona, Paidós.
+- Stiegler, Bernard (2015) *Lo que hace que una vida merezca ser vivida*, caps. V y VI, pp. 141-185.
+- Strawson, Peter F. (1992) *Libertad y resentimiento*, Cuaderno de Crítica 47, UNAM.
+- Vals Plana, Ramón (1971) *Del yo al nosotros…*, “La dialéctica del señor y el siervo…”, pp. 115-152.
+- Wayar, Marlene (2021) *Furia travesti*, “Nostredad”, Buenos Aires, Paidós.
 
 ### Unidad 3 — Filosofía situada
 
 **Obligatoria**
 
-- Benjamin, W. (2010) *Sobre el concepto de historia* en *Estética y política*, Buenos Aires, Las cuarenta.
-- Buck-Morss, S. (2005) *Hegel y Haití*, Buenos Aires, Norma, caps. 1, 6 y 7.
-- Kilomba, G. (2023) *Memorias de la plantación*, cap. 2, Buenos Aires, Tinta Limón.
-- Lonzi, C. (2017) *Escupamos sobre Hegel*, Buenos Aires, Tinta Limón.
+- Benjamin, Walter (2010) *Sobre el concepto de historia* en *Estética y política*, Buenos Aires, Las cuarenta.
+- Buck-Morss, Susan (2005) *Hegel y Haití*, Buenos Aires, Norma, caps. 1, 6 y 7.
+- Kilomba, Grada (2023) *Memorias de la plantación*, cap. 2, Buenos Aires, Tinta Limón.
+- Lonzi, Carla (2017) *Escupamos sobre Hegel*, Buenos Aires, Tinta Limón.
 - Preciado, Paul B. (2021) *Yo soy el monstruo que os habla*, Barcelona, Anagrama.
-- Rivera Cusicanqui, S. (2010) *Ch’ixinakax utxiwa*, Buenos Aires, Tinta Limón.
-- Zeller, M. (2023) “La importancia de llamar a las drogas por su nombre”, *Eleusis*.
+- Rivera Cusicanqui, Silvia (2010) *Ch’ixinakax utxiwa*, Buenos Aires, Tinta Limón.
+- Zeller, María (2023) “La importancia de llamar a las drogas por su nombre”, *Eleusis*.
 
 **Materiales complementarios**
 
-- Audiovisuales: Sanjinés, *La nación clandestina* (1989); Encina, *Eami* (2022).
-- Literarios: Tournier, M. (1971) *Viernes o los limbos del pacífico*; Sosa Villada, C. (2019) *Las malas*.
+- Audiovisuales: Sanjinés, Jorge, *La nación clandestina* (1989); Encina, Paz, *Eami* (2022).
+- Literarios: Tournier, Michel (1971) *Viernes o los limbos del pacífico*; Sosa Villada, Camila (2019) *Las malas*.
 
 **Complementaria**
 
-- Berlin, I. (1998) “Dos conceptos de libertad” en *Cuatro ensayos sobre la libertad*, Madrid, Alianza, pp. 215-280.
-- Bustos, A. J. y Ordoqui, F. (2023) “Tejiendo historias en espiral…” en *Filosofías herejes…*, Buenos Aires, CFP24.
-- Coeckelbergh, M. (2023) *Filosofía política de la inteligencia artificial*, Ediciones Cátedra.
-- Krenak, A. (2021) *Ideas para postergar el fin del mundo*, Buenos Aires, Prometeo.
-- Le Dœuff, M. (2000) *El estudio y la rueca*, Barcelona, Altaya.
-- Ribeiro, D. (2020) *Lugar de enunciación*, Buenos Aires, Ediciones Ambulantes.
-- Rivera Cusicanqui, S. (2018) *Un mundo ch’ixi es posible*, Buenos Aires, Tinta Limón.
-- Viveiros de Castro, E. (2018) *La inconstancia del alma salvaje*, UNGS.
+- Berlin, Isaiah (1998) “Dos conceptos de libertad” en *Cuatro ensayos sobre la libertad*, Madrid, Alianza, pp. 215-280.
+- Bustos, Anahí J. y Ordoqui, Facundo (2023) “Tejiendo historias en espiral…” en *Filosofías herejes…*, Buenos Aires, CFP24.
+- Coeckelbergh, Mark (2023) *Filosofía política de la inteligencia artificial*, Ediciones Cátedra.
+- Krenak, Ailton (2021) *Ideas para postergar el fin del mundo*, Buenos Aires, Prometeo.
+- Le Dœuff, Michèle (2000) *El estudio y la rueca*, Barcelona, Altaya.
+- Ribeiro, Djamila (2020) *Lugar de enunciación*, Buenos Aires, Ediciones Ambulantes.
+- Rivera Cusicanqui, Silvia (2018) *Un mundo ch’ixi es posible*, Buenos Aires, Tinta Limón.
+- Viveiros de Castro, Eduardo (2018) *La inconstancia del alma salvaje*, UNGS.
 
 ### Unidad 4 — Filosofía y pensamiento
 
 **Obligatoria**
 
-- Adorno, T. (1976) *Terminología filosófica* vol. 1, ##1-3, Madrid, Taurus.
-- Deleuze, G. y Guattari, F. (2005) *¿Qué es la filosofía?*, capítulo 1, Barcelona, Anagrama.
-- Deleuze, G. (1986) *La imagen-tiempo*, Cap. 7, Buenos Aires, Paidós.
-- Mitchell, M. (2019) *Artificial Intelligence: A Guide for Thinking Humans* (traducción interna de la cátedra).
+- Adorno, Theodor W. (1976) *Terminología filosófica* vol. 1, ##1-3, Madrid, Taurus.
+- Deleuze, Gilles y Guattari, Félix (2005) *¿Qué es la filosofía?*, capítulo 1, Barcelona, Anagrama.
+- Deleuze, Gilles (1986) *La imagen-tiempo*, Cap. 7, Buenos Aires, Paidós.
+- Mitchell, Melanie (2019) *Artificial Intelligence: A Guide for Thinking Humans* (traducción interna de la cátedra).
 - Platón, *República*, Libro VII, en *Diálogos* 4, Madrid, Gredos.
 - Platón, *Gorgias*, 469a-527e, en *Diálogos* 2, Madrid, Gredos.
-- Rabossi, E. (2008) *En el comienzo Dios creó el canon*, Cap. 3, Buenos Aires, Gedisa.
-- Schwarzböck, S. (2022) “El espejo de las medusas” en *Las medusas. Estética y terror*, pp. 45-90.
-- Stengers, I. (2017) *En tiempos de catástrofes*, caps. VIII y IX, Buenos Aires, NED.
+- Rabossi, Eduardo (2008) *En el comienzo Dios creó el canon*, Cap. 3, Buenos Aires, Gedisa.
+- Schwarzböck, Silvia (2022) “El espejo de las medusas” en *Las medusas. Estética y terror*, pp. 45-90.
+- Stengers, Isabelle (2017) *En tiempos de catástrofes*, caps. VIII y IX, Buenos Aires, NED.
 
 **Materiales complementarios**
 
-- Audiovisuales: Welles, *Citizen Kane* (1941); Varda, *Los espigadores y la espigadora* (2000).
-- Musicales: Cage, J. (1952) *4’33”*.
+- Audiovisuales: Welles, Orson, *Citizen Kane* (1941); Varda, Agnès, *Los espigadores y la espigadora* (2000).
+- Musicales: Cage, John (1952) *4’33”*.
 
 **Complementaria**
 
-- Agamben, G. (2007) “La potencia del pensamiento” en *La potencia del pensamiento*, Buenos Aires, Adriana Hidalgo.
-- Arendt, H. (1995) “El pensar y las reflexiones morales” en *De la historia a la acción*, Barcelona, Paidós.
-- Badiou, A. (2010) “Circunstancias y filosofía” en *Filosofía del presente*, Buenos Aires, Capital Intelectual.
-- Coeckelbergh, M. (2021) *Ética de la inteligencia artificial*, Madrid, Cátedra.
-- Deleuze, G. (2002) *Diferencia y repetición*, Cap. 3, Buenos Aires, Amorrortu.
-- Heidegger, M. (2005) *¿Qué significa pensar?*, Madrid, Trotta (selección).
-- Mitchell, M. (2021) “Why AI is Harder Than We Think” (traducción interna de la cátedra).
-- Schwarzböck, S. (2020) *Los monstruos más fríos*, Buenos Aires, Mardulce.
-- Stengers, I. (2005) “Introductory notes on an ecology of practices”, *Cultural Studies Review* Vol. 11 Nro 1.
+- Agamben, Giorgio (2007) “La potencia del pensamiento” en *La potencia del pensamiento*, Buenos Aires, Adriana Hidalgo.
+- Arendt, Hannah (1995) “El pensar y las reflexiones morales” en *De la historia a la acción*, Barcelona, Paidós.
+- Badiou, Alain (2010) “Circunstancias y filosofía” en *Filosofía del presente*, Buenos Aires, Capital Intelectual.
+- Coeckelbergh, Mark (2021) *Ética de la inteligencia artificial*, Madrid, Cátedra.
+- Deleuze, Gilles (2002) *Diferencia y repetición*, Cap. 3, Buenos Aires, Amorrortu.
+- Heidegger, Martin (2005) *¿Qué significa pensar?*, Madrid, Trotta (selección).
+- Mitchell, Melanie (2021) “Why AI is Harder Than We Think” (traducción interna de la cátedra).
+- Schwarzböck, Silvia (2020) *Los monstruos más fríos*, Buenos Aires, Mardulce.
+- Stengers, Isabelle (2005) “Introductory notes on an ecology of practices”, *Cultural Studies Review* Vol. 11 Nro 1.
 
 Guardar PDFs/libros adicionales en `bibliografia/` y registrar acá versión, edición, capítulos y páginas efectivamente usados.
 
