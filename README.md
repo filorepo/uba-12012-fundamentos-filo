@@ -41,7 +41,7 @@ Fuente: [programa oficial](administracion/programa/programa.pdf) (2º cuatrimest
 
 **Obligatoria**
 
-- Blackburn, Simon (2001) *Pensar. Una incitación a la filosofía*, Paidós, Barcelona, cap. 1.
+- (imported)Blackburn, Simon (2001) *Pensar. Una incitación a la filosofía*, Paidós, Barcelona, cap. 1.
 - Descartes, René (1984) *Meditaciones metafísicas*, Trad. Manuel García Morente, Madrid, Espasa Calpe.
 - Haraway, Donna (2021) “Testigo_Modesto@Segundo_Milenio” en *Testigo_Modesto@SegundoMilenio…*, Buenos Aires, Rara Avis.
 - Latour, Bruno (2012) “Cuarta carta” en *Cogitamus*, Buenos Aires, Paidós.
