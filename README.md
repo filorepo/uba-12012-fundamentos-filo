@@ -86,7 +86,7 @@ Para cada lectura:
 - Audiovisuales: Farocki, Harun, *El fuego inextinguible* (1969); Farocki, Harun, *Imágenes del mundo e inscripción de la guerra* (1988); Wiseman, Frederick, *Primate* (1974).
 - Literarios: Labatut, Benjamín (2020) *Un verdor terrible*.
   - (cátedra) n/a
-  - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/benjamin_labatut/un_verdor_terrible.pdf)
+  - (externo) [PDF](file:///Users/jcancela/My%20Drive/books/benjamin_labatut/un_verdor_terrible.epub)
 
 **Complementaria**
 
