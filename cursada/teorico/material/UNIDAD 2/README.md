@@ -1,6 +1,9 @@
 # Material — UNIDAD 2
 
-## Bibliografía / lecturas (carpeta unidad)
+> Listas colapsables con HTML details/summary **planos** (sin anidar). Funcionan en **GitHub** y en Cursor con **Markdown: Open Preview** (`⌘⇧V` / `⌘K V`).
+
+<details>
+<summary>Bibliografía / lecturas (carpeta unidad)</summary>
 
 - [Bataille - Hegel, la muerte y el sacrifio.pdf](Bataille%20-%20Hegel%2C%20la%20muerte%20y%20el%20sacrifio.pdf)
 - [Blanchot - La comunidad literaria.pdf](Blanchot%20-%20La%20comunidad%20literaria.pdf)
@@ -10,7 +13,10 @@
 - [Platón - Banquete.pdf](Plato%CC%81n%20-%20Banquete.pdf)
 - [Sisto - Posteridades digitales.pdf](Sisto%20-%20Posteridades%20digitales.pdf)
 
-## Complementaria
+</details>
+
+<details>
+<summary>Complementaria</summary>
 
 - [02003050 Strawson - Libertad y resentimiento.pdf](Complementaria/02003050%20Strawson%20-%20Libertad%20y%20resentimiento.pdf)
 - [Bataille Loque entiendo por la soberanía.pdf](Complementaria/Bataille%20Loque%20entiendo%20por%20la%20soberani%CC%81a.pdf)
@@ -20,3 +26,6 @@
 - [Peter_Sloterdijk_Esferas_I.pdf](Complementaria/Peter_Sloterdijk_Esferas_I.pdf)
 - [Tristes por diseño.pdf](Complementaria/Tristes%20por%20disen%CC%83o.pdf)
 - [manifiesto-de-las-especies-Donna Haraway.pdf](Complementaria/manifiesto-de-las-especies-Donna%20Haraway.pdf)
+
+</details>
+

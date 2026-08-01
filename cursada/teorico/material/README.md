@@ -11,7 +11,10 @@ PDFs de lectura organizados por unidad. Índice general y por unidad:
 
 ## Resumen de archivos
 
-### UNIDAD 1
+> Listas colapsables con HTML details/summary **planos** (sin anidar). Funcionan en **GitHub** y en Cursor con **Markdown: Open Preview** (`⌘⇧V` / `⌘K V`).
+
+<details>
+<summary>UNIDAD 1</summary>
 
 - (obligatoria/unidad) [02003002 BLACKBURN - Pensar Una incitacion a la filosofia Cap 1.pdf](UNIDAD%201/02003002%20BLACKBURN%20-%20Pensar%20Una%20incitacion%20a%20la%20filosofia%20Cap%201.pdf)
 - (obligatoria/unidad) [02003034 NAGEL- Lo objetivo y lo subjetivo - en - La muerte en cuestión.pdf](UNIDAD%201/02003034%20NAGEL-%20Lo%20objetivo%20y%20lo%20subjetivo%20-%20en%20-%20La%20muerte%20en%20cuestio%CC%81n.pdf)
@@ -24,7 +27,10 @@ PDFs de lectura organizados por unidad. Índice general y por unidad:
 - (obligatoria/unidad) [Latour - Cogitamus (Cuarta carta).pdf](UNIDAD%201/Latour%20-%20Cogitamus%20%28Cuarta%20carta%29.pdf)
 - (obligatoria/unidad) [Turing - Los aparatos decomputación y la inteligencia.pdf](UNIDAD%201/Turing%20-%20Los%20aparatos%20decomputacio%CC%81n%20y%20la%20inteligencia.pdf)
 
-### UNIDAD 2
+</details>
+
+<details>
+<summary>UNIDAD 2</summary>
 
 - (obligatoria/unidad) [Bataille - Hegel, la muerte y el sacrifio.pdf](UNIDAD%202/Bataille%20-%20Hegel%2C%20la%20muerte%20y%20el%20sacrifio.pdf)
 - (obligatoria/unidad) [Blanchot - La comunidad literaria.pdf](UNIDAD%202/Blanchot%20-%20La%20comunidad%20literaria.pdf)
@@ -42,7 +48,10 @@ PDFs de lectura organizados por unidad. Índice general y por unidad:
 - (obligatoria/unidad) [Platón - Banquete.pdf](UNIDAD%202/Plato%CC%81n%20-%20Banquete.pdf)
 - (obligatoria/unidad) [Sisto - Posteridades digitales.pdf](UNIDAD%202/Sisto%20-%20Posteridades%20digitales.pdf)
 
-### UNIDAD 3
+</details>
+
+<details>
+<summary>UNIDAD 3</summary>
 
 - (obligatoria/unidad) [Benjamin - Sobre el concepto de historia.pdf](UNIDAD%203/Benjamin%20-%20Sobre%20el%20concepto%20de%20historia.pdf)
 - (obligatoria/unidad) [Buck Morss - Hegel y Haití (Caps. 1, 6 y 7).pdf](UNIDAD%203/Buck%20Morss%20-%20Hegel%20y%20Haiti%CC%81%20%28Caps.%201%2C%206%20y%207%29.pdf)
@@ -55,7 +64,10 @@ PDFs de lectura organizados por unidad. Índice general y por unidad:
 - (obligatoria/unidad) [Rivera Cusicanqui - Ch’ixinakax utxiwa.pdf](UNIDAD%203/Rivera%20Cusicanqui%20-%20Ch%E2%80%99ixinakax%20utxiwa.pdf)
 - (obligatoria/unidad) [Zeller - La importancia de llamar a las drogas por su nombre.pdf](UNIDAD%203/Zeller%20-%20La%20importancia%20de%20llamar%20a%20las%20drogas%20por%20su%20nombre.pdf)
 
-### UNIDAD 4
+</details>
+
+<details>
+<summary>UNIDAD 4</summary>
 
 - (obligatoria/unidad) [Adorno - Terminología filosófica (Vol. 1, §§1-3).pdf](UNIDAD%204/Adorno%20-%20Terminologi%CC%81a%20filoso%CC%81fica%20%28Vol.%201%2C%20%C2%A7%C2%A71-3%29.pdf)
 - (complementaria) [Coeckelbergh, M. Ética de la inteligencia artificial,.pdf](UNIDAD%204/Complementaria/Coeckelbergh%2C%20M.%20E%CC%81tica%20de%20la%20inteligencia%20artificial%2C.pdf)
@@ -70,3 +82,6 @@ PDFs de lectura organizados por unidad. Índice general y por unidad:
 - (obligatoria/unidad) [Rabossi - En el comienzo Dios creó el Canon (Cap. 3).pdf](UNIDAD%204/Rabossi%20-%20En%20el%20comienzo%20Dios%20creo%CC%81%20el%20Canon%20%28Cap.%203%29.pdf)
 - (obligatoria/unidad) [Schwarzböck - El espejo de las medusas.pdf](UNIDAD%204/Schwarzbo%CC%88ck%20-%20El%20espejo%20de%20las%20medusas.pdf)
 - (obligatoria/unidad) [Stengers - En tiempos de catástrofes (Caps. 8 y 9).pdf](UNIDAD%204/Stengers%20-%20En%20tiempos%20de%20cata%CC%81strofes%20%28Caps.%208%20y%209%29.pdf)
+
+</details>
+

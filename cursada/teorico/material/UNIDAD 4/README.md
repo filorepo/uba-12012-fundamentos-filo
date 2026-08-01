@@ -1,6 +1,9 @@
 # Material — UNIDAD 4
 
-## Bibliografía / lecturas (carpeta unidad)
+> Listas colapsables con HTML details/summary **planos** (sin anidar). Funcionan en **GitHub** y en Cursor con **Markdown: Open Preview** (`⌘⇧V` / `⌘K V`).
+
+<details>
+<summary>Bibliografía / lecturas (carpeta unidad)</summary>
 
 - [Adorno - Terminología filosófica (Vol. 1, §§1-3).pdf](Adorno%20-%20Terminologi%CC%81a%20filoso%CC%81fica%20%28Vol.%201%2C%20%C2%A7%C2%A71-3%29.pdf)
 - [Deleuze - La imagen-tiempo (Cap. 7).pdf](Deleuze%20-%20La%20imagen-tiempo%20%28Cap.%207%29.pdf)
@@ -13,8 +16,14 @@
 - [Schwarzböck - El espejo de las medusas.pdf](Schwarzbo%CC%88ck%20-%20El%20espejo%20de%20las%20medusas.pdf)
 - [Stengers - En tiempos de catástrofes (Caps. 8 y 9).pdf](Stengers%20-%20En%20tiempos%20de%20cata%CC%81strofes%20%28Caps.%208%20y%209%29.pdf)
 
-## Complementaria
+</details>
+
+<details>
+<summary>Complementaria</summary>
 
 - [Coeckelbergh, M. Ética de la inteligencia artificial,.pdf](Complementaria/Coeckelbergh%2C%20M.%20E%CC%81tica%20de%20la%20inteligencia%20artificial%2C.pdf)
 - [Stiegler Bernard La técnica y el tiempo I.pdf](Complementaria/Stiegler%20Bernard%20La%20te%CC%81cnica%20y%20el%20tiempo%20I.pdf)
 - [Stiegler-Para-una-nueva-critica-de-la-economia-politica.pdf](Complementaria/Stiegler-Para-una-nueva-critica-de-la-economia-politica.pdf)
+
+</details>
+
