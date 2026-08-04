@@ -25,8 +25,16 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Teórico-práctico | `cursada/teorico-practico/` (esta materia no aplica; ver `NO_APLICA.md`) |
 | PDFs/libros adicionales | `bibliografia/` |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
-| Resúmenes | `resumenes/` |
+| Resúmenes (raíz estándar) | `resumenes/` |
+| Resúmenes por libro/ficha | `resumenes/<nombre_archivo_libro_snake>/` |
 | TPs | `trabajos-practicos/` |
+
+## Resúmenes de bibliografía
+
+- Carpeta raíz **siempre** `resumenes/` (todas las materias).
+- Estructura: `resumenes/<nombre_archivo_libro>/archivo.md`
+- Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB.md`.
+- Preferir material del repo. Skill: `uba-filo-resumen-bib`.
 
 ## Convenciones
 

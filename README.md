@@ -25,16 +25,22 @@ Lxs integrantes de la cátedra nos hemos formado en tradiciones heterogéneas y 
 
 ## Docentes y comisiones
 
-- Teórico: Lucero, Guadalupe, miércoles 8-12
-- Práctico tentativo elegido: Comisión 1, lunes 12-14
-- Alternativas prácticas: martes 10-12; jueves 10-12
+| Tipo | Día / horario | Aula | Docente(s) |
+| --- | --- | --- | --- |
+| Teórico | Miércoles 8-12 | B-101 | Lucero, Guadalupe |
+| Práctico — Comisión 1 | Lunes 12-14 | 131 | — |
+| Práctico — Comisión 2 | Martes 10-12 | 154 | — |
+| Práctico — Comisión 3 | Jueves 10-12 | 134 | — |
+
+- Práctico tentativo elegido: Comisión 1, lunes 12-14, aula 131.
+- Alternativas: Comisión 2 martes 10-12 aula 154; Comisión 3 jueves 10-12 aula 134.
 
 ## Calendario de la materia
 
-| Día       | Horario | Tipo     | Observaciones        |
-| --------- | ------- | -------- | -------------------- |
-| Lunes     | 12-14   | Práctico | Comisión 1 tentativa |
-| Miércoles | 8-12    | Teórico  | Comisión única       |
+| Día | Horario | Tipo | Aula | Observaciones |
+| --- | --- | --- | --- | --- |
+| Lunes | 12-14 | Práctico | 131 | Comisión 1 tentativa |
+| Miércoles | 8-12 | Teórico | B-101 | Comisión única |
 
 ## Bibliografía
 
