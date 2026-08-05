@@ -1,17 +1,44 @@
 # Clase: YYYY-MM-DD — Tema
 
+> Estructura canónica: `uba-filo-base/docs/agent-contratos/apuntes-clase.md` · plantilla: `uba-filo-base/templates/TEMPLATE_CLASE.md`.  
+> Naming: `YYYY-MM-DD_teorico_tema.md` en esta carpeta.
+
 ## Datos
-- Tipo:
-- Docente:
-- Bibliografía:
+
+| Campo | Dato |
+| --- | --- |
+| Tipo | teórico |
+| Docente | |
+| Fecha | YYYY-MM-DD |
+| Unidad (programa) | |
+| Lecturas trabajadas | |
+| Fuentes del apunte | |
+
+## Mapa de la clase
+
+1. …
 
 ## Objetivo de la clase
 
 ## Conceptos centrales
 
+| Concepto | Sentido en la clase |
+| --- | --- |
+| | |
+
 ## Desarrollo
 
+### 1. …
+
+## Esquemas
+
 ## Citas / pasajes importantes
+
+## Discusión en clase
+
+## Conexiones
+
+## Preguntas abiertas
 
 ## Dudas
 

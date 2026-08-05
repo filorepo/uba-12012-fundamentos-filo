@@ -1,6 +1,8 @@
 # Material de teórico
 
-PDFs de lectura organizados por unidad. Índice general y por unidad:
+PDFs de lectura organizados por carpeta de unidad. Índice general y por carpeta.
+
+> El [programa 2026](../../../administracion/programa/programa_2026.pdf) organiza la materia en **3 unidades**. Las carpetas `UNIDAD 1`–`4` conservan el layout del material de cátedra previo; la bibliografía canónica está en el [README](../../../README.md) de la materia.
 
 ## Índices por unidad
 
