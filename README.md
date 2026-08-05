@@ -105,6 +105,7 @@ Para cada lectura:
 
 - **(cátedra)** — PDF en `cursada/teorico/material/` (las carpetas UNIDAD 1–4 siguen el layout del material previo; el programa 2026 tiene 3 unidades).
 - **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en el preview igual que los PDFs del repo; no funciona en GitHub.
+- **(resumen)** — resumen-tutor en `resumenes/<libro_snake>/…` (contrato uba-filo-base).
 - **n/a** — no disponible en esa fuente
 
 ### Links audiovisuales (campus)
@@ -127,6 +128,7 @@ Para cada lectura:
 - Platón, *Ion*, en *Diálogos* I, Madrid, Gredos.
   - (cátedra) n/a
   - (externo) [platon/platon\_i\_gredos.epub](books/platon/platon_i_gredos.epub)
+  - (resumen) [resumenes/platon_i_gredos/platon_ion.md](resumenes/platon_i_gredos/platon_ion.md)
 - Platón, *Fedro* (244a-252a, 274c-279c), en *Diálogos* III, Madrid, Gredos.
   - (cátedra) n/a
   - (externo) [platon/dialogos\_iii.epub](books/platon/dialogos_iii.epub)
@@ -458,6 +460,14 @@ Guardar PDFs/libros adicionales en `bibliografia/` y registrar acá versión, ed
 - [Departamento de Filosofía](https://www.filo.uba.ar/contenidos/carreras/filosofia)
 - [Contacto SUIGA / Actas](mailto:departamentodeactas@filo.uba.ar)
 
+## Resúmenes
+
+Raíz: [`resumenes/`](resumenes/). Contrato: [`../uba-filo-base/docs/agent-contratos/resumenes-bib.md`](../uba-filo-base/docs/agent-contratos/resumenes-bib.md).
+
+| Lectura | Archivo |
+| --- | --- |
+| Platón, *Ion* | [resumenes/platon_i_gredos/platon_ion.md](resumenes/platon_i_gredos/platon_ion.md) |
+
 ## Apuntes de clase
 
 Estructura fija (contrato): [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · plantilla local: [`cursada/teorico/TEMPLATE_CLASE.md`](cursada/teorico/TEMPLATE_CLASE.md).
@@ -466,4 +476,4 @@ Formato: `YYYY-MM-DD_tipo_tema.md` en `cursada/teorico/` o `cursada/practico/`.
 
 | Fecha | Tipo | Tema | Archivo |
 | --- | --- | --- | --- |
-| 2026-08-05 | Teórico | Práctica filosófica, gesto, comunes; *Ion* (téchne / inspiración) | [cursada/teorico/2026-08-05_teorico_practica_filosofica_gesto_ion.md](cursada/teorico/2026-08-05_teorico_practica_filosofica_gesto_ion.md) |
+| 2026-08-05 | Teórico | Práctica filosófica, gesto, comunes; *Ion* (téchne / inspiración) | [cursada/teorico/2026-08-05_teorico_practica_filosofica_gesto_ion.md](cursada/teorico/2026-08-05_teorico_practica_filosofica_gesto_ion.md) · [resumen *Ion*](resumenes/platon_i_gredos/platon_ion.md) |

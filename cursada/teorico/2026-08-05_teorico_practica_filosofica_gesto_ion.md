@@ -15,7 +15,7 @@
 | Fecha                         | 2026-08-05 — primera clase teórica efectiva; el [cronograma](../../administracion/cronograma_teoricos.pdf) consigna el inicio el 12-08                     |
 | Aula / horario                | B-101 · miércoles de 8 a 12                                                                                                                                |
 | Unidad del programa           | U1 · Filosofía, práctica y técnica (§1.1: filosofía como práctica; *téchne*; *Ion*) — [programa_2026.pdf](../../administracion/programa/programa_2026.pdf) |
-| Lectura principal             | Platón, *Ion* — edición utilizada por la docente en clase y traducción de Gredos disponible en el campus                                                   |
+| Lectura principal             | Platón, *Ion* — edición utilizada por la docente en clase y traducción de Gredos disponible en el campus · [resumen-tutor](../../resumenes/platon_i_gredos/platon_ion.md) |
 | Autores y problemas referidos | Isabelle Stengers, Jakob von Uexküll, Gilles Deleuze y Félix Guattari, Bruno Latour, Michel Foucault, los cínicos y la filosofía platónica                 |
 | Fuente del apunte             | Transcripción automática fragmentaria de la clase, intervenciones de estudiantes y reconstrucción conceptual posterior                                     |
 | Criterio editorial            | Se conserva el recorrido de la clase, pero se distinguen las afirmaciones centrales de las referencias inciertas o laterales                               |
@@ -915,7 +915,7 @@ Las formulaciones siguientes reproducen el sentido trabajado en clase. Para una 
 - Von Uexküll: Umwelt y selección de rasgos significativos.
 - Latour: prácticas que deben defender sus condiciones de existencia.
 - Deleuze y Guattari: entrada por el medio, repetición y constitución de un bloque espacio-temporal.
-- Platón, Ion: técnica, interpretación, inspiración y autoridad educativa.
+- Platón, Ion: técnica, interpretación, inspiración y autoridad educativa — [resumen-tutor](../../resumenes/platon_i_gredos/platon_ion.md).
 - Platón, República: disputa con la poesía por la educación de la polis.
 - Platón, Fedro: escena erótica, circulación de discursos, escritura y transmisión.
 - Oralidad y escritura: transformación tecnológica de las formas de producir y transmitir conocimiento.
@@ -956,7 +956,7 @@ Las formulaciones siguientes reproducen el sentido trabajado en clase. Para una 
 ---
 ## Tareas para la próxima clase
 
-- Leer el Ion completo en la edición de Gredos disponible en el campus.
+- Leer el Ion completo en la edición de Gredos disponible en el campus (apoyo: [resumen-tutor](../../resumenes/platon_i_gredos/platon_ion.md)).
 - Identificar la escena inicial:
   - dónde se encuentran Sócrates e Ion;
   - de dónde viene Ion;
