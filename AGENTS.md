@@ -43,6 +43,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - Apuntes de clase: `YYYY-MM-DD_tipo_tema.md` (usar `TEMPLATE_CLASE.md`). Contrato canónico: `uba-filo-base/docs/agent-contratos/apuntes-clase.md` · plantilla: `uba-filo-base/templates/TEMPLATE_CLASE.md`.
 - Al agregar PDFs a `cursada/teorico/material/`, actualizar `cursada/teorico/material/README.md` y el `README.md` de la unidad correspondiente.
 - En bibliografía del README, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
+- Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
 - Las carpetas `UNIDAD 1`–`4` del material son layout histórico del material de cátedra; el programa 2026 organiza contenidos en **3 unidades**.
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 
