@@ -76,7 +76,7 @@ Cronogramas:
 - Teóricos: [administracion/cronograma_teoricos.pdf](administracion/cronograma_teoricos.pdf)
 - Práctico com. 1 (Zeller): [administracion/cronograma_practica.pdf](administracion/cronograma_practica.pdf)
 
-> Nota: el cronograma de teóricos lista lecturas clase a clase; algunas (p. ej. Descartes) no figuran en el programa 2026, y otras aparecen ahí como obligatorias/complementarias en unidades distintas. Fuente de verdad de bibliografía: el programa; el cronograma, de la secuencia efectiva de clases.
+> Nota: el cronograma de teóricos lista lecturas clase a clase; algunas (p. ej. Descartes) no figuran en el programa 2026, y otras aparecen ahí como obligatorias/complementarias en unidades distintas. Fuente de verdad de bibliografía: el programa; el cronograma, de la secuencia efectiva de clases. Ítems con `*` = prácticos. Lecturas del cronograma de prácticos están linkeadas en Bibliografía (U1.3 / U1 complementaria / U3.2–complementaria).
 
 ### Fechas clave (cronogramas)
 
@@ -106,6 +106,7 @@ Para cada lectura:
 - **(cátedra)** — PDF en `cursada/teorico/material/` (las carpetas UNIDAD 1–4 siguen el layout del material previo; el programa 2026 tiene 3 unidades).
 - **(bibliografia)** — PDF en `bibliografia/` (copias del programa / pack de textos de la cátedra). Índice: [`bibliografia/README.md`](bibliografia/README.md).
 - **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en el preview igual que los PDFs del repo; no funciona en GitHub.
+- **(web)** — URL pública (p. ej. Stanford Encyclopedia).
 - **(resumen)** — resumen-tutor en `resumenes/<libro_snake>/…` (contrato uba-filo-base).
 - **n/a** — no disponible en esa fuente
 
@@ -159,15 +160,18 @@ Para cada lectura:
 
 **1.3**
 
-- \*Turing, A. (1953) “Los aparatos de computación y la inteligencia” en Hofstadter, D. y Dennett, D., *El ojo de la mente*, Buenos Aires, Sudamericana.
+- \*Turing, A. M. (1950) *Computing Machinery and Intelligence* (en prácticos; en programa también como “Los aparatos de computación y la inteligencia” en Hofstadter–Dennett, *El ojo de la mente*).
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%201/Turing%20-%20Los%20aparatos%20decomputaci%C3%B3n%20y%20la%20inteligencia.pdf)
-  - (externo) [daniel\_dennett/el\_ojo\_de\_la\_mente.epub](books/daniel_dennett/el_ojo_de_la_mente.epub)
-- \*Searle, J. (1980) “Mentes, cerebros y programas” en Hofstadter, D. y Dennett, D., *El ojo de la mente*, Buenos Aires, Sudamericana.
+  - (externo) [a\_m\_turing/computing\_machinery\_and\_intelligence.pdf](books/a_m_turing/computing_machinery_and_intelligence.pdf) · [daniel\_dennett/el\_ojo\_de\_la\_mente.epub](books/daniel_dennett/el_ojo_de_la_mente.epub)
+- \*Searle, J. (1980) “Mentes, cerebros y programas” / *Minds, Brains and Programs* en Hofstadter, D. y Dennett, D., *El ojo de la mente*, Buenos Aires, Sudamericana.
   - (cátedra) n/a
   - (externo) [daniel\_dennett/el\_ojo\_de\_la\_mente.epub](books/daniel_dennett/el_ojo_de_la_mente.epub)
+- \*Dennett, D. (1985) “Can Machines Think? DEEP BLUE and Beyond” (prácticos: respuestas a Searle).
+  - (cátedra) n/a
+  - (externo) [daniel\_dennett/can\_machines\_think\_deep\_blue\_and\_beyond.pdf](books/daniel_dennett/can_machines_think_deep_blue_and_beyond.pdf)
 - \*Mitchell, M. (2019) *Artificial Intelligence: A Guide for Thinking Humans* (traducción interna de la cátedra), Farrar, Straus and Giroux.
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%204/Mitchell%20-%20Inteligencia%20Artificial.pdf)
-  - (externo) n/a
+  - (externo) [melanie\_mitchell/artificial\_intelligence\_a\_guide\_for\_thinking\_humans.pdf](books/melanie_mitchell/artificial_intelligence_a_guide_for_thinking_humans.pdf)
 
 **1.4**
 
@@ -239,11 +243,14 @@ Para cada lectura:
   - (externo) [bruno\_latour/nunca\_fuimos\_modernos.epub](books/bruno_latour/nunca_fuimos_modernos.epub)
 - Entrada “Turing Test”, *Stanford Encyclopedia of Philosophy*.
   - (cátedra) n/a
-  - (externo) n/a
+  - (web) [plato.stanford.edu/entries/turing-test](https://plato.stanford.edu/entries/turing-test/)
 - Anthony, L. (2009) “Thinking” (traducción de M. Zeller).
   - (cátedra) n/a
   - (externo) n/a
-- Hofstadter, D. (1987) *Gödel, Escher, Bach*, Madrid, DeBolsillo, cap. XII.
+- Hofstadter, D. (1987) *Gödel, Escher, Bach*, Madrid, DeBolsillo, cap. XII (prácticos).
+  - (cátedra) n/a
+  - (externo) [douglas\_r\_hofstadter/godel\_escher\_bach\_an\_eternal\_golden\_braid.epub](books/douglas_r_hofstadter/godel_escher_bach_an_eternal_golden_braid.epub)
+- *Filosofía de la inteligencia artificial*, México, Fondo de Cultura Económica, 1994.
   - (cátedra) n/a
   - (externo) n/a
 - Hayles, K. (2024) *Lo impensado…*, Buenos Aires, Caja Negra.
@@ -353,10 +360,13 @@ Para cada lectura:
   - (externo) n/a
 - \*Puga González, C. (2013) “Adicción, salud y autonomía…”, *Política y Gobierno* 20(2), pp. 309–334.
   - (cátedra) n/a
-  - (externo) n/a
-- Thomas Szasz (1973) *Drogas y ritual*. Prefacio, prólogo e introducción.
+  - (externo) [cristian\_puga\_gonzalez/adiccion\_salud\_y\_autonomia.pdf](books/cristian_puga_gonzalez/adiccion_salud_y_autonomia_una_defensa_normativa_de_la_legalizacion_de_algunos_narcoticos_para_fines_recreativos.pdf)
+- \*Thomas Szasz (1973) *Drogas y ritual*. Prefacio, prólogo e introducción.
   - (cátedra) n/a
-  - (externo) n/a
+  - (externo) [thomas\_szasz/drogas\_y\_ritual.pdf](books/thomas_szasz/drogas_y_ritual.pdf)
+- \*Pickard, H. (2021) *Addiction and the Self* (prácticos; cronograma: Helen Pickard).
+  - (cátedra) n/a
+  - (externo) [hanna\_pickard/addiction\_and\_the\_self.pdf](books/hanna_pickard/addiction_and_the_self.pdf)
 - \*MacNamara, M. (2021) “I am a heroin user. I do not have a drug problem”, *Nautilus* (traducción disponible).
   - (cátedra) n/a
   - (externo) n/a
@@ -371,7 +381,7 @@ Para cada lectura:
   - (externo) n/a
 - \*Antonio Escohotado (1988) “Carta a la madre de un toxicómano”.
   - (cátedra) n/a
-  - (externo) n/a
+  - (externo) [antonio\_escohotodo/carta\_a\_la\_madre\_de\_un\_toxicomano.pdf](books/antonio_escohotodo/carta_a_la_madre_de_un_toxicomano.pdf)
 - \*Paul B. Preciado (2008) “La era farmacopornográfica”, en *Testo yonqui*, Barcelona, Anagrama.
   - (cátedra) n/a
   - (externo) n/a
@@ -451,7 +461,7 @@ Para cada lectura:
 - Viveiros de Castro, E. (2018) *La inconstancia del alma salvaje*, UNGS.
   - (cátedra) n/a
   - (externo) [eduardo\_viveiros\_de\_castro/la\_inconstancia\_del\_alma\_salvaje.pdf](books/eduardo_viveiros_de_castro/la_inconstancia_del_alma_salvaje.pdf)
-- Zeller, M. (2023) “La importancia de llamar a las drogas por su nombre”, *Eleusis*.
+- Zeller, M. (2024) “La importancia de llamar a las drogas por su nombre”, *Eleusis* (prácticos; PDF de cátedra en material).
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%203/Zeller%20-%20La%20importancia%20de%20llamar%20a%20las%20drogas%20por%20su%20nombre.pdf)
   - (externo) n/a
 
