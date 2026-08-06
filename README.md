@@ -104,6 +104,7 @@ Fuente: [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf).
 Para cada lectura:
 
 - **(cátedra)** — PDF en `cursada/teorico/material/` (las carpetas UNIDAD 1–4 siguen el layout del material previo; el programa 2026 tiene 3 unidades).
+- **(bibliografia)** — PDF en `bibliografia/` (copias del programa / pack de textos de la cátedra). Índice: [`bibliografia/README.md`](bibliografia/README.md).
 - **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en el preview igual que los PDFs del repo; no funciona en GitHub.
 - **(resumen)** — resumen-tutor en `resumenes/<libro_snake>/…` (contrato uba-filo-base).
 - **n/a** — no disponible en esa fuente
@@ -143,9 +144,11 @@ Para cada lectura:
 
 - \*Stiegler, B. (2002) “El hígado de Prometeo” en *La técnica y el tiempo I*, Buenos Aires, Cultura libre, 2ª parte, 1, pp. 271-300.
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%204/Complementaria/Stiegler%20Bernard%20La%20t%C3%A9cnica%20y%20el%20tiempo%20I.pdf)
+  - (bibliografia) [PDF](bibliografia/stiegler_la_tecnica_y_el_tiempo_i.pdf)
   - (externo) [bernard\_stiegler/la\_tecnica\_y\_el\_tiempo\_1\_el\_pecado\_de\_epimeteo.pdf](books/bernard_stiegler/la_tecnica_y_el_tiempo_1_el_pecado_de_epimeteo.pdf)
 - \*Bataille, G. (2011) *Lascaux o el nacimiento del arte*, Córdoba, Alción, pp. 17-54.
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%202/Complementaria/Bataille-Lascaux-o-El-Nacimiento-Del-Arte.pdf)
+  - (bibliografia) [PDF](bibliografia/bataille_lascaux_o_el_nacimiento_del_arte.pdf)
   - (externo) [georges\_bataille/lascaux\_o\_el\_nacimiento\_del\_arte.pdf](books/georges_bataille/lascaux_o_el_nacimiento_del_arte.pdf)
 - Deleuze, G. y Guattari, F. (2005) *¿Qué es la filosofía?*, capítulo 1, Barcelona, Anagrama.
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%204/Deleuze%20y%20Guattari%20-%20Qu%C3%A9%20es%20la%20filosof%C3%ADa%20%28Cap.%201%29.pdf)
@@ -205,6 +208,7 @@ Para cada lectura:
   - (externo) n/a
 - Agamben, G. (2003) “Infancia e historia…” en *Infancia e historia*, Buenos Aires, Adriana Hidalgo.
   - (cátedra) n/a
+  - (bibliografia) [PDF](bibliografia/agamben_infancia_e_historia.pdf)
   - (externo) n/a
 - Barad, K. (2024) *La performatividad cuir de la naturaleza*, Buenos Aires, Heckht.
   - (cátedra) n/a
@@ -266,6 +270,7 @@ Para cada lectura:
 
 - Hegel, G. W. (1992) *Fenomenología del espíritu*, B. Autoconciencia… señorío y servidumbre, pp. 117-121, Buenos Aires, FCE.
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%202/Hegel%20-%20Fenomenolog%C3%ADa%20del%20esp%C3%ADritu%20%28Selecci%C3%B3n%29.pdf)
+  - (bibliografia) [PDF](bibliografia/hegel_fenomenologia_del_espiritu_seleccion.pdf)
   - (externo) [g\_w\_f\_hegel/fenomenologia\_del\_espiritu.pdf](books/g_w_f_hegel/fenomenologia_del_espiritu.pdf)
 - \*Rikap, C. (2026) *Teoría de la dependencia digital*, Buenos Aires, Caja Negra (selección).
   - (cátedra) n/a
@@ -303,6 +308,7 @@ Para cada lectura:
   - (externo) [georges\_bataille/la\_felicidad\_el\_erotismo\_y\_la\_literatura\_ensayos\_1944\_1961.pdf](books/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.pdf)
 - Blanchot, M. (2016) “La comunidad literaria” en *La comunidad inconfesable*, Madrid, Arena.
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%202/Blanchot%20-%20La%20comunidad%20literaria.pdf)
+  - (bibliografia) [PDF](bibliografia/blanchot_la_comunidad_inconfesable.pdf)
   - (externo) [maurice\_blanchot/la\_comunidad\_inconfesable.pdf](books/maurice_blanchot/la_comunidad_inconfesable.pdf)
 - Despret, V. y Stengers, I. *Las que hacen historias…*, cap. 3 “Crear un nosotras”, pp. 35-39, Buenos Aires, Heckht, 2023.
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%202/Despret%20y%20Stengers%20-%20Crear%20un%20nosotras.pdf)
@@ -318,6 +324,7 @@ Para cada lectura:
   - (externo) [jean\_francois\_lyotard/por\_que\_filosofar.pdf](books/jean_francois_lyotard/por_que_filosofar.pdf)
 - Vals Plana, R. (1971) *Del yo al nosotros…*, “La dialéctica del señor y el siervo…”, pp. 115-152.
   - (cátedra) n/a
+  - (bibliografia) [cap. 4 · PDF](bibliografia/valls_plana_del_yo_al_nosotros_cap04.pdf) · [cap. 3 · contexto](bibliografia/valls_plana_del_yo_al_nosotros_cap03.pdf)
   - (externo) [ramon\_valls\_plana/del\_yo\_al\_nosotros\_lectura\_de\_la\_fenomenologia\_del\_espiritu\_de\_hegel.pdf](books/ramon_valls_plana/del_yo_al_nosotros_lectura_de_la_fenomenologia_del_espiritu_de_hegel.pdf)
 - Wayar, M. (2021) *Furia travesti*, “Nostredad”, Buenos Aires, Paidós.
   - (cátedra) n/a
@@ -450,7 +457,7 @@ Para cada lectura:
 
 </details>
 
-Guardar PDFs/libros adicionales en `bibliografia/` y registrar acá versión, edición, capítulos y páginas efectivamente usados.
+Guardar PDFs/libros adicionales en [`bibliografia/`](bibliografia/) y registrarlos en [`bibliografia/README.md`](bibliografia/README.md) (versión, edición, capítulos/páginas). Pack reciente de la cátedra (2026-08-05): Stiegler, Lascaux, Agamben, Hegel, Blanchot, Valls Plana caps. 3–4; también *Teoría de la religión* (Bataille), **no** listada en el programa 2026.
 
 ## Links útiles
 
