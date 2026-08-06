@@ -25,6 +25,8 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Notas de una clase teórica | `cursada/teorico/YYYY-MM-DD_teorico_….md` |
 | Notas de práctico | `cursada/practico/YYYY-MM-DD_practico_….md` |
 | Teórico-práctico | `cursada/teorico-practico/` (esta materia no aplica; ver `NO_APLICA.md`) |
+| Transcripción cruda (Whisper) | `cursada/<tipo>/desgrabado/YYYY-MM-DD_tipo_tema.txt` |
+| Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | PDFs/libros adicionales | `bibliografia/` |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
 | Resúmenes (raíz estándar) | `resumenes/` |
@@ -38,9 +40,17 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica / Gamut).
 - Preferir material del repo. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
 
+## Desgrabaciones (`sk transcribe`)
+
+- CLI: `sk transcribe` (repo `~/Documents/personal/sk`).
+- Prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md).
+- Estructura del apunte = la del prompt (no hay `TEMPLATE_CLASE.md`).
+- Naming: `YYYY-MM-DD_<tipo>_<tema>.{txt,md}` · crudo en `desgrabado/`.
+- Skill: `sk-transcribe`.
+
 ## Convenciones
 
-- Apuntes de clase **solo** en `cursada/<teorico|practico>/YYYY-MM-DD_tipo_tema.md` (usar `TEMPLATE_CLASE.md`). No hay carpeta `apuntes/` en la raíz. Contrato canónico: `uba-filo-base/docs/agent-contratos/apuntes-clase.md` · plantilla: `uba-filo-base/templates/TEMPLATE_CLASE.md`.
+- Apuntes de clase **solo** en `cursada/<teorico|practico>/YYYY-MM-DD_tipo_tema.md`. Preferir `sk transcribe`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
 - Al agregar PDFs a `cursada/teorico/material/`, actualizar `cursada/teorico/material/README.md` y el `README.md` de la unidad correspondiente.
 - En bibliografía del README, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).

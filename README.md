@@ -487,7 +487,7 @@ Raíz: [`resumenes/`](resumenes/). Perfil **filosofía**. Contrato: [`../uba-fil
 
 ## Apuntes de clase
 
-Los apuntes van **solo** bajo `cursada/` (no hay carpeta `apuntes/` en la raíz). Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · plantilla local: [`cursada/teorico/TEMPLATE_CLASE.md`](cursada/teorico/TEMPLATE_CLASE.md).
+Los apuntes van **solo** bajo `cursada/` (no hay carpeta `apuntes/` en la raíz). Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md). Preferir `sk transcribe`.
 
 Formato: `YYYY-MM-DD_tipo_tema.md` en `cursada/teorico/` o `cursada/practico/`.
 

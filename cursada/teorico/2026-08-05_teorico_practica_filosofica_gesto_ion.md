@@ -2,7 +2,7 @@
 
 # Clase: 2026-08-05 — Práctica filosófica, gesto y *téchne* en el *Ion*
 
-*Contrato: [uba-filo-base/docs/agent-contratos/apuntes-clase.md](../../../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · plantilla: [TEMPLATE_CLASE.md*](TEMPLATE_CLASE.md)
+*Contrato: [uba-filo-base/docs/agent-contratos/apuntes-clase.md](../../../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [prompts/TRANSCRIPT_PROMPT.md](../../../prompts/TRANSCRIPT_PROMPT.md)
 
 ## Datos
 
