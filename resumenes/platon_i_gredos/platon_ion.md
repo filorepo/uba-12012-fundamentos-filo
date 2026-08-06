@@ -1,5 +1,6 @@
 ---
 materia: "12012"
+perfil: filosofia
 fuente: books/platon/platon_i_gredos.epub
 paginas: "530a-542b (Stephanus)"
 unidad: 1
@@ -14,7 +15,8 @@ Fuente: [(externo) platon_i_gredos.epub][epub] · Stephanus [530a][530a]–[542b
 Cursada: [README Fundamentos](../../README.md) · [Bibliografía U1](../../README.md#unidad-1--filosofía-práctica-y-técnica) · [programa 2026](../../administracion/programa/programa_2026.pdf) · [clase 2026-08-05](../../cursada/teorico/2026-08-05_teorico_practica_filosofica_gesto_ion.md).  
 Siguiente lectura del programa: *Fedro* (244a–252a, 274c–279c) · *República* VII.
 
-> Modo tutor: entender · ejercitar · trampas de parcial · puente a *Fedro* / *República*.  
+> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a *Fedro* / *República*.  
+> Eje: **tesis + recorrido dialéctico**. No molde de Lógica.  
 > **Fuente local:** EPUB (no PDF). Citar siempre por **Stephanus**; ver [anclas.md](anclas.md).
 
 ### Objetivo del diálogo
@@ -42,11 +44,11 @@ Hablar bello y conmover al público **no** prueba *téchne*: Ion puede ser “di
 | Media | Ambivalencia de la inspiración (elogio + desautorización epistémica) | Contra lectura “Platón odia la poesía” |
 | Baja (1 pasada) | Detalle de todos los ejemplos homéricos (auriga, médico, etc.) | Bastan 2–3 + el principio |
 
-Autotest express: ¿podés formular la doble dificultad en una frase y dibujar la cadena magnética? Si no → [Recorrido](#recorrido-tutorial) + [Formas](#formas-y-estructuras).
+Autotest express: ¿podés formular la doble dificultad en una frase y dibujar la cadena magnética? Si no → [Recorrido](#recorrido) + [Esquemas argumentales](#esquemas-argumentales-accesorio).
 
 ---
 
-### Recorrido tutorial
+### Recorrido
 
 #### Parte 1 — Escena y pretensión ([530a][530a]–[531a][531a])
 
@@ -88,73 +90,6 @@ Confusión: **representar** un saber ≠ **poseerlo**.
 #### Parte 6 — Dilema final ([541d][541d]–[542b][542b])
 
 O Ion tiene ciencia y se niega injustamente a mostrarla, o habla bien por inspiración sin ciencia. Elige “divino” porque le parece más honorable. Victoria dialéctica de Sócrates: Ion ya no sostiene coherentemente que su actividad sea *téchne*.
-
----
-
-### Formas y estructuras
-
-No hay lógica formal, pero sí **esquemas argumentales** que conviene memorizar como formas (válido / inválido en el sentido del diálogo).
-
-#### Esquema A — Contra la competencia exclusiva (forma válida *según* el modelo socrático de *téchne*)
-
-$$
-\begin{array}{c}
-\text{Una téchne se ocupa de un género de objetos} \\
-\text{Quien la posee juzga los casos de ese género} \\
-\text{Homero y otros poetas tratan asuntos comunes} \\
-\text{Ion solo habla bien de Homero} \\
-\hline
-\text{La capacidad de Ion no funciona como téchne general de la poesía}
-\end{array}
-$$
-
-#### Esquema B — Inferencia inválida que Ion (y el público) suelen hacer
-
-$$
-\begin{array}{c}
-\text{Ion recita / comenta con éxito y conmueve} \\
-\hline
-\text{Ion posee conocimiento técnico de los contenidos de Homero}
-\end{array}
-$$
-
-**Inválida** en el diálogo: eficacia discursiva ≠ autoridad epistémica.
-
-#### Esquema C — División de técnicas
-
-$$
-\begin{array}{c}
-\text{Técnicas distintas} \rightarrow \text{objetos distintos} \\
-\text{Juzgar un contenido técnico exige la técnica correspondiente} \\
-\text{Homero habla de muchos dominios} \\
-\text{El rapsoda no posee automáticamente esas técnicas} \\
-\hline
-\text{El rapsoda no tiene autoridad sobre todos los contenidos de Homero}
-\end{array}
-$$
-
-#### Cadena magnética (estructura de transmisión)
-
-$$
-\begin{array}{c}
-\text{Musa / divinidad} \\
-\downarrow \\
-\text{Poeta} \\
-\downarrow \\
-\text{Rapsoda} \\
-\downarrow \\
-\text{Público}
-\end{array}
-$$
-
-Cada anillo transmite **fuerza/emoción**, no necesariamente **saber justificable**.
-
-#### Doble dificultad (forma de la trampa de Ion)
-
-| Polo | Exigencia socrática | Fallo de Ion |
-| --- | --- | --- |
-| Generalidad | Objeto del género (poesía / temas comunes) | Solo Homero |
-| Especificidad | Objeto propio acotado | Pretende todos los temas de Homero |
 
 ---
 
@@ -202,11 +137,58 @@ Cada anillo transmite **fuerza/emoción**, no necesariamente **saber justificabl
 | A | B | Trampa |
 | --- | --- | --- |
 | Éxito escénico / premios | *Téchne* | Ion gana certámenes; eso no cierra el examen socrático |
-| Hablar bello de Homero | Comprender todos sus contenidos técnicos | Inferencia inválida del esquema B |
+| Hablar bello de Homero | Comprender todos sus contenidos técnicos | Eficacia discursiva ≠ autoridad epistémica |
 | Inspiración divina | Desprecio total de la poesía | Sócrates reconoce belleza y poder; niega equivalencia con ciencia |
 | Representar a un general | Ser estratega | Identificación absurda rapsoda = general |
 | Especialización legítima en Homero (filología) | Activación puramente afectiva sin criterios | Objeción moderna: hay que distinguirlas |
 | Saber performativo (“palabras adecuadas”, escena) | Saber del especialista representado | Lucero deja abierta la 1ª; Sócrates casi no la desarrolla |
+
+---
+
+### Esquemas argumentales (accesorio)
+
+Memorizables como premisas → conclusión. No son “formas lógicas” estilo Gamut.
+
+**A — Contra la competencia exclusiva (modelo socrático de *téchne*)**
+
+1. Una *téchne* se ocupa de un género de objetos.
+2. Quien la posee juzga los casos de ese género.
+3. Homero y otros poetas tratan asuntos comunes.
+4. Ion solo habla bien de Homero.
+5. **Conclusión:** la capacidad de Ion no funciona como *téchne* general de la poesía.
+
+**B — Inferencia que el diálogo desautoriza**
+
+1. Ion recita / comenta con éxito y conmueve.
+2. **Conclusión ilegítima:** Ion posee conocimiento técnico de los contenidos de Homero.
+
+El diálogo muestra por qué falla: eficacia discursiva ≠ autoridad epistémica.
+
+**C — División de técnicas**
+
+1. Técnicas distintas → objetos distintos.
+2. Juzgar un contenido técnico exige la técnica correspondiente.
+3. Homero habla de muchos dominios.
+4. El rapsoda no posee automáticamente esas técnicas.
+5. **Conclusión:** el rapsoda no tiene autoridad sobre todos los contenidos de Homero.
+
+**Cadena magnética (transmisión)**
+
+| Anillo | Rol |
+| --- | --- |
+| Musa / divinidad | origen de la fuerza |
+| Poeta | primer anillo |
+| Rapsoda | intérprete de intérpretes |
+| Público | último anillo |
+
+Cada anillo transmite **fuerza/emoción**, no necesariamente **saber justificable**.
+
+**Doble dificultad (trampa de Ion)**
+
+| Polo | Exigencia socrática | Fallo de Ion |
+| --- | --- | --- |
+| Generalidad | Objeto del género (poesía / temas comunes) | Solo Homero |
+| Especificidad | Objeto propio acotado | Pretende todos los temas de Homero |
 
 ---
 

@@ -35,12 +35,12 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 
 - Carpeta raíz **siempre** `resumenes/` (todas las materias).
 - Estructura: `resumenes/<nombre_archivo_libro>/archivo.md`
-- Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB.md`.
-- Preferir material del repo. Skill: `uba-filo-resumen-bib`.
+- Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica / Gamut).
+- Preferir material del repo. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
 
 ## Convenciones
 
-- Apuntes de clase: `YYYY-MM-DD_tipo_tema.md` (usar `TEMPLATE_CLASE.md`). Contrato canónico: `uba-filo-base/docs/agent-contratos/apuntes-clase.md` · plantilla: `uba-filo-base/templates/TEMPLATE_CLASE.md`.
+- Apuntes de clase **solo** en `cursada/<teorico|practico>/YYYY-MM-DD_tipo_tema.md` (usar `TEMPLATE_CLASE.md`). No hay carpeta `apuntes/` en la raíz. Contrato canónico: `uba-filo-base/docs/agent-contratos/apuntes-clase.md` · plantilla: `uba-filo-base/templates/TEMPLATE_CLASE.md`.
 - Al agregar PDFs a `cursada/teorico/material/`, actualizar `cursada/teorico/material/README.md` y el `README.md` de la unidad correspondiente.
 - En bibliografía del README, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).

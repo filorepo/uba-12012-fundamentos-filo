@@ -479,7 +479,7 @@ Guardar PDFs/libros adicionales en [`bibliografia/`](bibliografia/) y registrarl
 
 ## Resúmenes
 
-Raíz: [`resumenes/`](resumenes/). Contrato: [`../uba-filo-base/docs/agent-contratos/resumenes-bib.md`](../uba-filo-base/docs/agent-contratos/resumenes-bib.md).
+Raíz: [`resumenes/`](resumenes/). Perfil **filosofía**. Contrato: [`../uba-filo-base/docs/agent-contratos/resumenes-bib.md`](../uba-filo-base/docs/agent-contratos/resumenes-bib.md) · plantilla: [`TEMPLATE_RESUMEN_BIB_FILO.md`](../uba-filo-base/templates/TEMPLATE_RESUMEN_BIB_FILO.md).
 
 | Lectura | Archivo |
 | --- | --- |
@@ -487,7 +487,7 @@ Raíz: [`resumenes/`](resumenes/). Contrato: [`../uba-filo-base/docs/agent-contr
 
 ## Apuntes de clase
 
-Estructura fija (contrato): [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · plantilla local: [`cursada/teorico/TEMPLATE_CLASE.md`](cursada/teorico/TEMPLATE_CLASE.md).
+Los apuntes van **solo** bajo `cursada/` (no hay carpeta `apuntes/` en la raíz). Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · plantilla local: [`cursada/teorico/TEMPLATE_CLASE.md`](cursada/teorico/TEMPLATE_CLASE.md).
 
 Formato: `YYYY-MM-DD_tipo_tema.md` en `cursada/teorico/` o `cursada/practico/`.
 
