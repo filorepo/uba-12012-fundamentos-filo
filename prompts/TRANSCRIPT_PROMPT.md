@@ -140,6 +140,7 @@ Reducir al mínimo:
 | Docente | |
 | Tipo de clase | |
 | Bibliografía trabajada | |
+| Link a la ficha | |
 
 ---
 

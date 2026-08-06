@@ -1,29 +1,17 @@
-> Hice tres ajustes principales: eliminé afirmaciones que iban más allá de lo efectivamente trabajado, integré mejor el hilo entre práctica, gesto y téchne, y marqué como dudas los nombres, referencias y pasajes que la grabación no permite establecer con seguridad.
+# Fundamentos de Filosofía — Teórico
 
-# Clase: 2026-08-05 — Práctica filosófica, gesto y *téchne* en el *Ion*
+## Datos de la clase
 
-*Contrato: [uba-filo-base/docs/agent-contratos/apuntes-clase.md](../../../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [prompts/TRANSCRIPT_PROMPT.md](../../../prompts/TRANSCRIPT_PROMPT.md)
-
-## Datos
-
-
-| Campo                         | Dato                                                                                                                                                       |
-| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Tipo                          | Teórico                                                                                                                                                    |
-| Docente                       | Guadalupe Lucero                                                                                                                                           |
-| Materia / código              | Fundamentos de Filosofía · 12012                                                                                                                           |
-| Fecha                         | 2026-08-05 — primera clase teórica efectiva; el [cronograma](../../administracion/cronograma_teoricos.pdf) consigna el inicio el 12-08                     |
-| Aula / horario                | B-101 · miércoles de 8 a 12                                                                                                                                |
-| Unidad del programa           | U1 · Filosofía, práctica y técnica (§1.1: filosofía como práctica; *téchne*; *Ion*) — [programa_2026.pdf](../../administracion/programa/programa_2026.pdf) |
-| Lectura principal             | Platón, *Ion* — edición utilizada por la docente en clase y traducción de Gredos disponible en el campus · [resumen-tutor](../../resumenes/platon_i_gredos/platon_ion.md) |
-| Autores y problemas referidos | Isabelle Stengers, Jakob von Uexküll, Gilles Deleuze y Félix Guattari, Bruno Latour, Michel Foucault, los cínicos y la filosofía platónica                 |
-| Fuente del apunte             | Transcripción automática fragmentaria de la clase, intervenciones de estudiantes y reconstrucción conceptual posterior                                     |
-| Criterio editorial            | Se conserva el recorrido de la clase, pero se distinguen las afirmaciones centrales de las referencias inciertas o laterales                               |
-
+| Campo | Información |
+|---|---|
+| Fecha | 2026-08-05 |
+| Tipo | Teórico |
+| Docente | Guadalupe Lucero |
+| Tema principal | Práctica filosófica, gesto y *téchne* en el *Ion* |
+| Bibliografía mencionada | Platón, *Ion* (Gredos); Isabelle Stengers; Jakob von Uexküll; Gilles Deleuze y Félix Guattari; Bruno Latour; Michel Foucault; cínicos |
+| Link a la ficha | |
 
 ---
-
-
 
 ## Mapa de la clase
 
