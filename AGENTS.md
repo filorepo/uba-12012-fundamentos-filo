@@ -9,14 +9,16 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 ## Antes de editar
 
 1. Leer `README.md` (datos de la materia, comisiones, evaluación).
-2. Usar `administracion/programa/programa_2026.pdf` como fuente de verdad del programa y la bibliografía oficial (2ºc 2026). El archivo `programa_2025.pdf` es solo referencia histórica.
-3. No inventar fechas de evaluación, requisitos de promoción ni comisiones: si no está documentado, marcar pendiente.
-4. Cronogramas: `administracion/cronograma_teoricos.pdf` y `administracion/cronograma_practica.pdf` (com. 1, Zeller). El cronograma de clases puede listar lecturas que en el programa figuran en otra unidad o categoría.
+2. Si el usuario pregunta **qué hay que hacer**, **qué está pendiente** o el estado de tareas de la materia: leer y actualizar [`TODO.md`](TODO.md).
+3. Usar `administracion/programa/programa_2026.pdf` como fuente de verdad del programa y la bibliografía oficial (2ºc 2026). El archivo `programa_2025.pdf` es solo referencia histórica.
+4. No inventar fechas de evaluación, requisitos de promoción ni comisiones: si no está documentado, marcar pendiente (y preferir registrarlo en `TODO.md`).
+5. Cronogramas: `administracion/cronograma_teoricos.pdf` y `administracion/cronograma_practica.pdf` (com. 1, Zeller). El cronograma de clases puede listar lecturas que en el programa figuran en otra unidad o categoría.
 
 ## Dónde va cada cosa
 
 | Tipo de archivo | Carpeta |
 | --- | --- |
+| Pendientes / TODO de la materia | [`TODO.md`](TODO.md) |
 | Programa oficial | `administracion/programa/` |
 | Cronogramas | `administracion/cronograma_teoricos.pdf`, `administracion/cronograma_practica.pdf` |
 | Inscripción / trámites | `administracion/inscripcion/` |
