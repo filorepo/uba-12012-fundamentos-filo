@@ -9,9 +9,33 @@ Pendientes de la cursada. Formato journal / checklist:
 
 Los agentes deben leer este archivo cuando se pregunte qué hay que hacer, qué está pendiente o el estado de la materia.
 
+Criterio “bibliografía faltante”: lectura **obligatoria** del programa sin copia usable en el repo (`cátedra` / `bibliografia`) ni en `books/` (`externo` = n/a). Fuente: `README.md` § Bibliografía.
+
 ## Pendientes
 
-<!-- Agregar ítems nuevos arriba -->
+- [ ] Leer el *Ion* de Platón · 2026-08-12
+- [ ] Leer el *Fedro* de Platón (244a–252a, 274c–279c) · 2026-08-12
+- [ ] Bibliografía obligatoria faltante · 2026-08-12
+  - [ ] Deleuze, “¿Qué es un acto de creación?” (*Dos regímenes de locos*)
+  - [ ] Foucault, “Tecnologías del yo”
+  - [ ] Schwarzböck, *Los monstruos más fríos* (selección)
+  - [ ] Deleuze, “Posdata sobre las sociedades de control”
+  - [ ] \*Zuboff, *The Age of Surveillance Capitalism…* (selección cátedra)
+  - [ ] \*Morozov, *To save everything, click here…* (trad. cátedra)
+  - [ ] \*Rikap, *Teoría de la dependencia digital* (selección)
+  - [ ] \*Winner, “Do artifacts have politics?”
+  - [ ] Diógenes Laercio, *Vidas…* (selección cinismo)
+  - [ ] Foucault, *El coraje de la verdad…* (clase 29 de febrero)
+  - [ ] Foucault, *Historia de la locura…* I (caps. 1–2)
+  - [ ] \*MacNamara, “I am a heroin user…” (*Nautilus*)
+  - [ ] \*Herrera y Ramos, *Droga, cultura y farmacolonialidad* (intro)
+  - [ ] \*Carneiro, “La fabricación del vicio”
+  - [ ] \*Sedgwick, “Epidemics of the Will”
+  - [ ] \*Preciado, “La era farmacopornográfica” (*Testo yonqui*)
+  - [ ] Derrida, “Retóricas de la droga”
+  - [ ] \*Noble, *Algorithms of Oppression…* (intro, trad. cátedra)
+  - [ ] \*Benjamin, *Race After Technology…* (selección cátedra)
+  - [ ] \*Couldry y Mejías, *El costo de la conexión…* (selección cátedra)
 
 ## Hecho
 
