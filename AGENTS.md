@@ -8,19 +8,22 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 
 ## Antes de editar
 
-1. Leer `README.md` (datos de la materia, comisiones, evaluación).
+1. Leer `README.md` (datos, comisiones, evaluación). Cronograma → [`CRONOGRAMA.md`](CRONOGRAMA.md). Bibliografía → [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 2. Si el usuario pregunta **qué hay que hacer**, **qué está pendiente** o el estado de tareas de la materia: leer y actualizar [`TODO.md`](TODO.md).
 3. Usar `administracion/programa/programa_2026.pdf` como fuente de verdad del programa y la bibliografía oficial (2ºc 2026). El archivo `programa_2025.pdf` es solo referencia histórica.
-4. No inventar fechas de evaluación, requisitos de promoción ni comisiones: si no está documentado, marcar pendiente (y preferir registrarlo en `TODO.md`).
-5. Cronogramas: `administracion/cronograma_teoricos.pdf` y `administracion/cronograma_practica.pdf` (com. 1, Zeller). El cronograma de clases puede listar lecturas que en el programa figuran en otra unidad o categoría.
+4. No inventar fechas de evaluación, requisitos de promoción ni comisiones: si no está documentado, marcar pendiente (y preferir registrarlo en `TODO.md` / `CRONOGRAMA.md`).
+5. Cronogramas PDF: `administracion/cronograma_teoricos.pdf` y `administracion/cronograma_practica.pdf` (com. 1, Zeller). Volcado editable: [`CRONOGRAMA.md`](CRONOGRAMA.md). El cronograma puede listar lecturas que en el programa figuran en otra unidad o categoría.
 
 ## Dónde va cada cosa
 
 | Tipo de archivo | Carpeta |
 | --- | --- |
 | Pendientes / TODO de la materia | [`TODO.md`](TODO.md) |
+| Datos / evaluación / comisiones | [`README.md`](README.md) |
+| Horario, fechas, clases (teórico/práctico) | [`CRONOGRAMA.md`](CRONOGRAMA.md) |
+| Listado bibliográfico del programa | [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md) |
 | Programa oficial | `administracion/programa/` |
-| Cronogramas | `administracion/cronograma_teoricos.pdf`, `administracion/cronograma_practica.pdf` |
+| Cronogramas (PDF) | `administracion/cronograma_teoricos.pdf`, `administracion/cronograma_practica.pdf` |
 | Inscripción / trámites | `administracion/inscripcion/` |
 | Notas de una clase teórica | `cursada/teorico/YYYY-MM-DD_teorico_….md` |
 | Notas de práctico | `cursada/practico/YYYY-MM-DD_practico_….md` |
@@ -51,8 +54,9 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 ## Convenciones
 
 - Apuntes de clase **solo** en `cursada/<teorico|practico>/YYYY-MM-DD_tipo_tema.md`. Preferir `sk transcribe`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
-- PDFs de bibliografía **solo** en `bibliografia/` (actualizar [`bibliografia/README.md`](bibliografia/README.md) y links del `README.md` raíz). No hay `cursada/teorico/material/`.
-- En bibliografía del README, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
+- PDFs de bibliografía **solo** en `bibliografia/` (actualizar [`bibliografia/README.md`](bibliografia/README.md) y [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md)). No hay `cursada/teorico/material/`.
+- Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).
+- En bibliografía, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 

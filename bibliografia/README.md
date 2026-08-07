@@ -2,7 +2,7 @@
 
 Copias de lecturas del programa / pasadas por la cátedra. Convención de nombres: `autor_titulo_snake.pdf`.
 
-Fuente de verdad del listado del programa: [programa 2026](../administracion/programa/programa_2026.pdf) · índices con links en el [README](../README.md#bibliografía).
+Fuente de verdad del listado del programa: [programa 2026](../administracion/programa/programa_2026.pdf) · listado: [`../BIBLIOGRAFIA.md`](../BIBLIOGRAFIA.md) · cronograma: [`../CRONOGRAMA.md`](../CRONOGRAMA.md).
 
 Para **prácticos (com. 1, Zeller)** la fuente primordial de textos es el pack de cátedra (Parte 1 / Parte 2) + [cronograma_practica.pdf](../administracion/cronograma_practica.pdf). Ese cronograma puede divergir del programa (p. ej. clase 5: Destéfano–Wajnerman en lugar de Mitchell).
 
