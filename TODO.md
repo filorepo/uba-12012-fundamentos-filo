@@ -37,6 +37,7 @@ Criterio “bibliografía faltante”: lectura **obligatoria** del programa sin 
   - [ ] \*Benjamin, *Race After Technology…* (selección cátedra)
   - [ ] \*Couldry y Mejías, *El costo de la conexión…* (selección cátedra)
 - [ ] Anthony L. (2009) “Thinking” (trad. Zeller) — cronograma práctico clase 4; el pack Parte 1 trajo Blackburn *Pensar* en su lugar · 2026-08-06
-- [x] Incorporar cronograma + biblio práctico Zeller (Parte 1–2) a `bibliografia/` · 2026-08-06- [x] Volcar calendario completo de teóricos en `CRONOGRAMA.md` (complementa práctico) · 2026-08-07
+- [x] Incorporar cronograma + biblio práctico Zeller (Parte 1–2) a `bibliografia/` · 2026-08-06
+- [x] Volcar calendario completo de teóricos en `CRONOGRAMA.md` (complementa práctico) · 2026-08-07
 - [x] Incorporar PDFs teórico 05/08 (Colli, Stengers ecology of practices, *La palabra y la ciudad* intro) · 2026-08-07
 - [ ] Confirmar autor/edición de `la_palabra_y_la_ciudad_intro.pdf` · 2026-08-07
