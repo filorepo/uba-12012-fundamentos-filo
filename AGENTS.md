@@ -25,10 +25,8 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Programa oficial | `administracion/programa/` |
 | Cronogramas (PDF) | `administracion/cronograma_teoricos.pdf`, `administracion/cronograma_practica.pdf` |
 | Inscripción / trámites | `administracion/inscripcion/` |
-| Notas de una clase teórica | `cursada/teorico/YYYY-MM-DD_teorico_….md` |
-| Notas de práctico | `cursada/practico/YYYY-MM-DD_practico_….md` |
+| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/YYYY-MM-DD_<tipo>_<tema>.{md,txt,mp4}` |
 | Teórico-práctico | `cursada/teorico-practico/` (esta materia no aplica; ver `NO_APLICA.md`) |
-| Transcripción cruda (Whisper) | `cursada/<tipo>/desgrabado/YYYY-MM-DD_tipo_tema.txt` |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | PDFs/libros adicionales | `bibliografia/` |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
@@ -48,12 +46,13 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - CLI: `sk transcribe` (repo `~/Documents/personal/sk`).
 - Prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md).
 - Estructura del apunte = la del prompt (no hay `TEMPLATE_CLASE.md`).
-- Naming: `YYYY-MM-DD_<tipo>_<tema>.{txt,md}` · crudo en `desgrabado/`.
-- Skill: `sk-transcribe`.
+- Naming: `YYYY-MM-DD_<tipo>_<tema>.{txt,md,mp4}`.
+- Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture).
+- Skill: `sk-transcribe` / `sk-lecture`.
 
 ## Convenciones
 
-- Apuntes de clase **solo** en `cursada/<teorico|practico>/YYYY-MM-DD_tipo_tema.md`. Preferir `sk transcribe`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
+- Artefactos de clase **solo** en `cursada/<teorico|practico>/<YYYY-MM-DD>/…`. Preferir `sk transcribe` / `sk lecture`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
 - PDFs de bibliografía **solo** en `bibliografia/` (actualizar [`bibliografia/README.md`](bibliografia/README.md) y [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md)). No hay `cursada/teorico/material/`.
 - Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).
 - En bibliografía, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.

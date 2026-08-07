@@ -93,10 +93,10 @@ Raíz: [`resumenes/`](resumenes/). Perfil **filosofía**. Contrato: [`../uba-fil
 
 ## Apuntes de clase
 
-Los apuntes van **solo** bajo `cursada/` (no hay carpeta `apuntes/` en la raíz). Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md). Preferir `sk transcribe`.
+Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` desgrabado, `.md` apunte, `.mp4` lecture). Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md). Preferir `sk transcribe` / `sk lecture`.
 
-Formato: `YYYY-MM-DD_tipo_tema.md` en `cursada/teorico/` o `cursada/practico/`.
+Formato: `cursada/teorico|practico/<YYYY-MM-DD>/YYYY-MM-DD_tipo_tema.{md,txt,mp4}`.
 
 | Fecha | Tipo | Tema | Archivo |
 | --- | --- | --- | --- |
-| 2026-08-05 | Teórico | Práctica filosófica, gesto, comunes; *Ion* (téchne / inspiración) | [cursada/teorico/2026-08-05_teorico_practica_filosofica_gesto_ion.md](cursada/teorico/2026-08-05_teorico_practica_filosofica_gesto_ion.md) · [resumen *Ion*](resumenes/platon_i_gredos/platon_ion.md) |
+| 2026-08-05 | Teórico | Práctica filosófica, gesto, comunes; *Ion* (téchne / inspiración) | [cursada/teorico/2026-08-05/…](cursada/teorico/2026-08-05/2026-08-05_teorico_practica_filosofica_gesto_ion.md) · [resumen *Ion*](resumenes/platon_i_gredos/platon_ion.md) |

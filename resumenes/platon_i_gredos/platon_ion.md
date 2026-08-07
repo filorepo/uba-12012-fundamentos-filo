@@ -12,7 +12,7 @@ capitulo_o_seccion: "Ion (diálogo completo)"
 ## Resumen — Platón, *Ion*
 
 Fuente: [(externo) platon_i_gredos.epub][epub] · Stephanus [530a][530a]–[542b][542b] · [mapa de anclas](anclas.md).  
-Cursada: [README Fundamentos](../../README.md) · [Bibliografía U1](../../README.md#unidad-1--filosofía-práctica-y-técnica) · [programa 2026](../../administracion/programa/programa_2026.pdf) · [clase 2026-08-05](../../cursada/teorico/2026-08-05_teorico_practica_filosofica_gesto_ion.md).  
+Cursada: [README Fundamentos](../../README.md) · [Bibliografía U1](../../README.md#unidad-1--filosofía-práctica-y-técnica) · [programa 2026](../../administracion/programa/programa_2026.pdf) · [clase 2026-08-05](../../cursada/teorico/2026-08-05/2026-08-05_teorico_practica_filosofica_gesto_ion.md).  
 Siguiente lectura del programa: *Fedro* (244a–252a, 274c–279c) · *República* VII.
 
 > Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a *Fedro* / *República*.  
