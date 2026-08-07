@@ -27,12 +27,14 @@ Criterio “bibliografía faltante”: lectura **obligatoria** del programa sin 
   - [ ] Diógenes Laercio, *Vidas…* (selección cinismo)
   - [ ] Foucault, *El coraje de la verdad…* (clase 29 de febrero)
   - [ ] Foucault, *Historia de la locura…* I (caps. 1–2)
-  - [ ] \*MacNamara, “I am a heroin user…” (*Nautilus*)
-  - [ ] \*Herrera y Ramos, *Droga, cultura y farmacolonialidad* (intro)
-  - [ ] \*Carneiro, “La fabricación del vicio”
-  - [ ] \*Sedgwick, “Epidemics of the Will”
-  - [ ] \*Preciado, “La era farmacopornográfica” (*Testo yonqui*)
+  - [x] \*MacNamara, “I am a heroin user…” (*Nautilus*) · pack práctico Parte 2 · 2026-08-06
+  - [x] \*Herrera y Ramos, *Droga, cultura y farmacolonialidad* (intro) · pack práctico Parte 2 · 2026-08-06
+  - [x] \*Carneiro, “La fabricación del vicio” · pack práctico Parte 2 · 2026-08-06
+  - [x] \*Sedgwick, “Epidemics of the Will” · pack práctico Parte 2 · 2026-08-06
+  - [x] \*Preciado, “La era farmacopornográfica” (*Testo yonqui*) · pack práctico Parte 2 · 2026-08-06
   - [ ] Derrida, “Retóricas de la droga”
   - [ ] \*Noble, *Algorithms of Oppression…* (intro, trad. cátedra)
   - [ ] \*Benjamin, *Race After Technology…* (selección cátedra)
   - [ ] \*Couldry y Mejías, *El costo de la conexión…* (selección cátedra)
+- [ ] Anthony L. (2009) “Thinking” (trad. Zeller) — cronograma práctico clase 4; el pack Parte 1 trajo Blackburn *Pensar* en su lugar · 2026-08-06
+- [x] Incorporar cronograma + biblio práctico Zeller (Parte 1–2) a `bibliografia/` · 2026-08-06

@@ -78,7 +78,9 @@ Cronogramas:
 - Teóricos: [administracion/cronograma_teoricos.pdf](administracion/cronograma_teoricos.pdf)
 - Práctico com. 1 (Zeller): [administracion/cronograma_practica.pdf](administracion/cronograma_practica.pdf)
 
-> Nota: el cronograma de teóricos lista lecturas clase a clase; algunas (p. ej. Descartes) no figuran en el programa 2026, y otras aparecen ahí como obligatorias/complementarias en unidades distintas. Fuente de verdad de bibliografía: el programa; el cronograma, de la secuencia efectiva de clases. Ítems con `*` = prácticos. Lecturas del cronograma de prácticos están linkeadas en Bibliografía (U1.3 / U1 complementaria / U3.2–complementaria).
+> Nota: el cronograma de teóricos lista lecturas clase a clase; algunas (p. ej. Descartes) no figuran en el programa 2026, y otras aparecen ahí como obligatorias/complementarias en unidades distintas. **Programa** = listado oficial de bibliografía; **cronograma** = secuencia efectiva de clases. Ítems con `*` = prácticos.
+>
+> **Práctico Zeller (com. 1):** los PDFs del pack de cátedra (Parte 1 / Parte 2) en [`bibliografia/`](bibliografia/) son la copia primordial para prácticos. Divergencias respecto del programa / cronograma anterior: clase 5 = Destéfano–Wajnerman (Skidelsky cap. 4, conexionismo) en lugar de Mitchell; clase 3 = solo Dennett (sin 3ª parte Stanford). Índice del pack: [`bibliografia/README.md`](bibliografia/README.md).
 
 ### Fechas clave (cronogramas)
 
@@ -106,7 +108,7 @@ Fuente: [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf).
 Para cada lectura:
 
 - **(cátedra)** — PDF en `cursada/teorico/material/` (las carpetas UNIDAD 1–4 siguen el layout del material previo; el programa 2026 tiene 3 unidades).
-- **(bibliografia)** — PDF en `bibliografia/` (copias del programa / pack de textos de la cátedra). Índice: [`bibliografia/README.md`](bibliografia/README.md).
+- **(bibliografia)** — PDF en `bibliografia/` (copias del programa / pack de textos de la cátedra, incl. pack práctico Zeller Parte 1–2). Índice: [`bibliografia/README.md`](bibliografia/README.md). Para ítems de prácticos com. 1, preferir estos PDFs frente a `(externo)`.
 - **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en el preview igual que los PDFs del repo; no funciona en GitHub.
 - **(web)** — URL pública (p. ej. Stanford Encyclopedia).
 - **(resumen)** — resumen-tutor en `resumenes/<libro_snake>/…` (contrato uba-filo-base).
@@ -164,16 +166,20 @@ Para cada lectura:
 
 - \*Turing, A. M. (1950) *Computing Machinery and Intelligence* (en prácticos; en programa también como “Los aparatos de computación y la inteligencia” en Hofstadter–Dennett, *El ojo de la mente*).
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%201/Turing%20-%20Los%20aparatos%20decomputaci%C3%B3n%20y%20la%20inteligencia.pdf)
+  - (bibliografia) [PDF · pack práctico](bibliografia/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf)
   - (externo) [a\_m\_turing/computing\_machinery\_and\_intelligence.pdf](books/a_m_turing/computing_machinery_and_intelligence.pdf) · [daniel\_dennett/el\_ojo\_de\_la\_mente.epub](books/daniel_dennett/el_ojo_de_la_mente.epub)
 - \*Searle, J. (1980) “Mentes, cerebros y programas” / *Minds, Brains and Programs* en Hofstadter, D. y Dennett, D., *El ojo de la mente*, Buenos Aires, Sudamericana.
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/searle_mentes_y_cerebros_sin_programas.pdf) (ed. Rabossi 1995: “Mentes y cerebros sin programas”)
   - (externo) [daniel\_dennett/el\_ojo\_de\_la\_mente.epub](books/daniel_dennett/el_ojo_de_la_mente.epub)
 - \*Dennett, D. (1985) “Can Machines Think? DEEP BLUE and Beyond” (prácticos: respuestas a Searle).
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/dennett_can_machines_think.pdf)
   - (externo) [daniel\_dennett/can\_machines\_think\_deep\_blue\_and\_beyond.pdf](books/daniel_dennett/can_machines_think_deep_blue_and_beyond.pdf)
 - \*Mitchell, M. (2019) *Artificial Intelligence: A Guide for Thinking Humans* (traducción interna de la cátedra), Farrar, Straus and Giroux.
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%204/Mitchell%20-%20Inteligencia%20Artificial.pdf)
   - (externo) [melanie\_mitchell/artificial\_intelligence\_a\_guide\_for\_thinking\_humans.pdf](books/melanie_mitchell/artificial_intelligence_a_guide_for_thinking_humans.pdf)
+  - Nota práctico Zeller: en el cronograma vigente la clase 5 lee Destéfano–Wajnerman (Skidelsky cap. 4), no Mitchell.
 
 **1.4**
 
@@ -245,12 +251,17 @@ Para cada lectura:
   - (externo) [bruno\_latour/nunca\_fuimos\_modernos.epub](books/bruno_latour/nunca_fuimos_modernos.epub)
 - Entrada “Turing Test”, *Stanford Encyclopedia of Philosophy*.
   - (cátedra) n/a
+  - (bibliografia) [trad. parte 1](bibliografia/turing_test_stanford_encyclopedia_traduccion_parte1.pdf) · [completo EN](bibliografia/turing_test_stanford_encyclopedia_english.pdf)
   - (web) [plato.stanford.edu/entries/turing-test](https://plato.stanford.edu/entries/turing-test/)
 - Anthony, L. (2009) “Thinking” (traducción de M. Zeller).
   - (cátedra) n/a
+  - (bibliografia) n/a — el pack Parte 1 trajo Blackburn, *Pensar* (selección): [PDF](bibliografia/blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.pdf)
   - (externo) n/a
+- Destéfano, M. y Wajnerman Paz, A., “Conexionismo y sistemas dinámicos” (Skidelsky, cap. 4) — cronograma práctico Zeller, clase 5 (no figura en el programa 2026).
+  - (bibliografia) [PDF · pack práctico](bibliografia/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.pdf)
 - Hofstadter, D. (1987) *Gödel, Escher, Bach*, Madrid, DeBolsillo, cap. XII (prácticos).
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/hofstadter_godel_escher_bach_cap_xii.pdf)
   - (externo) [douglas\_r\_hofstadter/godel\_escher\_bach\_an\_eternal\_golden\_braid.epub](books/douglas_r_hofstadter/godel_escher_bach_an_eternal_golden_braid.epub)
 - *Filosofía de la inteligencia artificial*, México, Fondo de Cultura Económica, 1994.
   - (cátedra) n/a
@@ -362,30 +373,39 @@ Para cada lectura:
   - (externo) n/a
 - \*Puga González, C. (2013) “Adicción, salud y autonomía…”, *Política y Gobierno* 20(2), pp. 309–334.
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/puga_gonzalez_adiccion_salud_y_autonomia.pdf)
   - (externo) [cristian\_puga\_gonzalez/adiccion\_salud\_y\_autonomia.pdf](books/cristian_puga_gonzalez/adiccion_salud_y_autonomia_una_defensa_normativa_de_la_legalizacion_de_algunos_narcoticos_para_fines_recreativos.pdf)
 - \*Thomas Szasz (1973) *Drogas y ritual*. Prefacio, prólogo e introducción.
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/szasz_drogas_y_ritual_prefacio_prologo_intro.pdf)
   - (externo) [thomas\_szasz/drogas\_y\_ritual.pdf](books/thomas_szasz/drogas_y_ritual.pdf)
 - \*Pickard, H. (2021) *Addiction and the Self* (prácticos; cronograma: Helen Pickard).
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/pickard_la_adiccion_y_el_yo.pdf)
   - (externo) [hanna\_pickard/addiction\_and\_the\_self.pdf](books/hanna_pickard/addiction_and_the_self.pdf)
 - \*MacNamara, M. (2021) “I am a heroin user. I do not have a drug problem”, *Nautilus* (traducción disponible).
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/macnamara_soy_consumidor_de_heroina.pdf)
   - (externo) n/a
 - \*Herrera, L. y Ramos, J. (2018) *Droga, cultura y farmacolonialidad*. Introducción.
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/herrera_ramos_droga_cultura_y_farmacolonialidad.pdf) (volumen completo en el pack)
   - (externo) n/a
 - \*Carneiro, H. (2002) “La fabricación del vicio”, en Herrera y Ramos (comps.).
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/carneiro_la_fabricacion_del_vicio.pdf)
   - (externo) n/a
 - \*Eve Kosofsky Sedgwick (1993) “Epidemics of the Will”, en *Tendencies*.
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/sedgwick_epidemias_de_la_voluntad.pdf)
   - (externo) n/a
 - \*Antonio Escohotado (1988) “Carta a la madre de un toxicómano”.
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/escohotado_carta_a_la_madre_de_un_toxicomano.pdf)
   - (externo) [antonio\_escohotodo/carta\_a\_la\_madre\_de\_un\_toxicomano.pdf](books/antonio_escohotodo/carta_a_la_madre_de_un_toxicomano.pdf)
 - \*Paul B. Preciado (2008) “La era farmacopornográfica”, en *Testo yonqui*, Barcelona, Anagrama.
   - (cátedra) n/a
+  - (bibliografia) [PDF · pack práctico](bibliografia/preciado_la_era_farmacopornografica.pdf)
   - (externo) n/a
 - Derrida, J. (1994) “Retóricas de la droga”, *Revista Colombiana de Psicología* 4, pp. 33-44.
   - (cátedra) n/a
@@ -465,11 +485,12 @@ Para cada lectura:
   - (externo) [eduardo\_viveiros\_de\_castro/la\_inconstancia\_del\_alma\_salvaje.pdf](books/eduardo_viveiros_de_castro/la_inconstancia_del_alma_salvaje.pdf)
 - Zeller, M. (2024) “La importancia de llamar a las drogas por su nombre”, *Eleusis* (prácticos; PDF de cátedra en material).
   - (cátedra) [PDF](cursada/teorico/material/UNIDAD%203/Zeller%20-%20La%20importancia%20de%20llamar%20a%20las%20drogas%20por%20su%20nombre.pdf)
+  - (bibliografia) [PDF · pack práctico](bibliografia/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.pdf)
   - (externo) n/a
 
 </details>
 
-Guardar PDFs/libros adicionales en [`bibliografia/`](bibliografia/) y registrarlos en [`bibliografia/README.md`](bibliografia/README.md) (versión, edición, capítulos/páginas). Pack reciente de la cátedra (2026-08-05): Stiegler, Lascaux, Agamben, Hegel, Blanchot, Valls Plana caps. 3–4; también *Teoría de la religión* (Bataille), **no** listada en el programa 2026.
+Guardar PDFs/libros adicionales en [`bibliografia/`](bibliografia/) y registrarlos en [`bibliografia/README.md`](bibliografia/README.md) (versión, edición, capítulos/páginas). Pack teórico campus (2026-08-05): Stiegler, Lascaux, Agamben, Hegel, Blanchot, Valls Plana caps. 3–4; también *Teoría de la religión* (Bataille), **no** listada en el programa 2026. Pack práctico Zeller Parte 1–2 (2026-08-06): ver [`bibliografia/README.md`](bibliografia/README.md) (IA + drogas; primordial para com. 1).
 
 ## Links útiles
 

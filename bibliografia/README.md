@@ -2,9 +2,43 @@
 
 Copias de lecturas del programa / pasadas por la cátedra. Convención de nombres: `autor_titulo_snake.pdf`.
 
-Fuente de verdad del listado: [programa 2026](../administracion/programa/programa_2026.pdf) · índices con links en el [README](../README.md#bibliografía).
+Fuente de verdad del listado del programa: [programa 2026](../administracion/programa/programa_2026.pdf) · índices con links en el [README](../README.md#bibliografía).
 
-## Textos de cátedra (campus, 2026-08-05)
+Para **prácticos (com. 1, Zeller)** la fuente primordial de textos es el pack de cátedra (Parte 1 / Parte 2) + [cronograma_practica.pdf](../administracion/cronograma_practica.pdf). Ese cronograma puede divergir del programa (p. ej. clase 5: Destéfano–Wajnerman en lugar de Mitchell).
+
+## Práctico Zeller — Parte 1 (IA / mente)
+
+Pack de cátedra (2026-08-06). Secuencia: clases 1–6 del [cronograma](../administracion/cronograma_practica.pdf).
+
+| Archivo | Ítem | Notas |
+| --- | --- | --- |
+| [turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf](turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf) | Turing, “Los aparatos de computación y la inteligencia” (*El ojo de la mente*) | U1.3 obligatoria `*` · clase 1 |
+| [turing_test_stanford_encyclopedia_traduccion_parte1.pdf](turing_test_stanford_encyclopedia_traduccion_parte1.pdf) | Entrada “Turing Test” (Stanford), 1ª parte (trad. automática) | U1 complementaria · clase 1 |
+| [turing_test_stanford_encyclopedia_english.pdf](turing_test_stanford_encyclopedia_english.pdf) | Entrada “Turing Test” (Stanford), texto completo EN | U1 complementaria · clases 1–2 |
+| [searle_mentes_y_cerebros_sin_programas.pdf](searle_mentes_y_cerebros_sin_programas.pdf) | Searle, “Mentes y cerebros sin programas” (en Rabossi 1995) | U1.3 obligatoria `*` · clase 2 (equiv. *Minds, Brains and Programs*) |
+| [dennett_can_machines_think.pdf](dennett_can_machines_think.pdf) | Dennett (1985), “Can Machines Think?” | U1.3 obligatoria `*` · clase 3 |
+| [blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.pdf](blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.pdf) | Blackburn, *Pensar* (selección; cap. “El conocimiento”) | Pack Parte 1 · el cronograma clase 4 cita Anthony L. (2009) “Thinking” (trad. Zeller); ese PDF **no** vino en el pack |
+| [destefano_wajnerman_paz_conexionismo_skidelsky_cap04.pdf](destefano_wajnerman_paz_conexionismo_skidelsky_cap04.pdf) | Destéfano y Wajnerman Paz, “Conexionismo y sistemas dinámicos” (Skidelsky, cap. 4) | Cronograma práctico clase 5 · **no** figura en el programa 2026 (reemplaza a Mitchell en la secuencia de Zeller) |
+| [hofstadter_godel_escher_bach_cap_xii.pdf](hofstadter_godel_escher_bach_cap_xii.pdf) | Hofstadter, *Gödel, Escher, Bach*, cap. XII (pp. 632–674 ed.) | U1 complementaria · clase 6 |
+
+## Práctico Zeller — Parte 2 (drogas / normalización)
+
+Pack de cátedra (2026-08-06). Secuencia principal: clases 8–11 del cronograma; el pack también trae textos del programa (U3.2) que no tienen clase propia en el cronograma (Herrera–Ramos, Carneiro, Sedgwick, MacNamara).
+
+| Archivo | Ítem | Notas |
+| --- | --- | --- |
+| [puga_gonzalez_adiccion_salud_y_autonomia.pdf](puga_gonzalez_adiccion_salud_y_autonomia.pdf) | Puga González (2013), “Adicción, salud y autonomía…” | U3.2 obligatoria `*` · clase 8 |
+| [szasz_drogas_y_ritual_prefacio_prologo_intro.pdf](szasz_drogas_y_ritual_prefacio_prologo_intro.pdf) | Szasz, *Drogas y ritual* (prefacio, prólogo e intro) | U3.2 obligatoria `*` · clase 9 |
+| [pickard_la_adiccion_y_el_yo.pdf](pickard_la_adiccion_y_el_yo.pdf) | Pickard (2021), “La adicción y el yo” | U3.2 obligatoria `*` · clase 9 |
+| [zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.pdf](zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.pdf) | Zeller (2024), “La importancia de llamar a las drogas por su nombre” | U3 complementaria · clase 10 |
+| [escohotado_carta_a_la_madre_de_un_toxicomano.pdf](escohotado_carta_a_la_madre_de_un_toxicomano.pdf) | Escohotado (1988), “Carta a la madre de un toxicómano” | U3.2 obligatoria `*` · clase 11 |
+| [preciado_la_era_farmacopornografica.pdf](preciado_la_era_farmacopornografica.pdf) | Preciado (2008), “La era farmacopornográfica” | U3.2 obligatoria `*` · clase 11 |
+| [herrera_ramos_droga_cultura_y_farmacolonialidad.pdf](herrera_ramos_droga_cultura_y_farmacolonialidad.pdf) | Herrera y Ramos (2018), *Droga, cultura y farmacolonialidad* | U3.2 obligatoria `*` (intro en programa; PDF completo en pack) |
+| [carneiro_la_fabricacion_del_vicio.pdf](carneiro_la_fabricacion_del_vicio.pdf) | Carneiro (2002), “La fabricación del vicio” | U3.2 obligatoria `*` |
+| [sedgwick_epidemias_de_la_voluntad.pdf](sedgwick_epidemias_de_la_voluntad.pdf) | Sedgwick, “Epidemias de la voluntad” | U3.2 obligatoria `*` |
+| [macnamara_soy_consumidor_de_heroina.pdf](macnamara_soy_consumidor_de_heroina.pdf) | MacNamara (2021), “Soy consumidor de heroína…” (*Nautilus*) | U3.2 obligatoria `*` |
+
+## Textos de cátedra (campus / teórico, 2026-08-05)
 
 | Archivo | Ítem del programa | Unidad / tipo |
 | --- | --- | --- |
@@ -21,5 +55,7 @@ Fuente de verdad del listado: [programa 2026](../administracion/programa/program
 | Archivo | Nota |
 | --- | --- |
 | [bataille_teoria_de_la_religion.pdf](bataille_teoria_de_la_religion.pdf) | Bataille, *Teoría de la religión* (Taurus). Incluido en el pack de textos del campus; **no** figura en el programa 2026. |
+| [destefano_wajnerman_paz_conexionismo_skidelsky_cap04.pdf](destefano_wajnerman_paz_conexionismo_skidelsky_cap04.pdf) | Ver Parte 1: lectura de cronograma práctico Zeller (clase 5), no del programa. |
+| [blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.pdf](blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.pdf) | Ver Parte 1: vino en el pack; el cronograma cita Anthony “Thinking”. |
 
 Otras copias de cátedra (layout histórico por unidad) siguen en [`cursada/teorico/material/`](../cursada/teorico/material/).
