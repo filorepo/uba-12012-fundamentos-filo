@@ -11,9 +11,9 @@ Los agentes deben leer este archivo cuando se pregunte qué hay que hacer, qué 
 
 Criterio “bibliografía faltante”: lectura **obligatoria** del programa sin copia usable en el repo (`cátedra` / `bibliografia`) ni en `books/` (`externo` = n/a). Fuente: `README.md` § Bibliografía.
 
-## Pendientes
+## Items
 
-- [ ] Leer el *Ion* de Platón · 2026-08-12
+- [X] Leer el *Ion* de Platón · 2026-08-12
 - [ ] Leer el *Fedro* de Platón (244a–252a, 274c–279c) · 2026-08-12
 - [ ] Bibliografía obligatoria faltante · 2026-08-12
   - [ ] Deleuze, “¿Qué es un acto de creación?” (*Dos regímenes de locos*)
@@ -36,7 +36,3 @@ Criterio “bibliografía faltante”: lectura **obligatoria** del programa sin 
   - [ ] \*Noble, *Algorithms of Oppression…* (intro, trad. cátedra)
   - [ ] \*Benjamin, *Race After Technology…* (selección cátedra)
   - [ ] \*Couldry y Mejías, *El costo de la conexión…* (selección cátedra)
-
-## Hecho
-
-<!-- Mover acá al completar; dejar la fecha -->
