@@ -50,6 +50,16 @@ Pack de cátedra (2026-08-06). Secuencia principal: clases 8–11 del cronograma
 | [valls_plana_del_yo_al_nosotros_cap04.pdf](valls_plana_del_yo_al_nosotros_cap04.pdf) | Vals Plana, “La dialéctica del señor y el siervo…” (pp. 115-152) | U2 complementaria |
 | [valls_plana_del_yo_al_nosotros_cap03.pdf](valls_plana_del_yo_al_nosotros_cap03.pdf) | Vals Plana, cap. 3 (contexto de autoconciencia; acompañamiento al cap. 4) | U2 complementaria (contexto) |
 
+## Materiales teórico clase 1 (2026-08-05) — pack adicional
+
+PDFs pasados en teórico del 05/08 (además de *Ion*). **No** figuran como lectura obligatoria del programa 2026 para esa fecha; usados en clase / complemento.
+
+| Archivo | Ítem | Notas |
+| --- | --- | --- |
+| [stengers_an_ecology_of_practices.pdf](stengers_an_ecology_of_practices.pdf) | Stengers, I., “Introductory notes on an ecology of practices” | Mencionado en el apunte de la clase · EN |
+| [colli_el_nacimiento_de_la_filosofia.pdf](colli_el_nacimiento_de_la_filosofia.pdf) | Colli, G., *El nacimiento de la filosofía* | Pack teórico · no listado en programa 2026 |
+| [la_palabra_y_la_ciudad_intro.pdf](la_palabra_y_la_ciudad_intro.pdf) | *La palabra y la ciudad* (introducción; autor a confirmar) | Pack teórico · scan · no listado en programa 2026 |
+
 ## Pasado por cátedra, no listado en programa 2026
 
 | Archivo | Nota |
@@ -57,3 +67,6 @@ Pack de cátedra (2026-08-06). Secuencia principal: clases 8–11 del cronograma
 | [bataille_teoria_de_la_religion.pdf](bataille_teoria_de_la_religion.pdf) | Bataille, *Teoría de la religión* (Taurus). Incluido en el pack de textos del campus; **no** figura en el programa 2026. |
 | [destefano_wajnerman_paz_conexionismo_skidelsky_cap04.pdf](destefano_wajnerman_paz_conexionismo_skidelsky_cap04.pdf) | Ver Parte 1: lectura de cronograma práctico Zeller (clase 5), no del programa. |
 | [blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.pdf](blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.pdf) | Ver Parte 1: vino en el pack; el cronograma cita Anthony “Thinking”. |
+| [colli_el_nacimiento_de_la_filosofia.pdf](colli_el_nacimiento_de_la_filosofia.pdf) | Ver pack teórico clase 1 (05/08). |
+| [la_palabra_y_la_ciudad_intro.pdf](la_palabra_y_la_ciudad_intro.pdf) | Ver pack teórico clase 1 (05/08). |
+| [stengers_an_ecology_of_practices.pdf](stengers_an_ecology_of_practices.pdf) | Ver pack teórico clase 1 (05/08); Stengers sí aparece en otras entradas del programa (p. ej. Despret–Stengers, U2 complementaria). |

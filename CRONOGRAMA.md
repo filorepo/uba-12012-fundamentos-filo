@@ -9,31 +9,56 @@ Pendientes: [`TODO.md`](TODO.md) · datos: [`README.md`](README.md) · bibliogra
 | Lunes | 12-14 | Práctico | 131 | Comisión 1 (Zeller) |
 | Miércoles | 8-12 | Teórico | B-101 | Comisión única |
 
-Cronogramas:
+Cronogramas PDF:
 
 - Teóricos: [administracion/cronograma_teoricos.pdf](administracion/cronograma_teoricos.pdf)
 - Práctico com. 1 (Zeller): [administracion/cronograma_practica.pdf](administracion/cronograma_practica.pdf)
 
-> Nota: el cronograma de teóricos lista lecturas clase a clase; algunas (p. ej. Descartes) no figuran en el programa 2026, y otras aparecen ahí como obligatorias/complementarias en unidades distintas. **Programa** = listado oficial de bibliografía; **cronograma** = secuencia efectiva de clases. Ítems con `*` = prácticos.
+> Nota: el cronograma lista lecturas clase a clase; algunas no figuran en el programa 2026, y otras aparecen ahí como obligatorias/complementarias en unidades distintas. **Programa** = listado oficial de bibliografía; **cronograma** = secuencia efectiva de clases. Ítems con `*` = prácticos.
 >
-> **Práctico Zeller (com. 1):** los PDFs del pack de cátedra (Parte 1 / Parte 2) en [`bibliografia/`](bibliografia/) son la copia primordial para prácticos. Divergencias respecto del programa / cronograma anterior: clase 5 = Destéfano–Wajnerman (Skidelsky cap. 4, conexionismo) en lugar de Mitchell; clase 3 = solo Dennett (sin 3ª parte Stanford). Índice del pack: [`bibliografia/README.md`](bibliografia/README.md).
+> **Práctico Zeller (com. 1):** los PDFs del pack de cátedra (Parte 1 / Parte 2) en [`bibliografia/`](bibliografia/) son la copia primordial para prácticos. Divergencias respecto del programa: clase 5 = Destéfano–Wajnerman (Skidelsky cap. 4) en lugar de Mitchell; clase 3 = solo Dennett. Índice: [`bibliografia/README.md`](bibliografia/README.md).
 
-### Fechas clave (cronogramas)
+### Fechas clave
 
 | Instancia | Fecha aprox. | Origen |
 | --- | --- | --- |
+| Inicio teórico | Mié 05/08/2026 | Cronograma teóricos |
 | Inicio práctico com. 1 | Lun 10/08/2026 | Cronograma práctica |
 | Feriado (sin práctico) | Lun 17/08/2026 | Cronograma práctica |
-| TP teóricos 1 | Mié 29/08/2026 | Cronograma teóricos |
-| Entrega TP 1 teóricos (foro campus) | Mié 16/09/2026 | Cronograma teóricos |
-| 1º parcial (teóricos / práctica) | 23–26/09 y 28/09/2026 | Ambos cronogramas |
-| TP teóricos 2 | Mié 30/09/2026 | Cronograma teóricos |
+| TP teóricos 1 | Mié 29/08/2026 | Cronograma teóricos (PDF) |
+| Entrega TP 1 teóricos (foro campus) | Mié 16/09/2026 | Cronograma teóricos (PDF) |
+| 1º parcial (teóricos / práctica) | 23–26/09 y 28/09/2026 | Ambos cronogramas (PDF) |
+| TP teóricos 2 | Mié 30/09/2026 | Cronograma teóricos (PDF) |
 | Feriado (sin práctico) | Lun 12/10/2026 | Cronograma práctica |
-| Fecha límite entrega TP 2 teóricos | Mié 14/10/2026 | Cronograma teóricos |
-| Clase virtual asincrónica | Vie 24/10/2026 | Cronograma teóricos |
-| TP teóricos 3–4 | 24/10 y 31/10/2026 | Cronograma teóricos |
-| 2º parcial (teóricos / práctica) | 4–7/11 y 9/11/2026 | Ambos cronogramas |
-| Fecha límite TPs de teóricos | Mié 18/11/2026 | Cronograma teóricos |
+| Fecha límite entrega TP 2 teóricos | Mié 14/10/2026 | Cronograma teóricos (PDF) |
+| Clase virtual asincrónica | Vie 24/10/2026 | Cronograma teóricos (PDF) |
+| TP teóricos 3–4 | 24/10 y 31/10/2026 | Cronograma teóricos (PDF) |
+| 2º parcial (teóricos / práctica) | 4–7/11 y 9/11/2026 | Ambos cronogramas (PDF) |
+| Jornadas de la materia | Mié 18/11/2026 | Cronograma teóricos |
+| Fecha límite TPs de teóricos | Mié 18/11/2026 | Cronograma teóricos (PDF) |
+
+## Teóricos — clases
+
+Fuente: calendario de teóricos (cátedra) · PDF: [administracion/cronograma_teoricos.pdf](administracion/cronograma_teoricos.pdf). Lecturas con copia en el repo: [`bibliografia/`](bibliografia/) · listado programa: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
+
+| Sem. | Fecha | Tema | Lecturas |
+| --- | --- | --- | --- |
+| 1 | Mié 05/08/2026 | Presentación de la materia y de los TPs. La filosofía como práctica. La cuestión del “saber hacer”. | Platón, *Ion*. Materiales de clase (no programa): Colli, *El nacimiento de la filosofía*; Stengers, “Introductory notes on an ecology of practices”; *La palabra y la ciudad* (intro). |
+| 2 | Mié 12/08/2026 | Conocimiento fundado e inspiración. El mito de Theuth en *Fedro*: la escritura como técnica y *pharmakon*. La alegoría de la caverna y el problema de la simulación. La técnica pedagógica y la conversión del alma. | Platón, *Fedro*; Derrida, “La farmacia de Platón”; Platón, *República* VII |
+| 3 | Mié 19/08/2026 | El problema de la creación en el contexto filosófico. | Deleuze, *¿Qué es la filosofía?*; Deleuze, “¿Qué es un acto de creación?” |
+| 4 | Mié 26/08/2026 | Crítica de la ideología técnica. Redes sociales: el diseño de sí y la producción contemporánea de subjetividades. | Foucault, “Tecnologías del yo” |
+| 5 | Mié 02/09/2026 | Vigilancia y control. | Deleuze, “Post-data a las sociedades de control”; Schwarzböck, *Los monstruos más fríos* (selección) |
+| 6 | Mié 09/09/2026 | El amor y el deseo en *Banquete*. Eros y saber. | Platón, *Banquete* (trad. Claudia Mársico, Miluno) |
+| 7 | Mié 16/09/2026 | Yo y nosotros como despliegue de la verdad en el planteo moderno. Reconocimiento y autoconciencia. La dialéctica del amo y el esclavo. La función emancipatoria del esclavo. | Hegel, *Fenomenología del espíritu*, B. Autoconciencia… señorío y servidumbre, pp. 117–121 (FCE) |
+| 8 | Mié 23/09/2026 | Continuación: reconocimiento, autoconciencia, amo y esclavo. | Hegel, *Fenomenología…* (mismo tramo) |
+| 9 | Mié 30/09/2026 | Más allá del antropocentrismo: generar parentescos inesperados. Chthuluceno y Antropoceno. | Haraway, “Testigo_Modesto@Segundo_Milenio” |
+| 10 | Mié 07/10/2026 | Los cínicos como contramodelo de la filosofía. La “vida perra” y el desafío de las convenciones sociales. | Diógenes Laercio, *Vidas de los filósofos ilustres* (selección cinismo) |
+| 11 | Mié 14/10/2026 | La parresía cínica. Verdad y performatividad. El cinismo como práctica de resistencia. | Foucault, *El coraje de la verdad…*, clase 29 de febrero |
+| 12 | Mié 21/10/2026 | La “gran reclusión” del s. XVII. El “anormal” en el s. XIX. Del loco sabio al loco patológico. | Foucault, *Historia de la locura…* I, caps. 1–2 |
+| 13 | Mié 28/10/2026 | Categorías marcadas: raza, género, clase, naturaleza. Historicidad de lo trascendental. ¿Quién puede hablar en filosofía? Canon racializado. | Buck-Morss, *Hegel y Haití*, caps. 1, 6 y 7 |
+| 14 | Mié 04/11/2026 | Continuación: ¿quién puede hablar? | Kilomba, *Memorias de la plantación*, cap. 2 |
+| 15 | Mié 11/11/2026 | Continuación: categorías marcadas / canon. | Lonzi, *Escupamos sobre Hegel* |
+| 16 | Mié 18/11/2026 | Jornadas de la materia | — |
 
 ## Práctico com. 1 (Zeller) — clases
 
@@ -55,5 +80,3 @@ Fuente: [administracion/cronograma_practica.pdf](administracion/cronograma_pract
 | 10 | Lun 26/10/2026 | Nombrar las drogas | Zeller (2024) |
 | 11 | Lun 02/11/2026 | Subjetividad en el régimen farmacológico | Escohotado + Preciado |
 | 12 | Lun 09/11/2026 | Segundo parcial | — |
-
-Detalle clase a clase de teóricos: ver PDF [cronograma_teoricos.pdf](administracion/cronograma_teoricos.pdf).

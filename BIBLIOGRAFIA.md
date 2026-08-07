@@ -122,6 +122,12 @@ Para cada lectura:
   - (externo) n/a
 - Latour, B. (2022) *Nunca fuimos modernos*, Cap. 1, pp. 30-59, Buenos Aires, Siglo XXI.
   - (externo) [bruno\_latour/nunca\_fuimos\_modernos.epub](books/bruno_latour/nunca_fuimos_modernos.epub)
+- Stengers, I., “Introductory notes on an ecology of practices” (material de teórico 05/08/2026; no es ítem obligatorio del programa para esa fecha).
+  - (bibliografia) [PDF](bibliografia/stengers_an_ecology_of_practices.pdf)
+- Colli, G., *El nacimiento de la filosofía* (material de teórico 05/08/2026; no listado en programa 2026).
+  - (bibliografia) [PDF](bibliografia/colli_el_nacimiento_de_la_filosofia.pdf)
+- *La palabra y la ciudad* (introducción; autor a confirmar) — material de teórico 05/08/2026; no listado en programa 2026.
+  - (bibliografia) [PDF](bibliografia/la_palabra_y_la_ciudad_intro.pdf)
 - Entrada “Turing Test”, *Stanford Encyclopedia of Philosophy*.
   - (bibliografia) [trad. parte 1](bibliografia/turing_test_stanford_encyclopedia_traduccion_parte1.pdf) · [completo EN](bibliografia/turing_test_stanford_encyclopedia_english.pdf)
   - (web) [plato.stanford.edu/entries/turing-test](https://plato.stanford.edu/entries/turing-test/)
@@ -309,4 +315,4 @@ Para cada lectura:
 
 </details>
 
-Guardar PDFs/libros adicionales en [`bibliografia/`](bibliografia/) y registrarlos en [`bibliografia/README.md`](bibliografia/README.md) (versión, edición, capítulos/páginas). Pack teórico campus (2026-08-05): Stiegler, Lascaux, Agamben, Hegel, Blanchot, Valls Plana caps. 3–4; también *Teoría de la religión* (Bataille), **no** listada en el programa 2026. Pack práctico Zeller Parte 1–2 (2026-08-06): ver [`bibliografia/README.md`](bibliografia/README.md) (IA + drogas; primordial para com. 1).
+Guardar PDFs/libros adicionales en [`bibliografia/`](bibliografia/) y registrarlos en [`bibliografia/README.md`](bibliografia/README.md) (versión, edición, capítulos/páginas). Pack teórico campus (2026-08-05): Stiegler, Lascaux, Agamben, Hegel, Blanchot, Valls Plana caps. 3–4; también *Teoría de la religión* (Bataille), **no** listada en el programa 2026. Pack teórico clase 1 adicional (2026-08-07): Colli, Stengers (“ecology of practices”), *La palabra y la ciudad* (intro). Pack práctico Zeller Parte 1–2 (2026-08-06): ver [`bibliografia/README.md`](bibliografia/README.md) (IA + drogas; primordial para com. 1).
