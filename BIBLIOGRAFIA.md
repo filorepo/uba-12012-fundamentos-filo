@@ -10,7 +10,7 @@ Fuente: [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf).
 
 Para cada lectura:
 
-- **(bibliografia)** — PDF en `bibliografia/` (copias del programa / pack de textos de la cátedra, incl. pack práctico Zeller Parte 1–2). Índice: [`bibliografia/README.md`](bibliografia/README.md). Para ítems de prácticos com. 1, preferir estos PDFs frente a `(externo)`.
+- **(bibliografia)** — PDF en `bibliografia/` (raíz o `unidad_1|2|3/`). Índice: [`bibliografia/README.md`](bibliografia/README.md). Para prácticos com. 1, preferir el pack Zeller frente a `(externo)`.
 - **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en el preview igual que los PDFs del repo; no funciona en GitHub.
 - **(web)** — URL pública (p. ej. Stanford Encyclopedia).
 - **(resumen)** — resumen-tutor en `resumenes/<libro_snake>/…` (contrato uba-filo-base).
@@ -34,13 +34,17 @@ Para cada lectura:
 **1.1**
 
 - Platón, *Ion*, en *Diálogos* I, Madrid, Gredos.
+  - (bibliografia) [PDF · U1](bibliografia/unidad_1/platon_ion.pdf)
   - (externo) [platon/platon\_i\_gredos.epub](books/platon/platon_i_gredos.epub)
   - (resumen) [resumenes/platon_i_gredos/platon_ion.md](resumenes/platon_i_gredos/platon_ion.md)
 - Platón, *Fedro* (244a-252a, 274c-279c), en *Diálogos* III, Madrid, Gredos.
+  - (bibliografia) [Fedro · U1](bibliografia/unidad_1/platon_fedro.pdf) · [Diálogos III · U2](bibliografia/unidad_2/platon_dialogos_iii_fedon_banquete_fedro_gredos.pdf)
   - (externo) [platon/dialogos\_iii.epub](books/platon/dialogos_iii.epub)
 - Platón, *República*, Libro VII, Madrid, Alianza.
+  - (bibliografia) [PDF · U1](bibliografia/unidad_1/platon_republica_libro_vii.pdf)
   - (externo) [platon/la\_republica.pdf](books/platon/la_republica.pdf)
 - Derrida, J. (1975) *La diseminación*, Madrid, Fundamentos, “La farmacia de Platón”, pp. 92-110.
+  - (bibliografia) [PDF · U1](bibliografia/unidad_1/derrida_la_farmacia_de_platon.pdf)
   - (externo) [jacques\_derrida/la\_diseminacion.pdf](books/jacques_derrida/la_diseminacion.pdf)
 
 **1.2**
@@ -74,12 +78,15 @@ Para cada lectura:
 **1.4**
 
 - Foucault, M. (2008) “Tecnologías del yo” en *Tecnologías del yo y otros textos afines*, Buenos Aires, Paidós, pp. 45-94.
+  - (bibliografia) [PDF · U1](bibliografia/unidad_1/foucault_tecnologias_del_yo_y_otros_textos_afines.pdf)
   - (externo) n/a
 - Schwarzböck, S. (2020) *Los monstruos más fríos*, Buenos Aires, Mardulce (selección).
+  - (bibliografia) [PDF · U1](bibliografia/unidad_1/schwarzbock_los_monstruos_mas_frios.pdf)
   - (externo) n/a
 - Deleuze, G. (1999) “Posdata sobre las sociedades de control” en *Conversaciones. 1972-1990*, Valencia, Pre-textos.
   - (externo) n/a
 - \*Lovink, G. (2019) *Tristes por diseño: las redes sociales como ideología* (selección), Bilbao, Consonni.
+  - (bibliografia) [PDF · U1](bibliografia/unidad_1/lovink_tristes_por_diseno.pdf)
   - (externo) [geert\_lovink/tristes\_por\_diseno\_las\_redes\_sociales\_como\_ideologia.pdf](books/geert_lovink/tristes_por_diseno_las_redes_sociales_como_ideologia.pdf)
 - \*Zuboff, S. (2019) *The Age of Surveillance Capitalism…* (selección y traducción de la cátedra), New York, PublicAffairs-Hachette.
   - (externo) n/a
@@ -111,6 +118,7 @@ Para cada lectura:
 - Coeckelbergh, M. (2023) *Filosofía política de la inteligencia artificial*, Ediciones Cátedra.
   - (externo) [mark\_coeckelbergh/filosofia\_politica\_de\_la\_inteligencia\_artificial.pdf](books/mark_coeckelbergh/filosofia_politica_de_la_inteligencia_artificial.pdf)
 - Derrida, J. (1975) *La diseminación*, “La farmacia de Platón”, pp. 92-262.
+  - (bibliografia) [PDF · U1](bibliografia/unidad_1/derrida_la_farmacia_de_platon.pdf)
   - (externo) [jacques\_derrida/la\_diseminacion.pdf](books/jacques_derrida/la_diseminacion.pdf)
 - Haraway, D. (2022) *Visiones primates*, Introducción, Buenos Aires, Heckt.
   - (externo) n/a
@@ -144,6 +152,7 @@ Para cada lectura:
 - Hayles, K. (2024) *Lo impensado…*, Buenos Aires, Caja Negra.
   - (externo) n/a
 - Schwarzböck, S. (2020) *Los monstruos más fríos*, Buenos Aires, Mardulce.
+  - (bibliografia) [PDF · U1](bibliografia/unidad_1/schwarzbock_los_monstruos_mas_frios.pdf)
   - (externo) n/a
 
 </details>
@@ -156,12 +165,13 @@ Para cada lectura:
 **2.1**
 
 - Platón, *Banquete*, Trad. Claudia Mársico, Buenos Aires, Miluno.
+  - (bibliografia) [Diálogos III · Gredos · U2](bibliografia/unidad_2/platon_dialogos_iii_fedon_banquete_fedro_gredos.pdf) (incluye *Banquete*; ed. distinta a Mársico/Miluno)
   - (externo) n/a
 
 **2.2**
 
 - Hegel, G. W. (1992) *Fenomenología del espíritu*, B. Autoconciencia… señorío y servidumbre, pp. 117-121, Buenos Aires, FCE.
-  - (bibliografia) [PDF](bibliografia/hegel_fenomenologia_del_espiritu_seleccion.pdf)
+  - (bibliografia) [selección](bibliografia/hegel_fenomenologia_del_espiritu_seleccion.pdf) · [completo · U2](bibliografia/unidad_2/hegel_fenomenologia_del_espiritu.pdf)
   - (externo) [g\_w\_f\_hegel/fenomenologia\_del\_espiritu.pdf](books/g_w_f_hegel/fenomenologia_del_espiritu.pdf)
 - \*Rikap, C. (2026) *Teoría de la dependencia digital*, Buenos Aires, Caja Negra (selección).
   - (externo) n/a
@@ -315,4 +325,4 @@ Para cada lectura:
 
 </details>
 
-Guardar PDFs/libros adicionales en [`bibliografia/`](bibliografia/) y registrarlos en [`bibliografia/README.md`](bibliografia/README.md) (versión, edición, capítulos/páginas). Pack teórico campus (2026-08-05): Stiegler, Lascaux, Agamben, Hegel, Blanchot, Valls Plana caps. 3–4; también *Teoría de la religión* (Bataille), **no** listada en el programa 2026. Pack teórico clase 1 adicional (2026-08-07): Colli, Stengers (“ecology of practices”), *La palabra y la ciudad* (intro). Pack práctico Zeller Parte 1–2 (2026-08-06): ver [`bibliografia/README.md`](bibliografia/README.md) (IA + drogas; primordial para com. 1).
+Guardar PDFs/libros adicionales en [`bibliografia/`](bibliografia/) (por unidad: `unidad_1/`, `unidad_2/`, `unidad_3/`) y registrarlos en [`bibliografia/README.md`](bibliografia/README.md). Pack teórico campus (2026-08-05): Stiegler, Lascaux, Agamben, Hegel (selección), Blanchot, Valls Plana caps. 3–4; también *Teoría de la religión* (Bataille), **no** listada en el programa 2026. Pack teórico clase 1 adicional: Colli, Stengers, *La palabra y la ciudad*. Pack U1–U2 (2026-08-07): Ion, Fedro, República VII, Derrida farmacia, Foucault tecnologías del yo, Schwarzböck, Lovink, Hegel completo, Diálogos III. Pack práctico Zeller Parte 1–2: ver [`bibliografia/README.md`](bibliografia/README.md).

@@ -4,7 +4,36 @@ Copias de lecturas del programa / pasadas por la cátedra. Convención de nombre
 
 Fuente de verdad del listado del programa: [programa 2026](../administracion/programa/programa_2026.pdf) · listado: [`../BIBLIOGRAFIA.md`](../BIBLIOGRAFIA.md) · cronograma: [`../CRONOGRAMA.md`](../CRONOGRAMA.md).
 
-Para **prácticos (com. 1, Zeller)** la fuente primordial de textos es el pack de cátedra (Parte 1 / Parte 2) + [cronograma_practica.pdf](../administracion/cronograma_practica.pdf). Ese cronograma puede divergir del programa (p. ej. clase 5: Destéfano–Wajnerman en lugar de Mitchell).
+Layout por unidad (pack teórico adicional): `unidad_1/` · `unidad_2/` · `unidad_3/`. El resto (packs prácticos Zeller, campus 05/08, etc.) sigue en la raíz de `bibliografia/`.
+
+Para **prácticos (com. 1, Zeller)** la fuente primordial de textos es el pack de cátedra (Parte 1 / Parte 2) + [cronograma_practica.pdf](../administracion/cronograma_practica.pdf).
+
+## Unidad 1 (`unidad_1/`)
+
+Pack recibido 2026-08-07.
+
+| Archivo | Ítem | Notas |
+| --- | --- | --- |
+| [platon_ion.pdf](unidad_1/platon_ion.pdf) | Platón, *Ion* | U1.1 obligatoria |
+| [platon_fedro.pdf](unidad_1/platon_fedro.pdf) | Platón, *Fedro* | U1.1 obligatoria |
+| [platon_republica_libro_vii.pdf](unidad_1/platon_republica_libro_vii.pdf) | Platón, *República* VII | U1.1 obligatoria |
+| [derrida_la_farmacia_de_platon.pdf](unidad_1/derrida_la_farmacia_de_platon.pdf) | Derrida, “La farmacia de Platón” | U1.1 obligatoria / U1 complementaria |
+| [foucault_tecnologias_del_yo_y_otros_textos_afines.pdf](unidad_1/foucault_tecnologias_del_yo_y_otros_textos_afines.pdf) | Foucault, *Tecnologías del yo…* | U1.4 obligatoria |
+| [schwarzbock_los_monstruos_mas_frios.pdf](unidad_1/schwarzbock_los_monstruos_mas_frios.pdf) | Schwarzböck, *Los monstruos más fríos* | U1.4 obligatoria (selección en programa; PDF completo) |
+| [lovink_tristes_por_diseno.pdf](unidad_1/lovink_tristes_por_diseno.pdf) | Lovink, *Tristes por diseño* | U1.4 obligatoria `*` |
+
+## Unidad 2 (`unidad_2/`)
+
+Pack recibido 2026-08-07.
+
+| Archivo | Ítem | Notas |
+| --- | --- | --- |
+| [hegel_fenomenologia_del_espiritu.pdf](unidad_2/hegel_fenomenologia_del_espiritu.pdf) | Hegel, *Fenomenología del espíritu* (completo) | U2.2 obligatoria · también hay [selección](hegel_fenomenologia_del_espiritu_seleccion.pdf) en la raíz |
+| [platon_dialogos_iii_fedon_banquete_fedro_gredos.pdf](unidad_2/platon_dialogos_iii_fedon_banquete_fedro_gredos.pdf) | Platón, *Diálogos* III (Fedón, Banquete, Fedro), Gredos | U2.1 (*Banquete*) · también Fedro (U1.1) |
+
+## Unidad 3 (`unidad_3/`)
+
+Sin PDFs en el pack recibido (2026-08-07). Ver [unidad_3/README.md](unidad_3/README.md). Textos de U3 en pack práctico Zeller Parte 2 (raíz).
 
 ## Práctico Zeller — Parte 1 (IA / mente)
 

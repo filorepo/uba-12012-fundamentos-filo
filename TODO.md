@@ -17,8 +17,8 @@ Criterio “bibliografía faltante”: lectura **obligatoria** del programa sin 
 - [ ] Leer el *Fedro* de Platón (244a–252a, 274c–279c) · 2026-08-12
 - [ ] Bibliografía obligatoria faltante · 2026-08-12
   - [ ] Deleuze, “¿Qué es un acto de creación?” (*Dos regímenes de locos*)
-  - [ ] Foucault, “Tecnologías del yo”
-  - [ ] Schwarzböck, *Los monstruos más fríos* (selección)
+  - [x] Foucault, “Tecnologías del yo” · `bibliografia/unidad_1/` · 2026-08-07
+  - [x] Schwarzböck, *Los monstruos más fríos* · `bibliografia/unidad_1/` · 2026-08-07
   - [ ] Deleuze, “Posdata sobre las sociedades de control”
   - [ ] \*Zuboff, *The Age of Surveillance Capitalism…* (selección cátedra)
   - [ ] \*Morozov, *To save everything, click here…* (trad. cátedra)
@@ -41,3 +41,4 @@ Criterio “bibliografía faltante”: lectura **obligatoria** del programa sin 
 - [x] Volcar calendario completo de teóricos en `CRONOGRAMA.md` (complementa práctico) · 2026-08-07
 - [x] Incorporar PDFs teórico 05/08 (Colli, Stengers ecology of practices, *La palabra y la ciudad* intro) · 2026-08-07
 - [ ] Confirmar autor/edición de `la_palabra_y_la_ciudad_intro.pdf` · 2026-08-07
+- [x] Pack biblio U1–U2 en `bibliografia/unidad_{1,2,3}/` + refs · 2026-08-07
