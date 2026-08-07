@@ -57,5 +57,3 @@ Pack de cátedra (2026-08-06). Secuencia principal: clases 8–11 del cronograma
 | [bataille_teoria_de_la_religion.pdf](bataille_teoria_de_la_religion.pdf) | Bataille, *Teoría de la religión* (Taurus). Incluido en el pack de textos del campus; **no** figura en el programa 2026. |
 | [destefano_wajnerman_paz_conexionismo_skidelsky_cap04.pdf](destefano_wajnerman_paz_conexionismo_skidelsky_cap04.pdf) | Ver Parte 1: lectura de cronograma práctico Zeller (clase 5), no del programa. |
 | [blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.pdf](blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.pdf) | Ver Parte 1: vino en el pack; el cronograma cita Anthony “Thinking”. |
-
-Otras copias de cátedra (layout histórico por unidad) siguen en [`cursada/teorico/material/`](../cursada/teorico/material/).

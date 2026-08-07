@@ -22,8 +22,6 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Programa oficial | `administracion/programa/` |
 | Cronogramas | `administracion/cronograma_teoricos.pdf`, `administracion/cronograma_practica.pdf` |
 | Inscripción / trámites | `administracion/inscripcion/` |
-| Material de teórico por unidad | `cursada/teorico/material/UNIDAD N/` |
-| Complementaria de una unidad | `cursada/teorico/material/UNIDAD N/Complementaria/` |
 | Notas de una clase teórica | `cursada/teorico/YYYY-MM-DD_teorico_….md` |
 | Notas de práctico | `cursada/practico/YYYY-MM-DD_practico_….md` |
 | Teórico-práctico | `cursada/teorico-practico/` (esta materia no aplica; ver `NO_APLICA.md`) |
@@ -53,15 +51,14 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 ## Convenciones
 
 - Apuntes de clase **solo** en `cursada/<teorico|practico>/YYYY-MM-DD_tipo_tema.md`. Preferir `sk transcribe`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
-- Al agregar PDFs a `cursada/teorico/material/`, actualizar `cursada/teorico/material/README.md` y el `README.md` de la unidad correspondiente.
+- PDFs de bibliografía **solo** en `bibliografia/` (actualizar [`bibliografia/README.md`](bibliografia/README.md) y links del `README.md` raíz). No hay `cursada/teorico/material/`.
 - En bibliografía del README, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
-- Las carpetas `UNIDAD 1`–`4` del material son layout histórico del material de cátedra; el programa 2026 organiza contenidos en **3 unidades**.
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 
 ## Qué no hacer
 
-- No borrar material de unidad ni el programa sin pedido explícito.
+- No borrar PDFs de `bibliografia/` ni el programa sin pedido explícito.
 - No mezclar apuntes de Lógica o Historia Antigua en este repo.
-- No tratar la carpeta `Complementaria/` como lectura obligatoria.
+- No reintroducir layout histórico `cursada/teorico/material/UNIDAD N/`.
 - No asumir que `programa_2025.pdf` es el programa vigente.

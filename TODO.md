@@ -9,7 +9,7 @@ Pendientes de la cursada. Formato journal / checklist:
 
 Los agentes deben leer este archivo cuando se pregunte qué hay que hacer, qué está pendiente o el estado de la materia.
 
-Criterio “bibliografía faltante”: lectura **obligatoria** del programa sin copia usable en el repo (`cátedra` / `bibliografia`) ni en `books/` (`externo` = n/a). Fuente: `README.md` § Bibliografía.
+Criterio “bibliografía faltante”: lectura **obligatoria** del programa sin copia usable en el repo (`bibliografia/`) ni en `books/` (`externo` = n/a). Fuente: `README.md` § Bibliografía.
 
 ## Items
 
