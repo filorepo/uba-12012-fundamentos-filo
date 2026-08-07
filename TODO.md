@@ -13,8 +13,8 @@ Criterio “bibliografía faltante”: lectura **obligatoria** del programa sin 
 
 ## Items
 
-- [X] Leer el *Ion* de Platón · 2026-08-12
-- [ ] Leer el *Fedro* de Platón (244a–252a, 274c–279c) · 2026-08-12
+- [x] Leer el *Ion* de Platón · 2026-08-12
+- [x] Leer el *Fedro* de Platón (244a–252a, 274c–279c) · 2026-08-12
 - [ ] Bibliografía obligatoria faltante · 2026-08-12
   - [ ] Deleuze, “¿Qué es un acto de creación?” (*Dos regímenes de locos*)
   - [x] Foucault, “Tecnologías del yo” · `bibliografia/unidad_1/` · 2026-08-07
