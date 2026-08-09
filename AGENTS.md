@@ -56,6 +56,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 
 - Artefactos de clase **solo** en `cursada/<teorico|practico>/<YYYY-MM-DD>/…`. Preferir `sk transcribe` / `sk lecture`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
 - PDFs de bibliografía **solo** en `bibliografia/` (actualizar [`bibliografia/README.md`](bibliografia/README.md) y [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md)). No hay `cursada/teorico/material/`.
+- **`bibliografia/` = solo fuentes originales.** Artefactos generados (`sk summary` / `sk say` / `sk lecture`) van en `resumenes/<stem>/`, nunca en `bibliografia/`.
 - Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).
 - En bibliografía, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
