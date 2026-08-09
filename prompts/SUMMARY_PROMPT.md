@@ -47,7 +47,7 @@ Sin `#` (H1). Título `## Resumen — …`.
 2. **Objetivo** — pregunta profunda del texto/diálogo.
 3. **Frase-síntesis (examen)**
 4. **Prioridad para aprobar** — **tabla** (Prioridad | Qué retener | Por qué).
-5. **Recorrido** — walkthrough dialéctico/narrativo por partes (movimientos, concesiones, giros); tablas/mermaid si clarifican.
+5. **Recorrido** — walkthrough dialéctico/narrativo por partes (movimientos, concesiones, giros); tablas de mapa/secuencia si clarifican.
 6. **Conceptos clave (4 niveles)**
 7. **No confundir** — **tabla** (A | B | Trampa).
 8. **Esquemas argumentales (accesorio)** — *después* de conceptos: premisas → conclusión en **prosa/listas** (cadenas, dilemas, polaridades). No como formas Gamut.
@@ -77,8 +77,9 @@ Definiciones de anclas **al final**. Crear/actualizar `anclas.md` si hay ≥3 lo
 
 ## Densidad visual (si aporta)
 
-- **Tablas** para Prioridad y No confundir (obligatorio).
-- Mermaid (timeline / diagrama de argumento) o imagen Wikimedia Commons estable + caption/licencia, solo si clarifica.
+- **Tablas** para Prioridad y No confundir (obligatorio); tablas de mapa/secuencia si aportan.
+- Opcional: imagen Wikimedia Commons estable + caption/licencia.
+- **No uses mermaid** en resúmenes: el preview Markdown de Cursor muestra el código crudo.
 - Español en todo el cuerpo; sin `from…infer…`.
 
 ## Anti-alucinación
