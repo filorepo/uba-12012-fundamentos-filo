@@ -40,7 +40,10 @@ capitulo_o_seccion: ""
 
 Sin `#` (H1). Título `## Resumen — …`.
 
-1. **Meta** — fuente + cursada (README, BIBLIOGRAFIA, programa, clase si aplica).
+1. **Meta** — fuente + cursada con **links markdown reales** (no nombres sueltos):
+   - Desde `resumenes/<libro>/…`: `[README](../../README.md)`, `[Bibliografía](../../BIBLIOGRAFIA.md)`, `[Cronograma](../../CRONOGRAMA.md)`, programa/guía con path relativo correcto.
+   - PDF/EPUB: link relativo que funcione desde la carpeta del resumen (p.ej. `../../bibliografia/….pdf` o `../../books/…`).
+   - Prohibido dejar solo texto `README.md` / `bibliografia/….pdf` sin `[texto](url)`.
 2. **Objetivo** — pregunta profunda del texto/diálogo.
 3. **Frase-síntesis (examen)**
 4. **Prioridad para aprobar**
@@ -55,8 +58,10 @@ Sin `#` (H1). Título `## Resumen — …`.
 
 ## Hipermedia
 
-- PDF: `[§… · PDF N]` + `#page=N` al final.
+- PDF: `[§… · PDF N]` + al final `../../bibliografia/<archivo>.pdf#page=N` (path relativo desde `resumenes/<libro>/`).
 - EPUB / diálogos: loci estables (Stephanus, etc.) + `anclas.md` si existe.
+- Cursada: links clickeables a README / BIBLIOGRAFIA / CRONOGRAMA / programa.
+- Todo el cuerpo en **español**; no mezclar inglés de plantillas (`from…infer…`, etc.).
 
 ## Anti-alucinación
 
