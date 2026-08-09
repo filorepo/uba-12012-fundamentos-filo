@@ -46,27 +46,46 @@ Sin `#` (H1). Título `## Resumen — …`.
    - Prohibido dejar solo texto `README.md` / `bibliografia/….pdf` sin `[texto](url)`.
 2. **Objetivo** — pregunta profunda del texto/diálogo.
 3. **Frase-síntesis (examen)**
-4. **Prioridad para aprobar**
-5. **Recorrido** — walkthrough dialéctico/narrativo por partes (movimientos, concesiones, giros).
+4. **Prioridad para aprobar** — **tabla** (Prioridad | Qué retener | Por qué).
+5. **Recorrido** — walkthrough dialéctico/narrativo por partes (movimientos, concesiones, giros); tablas/mermaid si clarifican.
 6. **Conceptos clave (4 niveles)**
-7. **No confundir**
+7. **No confundir** — **tabla** (A | B | Trampa).
 8. **Esquemas argumentales (accesorio)** — *después* de conceptos: premisas → conclusión en **prosa/listas** (cadenas, dilemas, polaridades). No como formas Gamut.
 9. **Puente a lo que sigue**
 10. **Autotest**
 11. **Una página para el examen**
 12. **Comentario / dudas** + **Vínculo con la cursada**
 
-## Hipermedia
+## Hipermedia / Meta (obligatorio — paths relativos)
 
-- PDF: `[§… · PDF N]` + al final `../../bibliografia/<archivo>.pdf#page=N` (path relativo desde `resumenes/<libro>/`).
-- EPUB / diálogos: loci estables (Stephanus, etc.) + `anclas.md` si existe.
-- Cursada: links clickeables a README / BIBLIOGRAFIA / CRONOGRAMA / programa.
-- Todo el cuerpo en **español**; no mezclar inglés de plantillas (`from…infer…`, etc.).
+El resumen vive en `resumenes/<libro_snake>/…`. **Todos** los links deben resolver desde ahí (`../../README.md`, `../../BIBLIOGRAFIA.md`, `../../CRONOGRAMA.md`, `../../bibliografia/….pdf#page=N`).
+
+**Prohibido:** nombres sueltos sin `[texto](url)`; paths desde la raíz del repo sin `../../`.
+
+Plantilla Meta (adaptá):
+
+```markdown
+Fuente: [PDF/EPUB][src] · loci … · [mapa de anclas](anclas.md).  
+Cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
+Siguiente: …
+
+> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a lo que sigue.  
+> **Cursor:** el visor PDF interno **ignora** `#page=`. Usá el nº **PDF N** del link.
+```
+
+Definiciones de anclas **al final**. Crear/actualizar `anclas.md` si hay ≥3 loci.
+
+## Densidad visual (si aporta)
+
+- **Tablas** para Prioridad y No confundir (obligatorio).
+- Mermaid (timeline / diagrama de argumento) o imagen Wikimedia Commons estable + caption/licencia, solo si clarifica.
+- Español en todo el cuerpo; sin `from…infer…`.
 
 ## Anti-alucinación
 
 - Solo lo trazable a la fuente.
 - No inventes correlatividades ni fechas de evaluación.
+- No inventes URLs de imágenes.
 
 ## Contrato de salida
 
