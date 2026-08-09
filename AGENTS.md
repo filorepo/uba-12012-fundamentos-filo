@@ -28,6 +28,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/YYYY-MM-DD_<tipo>_<tema>.{md,txt,mp4}` |
 | Teórico-práctico | `cursada/teorico-practico/` (esta materia no aplica; ver `NO_APLICA.md`) |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
+| Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
 | PDFs/libros adicionales | `bibliografia/` |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
 | Resúmenes (raíz estándar) | `resumenes/` |
@@ -40,6 +41,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - Estructura: `resumenes/<nombre_archivo_libro>/archivo.md`
 - Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica / Gamut).
 - Preferir material del repo. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
+- CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/YYYY-MM-DD_<slug>.md`. Skill: `sk-summary`.
 
 ## Desgrabaciones (`sk transcribe`)
 
