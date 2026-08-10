@@ -2,6 +2,15 @@
 
 ## Items
 
+- [] add
+- [] add
+- [] add
+- [] add
+- [] add
+- [] add
+- [] add
+- [] add
+- [] add
 - [x] Leer el *Ion* de Platón · 2026-08-12
 - [x] Leer el *Fedro* de Platón (244a–252a, 274c–279c) · 2026-08-12
 - [x] Incorporar cronograma + biblio práctico Zeller (Parte 1–2) a `bibliografia/` · 2026-08-06
