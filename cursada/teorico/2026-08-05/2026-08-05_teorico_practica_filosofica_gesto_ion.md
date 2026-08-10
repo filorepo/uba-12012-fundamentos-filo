@@ -30,25 +30,13 @@
 11. La cadena magnética: Musa → poeta → rapsoda → público.
 12. Apertura crítica de Lucero: la escena, la performance y las «palabras adecuadas».
 
-```mermaid
-flowchart TB
-  subgraph practica [Filosofía como práctica]
-    G[Gesto filosófico] --> C[Cínicos: cuerpo y forma de vida]
-    C --> S[Stengers: ecología de las prácticas]
-    S --> U[Uexküll: mundo de lo relevante]
-    U --> Co[Comunes y producción colectiva]
-    Co --> DG[Deleuze-Guattari: entrar por el medio]
-  end
-  subgraph ion [Lectura del Ion]
-    T[Pregunta por la téchne] --> H[Homero y educación]
-    H --> R[Rapsoda como intérprete]
-    R --> A[Doble dificultad de su saber]
-    A --> I[Inspiración y cadena magnética]
-    I --> E[Escena y palabras adecuadas]
-  end
-  practica --> ion
-  E --> F[Puente hacia el Fedro]
-```
+**Mapa de la clase (secuencia):**
+
+| Bloque | Recorrido |
+| --- | --- |
+| Filosofía como práctica | Gesto filosófico → cínicos (cuerpo / forma de vida) → Stengers (ecología de las prácticas) → Uexküll (mundo de lo relevante) → comunes / producción colectiva → Deleuze-Guattari (entrar por el medio) |
+| Lectura del *Ion* | Pregunta por la *téchne* → Homero y educación → rapsoda como intérprete → doble dificultad de su saber → inspiración / cadena magnética → escena y «palabras adecuadas» |
+| Puente | Práctica → *Ion* → apertura hacia el *Fedro* |
 
 
 
@@ -651,10 +639,9 @@ La piedra no solo atrae anillos de hierro. También les transmite temporalmente 
 
 La estructura de la inspiración poética es análoga:
 
-```mermaid
-flowchart LR
-  Musa --> Poeta --> Rapsoda --> Publico[Público]
-```
+| 1 | → | 2 | → | 3 | → | 4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Musa | | Poeta | | Rapsoda | | Público |
 
 
 
@@ -813,16 +800,14 @@ Este punto conecta el final de la clase con su comienzo: la filosofía posee ges
 
 ### Gesto → práctica → común → téchne
 
-```mermaid
-flowchart LR
-  G[Gesto / modo de intervención] --> P[Práctica situada]
-  P --> M[Mundo de rasgos relevantes]
-  M --> C[Común colectivo]
-  C --> T{¿Posee téchne?}
-  T -->|Sí| J[Explica, enseña, justifica y juzga]
-  T -->|Ion: no según Sócrates| I[Inspiración y posesión]
-  I --> E[Escena y efecto performático]
-```
+| Paso | Contenido |
+| --- | --- |
+| 1 | Gesto / modo de intervención |
+| 2 | Práctica situada |
+| 3 | Mundo de rasgos relevantes |
+| 4 | Común colectivo |
+| 5a (sí *téchne*) | Explica, enseña, justifica y juzga |
+| 5b (*Ion*: no según Sócrates) | Inspiración y posesión → escena y efecto performático |
 
 ### Criterios de una téchne
 
@@ -840,16 +825,11 @@ flowchart LR
 
 ### Doble dificultad de Ion
 
-```mermaid
-flowchart TB
-  I[Ion afirma poseer una téchne] --> G{¿Es suficientemente general?}
-  G -->|No| H[Solo domina a Homero]
-  I --> E{¿Es suficientemente específica?}
-  E -->|No| T[Pretende dominar todos los temas de Homero]
-  H --> C[La rapsodia no cumple los criterios de téchne]
-  T --> C
-  C --> D[Explicación alternativa: inspiración divina]
-```
+| Afirmación de Ion | Pregunta | Resultado |
+| --- | --- | --- |
+| Posee una *téchne* | ¿Es suficientemente general? | No → solo domina a Homero |
+| Posee una *téchne* | ¿Es suficientemente específica? | No → pretende dominar todos los temas de Homero |
+| (ambas fallas) | — | La rapsodia no cumple los criterios de *téchne* → explicación alternativa: inspiración divina |
 
 
 

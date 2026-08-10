@@ -31,37 +31,18 @@
 
 # Mapa conceptual
 
-```mermaid
-graph TD
-  P[Problema central: ¿Pensar = Computación?]
-  A[Algoritmo / Computabilidad]
-  T[Turing: Máquina de Turing / Imitation Game]
-  OT[Operacionalización / Test de Turing]
-  C[Conciencia / Experiencia subjetiva]
-  N[Naturalismo científico]
-  B[Estados mentales ↔ Estados cerebrales]
-  F[Funcionalismo / multiple realizability]
-  NN[Neurociencia (fMRI, mapeos)]
-  PS[Psiquiatría / Psicoterapia]
-  CAP[CAPTCHAs / Reverse Turing]
-  W[Ejemplos culturales (Westworld, vídeos)]
-  Trad[Tradiciones: Analítica ↔ Continental / Crítica]
+| Nodo | Relaciona con | Rol en la clase |
+| --- | --- | --- |
+| Problema: ¿pensar = computación? | Algoritmo; estados mentales ↔ cerebrales; conciencia | Eje organizador |
+| Algoritmo / computabilidad | Máquina de Turing | Modelo formal de procedimiento |
+| Máquina de Turing / imitation game | Test de Turing | Formalización + juego de imitación |
+| Test de Turing (operacionalización) | CAPTCHAs; ejemplos culturales (Westworld, vídeos) | Traduce “¿piensa?” en desempeño lingüístico |
+| Estados mentales ↔ cerebrales | Naturalismo; funcionalismo / multiple realizability | Núcleo ontológico-metodológico |
+| Naturalismo científico | Neurociencia (fMRI); psiquiatría / psicoterapia | Marco empírico |
+| Conciencia / experiencia subjetiva | Neurociencia; psiquiatría; el problema central | Límite del test conductual |
+| Tradiciones analítica ↔ continental/crítica | El problema central | Marcos de abordaje |
 
-  P --> A
-  A --> T
-  T --> OT
-  OT --> CAP
-  OT --> W
-  P --> B
-  B --> N
-  N --> NN
-  N --> PS
-  B --> F
-  Trad --> P
-  C --> P
-  NN --> C
-  PS --> C
-```
+*Nota:* preferir tablas (el preview Markdown de Cursor no renderiza Mermaid).
 
 ---
 

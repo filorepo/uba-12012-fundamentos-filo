@@ -167,9 +167,11 @@ Por ejemplo:
 
 # Mapa conceptual
 
-Representar los conceptos principales mediante un diagrama Mermaid.
+Representar los conceptos principales con una **tabla Markdown** (nodo | relaciona con | rol), o una secuencia `1 → 2 → …` en tabla.
 
-No representar cronología.
+**No uses ` ```mermaid `**: el preview Markdown de Cursor muestra el código crudo (sin extensión). Preferí tablas.
+
+No representar cronología como eje (salvo que la clase sea explícitamente histórica y una tabla de periodos aporte).
 
 Representar relaciones conceptuales.
 
