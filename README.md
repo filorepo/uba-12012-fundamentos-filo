@@ -100,3 +100,4 @@ Formato: `cursada/teorico|practico/<YYYY-MM-DD>/YYYY-MM-DD_tipo_tema.{md,txt,mp4
 | Fecha | Tipo | Tema | Archivo |
 | --- | --- | --- | --- |
 | 2026-08-05 | Teórico | Práctica filosófica, gesto, comunes; *Ion* (téchne / inspiración) | [cursada/teorico/2026-08-05/…](cursada/teorico/2026-08-05/2026-08-05_teorico_practica_filosofica_gesto_ion.md) · [resumen *Ion*](resumenes/platon_i_gredos/platon_ion.md) |
+| 2026-08-10 | Práctico (Zeller) | ¿Pueden pensar las máquinas? (Turing / test de Turing) | [apunte](cursada/practico/2026-08-10/2026-08-10_practico_pueden_pensar_las_maquinas.md) · [lecture mp4](cursada/practico/2026-08-10/2026-08-10_practico_pueden_pensar_las_maquinas.mp4) · [txt](cursada/practico/2026-08-10/2026-08-10_practico_pueden_pensar_las_maquinas.txt) |

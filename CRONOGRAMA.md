@@ -66,7 +66,7 @@ Fuente: [administracion/cronograma_practica.pdf](administracion/cronograma_pract
 
 | Clase | Fecha | Tema | Textos |
 | --- | --- | --- | --- |
-| 1 | Lun 10/08/2026 | ¿Pueden pensar las máquinas? | Turing (1950) + Stanford “Turing Test” (1ª parte) |
+| 1 | Lun 10/08/2026 | ¿Pueden pensar las máquinas? | Turing (1950) + Stanford “Turing Test” (1ª parte) · [apunte](cursada/practico/2026-08-10/2026-08-10_practico_pueden_pensar_las_maquinas.md) · [lecture](cursada/practico/2026-08-10/2026-08-10_practico_pueden_pensar_las_maquinas.mp4) |
 | — | Lun 17/08/2026 | Feriado | — |
 | 2 | Lun 24/08/2026 | Crítica de Searle al funcionalismo | Searle (1980) + Stanford (2ª parte) |
 | 3 | Lun 31/08/2026 | Respuestas a Searle | Dennett (1985) |
