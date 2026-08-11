@@ -91,6 +91,7 @@ Raíz: [`resumenes/`](resumenes/). Perfil **filosofía**. Contrato: [`../uba-fil
 | --- | --- |
 | Platón, *Ion* | [resumenes/platon_i_gredos/platon_ion.md](resumenes/platon_i_gredos/platon_ion.md) |
 | Turing (1950), *Computing Machinery and Intelligence* | [resumenes/turing_maquinas/turing_maquinas.md](resumenes/turing_maquinas/turing_maquinas.md) |
+| SEP — *The Turing Test* (trad. ES, parte 1) | [resumenes/…/2026-08-11_sep_turing_test_parte1.md](resumenes/turing_test_stanford_encyclopedia_traduccion_parte1/2026-08-11_sep_turing_test_parte1.md) |
 | Searle, «Mentes y cerebros sin programas» | [resumenes/searle_mentes_y_cerebros_sin_programas/…](resumenes/searle_mentes_y_cerebros_sin_programas/2026-08-11_mentes_cerebros_sin_programas.md) |
 
 ## Apuntes de clase

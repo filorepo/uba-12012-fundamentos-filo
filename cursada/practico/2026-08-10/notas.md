@@ -18,8 +18,16 @@ Hablamos principalmente de Turing y del texto de *El ojo de la mente*:
 | --- | --- |
 | PDF pack práctico | [`turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf`](../../../bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf) |
 | Traducción ES (md) | [`turing_maquinaria_computacional_e_inteligencia_es.md`](../../../bibliografia/practica/turing_maquinaria_computacional_e_inteligencia_es.md) |
-| Resumen-tutor | [`resumenes/turing_maquinas/turing_maquinas.md`](../../../resumenes/turing_maquinas/turing_maquinas.md) |
-| SEP (inglés, contexto) | [`turing_test_stanford_encyclopedia_english.pdf`](../../../bibliografia/practica/turing_test_stanford_encyclopedia_english.pdf) |
+| Resumen-tutor (artículo 1950) | [`resumenes/turing_maquinas/turing_maquinas.md`](../../../resumenes/turing_maquinas/turing_maquinas.md) |
+| SEP (inglés) | [`turing_test_stanford_encyclopedia_english.pdf`](../../../bibliografia/practica/turing_test_stanford_encyclopedia_english.pdf) |
+| SEP traducción ES (parte 1) | [`turing_test_stanford_encyclopedia_traduccion_parte1.pdf`](../../../bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.pdf) |
+| Resumen-tutor (SEP parte 1) | [`2026-08-11_sep_turing_test_parte1.md`](../../../resumenes/turing_test_stanford_encyclopedia_traduccion_parte1/2026-08-11_sep_turing_test_parte1.md) |
+
+#### SEP (parte 1) en el marco de la clase
+
+La entrada SEP (traducción) ordena el gesto de Turing: sustituir la pregunta vaga “¿pueden pensar las máquinas?” por el **juego de imitación** como prueba conversacional bajo restricciones (canal textual, juez humano). Eso fija el eje **conductual/epistémico** de la clase: no se exige una definición metafísica de “pensar”, sino un criterio público de atribución. El texto también separa la *validez del test como prueba* de la *predicción empírica* de Turing, y recorre objeciones clásicas (teológica, matemática/Gödel, conciencia, Lady Lovelace, etc.) mostrando que muchas atacan la deseabilidad, la metafísica o la biología humana más que el criterio mismo.
+
+En el contraste con Searle, esa lectura es decisiva: si el test solo certifica **indistinguibilidad conductual**, Searle puede conceder que una máquina lo pase y negar, con la habitación china, que eso baste para **comprensión** (sintaxis ≠ semántica; IA fuerte). La SEP, al mapear objeciones tipo “conciencia” / “solo hace lo programado”, anticipa el terreno donde Searle desplaza el debate: de “¿pasa el juez?” a “¿hay contenidos intencionales o solo manipulación formal?”. Para el parcial, conviene leer el artículo 1950 + esta parte 1 de SEP como armado del criterio turingiano, y el capítulo de Searle como límite conceptual de ese criterio cuando se lo eleva a ontología de la mente.
 
 ### Searle (mencionado / puente a clase 2)
 
