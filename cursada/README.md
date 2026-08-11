@@ -15,8 +15,9 @@ Por carpeta de fecha:
 ```text
 cursada/<tipo>/<YYYY-MM-DD>/
   YYYY-MM-DD_<tipo>_<tema>.{txt,md,mp4}   # apunte / desgrabado / lecture
-  notas.md                                # opcional: cruces, desarrollos (ficha en cabecera o TBD)
-  assets/                                 # opcional: imágenes de notas.md
+  notas.md                                # suplemento corto (tema + two-liners + links + espacio libre)
+  assets/                                 # opcional
 ```
 
+`notas.md` **no** duplica el apunte ni un resumen-bib. Plantilla: `uba-filo-base/templates/TEMPLATE_NOTAS_CLASE.md`.  
 `teorico-practico/` no aplica en esta materia ([`NO_APLICA.md`](teorico-practico/NO_APLICA.md)).
