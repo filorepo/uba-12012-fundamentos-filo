@@ -371,8 +371,8 @@ preciso muchos pasos después.
 
 Las computadoras digitales pertenecen a esta clase, pero el número de
 estados que pueden adoptar suele ser enormemente grande. La máquina que
-funcionaba entonces en Manchester tenía aproximadamente (2\^{165,000})
-estados, es decir, alrededor de (10\^{50,000}).
+funcionaba entonces en Manchester tenía aproximadamente ($2^{165{,}000}$)
+estados, es decir, alrededor de ($10^{50{,}000}$).
 
 No es difícil comprender por qué el número es tan inmenso. La
 computadora incluye una memoria correspondiente al papel utilizado por
@@ -383,7 +383,7 @@ y que ignoramos las variaciones de escritura. Si la computadora
 dispusiera de 100 hojas, cada una con 50 líneas y 30 posiciones por
 línea, el número de estados sería:
 
-\[ 10^{100`\times50`{=tex}`\times30`{=tex}}=10^{150,000}. \]
+\[ 10^{100 \times 50 \times 30} = 10^{150{,}000}. \]
 
 El logaritmo en base dos del número de estados se denomina habitualmente
 **«capacidad de almacenamiento»** de la máquina. Así, la máquina de
@@ -437,7 +437,7 @@ respecto.
 Facilitaré las cosas al lector exponiendo primero mis propias creencias.
 Consideremos la formulación más precisa. Creo que dentro de unos
 cincuenta años será posible programar computadoras con una capacidad de
-almacenamiento del orden de (10\^9) para que jueguen al juego de la
+almacenamiento del orden de ($10^{9}$) para que jueguen al juego de la
 imitación tan bien que un interrogador promedio no tendrá más de un 70 %
 de probabilidades de realizar la identificación correcta después de
 cinco minutos de interrogatorio.
@@ -751,7 +751,7 @@ pensamientos con algún objeto. Sin embargo, la expresión «objeto de las
 operaciones de una máquina» parece tener algún significado. Si una
 máquina intentara resolver la ecuación
 
-\[ x\^2 - 40x - 11 = 0, \]
+\[ x^{2} - 40x - 11 = 0, \]
 
 nos sentiríamos inclinados a decir que esa ecuación forma parte del
 objeto de sus operaciones en ese momento.
@@ -1037,16 +1037,16 @@ También deberán producirse avances de ingeniería, pero parece improbable
 que éstos no lleguen a satisfacer las necesidades.
 
 Las estimaciones de la capacidad de almacenamiento del cerebro varían
-entre (10\^{10}) y (10\^{15}) dígitos binarios. Me inclino hacia los
+entre ($10^{10}$) y ($10^{15}$) dígitos binarios. Me inclino hacia los
 valores inferiores y creo que sólo una fracción muy pequeña se utiliza
 para las formas superiores de pensamiento. La mayor parte probablemente
 se emplea en conservar impresiones visuales. Me sorprendería que hiciera
-falta más de (10\^9) para jugar satisfactoriamente al juego de la
+falta más de ($10^{9}$) para jugar satisfactoriamente al juego de la
 imitación, al menos frente a un interrogador ciego. Como comparación,
 Turing señala que la capacidad de la undécima edición de la
-*Encyclopaedia Britannica* es aproximadamente (2`\times10`{=tex}\^9).
+*Encyclopaedia Britannica* es aproximadamente ($2 \times 10^{9}$).
 
-Una capacidad de almacenamiento de (10\^7) sería una posibilidad muy
+Una capacidad de almacenamiento de ($10^{7}$) sería una posibilidad muy
 práctica incluso con las técnicas disponibles entonces. Probablemente
 tampoco sea necesario aumentar la velocidad de operación de las
 máquinas. Algunas partes de las máquinas modernas que pueden
