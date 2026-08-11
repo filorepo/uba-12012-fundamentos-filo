@@ -16,7 +16,7 @@ Cronogramas PDF:
 
 > Nota: el cronograma lista lecturas clase a clase; algunas no figuran en el programa 2026, y otras aparecen ahí como obligatorias/complementarias en unidades distintas. **Programa** = listado oficial de bibliografía; **cronograma** = secuencia efectiva de clases. Ítems con `*` = prácticos.
 >
-> **Práctico Zeller (com. 1):** los PDFs del pack de cátedra (Parte 1 / Parte 2) en [`bibliografia/`](bibliografia/) son la copia primordial para prácticos. Divergencias respecto del programa: clase 5 = Destéfano–Wajnerman (Skidelsky cap. 4) en lugar de Mitchell; clase 3 = solo Dennett. Índice: [`bibliografia/README.md`](bibliografia/README.md).
+> **Práctico Zeller (com. 1):** los PDFs del pack de cátedra (Parte 1 / Parte 2) en [`bibliografia/practica/`](bibliografia/practica/) son la copia primordial para prácticos. Divergencias respecto del programa: clase 5 = Destéfano–Wajnerman (Skidelsky cap. 4) en lugar de Mitchell; clase 3 = solo Dennett. Índice: [`bibliografia/README.md`](bibliografia/README.md).
 
 ### Fechas clave
 
@@ -62,7 +62,7 @@ Fuente: calendario de teóricos (cátedra) · PDF: [administracion/cronograma_te
 
 ## Práctico com. 1 (Zeller) — clases
 
-Fuente: [administracion/cronograma_practica.pdf](administracion/cronograma_practica.pdf). Textos en [`bibliografia/`](bibliografia/) (índice pack: [`bibliografia/README.md`](bibliografia/README.md)).
+Fuente: [administracion/cronograma_practica.pdf](administracion/cronograma_practica.pdf). Textos en [`bibliografia/practica/`](bibliografia/practica/) (índice: [`bibliografia/README.md`](bibliografia/README.md)).
 
 | Clase | Fecha | Tema | Textos |
 | --- | --- | --- | --- |

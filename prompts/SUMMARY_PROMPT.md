@@ -58,7 +58,7 @@ Sin `#` (H1). Título `## Resumen — …`.
 
 ## Hipermedia / Meta (obligatorio — paths relativos)
 
-El resumen vive en `resumenes/<libro_snake>/…`. **Todos** los links deben resolver desde ahí (`../../README.md`, `../../BIBLIOGRAFIA.md`, `../../CRONOGRAMA.md`, `../../bibliografia/….pdf#page=N`).
+El resumen vive en `resumenes/<libro_snake>/…`. **Todos** los links deben resolver desde ahí (`../../README.md`, `../../BIBLIOGRAFIA.md`, `../../CRONOGRAMA.md`, `../../bibliografia/teorico|practica|…/<archivo>.pdf#page=N`).
 
 **Prohibido:** nombres sueltos sin `[texto](url)`; paths desde la raíz del repo sin `../../`.
 
