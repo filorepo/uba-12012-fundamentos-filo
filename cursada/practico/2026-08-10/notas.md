@@ -1,7 +1,8 @@
 # Notas — práctico 2026-08-10
 
 Clase: práctico · Comisión 1 (Zeller) · «¿Pueden pensar las máquinas?»  
-Apunte desgrabado: [`2026-08-10_practico_pueden_pensar_las_maquinas.md`](2026-08-10_practico_pueden_pensar_las_maquinas.md) · [lecture](2026-08-10_practico_pueden_pensar_las_maquinas.mp4)
+Apunte desgrabado: [`2026-08-10_practico_pueden_pensar_las_maquinas.md`](2026-08-10_practico_pueden_pensar_las_maquinas.md) · [lecture](2026-08-10_practico_pueden_pensar_las_maquinas.mp4)  
+Ficha de clase: TBD  
 
 Estas notas **no** reemplazan el apunte: cruzan lecturas y desarrollan el contraste Turing ↔ Searle sobre inteligencia / comprensión.
 

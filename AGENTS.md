@@ -56,9 +56,10 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 ## Convenciones
 
 - Artefactos de clase **solo** en `cursada/<teorico|practico>/<YYYY-MM-DD>/…`. Preferir `sk transcribe` / `sk lecture`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
-- Opcional por fecha: `notas.md` (cruces bibliográficos / desarrollos propios) + `assets/` si hay imágenes. Indexar en [`cursada/README.md`](cursada/README.md).
+- Opcional por fecha: `notas.md` (+ `assets/` si hay imágenes). Cabecera con **ficha de clase** o `TBD`. Indexar en [`cursada/README.md`](cursada/README.md).
 - En apuntes y notas: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.
 - En resúmenes-bib: si aporta, embeber imagen pedagógica en `resumenes/<stem>/assets/` (o Commons estable) + caption; ver contrato `resumenes-bib.md`.
+- Tono de `notas.md`: guía didáctica enriquecida pero **resumida** (no volcar el apunte).
 - PDFs de bibliografía **solo** en `bibliografia/` con layout target: `practica/` · `teorico/unidad_N/` · `teorico/campus/` (esta materia no usa `teorico-practico/`). Actualizar [`bibliografia/README.md`](bibliografia/README.md) y [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md). No hay `cursada/teorico/material/`.
 - **`bibliografia/` = solo fuentes originales.** Artefactos generados (`sk summary` / `sk say` / `sk lecture`) van en `resumenes/<stem>/`, nunca en `bibliografia/`.
 - Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).

@@ -5,7 +5,7 @@ Contrato: [`uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../../uba-filo
 
 | Fecha | Tipo | Apunte / lecture | Notas |
 | --- | --- | --- | --- |
-| 2026-08-05 | teórico | [gesto / Ion](teorico/2026-08-05/2026-08-05_teorico_practica_filosofica_gesto_ion.md) | — |
+| 2026-08-05 | teórico | [gesto / Ion](teorico/2026-08-05/2026-08-05_teorico_practica_filosofica_gesto_ion.md) | [notas.md](teorico/2026-08-05/notas.md) |
 | 2026-08-10 | práctico | [¿Pueden pensar las máquinas?](practico/2026-08-10/2026-08-10_practico_pueden_pensar_las_maquinas.md) · [mp4](practico/2026-08-10/2026-08-10_practico_pueden_pensar_las_maquinas.mp4) | [notas.md](practico/2026-08-10/notas.md) |
 
 ## Convención
@@ -15,7 +15,7 @@ Por carpeta de fecha:
 ```text
 cursada/<tipo>/<YYYY-MM-DD>/
   YYYY-MM-DD_<tipo>_<tema>.{txt,md,mp4}   # apunte / desgrabado / lecture
-  notas.md                                # opcional: cruces, desarrollos, comentarios
+  notas.md                                # opcional: cruces, desarrollos (ficha en cabecera o TBD)
   assets/                                 # opcional: imágenes de notas.md
 ```
 
