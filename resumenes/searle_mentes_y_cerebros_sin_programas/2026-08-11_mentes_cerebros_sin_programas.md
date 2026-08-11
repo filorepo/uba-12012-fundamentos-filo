@@ -37,9 +37,19 @@ Siguiente en prácticos: respuestas a Searle (Dennett 1985) · clase 2 (crítica
 | Media | Principio de suficiencia neurofisiológica y micro/macro | Permiten entender la alternativa biológica que propone Searle |
 | Baja | Objeciones habituales (Systems, Robot, Brain-simulation) y la respuesta de Searle | Necesarias para el debate, y para detectar dónde fallan los réplicas de la IA fuerte |
 
-4) Recorrido — walkthrough dialéctico / narrativa por partes
+### Recorrido
 
-- Apertura: el hiato epistemológico
+![Turing (juego de imitación) vs Searle (sintaxis ≠ semántica)](assets/turing_vs_searle.png)
+
+*Figura — contraste pedagógico:* el criterio conductual de Turing no alcanza, según Searle, para atribuir comprensión.
+
+#### Parte — Habitación china
+
+![Habitación china: reglas sintácticas sin semántica](assets/habitacion_china.png)
+
+*Figura — experimento mental:* outputs correctos desde fuera ≠ comprensión desde dentro.
+
+#### Apertura: el hiato epistemológico
   - Searle sitúa el problema: usamos la “psicología de la abuela” (intencionalismo) pero no sabemos cómo traducirla a neurofisiología; hay un “hiato” sospechado entre niveles.
   - Señala intentos históricos (conductismo, cibernética, ciencia cognitiva) que pretenden salvar el hiato.
 

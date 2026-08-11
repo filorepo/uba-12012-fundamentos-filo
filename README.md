@@ -91,12 +91,14 @@ Raíz: [`resumenes/`](resumenes/). Perfil **filosofía**. Contrato: [`../uba-fil
 | --- | --- |
 | Platón, *Ion* | [resumenes/platon_i_gredos/platon_ion.md](resumenes/platon_i_gredos/platon_ion.md) |
 | Turing (1950), *Computing Machinery and Intelligence* | [resumenes/turing_maquinas/turing_maquinas.md](resumenes/turing_maquinas/turing_maquinas.md) |
+| Searle, «Mentes y cerebros sin programas» | [resumenes/searle_mentes_y_cerebros_sin_programas/…](resumenes/searle_mentes_y_cerebros_sin_programas/2026-08-11_mentes_cerebros_sin_programas.md) |
 
 ## Apuntes de clase
 
-Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` desgrabado, `.md` apunte, `.mp4` lecture). Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md). Preferir `sk transcribe` / `sk lecture`.
+Índice: [`cursada/README.md`](cursada/README.md).  
+Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` desgrabado, `.md` apunte, `.mp4` lecture, opcional `notas.md` + `assets/`). Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md). Preferir `sk transcribe` / `sk lecture`.
 
-Formato: `cursada/teorico|practico/<YYYY-MM-DD>/YYYY-MM-DD_tipo_tema.{md,txt,mp4}`.
+Formato: `cursada/teorico|practico/<YYYY-MM-DD>/YYYY-MM-DD_tipo_tema.{md,txt,mp4}` · notas: `…/notas.md`.
 
 | Fecha | Tipo | Tema | Archivo |
 | --- | --- | --- | --- |

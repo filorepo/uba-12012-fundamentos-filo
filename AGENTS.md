@@ -25,7 +25,8 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Programa oficial | `administracion/programa/` |
 | Cronogramas (PDF) | `administracion/cronograma_teoricos.pdf`, `administracion/cronograma_practica.pdf` |
 | Inscripción / trámites | `administracion/inscripcion/` |
-| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/YYYY-MM-DD_<tipo>_<tema>.{md,txt,mp4}` |
+| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/YYYY-MM-DD_<tipo>_<tema>.{md,txt,mp4}` + opcional `notas.md` |
+| Índice de clases | [`cursada/README.md`](cursada/README.md) |
 | Teórico-práctico | `cursada/teorico-practico/` (esta materia no aplica; ver `NO_APLICA.md`) |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
@@ -55,7 +56,9 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 ## Convenciones
 
 - Artefactos de clase **solo** en `cursada/<teorico|practico>/<YYYY-MM-DD>/…`. Preferir `sk transcribe` / `sk lecture`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
-- En apuntes: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.
+- Opcional por fecha: `notas.md` (cruces bibliográficos / desarrollos propios) + `assets/` si hay imágenes. Indexar en [`cursada/README.md`](cursada/README.md).
+- En apuntes y notas: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.
+- En resúmenes-bib: si aporta, embeber imagen pedagógica en `resumenes/<stem>/assets/` (o Commons estable) + caption; ver contrato `resumenes-bib.md`.
 - PDFs de bibliografía **solo** en `bibliografia/` con layout target: `practica/` · `teorico/unidad_N/` · `teorico/campus/` (esta materia no usa `teorico-practico/`). Actualizar [`bibliografia/README.md`](bibliografia/README.md) y [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md). No hay `cursada/teorico/material/`.
 - **`bibliografia/` = solo fuentes originales.** Artefactos generados (`sk summary` / `sk say` / `sk lecture`) van en `resumenes/<stem>/`, nunca en `bibliografia/`.
 - Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).

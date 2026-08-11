@@ -78,9 +78,10 @@ Definiciones de anclas **al final**. Crear/actualizar `anclas.md` si hay ≥3 lo
 ## Densidad visual (si aporta)
 
 - **Tablas** para Prioridad y No confundir (obligatorio); tablas de mapa/secuencia si aportan.
-- Opcional: imagen Wikimedia Commons estable + caption/licencia.
+- **Imágenes** cuando enseñan una distinción: guardar en `resumenes/<stem>/assets/` y embeber con caption; o Wikimedia Commons estable + licencia.
 - **No uses mermaid** en resúmenes: el preview Markdown de Cursor muestra el código crudo.
 - Español en todo el cuerpo; sin `from…infer…`.
+- No inventes URLs de imágenes.
 
 ## Anti-alucinación
 
