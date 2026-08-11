@@ -65,6 +65,7 @@ Para cada lectura:
 - \*Turing, A. M. (1950) *Computing Machinery and Intelligence* (en prácticos; en programa también como “Los aparatos de computación y la inteligencia” en Hofstadter–Dennett, *El ojo de la mente*).
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf)
   - (externo) [a\_m\_turing/computing\_machinery\_and\_intelligence.pdf](books/a_m_turing/computing_machinery_and_intelligence.pdf) · [daniel\_dennett/el\_ojo\_de\_la\_mente.epub](books/daniel_dennett/el_ojo_de_la_mente.epub)
+  - (resumen) [resumenes/turing_maquinas/turing_maquinas.md](resumenes/turing_maquinas/turing_maquinas.md)
 - \*Searle, J. (1980) “Mentes, cerebros y programas” / *Minds, Brains and Programs* en Hofstadter, D. y Dennett, D., *El ojo de la mente*, Buenos Aires, Sudamericana.
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/searle_mentes_y_cerebros_sin_programas.pdf) (ed. Rabossi 1995: “Mentes y cerebros sin programas”)
   - (externo) [daniel\_dennett/el\_ojo\_de\_la\_mente.epub](books/daniel_dennett/el_ojo_de_la_mente.epub)

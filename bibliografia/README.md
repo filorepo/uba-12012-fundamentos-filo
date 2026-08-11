@@ -55,6 +55,7 @@ Pack de cátedra (2026-08-06). Secuencia: clases 1–6 del [cronograma](../admin
 | Archivo | Ítem | Notas |
 | --- | --- | --- |
 | [turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf](practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf) | Turing, “Los aparatos de computación y la inteligencia” (*El ojo de la mente*) | U1.3 obligatoria `*` · clase 1 |
+| [turing_maquinaria_computacional_e_inteligencia_es.md](practica/turing_maquinaria_computacional_e_inteligencia_es.md) | Turing (1950), trad. ES (markdown) | Apoyo de lectura · [resumen](../resumenes/turing_maquinas/turing_maquinas.md) |
 | [turing_test_stanford_encyclopedia_traduccion_parte1.pdf](practica/turing_test_stanford_encyclopedia_traduccion_parte1.pdf) | Entrada “Turing Test” (Stanford), 1ª parte (trad. automática) | U1 complementaria · clase 1 |
 | [turing_test_stanford_encyclopedia_english.pdf](practica/turing_test_stanford_encyclopedia_english.pdf) | Entrada “Turing Test” (Stanford), texto completo EN | U1 complementaria · clases 1–2 |
 | [searle_mentes_y_cerebros_sin_programas.pdf](practica/searle_mentes_y_cerebros_sin_programas.pdf) | Searle, “Mentes y cerebros sin programas” (en Rabossi 1995) | U1.3 obligatoria `*` · clase 2 (equiv. *Minds, Brains and Programs*) |

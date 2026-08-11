@@ -12,3 +12,4 @@ Skill: `uba-filo-resumen-bib` · CLI: `sk summary` (prompt [`../prompts/SUMMARY_
 | Fuente | Resumen | Anclas |
 | --- | --- | --- |
 | Platón, *Ion* (*Diálogos* I, Gredos) | [platon_i_gredos/platon_ion.md](platon_i_gredos/platon_ion.md) | [anclas.md](platon_i_gredos/anclas.md) |
+| Turing (1950), *Computing Machinery and Intelligence* | [turing_maquinas/turing_maquinas.md](turing_maquinas/turing_maquinas.md) | — |

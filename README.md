@@ -90,6 +90,7 @@ Raíz: [`resumenes/`](resumenes/). Perfil **filosofía**. Contrato: [`../uba-fil
 | Lectura | Archivo |
 | --- | --- |
 | Platón, *Ion* | [resumenes/platon_i_gredos/platon_ion.md](resumenes/platon_i_gredos/platon_ion.md) |
+| Turing (1950), *Computing Machinery and Intelligence* | [resumenes/turing_maquinas/turing_maquinas.md](resumenes/turing_maquinas/turing_maquinas.md) |
 
 ## Apuntes de clase
 
