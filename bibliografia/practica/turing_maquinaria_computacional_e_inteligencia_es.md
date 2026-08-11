@@ -383,7 +383,9 @@ y que ignoramos las variaciones de escritura. Si la computadora
 dispusiera de 100 hojas, cada una con 50 líneas y 30 posiciones por
 línea, el número de estados sería:
 
-\[ 10^{100 \times 50 \times 30} = 10^{150{,}000}. \]
+$$
+10^{100 \times 50 \times 30} = 10^{150{,}000}.
+$$
 
 El logaritmo en base dos del número de estados se denomina habitualmente
 **«capacidad de almacenamiento»** de la máquina. Así, la máquina de
@@ -751,7 +753,9 @@ pensamientos con algún objeto. Sin embargo, la expresión «objeto de las
 operaciones de una máquina» parece tener algún significado. Si una
 máquina intentara resolver la ecuación
 
-\[ x^{2} - 40x - 11 = 0, \]
+$$
+x^{2} - 40x - 11 = 0,
+$$
 
 nos sentiríamos inclinados a decir que esa ecuación forma parte del
 objeto de sus operaciones en ese momento.
