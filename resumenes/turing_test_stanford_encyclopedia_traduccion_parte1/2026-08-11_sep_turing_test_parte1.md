@@ -9,118 +9,251 @@ titulo_fuente: "The Turing Test (SEP) — traducción ES, parte 1"
 capitulo_o_seccion: "Entrada Stanford Encyclopedia (traducción parcial)"
 ---
 
-## Resumen — Test de Turing (SEP, traducción ES, parte 1)
+## Resumen — Test de Turing 
 
-Meta — fuente + cursada  
-Fuente: [PDF traducción parte 1][src] · PDF 1–14 · [original EN](../../bibliografia/practica/turing_test_stanford_encyclopedia_english.pdf).  
-Cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [notas práctico 10/08](../../cursada/practico/2026-08-10/notas.md).  
-Siguiente: contraste con Searle ([resumen](../searle_mentes_y_cerebros_sin_programas/2026-08-11_mentes_cerebros_sin_programas.md)).
+# El Test de Turing — Resumen
 
-> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a lo que sigue.  
-> **Cursor:** el visor PDF interno **ignora** `#page=`. Usá el nº **PDF N** del link.
+## 1. El problema original: ¿pueden pensar las máquinas?
 
-[src]: ../../bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.pdf
+En **“Computing Machinery and Intelligence” (1950)**, Alan Turing comienza con la pregunta:
 
-1) Objetivo — pregunta profunda del texto
-- ¿Qué pregunta filosófica tratable sustituye Turing a la vaga cuestión “¿pueden pensar las máquinas?” y en qué medida el Juego de la Imitación (Test de Turing) captura una condición suficiente y/o diagnóstica de pensamiento, frente a las objeciones clásicas (teológicas, matemáticas, de conciencia, de creatividad, etc.)?
+> **¿Pueden pensar las máquinas?**
 
-2) Frase-síntesis (examen)
-- Turing propone reemplazar la pregunta “¿pueden pensar las máquinas?” por una prueba conductual (el Juego de la Imitación): si una máquina se comporta conversacionalmente como un humano bajo condiciones exigentes, tenemos razones primarias para atribuirle inteligencia; las objeciones clásicas atacan la extensión conceptual y las implicaciones epistemológicas de esa sustitución.
+Pero considera que discutir directamente qué significan *“máquina”* y *“pensar”* conduce a problemas conceptuales difíciles de resolver. Por eso propone sustituir esa pregunta por otra que pueda evaluarse mediante un procedimiento observable:
 
-3) Prioridad para aprobar
-| Prioridad | Qué retener | Por qué |
-|---:|---|---|
-| Alta | Qué es exactamente el Juego de la Imitación y la distinción entre (a) la afirmación del Test de Turing y (b) la afirmación de la máquina pensante (véase sección 3.3) | Es el eje del texto: separar la prueba como criterio de detección de inteligencia de la tesis empírica de que las máquinas la pueden alcanzar. |
-| Media | Principal objeto de cada objeción clásica (teológica, matemática/Lucas–Penrose, conciencia, Lady Lovelace, continuidad, informalidad, discapacidades, ESP) y las respuestas que Turing y el artículo ofrecen | Permite reconstruir el recorrido dialéctico y anticipar dónde se concentran las críticas contemporáneas (p. ej. Searle). |
-| Baja | Predicciones temporales de Turing sobre fecha y parámetros (70%, 5 minutos, 10^9 almacenamiento) y discusión histórica sobre concursos (Loebner, Eugene Goostman, GPT-3) | Contextualiza, pero no cambia la estructura argumental central. |
+> **¿Puede una máquina comportarse lingüísticamente de manera tal que un ser humano no pueda distinguirla de otro ser humano?**
 
-4) Recorrido — walkthrough dialéctico / narrativo por partes
-- Apertura: reformulación de la pregunta (PDF p.1–3).
-  - Movimiento inicial: Turing descarta la pregunta ambigua “¿pueden pensar las máquinas?” y propone el Juego de la Imitación como reemplazo operativo: interrogador vs. dos participantes (humano y máquina) por medio de texto.
-  - Giro: diferencia entre evaluar la validez conceptual del test y evaluar la predicción empírica de Turing sobre cuándo las máquinas lo pasarían.
-- Predicciones y estado del arte (PDF p.2–4).
-  - Concesión: Turing hizo una predicción cuantificada; los hechos históricos (Concursos Loebner, avances en LLMs como GPT-3) muestran desaciertos en la predicción pero no refutan necesariamente la validez de la prueba.
-- Examen de objeciones (PDF p.5–13). Cada objeción sigue el mismo patrón: formulación → fuerza intuitiva → respuesta (a veces breve) de Turing o evaluación contemporánea.
-  - Teológica (p.6): premisa dualista-teísta → respuesta: ni el dualismo ni el teísmo establecen claramente que sólo humanos tengan alma; además, objeción desplaza la discusión sin refutar el criterio conductual.
-  - “Esconder la cabeza en la arena” (p.6): miedos sociales/éticos ante máquinas pensantes → no es argumento contra la posibilidad, sino contra su desirabilidad.
-  - Matemática / Lucas–Penrose (p.7–8): Gödel y límites formales → argumento reconstruido como premisa de que humanos no están sujetos a la restricción; respuesta de Turing: no está demostrado que los humanos estén libres de ella y, aun si lo fueran, las instancias prácticas que generarían distinciones son extremadamente complejas de formular en el contexto del test.
-  - Conciencia (p.8–9): “sólo si la máquina siente sabremos que piensa” → Turing replantea la evidencia: reconocimiento de estados mentales se hace por criterios de comportamiento; solipsismo no ayuda.
-  - Discapacidades y lista de “nunca podrán” (p.9–10): charms intuitivos sobre gustos, humor, error → respuesta: cargo inductivo débil; la lista mezcla chauvinismo antropocéntrico y evidencia empírica limitada.
-  - Lady Lovelace (p.10–11): las máquinas sólo hacen lo que se les ordena → Turing cuestiona la distinción entre restricciones programáticas y limitaciones biológicas humanas; la creatividad atribuida a humanos no invalida el test conductual.
-  - Continuidad del sistema nervioso (p.11): cerebro como máquina continua vs. digitales discretas → Turing: aproximaciones discretas pueden imitar continuas suficientemente bien para efectos del test; la objeción exige pruebas adicionales.
-  - Informalidad del comportamiento (p.11–12): no hay reglas finitas que describan la conducta humana → respuesta: si el mundo es determinista, existen reglas (aunque inescrutables); si no, las máquinas pueden incluir no-determinismo.
-  - ESP / anécdota (p.12): Turing trata el tema casi en broma; la respuesta genérica: si fuese relevante, habría que ajustar protocolos experimentales.
-- Cierre de sección: Turing reconoce no tener “argumentos muy positivos” y apela a que la prueba es un criterio empirizable; el desarrollo de teorías funcionalistas fortalece la plausibilidad de su propuesta (p.12–13).
+De aquí surge el llamado **Test de Turing**.
 
-Tablas de mapa/secuencia (resumen del flujo argumental)
-| Movimiento | Qué ocurre | Consecuencia para la tesis de Turing |
-|---|---:|---|
-| Reformulación | Se sustituye la pregunta vaga por el Juego de la Imitación | Pasa de metafísica a criterio experimental |
-| Objeciones | Nueve objeciones clásicas | Ponen en tensión distintos supuestos (ontológicos, epistemológicos, técnicos) |
-| Respuestas | Turing responde brevemente a cada una | Muchas respuestas devuelven la discusión a criterios de evidencia conductual o a dudas sobre las premisas de la objeción |
-| Evaluación | Distinción test vs. máquina pensante | Permite admitir objeciones a la posibilidad de construir máquinas sin invalidar el valor del test como criterio |
+---
 
-5) Conceptos clave (4 niveles)
-- Nivel 1 — básico
-  - Juego de la Imitación / Test de Turing: prueba conversacional por texto para evaluar si una máquina puede ser indistinguible de un humano.
-  - Interrogador: agente humano que decide cuál interlocutor es la máquina.
-- Nivel 2 — intermedio
-  - Afirmación del Test de Turing (criterio): si algo puede hacerse pasar por humano bajo condiciones exigentes, tenemos buena razón para atribuirle inteligencia.
-  - Afirmación de la máquina pensante (tesis empírica): es posible construir máquinas que pasen la prueba.
-- Nivel 3 — avanzado
-  - Restricción de Lucas–Penrose: idea de que sistemas formales suficientemente fuertes no pueden demostrar ciertas verdades expresables en su propio lenguaje (aplicada a límites computacionales vs. mente humana).
-  - Objeción de Lady Lovelace: la creatividad “originaria” es incompatible con máquinas que sólo siguen instrucciones.
-- Nivel 4 — técnico / metodológico
-  - Parámetros del test (70%, 5 minutos, almacenamiento 10^9): componentes cuantitativos de la predicción de Turing, separables de la definición conceptual del test.
-  - Máquinas de estado continuo vs. discretas: distinción relevante para discutir si la arquitectura física/funcional importa para la mente.
+## 2. El Juego de Imitación
 
-6) No confundir — tabla (A | B | Trampa)
-| A | B | Trampa |
-|---|---|---|
-| Test de Turing (criterio conductual) | Sostenimiento ontológico de que máquinas “tienen mente” | Confundir la validez del criterio con la causa metafísica del pensamiento |
-| Pasar la prueba | Ser consciente / tener cualia | Suponer que comportamiento humano idéntico garantiza conciencia intrínseca |
-| Predicción histórica de Turing sobre fechas | Validez conceptual del test | Rechazar el test por que la predicción temporal falló |
-| “Máquina no hace nada nuevo” (Lovelace) | Falta de creatividad en sentido humano pleno | Igualar sorpresa por outputs inesperados con genuina originación intencional |
+El experimento involucra:
 
-7) Esquemas argumentales (accesorio) — premisas → conclusión (en prosa / listas)
-- Esquema central del test (prosa):
-  - Premisa 1: Atribuimos inteligencia a otros humanos en virtud de su comportamiento comunicativo y sus respuestas coherentes en contextos conversacionales.
-  - Premisa 2: Si una máquina reproduce esos comportamientos bajo condiciones rigurosas, las razones que tenemos para atribuir inteligencia a otros humanos se aplican por analogía.
-  - Conclusión: Por tanto, una máquina que pasa el Juego de la Imitación proporciona evidencia prima facie de inteligencia.
-- Argumento Lucas–Penrose (reconstruido en prosa):
-  - Premisa 1: Sistemas formales (computadoras) están sujetos a limitaciones Gödelianas; existen proposiciones verdaderas no demostrables por el sistema.
-  - Premisa 2: Si los humanos no están sujetos a esas limitaciones, entonces pueden reconocer verdades que las máquinas no.
-  - Conclusión: Entonces, las máquinas no pueden reproducir plenamente la capacidad humana de pensamiento; podrían fallar el test en casos diseñados.
-  - Contra: Turing y comentaristas plantean que (i) no hay prueba de que los humanos estén libres de dichas limitaciones y (ii) las pruebas prácticas que explotarían la limitación serían implausibles en el contexto del test.
-- Dilema de Lady Lovelace (en clave prosaica):
-  - Premisa 1: Las máquinas sólo ejecutan lo que se les ordena programar.
-  - Premisa 2: Originar algo genuinamente nuevo implica no estar completamente determinado por instrucciones.
-  - Conclusión: Por tanto, las máquinas no pueden originar / crear auténticamente.
-  - Respuesta: comparar “programa + ejecución” con “biología + desarrollo”: la diferencia no es clara en especie epistemológica; además, la producción de novedades en interacción comunicativa puede contarse como “originar”.
+* un **interrogador humano**;
+* otro **ser humano**;
+* una **máquina**.
 
-8) Puente a lo que sigue
-- Qué sigue en la discusión filosófica: la sección posterior de la entrada SEP (y la literatura) desarrolla críticas más concretas (p. ej. Searle y la Habitación China) que atacan la idea de que comportamiento equivalente baste para atribuir comprensión; también se profundiza en criterios alternativos (cognitivos, funcionalistas, fenomenológicos) y en las implicaciones normativas/éticas de crear agentes que pasen la prueba.
-- Lectura inmediata recomendada desde aquí: la discusión sobre la Habitación China y las distinciones entre “test” vs. “superación técnica” (buscar la continuación de la entrada SEP y la sección titulada “The Chinese Room” en traducción).
+El interrogador se comunica con los otros dos sin verlos y mediante lenguaje escrito.
 
-9) Autotest (rápido — responde sin consultar)
-- P1: ¿Qué sustituye Turing por la pregunta “¿pueden pensar las máquinas?”? — El Juego de la Imitación (criterio conductual).
-- P2: ¿Cuál es la diferencia básica entre la “afirmación del Test de Turing” y la “afirmación de la máquina pensante”? — La primera es un criterio para detectar inteligencia; la segunda afirma que las máquinas pueden, empíricamente, alcanzarlo.
-- P3: Menciona dos objeciones que apelan a límites formales o metafísicos. — Lucas–Penrose (Gödel), objeción teológica (alma/divinidad).
-- P4: ¿Por qué la predicción temporal de Turing no destruye la validez del test? — Porque la predicción es empírica y separable del valor conceptual del criterio; fallar en la predicción no muestra que el criterio sea incoherente.
+Su tarea consiste en determinar:
 
-10) Una página para el examen (cheat-sheet)
-- Definición breve: Test de Turing = prueba conversacional de indistinguibilidad humana; parámetros ajustables (duración, número de jueces, contexto).
-- Clave analítica: separar “criterio” ↔ “capacidad técnica”; evaluar objeciones en función de qué premisa atacan ( epistemológica, ontológica, técnica).
-- Objeciones agrupadas por tipo:
-  - Ontológicas: dualismo/teología, conciencia.
-  - Formales: Lucas–Penrose.
-  - Empíricas/pragmáticas: Lady Lovelace, discapacidades, continuidad.
-  - Metodológicas: chovinismo del test, problemas con concursos (Loebner).
-- Consejo de parcial: explique qué premisa de la objeción se cuestiona y si la réplica de Turing responde replegando al plano de la evidencia conductual o desmontando la premisa.
+> cuál de los interlocutores es humano y cuál es la máquina.
 
-11) Comentario / dudas + Vínculo con la cursada
-- Comentario breve: la fuerza del artículo de SEP está en sistematizar las objeciones clásicas y en subrayar la distinción metodológica que hizo Turing: convertir una cuestión metafísica en una prueba empírica. Eso no resuelve la discusión sobre conciencia o comprensión, pero da un marco para articular objeciones precisas.
-- Dudas para seminario: ¿hasta qué punto el éxito de modelos conversacionales actuales (LLMs) reaviva la validez práctica del Test de Turing? ¿Cuándo una imitación pasa de “ingeniosa simulación” a evidencia de estados mentales?
-- Vínculo con la cursada: usar este resumen para preparar el bloque de "filosofía de la mente — tests e inferencias sobre agentes" en el [programa 2026](../../administracion/programa/programa_2026.pdf) y contrastar con la lectura obligatoria sobre Searle (sección posterior de la entrada SEP y bibliografía en [BIBLIOGRAFIA](../../BIBLIOGRAFIA.md)).
+La máquina intenta conseguir que el interrogador se equivoque.
+
+La idea fundamental es que no necesitamos observar **cómo está construida internamente** la máquina. Evaluamos su comportamiento.
+
+Por eso el Test de Turing suele entenderse como un criterio **conductual o behavioral** de inteligencia.
+
+---
+
+## 3. La predicción de Turing
+
+Turing hizo además una predicción concreta: esperaba que hacia el año 2000 existieran computadoras capaces de jugar suficientemente bien al juego como para que, después de cinco minutos de conversación, un interrogador promedio no tuviera más de un **70 % de probabilidades de identificar correctamente a la máquina**.
+
+Pero es importante distinguir:
+
+**el Test de Turing**
+
+de
+
+**la predicción histórica de Turing sobre cuándo las máquinas podrían superarlo**.
+
+Que la predicción temporal haya sido incorrecta no implica necesariamente que el test sea filosóficamente inválido.
+
+---
+
+## 4. El antecedente de Descartes
+
+La idea tiene un antecedente interesante en **Descartes**.
+
+Descartes sostenía que una máquina podía imitar muchas conductas humanas, pero que no podría utilizar el lenguaje de manera **general, flexible y apropiada a circunstancias nuevas**.
+
+Una máquina podría estar construida para responder:
+
+> situación A → respuesta B
+
+pero no podría mantener una conversación abierta respondiendo adecuadamente a cualquier cosa que se le dijera.
+
+Para Descartes, esta capacidad lingüística era una señal de **pensamiento racional**.
+
+Esto anticipa parcialmente la idea de Turing:
+
+**Descartes:**
+
+> uso flexible del lenguaje → evidencia de pensamiento.
+
+**Turing:**
+
+> si una máquina puede usar el lenguaje de manera indistinguible de un humano, tenemos buenas razones para atribuirle inteligencia.
+
+La diferencia fundamental es que **Descartes creía que las máquinas nunca podrían conseguirlo**, mientras que Turing consideraba que sí podían llegar a hacerlo.
+
+---
+
+## 5. ¿Pasar el test es condición necesaria de inteligencia?
+
+No necesariamente.
+
+Puede existir una entidad inteligente que **no pueda conversar como un humano**.
+
+Por ejemplo:
+
+* animales;
+* inteligencias extraterrestres;
+* máquinas con capacidades cognitivas muy diferentes;
+* sistemas inteligentes incapaces de comunicarse lingüísticamente.
+
+Por eso Turing no necesita sostener:
+
+> **Si algo es inteligente → pasa el Test de Turing.**
+
+El test puede entenderse de manera más modesta:
+
+> **Si algo consigue mantener exitosamente este tipo de conversación → tenemos evidencia importante de inteligencia.**
+
+Es decir, pasar el test podría ser **evidencia suficiente o al menos muy fuerte**, sin ser una condición necesaria de toda inteligencia.
+
+---
+
+## 6. ¿Pasar el test es suficiente para demostrar inteligencia?
+
+Este es el problema filosófico más importante.
+
+Podría ocurrir que un sistema:
+
+* produzca respuestas correctas;
+* imite perfectamente una conversación humana;
+* pase el Test de Turing;
+
+pero que, internamente, **no comprenda absolutamente nada**.
+
+Esto genera la pregunta:
+
+> **¿Comportarse como alguien inteligente implica realmente ser inteligente?**
+
+El experimento mental de **Blockhead**, de Ned Block, explora justamente esta posibilidad: imaginemos un sistema que tuviera almacenadas respuestas apropiadas para todas las conversaciones posibles.
+
+Podría comportarse como una persona inteligente sin que parezca existir ningún auténtico proceso de comprensión detrás de sus respuestas.
+
+Por tanto:
+
+**conducta inteligente ≠ necesariamente inteligencia interna.**
+
+---
+
+## 7. Las nueve objeciones discutidas por Turing
+
+Turing analiza nueve grandes objeciones contra la posibilidad de máquinas pensantes:
+
+1. **Objeción teológica:** pensar requeriría un alma otorgada por Dios.
+2. **“Cabezas en la arena”:** la posibilidad de máquinas inteligentes resulta aterradora, por lo que preferimos creer que es imposible.
+3. **Objeción matemática:** resultados como los teoremas de Gödel mostrarían límites inevitables de las máquinas.
+4. **Argumento de la conciencia:** una máquina podría producir respuestas sin realmente sentir o experimentar nada.
+5. **Argumentos de diversas incapacidades:** una máquina nunca podrá enamorarse, tener humor, cometer ciertos errores, disfrutar de algo, etc.
+6. **Objeción de Lady Lovelace:** una máquina solo puede hacer aquello que nosotros sabemos ordenarle.
+7. **Continuidad del sistema nervioso:** el cerebro funciona de manera continua mientras que las computadoras digitales funcionan mediante estados discretos.
+8. **Informalidad del comportamiento:** el comportamiento humano no parece reducible completamente a reglas formales.
+9. **Percepción extrasensorial:** Turing incluso considera seriamente esta posibilidad, reflejando algunas discusiones científicas de su época.
+
+En términos generales, Turing intenta mostrar que **ninguna de estas objeciones demuestra definitivamente la imposibilidad de máquinas inteligentes**.
+
+---
+
+## 8. El problema de la conciencia
+
+Una objeción especialmente importante sostiene que una máquina podría comportarse perfectamente como un humano sin poseer **experiencias conscientes**.
+
+La versión extrema de esta postura exigiría comprobar directamente que la máquina:
+
+* siente;
+* comprende;
+* experimenta emociones;
+* tiene conciencia de lo que está diciendo.
+
+El problema es que aplicamos un criterio semejante también a otros seres humanos.
+
+Yo tampoco puedo observar directamente **tu conciencia**. Solo observo:
+
+> palabras + comportamiento + acciones.
+
+A partir de eso infiero que poseés una mente.
+
+Turing cuestiona entonces por qué deberíamos exigir a las máquinas una prueba de conciencia mucho más fuerte que la que exigimos a otras personas.
+
+---
+
+## 9. Searle y la Habitación China
+
+La crítica de **John Searle** ataca directamente una interpretación fuerte del Test de Turing.
+
+Imaginemos una persona encerrada en una habitación que:
+
+* no sabe chino;
+* recibe símbolos chinos;
+* posee reglas que indican cómo manipular esos símbolos;
+* produce como resultado nuevos símbolos chinos.
+
+Desde afuera, sus respuestas podrían parecer las de alguien que comprende perfectamente chino.
+
+Pero la persona dentro de la habitación:
+
+> **no comprende chino en absoluto.**
+
+Simplemente manipula símbolos siguiendo reglas.
+
+Searle distingue entonces entre:
+
+**sintaxis**
+
+> manipulación formal de símbolos
+
+y
+
+**semántica**
+
+> comprensión del significado de esos símbolos.
+
+Una computadora podría, según Searle:
+
+> tener sintaxis perfecta sin tener semántica.
+
+Por eso, incluso una máquina capaz de superar el Test de Turing **no necesariamente comprendería aquello que está diciendo**.
+
+---
+
+## 10. ¿Qué demuestra entonces el Test de Turing?
+
+Una interpretación prudente sería no entenderlo como una demostración lógica:
+
+> “Pasó el test → necesariamente tiene mente.”
+
+Sino como un **criterio evidencial**:
+
+> cuanto más competente, flexible y humano sea el comportamiento lingüístico de una máquina, mayores razones tenemos para atribuirle inteligencia.
+
+El Test de Turing sería entonces una forma de obtener **evidencia conductual** de inteligencia, no necesariamente una prueba metafísica de que existe comprensión o conciencia.
+
+---
+
+# Idea central
+
+El problema filosófico fundamental puede resumirse así:
+
+**Turing cambia la pregunta**
+
+> ¿Qué ocurre realmente dentro de la máquina?
+
+por una pregunta operacional:
+
+> **¿Qué es capaz de hacer la máquina?**
+
+Y gran parte del debate posterior —Block, Searle y otros— consiste precisamente en preguntar:
+
+> **¿Es suficiente comportarse inteligentemente para ser inteligente?**
+
+Ese es el núcleo filosófico del debate sobre el Test de Turing.
 
 Anclas: ver [`anclas.md`](anclas.md).
