@@ -20,6 +20,8 @@ Cronogramas PDF:
 
 ### Fechas clave
 
+Fuente parseable (viewer HOME): [`examenes/fechas.md`](examenes/fechas.md). Las ventanas de parcial se anclan al primer día de cada tramo.
+
 | Instancia | Fecha aprox. | Origen |
 | --- | --- | --- |
 | Inicio teórico | Mié 05/08/2026 | Cronograma teóricos |

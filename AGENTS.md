@@ -11,7 +11,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 1. Leer `README.md` (datos, comisiones, evaluación). Cronograma → [`CRONOGRAMA.md`](CRONOGRAMA.md). Bibliografía → [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 2. Si el usuario pregunta **qué hay que hacer**, **qué está pendiente** o el estado de tareas de la materia: leer y actualizar [`TODO.md`](TODO.md).
 3. Usar `administracion/programa/programa_2026.pdf` como fuente de verdad del programa y la bibliografía oficial (2ºc 2026). El archivo `programa_2025.pdf` es solo referencia histórica.
-4. No inventar fechas de evaluación, requisitos de promoción ni comisiones: si no está documentado, marcar pendiente (y preferir registrarlo en `TODO.md` / `CRONOGRAMA.md`).
+4. No inventar fechas de evaluación, requisitos de promoción ni comisiones: si no está documentado, marcar `TBD` en [`examenes/fechas.md`](examenes/fechas.md) (y el volcado humano en `CRONOGRAMA.md`).
 5. Cronogramas PDF: `administracion/cronograma_teoricos.pdf` y `administracion/cronograma_practica.pdf` (com. 1, Zeller). Volcado editable: [`CRONOGRAMA.md`](CRONOGRAMA.md). El cronograma puede listar lecturas que en el programa figuran en otra unidad o categoría.
 
 ## Dónde va cada cosa
@@ -32,6 +32,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
 | PDFs/libros adicionales | `bibliografia/` |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
+| Fechas de evaluación (parseable) | [`examenes/fechas.md`](examenes/fechas.md) |
 | Resúmenes (raíz estándar) | `resumenes/` |
 | Resúmenes por libro/ficha | `resumenes/<nombre_archivo_libro_snake>/` |
 | TPs | `trabajos-practicos/` |
