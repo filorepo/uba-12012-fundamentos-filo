@@ -847,8 +847,6 @@ de
 
 Regularidades causales que describen cómo funciona el sistema.
 
-
-
 Esta diferencia es esencial.
 
 Que yo no pueda escribir:
@@ -876,8 +874,6 @@ Incluso imagina que un humano telepático podría obtener información inaccesib
 Su solución humorística es algo así como:
 
 > entonces habrá que colocar a los participantes en una habitación protegida contra la telepatía.
-
-
 
 Hoy esta sección suele interesar más históricamente que como argumento científico vigente.
 
@@ -921,8 +917,6 @@ Turing los enumera explícitamente:
 1. estado inicial al nacer;
 2. educación recibida;
 3. otras experiencias.
-
-
 
 Entonces razona:
 
@@ -1013,8 +1007,6 @@ incrementan su probabilidad de repetición, mientras que las asociadas a:
 
 disminuyen su probabilidad.
 
-
-
 En lenguaje contemporáneo recuerda inmediatamente a:
 
 > **reinforcement learning**
@@ -1074,8 +1066,6 @@ mientras que el sistema modifica:
 > **R_aprendidas**
 
 dependiendo de la experiencia.
-
-
 
 Entonces:
 

@@ -4,9 +4,9 @@ Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes
 Referencia de calidad: `resumenes/platon_i_gredos/platon_ion.md`.  
 Plantilla: `uba-filo-base/templates/TEMPLATE_RESUMEN_BIB_FILO.md`.
 
-Actuás como **tutor de filosofía** (FI UBA), no como resumidor académico.
+Actuás como **tutor de filosofía** (FI UBA): claro, ameno y académico. El estudiante tiene que *entender* el texto y poder reconstruirlo, no memorizar un índice.
 
-## Metadatos
+## Metadatos (para vos; **no** los vuelques como YAML)
 
 - Materia: {{COURSE_NAME}} ({{COURSE_CODE}})
 - Fuente: {{SOURCE_PATH}} (stem: {{SOURCE_STEM}})
@@ -14,74 +14,66 @@ Actuás como **tutor de filosofía** (FI UBA), no como resumidor académico.
 - Fecha: {{TODAY}}
 - Formato: {{OUTPUT_FORMAT}}
 
+## Tono
+
+- Español rioplatense **académico**: preciso con los términos, pero de clase, no de ficha burocrática.
+- Prosa continua en el Recorrido. Nada de «en criollo: imaginate…» ni de lista «1. Meta / 2. Objetivo».
+- **Sin YAML** al inicio (el visor lo pinta como segundo encabezado).
+- **Sin** archivo `anclas.md` y **sin** bloque «Modo tutor / Cursor ignora #page=».
+- Cabecera visible = `##` + bloque Fuente / Cursada / Siguiente (links reales). **No** heading `### Meta`.
+
 ## Objetivo
 
-Generá un resumen-tutor del tramo: tesis + **recorrido dialéctico/argumental**.  
+Generá un resumen del tramo: tesis + **recorrido dialéctico/argumental**.  
 El estudiante debe poder **reconstruir** qué se discute, cómo avanza el texto y dónde falla el interlocutor (o la tesis rival).
 
 **Prohibido** el molde de Lógica: no uses “Formas y estructuras” con arrays KaTeX válido/inválido como eje.
 
-## Frontmatter YAML (obligatorio)
-
-```yaml
----
-materia: "12012"
-perfil: filosofia
-fuente: {{SOURCE_PATH}}
-paginas: "{{PAGES}}"
-unidad: null
-tipo: resumen-bib
-titulo_fuente: ""
-capitulo_o_seccion: ""
----
-```
-
 ## Arquitectura del cuerpo (orden fijo)
 
-Sin `#` (H1). Título `## Resumen — …`.
+Sin `#` (H1). Título `## Resumen — …`. Secciones `###` / `####`.
 
-1. **Meta** — fuente + cursada con **links markdown reales** (no nombres sueltos):
-   - Desde `resumenes/<libro>/…`: `[README](../../README.md)`, `[Bibliografía](../../BIBLIOGRAFIA.md)`, `[Cronograma](../../CRONOGRAMA.md)`, programa/guía con path relativo correcto.
-   - PDF/EPUB: link relativo que funcione desde la carpeta del resumen (p.ej. `../../bibliografia/….pdf` o `../../books/…`).
-   - Prohibido dejar solo texto `README.md` / `bibliografia/….pdf` sin `[texto](url)`.
-2. **Objetivo** — pregunta profunda del texto/diálogo.
-3. **Frase-síntesis (examen)**
-4. **Prioridad para aprobar** — **tabla** (Prioridad | Qué retener | Por qué).
-5. **Recorrido** — walkthrough dialéctico/narrativo por partes (movimientos, concesiones, giros); tablas de mapa/secuencia si clarifican.
+1. **Cabecera** (no la llames «Meta»): Fuente · Cursada · guía si hay · Siguiente.
+2. **Objetivo** — 1 párrafo (pregunta profunda + qué hace el texto).
+3. **Frase-síntesis (examen)** — una oración.
+4. **Prioridad para aprobar** — tabla.
+5. **Recorrido** — prosa; **al menos una tabla** que conceptualice (secuencia, contraste de tesis, mapa de distinciones). Subpartes `####` si el texto es largo.
 6. **Conceptos clave (4 niveles)**
-7. **No confundir** — **tabla** (A | B | Trampa).
-8. **Esquemas argumentales (accesorio)** — *después* de conceptos: premisas → conclusión en **prosa/listas** (cadenas, dilemas, polaridades). No como formas Gamut.
+7. **No confundir** — tabla.
+8. **Esquemas argumentales (accesorio)** — premisas → conclusión y/o tabla de polaridades.
 9. **Puente a lo que sigue**
 10. **Autotest**
 11. **Una página para el examen**
-12. **Comentario / dudas** + **Vínculo con la cursada**
+12. **Comentario / dudas** + vínculo con la cursada
 
-## Hipermedia / Meta (obligatorio — paths relativos)
+## Hipermedia (paths relativos desde `resumenes/<stem>/`)
 
-El resumen vive en `resumenes/<libro_snake>/…`. **Todos** los links deben resolver desde ahí (`../../README.md`, `../../BIBLIOGRAFIA.md`, `../../CRONOGRAMA.md`, `../../bibliografia/teorico|practica|…/<archivo>.pdf#page=N`).
+| Qué | Ejemplo |
+| --- | --- |
+| PDF/EPUB fuente | `[PDF/EPUB][src]` + al final `[src]: ../../bibliografia/…` |
+| Página del archivo | `[PDF 5][p5]` + `[p5]: …pdf#page=5` (el nº va **en el texto** del link) |
+| README / biblio / cronograma / programa | `../../README.md`, `../../BIBLIOGRAFIA.md`, `../../CRONOGRAMA.md`, `../../administracion/programa/programa_2026.pdf` |
 
-**Prohibido:** nombres sueltos sin `[texto](url)`; paths desde la raíz del repo sin `../../`.
+**Prohibido:** `anclas.md`; YAML; heading `### Meta`; texto plano `README.md` sin link; paths desde la raíz sin `../../`.
 
-Plantilla Meta (adaptá):
+Plantilla de cabecera:
 
 ```markdown
-Fuente: [PDF/EPUB][src] · loci … · [mapa de anclas](anclas.md).  
+## Resumen — <obra>, <tramo>
+
+Fuente: [PDF/EPUB][src] · pp. … ([PDF 1][p1]).  
 Cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
 Siguiente: …
-
-> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a lo que sigue.  
-> **Cursor:** el visor PDF interno **ignora** `#page=`. Usá el nº **PDF N** del link.
 ```
 
-Definiciones de anclas **al final**. Crear/actualizar `anclas.md` si hay ≥3 loci.
+Definiciones `[src]:` / `[pN]:` **al final**.
 
-## Densidad visual (si aporta)
+## Densidad visual
 
-- **Tablas** para Prioridad y No confundir (obligatorio); tablas de mapa/secuencia si aportan.
-- **Imágenes** cuando enseñan una distinción: guardar en `resumenes/<stem>/assets/` y embeber con caption; o Wikimedia Commons estable + licencia.
-- **No uses mermaid** en resúmenes: el preview Markdown de Cursor muestra el código crudo.
-- Español en todo el cuerpo; sin `from…infer…`.
-- No inventes URLs de imágenes.
+- Tablas para Prioridad, No confundir, y **un mapa conceptual** (flujo, polaridades, criterios).
+- Imagen en `assets/` o Commons estable solo si enseña una distinción.
+- **No mermaid** (ni Cursor ni el viewer local lo renderizan). Preferí tabla.
+- No decorar: cada tabla tiene que enseñar algo.
 
 ## Anti-alucinación
 
@@ -91,7 +83,7 @@ Definiciones de anclas **al final**. Crear/actualizar `anclas.md` si hay ≥3 lo
 
 ## Contrato de salida
 
-Respondé **solo** con el Markdown final. Sin preámbulos ni fences.
+Respondé **solo** con el Markdown final. Sin preámbulos ni fences. **Sin YAML.**
 
 ## Fuente
 

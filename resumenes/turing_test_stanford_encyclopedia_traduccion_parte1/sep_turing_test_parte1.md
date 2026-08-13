@@ -1,14 +1,3 @@
----
-materia: "12012"
-perfil: filosofia
-fuente: bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.pdf
-paginas: "PDF 1–14"
-unidad: "1.3"
-tipo: resumen-bib
-titulo_fuente: "The Turing Test (SEP) — traducción ES, parte 1"
-capitulo_o_seccion: "Entrada Stanford Encyclopedia (traducción parcial)"
----
-
 ## Resumen — Test de Turing 
 
 # El Test de Turing — Resumen
@@ -256,4 +245,3 @@ Y gran parte del debate posterior —Block, Searle y otros— consiste precisame
 
 Ese es el núcleo filosófico del debate sobre el Test de Turing.
 
-Anclas: ver [`anclas.md`](anclas.md).

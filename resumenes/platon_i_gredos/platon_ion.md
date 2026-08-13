@@ -1,23 +1,8 @@
----
-materia: "12012"
-perfil: filosofia
-fuente: books/platon/platon_i_gredos.epub
-paginas: "530a-542b (Stephanus)"
-unidad: 1
-tipo: resumen-bib
-titulo_fuente: "Platón — Ion (Diálogos I, Gredos, trad. Emilio Lledó)"
-capitulo_o_seccion: "Ion (diálogo completo)"
----
-
 ## Resumen — Platón, *Ion*
 
-Fuente: [(externo) platon_i_gredos.epub][epub] · Stephanus [530a][530a]–[542b][542b] · [mapa de anclas](anclas.md).  
+Fuente: [(externo) platon_i_gredos.epub][epub] · Stephanus [530a][530a]–[542b][542b].  
 Cursada: [README Fundamentos](../../README.md) · [Bibliografía U1](../../README.md#unidad-1--filosofía-práctica-y-técnica) · [programa 2026](../../administracion/programa/programa_2026.pdf) · [clase 2026-08-05](../../cursada/teorico/2026-08-05/teorico_practica_filosofica_gesto_ion.md).  
 Siguiente lectura del programa: *Fedro* (244a–252a, 274c–279c) · *República* VII.
-
-> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a *Fedro* / *República*.  
-> Eje: **tesis + recorrido dialéctico**. No molde de Lógica.  
-> **Fuente local:** EPUB (no PDF). Citar siempre por **Stephanus**; ver [anclas.md](anclas.md).
 
 ### Objetivo del diálogo
 

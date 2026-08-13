@@ -44,6 +44,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica / Gamut).
 - Preferir material del repo. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
 - CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/<slug>.md`. Skill: `sk-summary`.
+- Formato: cabecera `##` + Fuente/Cursada (**sin YAML**, sin `anclas.md`); Prioridad/No confundir y mapas en **tablas**.
 
 ## Desgrabaciones (`sk transcribe`)
 

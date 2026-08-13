@@ -1,23 +1,9 @@
----
-materia: "12012"
-perfil: filosofia
-fuente: bibliografia/practica/searle_mentes_y_cerebros_sin_programas.pdf
-paginas: "PDF 1–16 (extracto Rabossi 1995, cap. 15)"
-unidad: "1.3"
-tipo: resumen-bib
-titulo_fuente: "Mentes y cerebros sin programas"
-capitulo_o_seccion: "Cap. 15 (Rabossi 1995); orig. Minds and Brains Without Programs / equiv. Minds, Brains and Programs"
----
-
 ## Resumen — Mentes y cerebros sin programas (John Searle)
 
 Meta — fuente + cursada  
-Fuente: [PDF pack práctico][src] · [mapa de anclas](anclas.md).  
+Fuente: [PDF pack práctico][src].  
 Cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
 Siguiente en prácticos: respuestas a Searle (Dennett 1985) · clase 2 (crítica de Searle al funcionalismo).
-
-> Modo tutor (perfil filosofía): entender · reconstruir el argumento · trampas de parcial · puente a lo que sigue.  
-> **Cursor:** el visor PDF interno **ignora** `#page=`. Usá el nº **PDF N** del link (ver [anclas.md](anclas.md)).
 
 [src]: ../../bibliografia/practica/searle_mentes_y_cerebros_sin_programas.pdf
 
@@ -178,6 +164,3 @@ Dónde falla el interlocutor (IA fuerte)
 - Comentario tutor: Searle no pretende negar que las propiedades materiales concretas (químicas/estructurales) puedan ser replicadas en un artefacto; su punto es conceptual: la mera formalización sintáctica no implica semántica. Para el parcial, enfocate en reconstruir la cadena de razones (axiomas → conclusión) y en explicar por qué las réplicas usuales no resuelven el problema sin aceptar equivalencia causal.  
 - Dudas frecuentes de estudiantes: “¿Searle está rechazando toda IA?” — No; rechaza la versión fuerte (que el programa por sí solo es mente). “¿Esto anula el valor de modelos computacionales?” — No; pueden simular, predecir, y ser útiles sin ser idénticos a la comprensión humana.
 - Vínculo con la cursada: lectura obligatoria y discusión en clase; recursos a revisar: [README Fundamentos](../../README.md), [Bibliografía](../../BIBLIOGRAFIA.md) y el PDF original: [Searle — Mentes y cerebros sin programas](../../bibliografia/practica/searle_mentes_y_cerebros_sin_programas.pdf).
-
-Definiciones de anclas (al final)
-- Ver [anclas.md](anclas.md) para el mapa PDF N → movimiento del capítulo.

@@ -37,7 +37,6 @@ También mencionamos Searle, «Mentes y cerebros sin programas» (crítica al fu
 | --- | --- |
 | PDF (extracto Rabossi 1995) | [`searle_mentes_y_cerebros_sin_programas.pdf`](../../../bibliografia/practica/searle_mentes_y_cerebros_sin_programas.pdf) |
 | Resumen-tutor | [`mentes_cerebros_sin_programas.md`](../../../resumenes/searle_mentes_y_cerebros_sin_programas/mentes_cerebros_sin_programas.md) |
-| Anclas PDF N | [`anclas.md`](../../../resumenes/searle_mentes_y_cerebros_sin_programas/anclas.md) |
 
 Cronograma: clase 2 — crítica de Searle al funcionalismo ([`CRONOGRAMA.md`](../../../CRONOGRAMA.md)).
 
