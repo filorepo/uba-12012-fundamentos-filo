@@ -342,6 +342,8 @@ Responder únicamente con el Markdown final.
 
 No incluir explicaciones sobre el proceso.
 
+**Prohibido** en el documento: párrafos o secciones sobre cómo se generó el apunte, «restricciones cumplidas», pipeline, Whisper, `sk`, o decisiones editoriales. Eso queda fuera del archivo.
+
 ---
 
 # Transcripción
