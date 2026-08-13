@@ -1,7 +1,7 @@
 # Notas — práctico 2026-08-10
 
 Clase: práctico · Comisión 1 (Zeller) · «¿Pueden pensar las máquinas?»  
-Apunte desgrabado: [`2026-08-10_practico_pueden_pensar_las_maquinas.md`](2026-08-10_practico_pueden_pensar_las_maquinas.md) · [lecture](2026-08-10_practico_pueden_pensar_las_maquinas.mp4)  
+Apunte desgrabado: [`practico_pueden_pensar_las_maquinas.md`](practico_pueden_pensar_las_maquinas.md) · [lecture](practico_pueden_pensar_las_maquinas.mp4)  
 Ficha de clase: TBD  
 
 Estas notas **no** reemplazan el apunte: cruzan lecturas y desarrollan el contraste Turing ↔ Searle sobre inteligencia / comprensión.
@@ -21,7 +21,7 @@ Hablamos principalmente de Turing y del texto de *El ojo de la mente*:
 | Resumen-tutor (artículo 1950) | [`resumenes/turing_maquinas/turing_maquinas.md`](../../../resumenes/turing_maquinas/turing_maquinas.md) |
 | SEP (inglés) | [`turing_test_stanford_encyclopedia_english.pdf`](../../../bibliografia/practica/turing_test_stanford_encyclopedia_english.pdf) |
 | SEP traducción ES (parte 1) | [`turing_test_stanford_encyclopedia_traduccion_parte1.pdf`](../../../bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.pdf) |
-| Resumen-tutor (SEP parte 1) | [`2026-08-11_sep_turing_test_parte1.md`](../../../resumenes/turing_test_stanford_encyclopedia_traduccion_parte1/2026-08-11_sep_turing_test_parte1.md) |
+| Resumen-tutor (SEP parte 1) | [`sep_turing_test_parte1.md`](../../../resumenes/turing_test_stanford_encyclopedia_traduccion_parte1/sep_turing_test_parte1.md) |
 
 #### SEP (parte 1) en el marco de la clase
 
@@ -36,7 +36,7 @@ También mencionamos Searle, «Mentes y cerebros sin programas» (crítica al fu
 | Recurso | Link |
 | --- | --- |
 | PDF (extracto Rabossi 1995) | [`searle_mentes_y_cerebros_sin_programas.pdf`](../../../bibliografia/practica/searle_mentes_y_cerebros_sin_programas.pdf) |
-| Resumen-tutor | [`2026-08-11_mentes_cerebros_sin_programas.md`](../../../resumenes/searle_mentes_y_cerebros_sin_programas/2026-08-11_mentes_cerebros_sin_programas.md) |
+| Resumen-tutor | [`mentes_cerebros_sin_programas.md`](../../../resumenes/searle_mentes_y_cerebros_sin_programas/mentes_cerebros_sin_programas.md) |
 | Anclas PDF N | [`anclas.md`](../../../resumenes/searle_mentes_y_cerebros_sin_programas/anclas.md) |
 
 Cronograma: clase 2 — crítica de Searle al funcionalismo ([`CRONOGRAMA.md`](../../../CRONOGRAMA.md)).
@@ -118,7 +118,7 @@ Eso reubica el debate post-Turing: de “¿pasa el test?” a “¿qué tipo de 
 
 - No caricaturizar: Searle **no** dice “las máquinas nunca pensarán”. Dice: **el programa por sí solo no es mente**.
 - Relacionar con la clase: Turing ofrece el marco del juego de imitación; Searle muestra el límite conceptual de leer ese marco como definición de inteligencia-con-comprensión.
-- Lectura siguiente en cronograma: respuestas a Searle (p. ej. Dennett) — conviene tener clara la cadena axiomas → conclusiones del capítulo de Searle ([resumen](../../../resumenes/searle_mentes_y_cerebros_sin_programas/2026-08-11_mentes_cerebros_sin_programas.md)).
+- Lectura siguiente en cronograma: respuestas a Searle (p. ej. Dennett) — conviene tener clara la cadena axiomas → conclusiones del capítulo de Searle ([resumen](../../../resumenes/searle_mentes_y_cerebros_sin_programas/mentes_cerebros_sin_programas.md)).
 
 ---
 

@@ -1,7 +1,7 @@
 # Notas — teórico 2026-08-05
 
 Clase: teórico · Lucero · práctica filosófica, contenido y **gesto**  
-Apunte desgrabado: [`2026-08-05_teorico_practica_filosofica_gesto_ion.md`](2026-08-05_teorico_practica_filosofica_gesto_ion.md)  
+Apunte desgrabado: [`teorico_practica_filosofica_gesto_ion.md`](teorico_practica_filosofica_gesto_ion.md)  
 Lecture: TBD  
 Ficha de clase: TBD  
 
@@ -13,7 +13,7 @@ Estas notas **no** reemplazan el apunte: condensan el esquema contenido / práct
 
 | Recurso | Link |
 | --- | --- |
-| Apunte de la clase | [`2026-08-05_teorico_practica_filosofica_gesto_ion.md`](2026-08-05_teorico_practica_filosofica_gesto_ion.md) |
+| Apunte de la clase | [`teorico_practica_filosofica_gesto_ion.md`](teorico_practica_filosofica_gesto_ion.md) |
 | Platón, *Ion* (PDF) | [`bibliografia/teorico/unidad_1/platon_ion.pdf`](../../../bibliografia/teorico/unidad_1/platon_ion.pdf) |
 | Resumen *Ion* | [`resumenes/platon_i_gredos/platon_ion.md`](../../../resumenes/platon_i_gredos/platon_ion.md) |
 

@@ -8,7 +8,7 @@
 | Docente | Zeller, Maximiliano (com. 1) |
 | Tipo de clase | práctico |
 | Bibliografía trabajada | Turing (1950); Stanford Encyclopedia — entry "Turing Test" (1ª parte) |
-| Material | [Turing](../../../bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf) · [Stanford TT parte 1](../../../bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.pdf) · lecture: [`…pueden_pensar_las_maquinas.mp4`](2026-08-10_practico_pueden_pensar_las_maquinas.mp4) |
+| Material | [Turing](../../../bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf) · [Stanford TT parte 1](../../../bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.pdf) · lecture: [`…pueden_pensar_las_maquinas.mp4`](practico_pueden_pensar_las_maquinas.mp4) |
 
 ---
 

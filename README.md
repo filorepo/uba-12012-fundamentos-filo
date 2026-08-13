@@ -91,17 +91,17 @@ Raíz: [`resumenes/`](resumenes/). Perfil **filosofía**. Contrato: [`../uba-fil
 | --- | --- |
 | Platón, *Ion* | [resumenes/platon_i_gredos/platon_ion.md](resumenes/platon_i_gredos/platon_ion.md) |
 | Turing (1950), *Computing Machinery and Intelligence* | [resumenes/turing_maquinas/turing_maquinas.md](resumenes/turing_maquinas/turing_maquinas.md) |
-| SEP — *The Turing Test* (trad. ES, parte 1) | [resumenes/…/2026-08-11_sep_turing_test_parte1.md](resumenes/turing_test_stanford_encyclopedia_traduccion_parte1/2026-08-11_sep_turing_test_parte1.md) |
-| Searle, «Mentes y cerebros sin programas» | [resumenes/searle_mentes_y_cerebros_sin_programas/…](resumenes/searle_mentes_y_cerebros_sin_programas/2026-08-11_mentes_cerebros_sin_programas.md) |
+| SEP — *The Turing Test* (trad. ES, parte 1) | [resumenes/…/sep_turing_test_parte1.md](resumenes/turing_test_stanford_encyclopedia_traduccion_parte1/sep_turing_test_parte1.md) |
+| Searle, «Mentes y cerebros sin programas» | [resumenes/searle_mentes_y_cerebros_sin_programas/…](resumenes/searle_mentes_y_cerebros_sin_programas/mentes_cerebros_sin_programas.md) |
 
 ## Apuntes de clase
 
 Índice: [`cursada/README.md`](cursada/README.md).  
 Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` desgrabado, `.md` apunte, `.mp4` lecture, opcional `notas.md` + `assets/`). Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md). Preferir `sk transcribe` / `sk lecture`.
 
-Formato: `cursada/teorico|practico/<YYYY-MM-DD>/YYYY-MM-DD_tipo_tema.{md,txt,mp4}` · notas: `…/notas.md`.
+Formato: `cursada/teorico|practico/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4}` · notas: `…/notas.md`.
 
 | Fecha | Tipo | Tema | Archivo |
 | --- | --- | --- | --- |
-| 2026-08-05 | Teórico | Práctica filosófica, gesto, comunes; *Ion* (téchne / inspiración) | [cursada/teorico/2026-08-05/…](cursada/teorico/2026-08-05/2026-08-05_teorico_practica_filosofica_gesto_ion.md) · [resumen *Ion*](resumenes/platon_i_gredos/platon_ion.md) |
-| 2026-08-10 | Práctico (Zeller) | ¿Pueden pensar las máquinas? (Turing / test de Turing) | [apunte](cursada/practico/2026-08-10/2026-08-10_practico_pueden_pensar_las_maquinas.md) · [lecture mp4](cursada/practico/2026-08-10/2026-08-10_practico_pueden_pensar_las_maquinas.mp4) · [txt](cursada/practico/2026-08-10/2026-08-10_practico_pueden_pensar_las_maquinas.txt) |
+| 2026-08-05 | Teórico | Práctica filosófica, gesto, comunes; *Ion* (téchne / inspiración) | [cursada/teorico/2026-08-05/…](cursada/teorico/2026-08-05/teorico_practica_filosofica_gesto_ion.md) · [resumen *Ion*](resumenes/platon_i_gredos/platon_ion.md) |
+| 2026-08-10 | Práctico (Zeller) | ¿Pueden pensar las máquinas? (Turing / test de Turing) | [apunte](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.md) · [lecture mp4](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.mp4) · [txt](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.txt) |

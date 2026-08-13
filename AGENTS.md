@@ -25,7 +25,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Programa oficial | `administracion/programa/` |
 | Cronogramas (PDF) | `administracion/cronograma_teoricos.pdf`, `administracion/cronograma_practica.pdf` |
 | Inscripción / trámites | `administracion/inscripcion/` |
-| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/YYYY-MM-DD_<tipo>_<tema>.{md,txt,mp4}` + opcional `notas.md` |
+| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4}` + opcional `notas.md` |
 | Índice de clases | [`cursada/README.md`](cursada/README.md) |
 | Teórico-práctico | `cursada/teorico-practico/` (esta materia no aplica; ver `NO_APLICA.md`) |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
@@ -43,14 +43,14 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - Estructura: `resumenes/<nombre_archivo_libro>/archivo.md`
 - Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md` · plantilla `templates/TEMPLATE_RESUMEN_BIB_FILO.md` (no el molde de Lógica / Gamut).
 - Preferir material del repo. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
-- CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/YYYY-MM-DD_<slug>.md`. Skill: `sk-summary`.
+- CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/<slug>.md`. Skill: `sk-summary`.
 
 ## Desgrabaciones (`sk transcribe`)
 
 - CLI: `sk transcribe` (repo `~/Documents/personal/sk`).
 - Prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md).
 - Estructura del apunte = la del prompt (no hay `TEMPLATE_CLASE.md`).
-- Naming: `YYYY-MM-DD_<tipo>_<tema>.{txt,md,mp4}`.
+- Naming: `<tipo>_<tema>.{txt,md,mp4}` (la fecha va en la carpeta).
 - Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture).
 - Skill: `sk-transcribe` / `sk-lecture`.
 
