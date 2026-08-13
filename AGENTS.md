@@ -59,6 +59,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 
 - Artefactos de clase **solo** en `cursada/<teorico|practico>/<YYYY-MM-DD>/…`. Preferir `sk transcribe` / `sk lecture`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
 - Opcional por fecha: `notas.md` = **suplemento corto** (de qué se trató + ideas en two-liners + links + espacio libre). Cabecera con **ficha** o `TBD`. Plantilla: `uba-filo-base/templates/TEMPLATE_NOTAS_CLASE.md`. Indexar en [`cursada/README.md`](cursada/README.md).
+- **No** crear `notas.md` vacío. Si la fecha no tiene contenido, dejar la carpeta (`.gitkeep` si hace falta); el viewer no muestra carpetas vacías.
 - **No** usar `notas.md` como segundo apunte ni como resumen-bib; no reescribir notas legacy largas salvo pedido.
 - En apuntes y notas cortas: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.
 - En resúmenes-bib: si aporta, embeber imagen pedagógica en `resumenes/<stem>/assets/` (o Commons estable) + caption; ver contrato `resumenes-bib.md`.
