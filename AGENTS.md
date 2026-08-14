@@ -64,7 +64,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - En apuntes y notas cortas: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.
 - En resúmenes-bib: si aporta, embeber imagen pedagógica en `resumenes/<stem>/assets/` (o Commons estable) + caption; ver contrato `resumenes-bib.md`.
 - PDFs de bibliografía **solo** en `bibliografia/` con layout target: `practica/` · `teorico/unidad_N/` · `teorico/campus/` (esta materia no usa `teorico-practico/`). Actualizar [`bibliografia/README.md`](bibliografia/README.md) y [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md). No hay `cursada/teorico/material/`.
-- **`bibliografia/` = solo fuentes originales.** Artefactos generados (`sk summary` / `sk say` / `sk lecture`) van en `resumenes/<stem>/`, nunca en `bibliografia/`.
+- **`bibliografia/` = fuentes originales.** Excepción: `sk ocr` deja `libro.md` **al lado** de `libro.pdf`. `sk summary` / `say` / `lecture` van en `resumenes/<stem>/`. Al citar una fuente con OCR: PDF + MD (`<a class="ocr-md">` + `assets/ai-sparkle.svg`).
 - Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).
 - En bibliografía, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
