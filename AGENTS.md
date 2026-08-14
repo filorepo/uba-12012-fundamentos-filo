@@ -36,6 +36,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Resúmenes (raíz estándar) | `resumenes/` |
 | Resúmenes por libro/ficha | `resumenes/<nombre_archivo_libro_snake>/` |
 | TPs | `trabajos-practicos/` |
+| Anotaciones del viewer (highlight / comentario) | `.meta/<ruta-del-md>.json` (espejo desde la raíz; no modifica el archivo) |
 
 ## Resúmenes de bibliografía
 
@@ -69,10 +70,12 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - En bibliografía, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
 - Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
+- **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json`. No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
 
 ## Qué no hacer
 
 - No borrar PDFs de `bibliografia/` ni el programa sin pedido explícito.
+- No borrar `.meta/` (anotaciones del viewer) sin pedido explícito.
 - No mezclar apuntes de Lógica o Historia Antigua en este repo.
 - No reintroducir layout histórico `cursada/teorico/material/UNIDAD N/`.
 - No asumir que `programa_2025.pdf` es el programa vigente.
