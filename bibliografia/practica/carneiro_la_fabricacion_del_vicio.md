@@ -18,7 +18,7 @@
 
 
 
-![](_page_1_Picture_0.jpeg)
+![](.assets/carneiro_la_fabricacion_del_vicio/_page_1_Picture_0.jpeg)
 
 
 
