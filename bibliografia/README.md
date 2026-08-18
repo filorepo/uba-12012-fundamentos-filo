@@ -14,6 +14,8 @@ bibliografia/
     unidad_2/ …
     unidad_3/ …
     campus/                 # packs de teórico no aún asignados a unidad_N (o multi-unidad)
+    externos/               # libros de biblioteca personal (MD vía sk ocr)
+  practica/externos/        # ídem, lecturas de práctico
   README.md
 ```
 
@@ -113,3 +115,36 @@ PDFs pasados en teórico del 05/08 (además de *Ion*). **No** figuran como lectu
 | [colli_el_nacimiento_de_la_filosofia.pdf](teorico/campus/colli_el_nacimiento_de_la_filosofia.pdf) · <a class="ocr-md" href="teorico/campus/colli_el_nacimiento_de_la_filosofia.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | Ver pack teórico clase 1 (05/08). |
 | [la_palabra_y_la_ciudad_intro.pdf](teorico/campus/la_palabra_y_la_ciudad_intro.pdf) · <a class="ocr-md" href="teorico/campus/la_palabra_y_la_ciudad_intro.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | Ver pack teórico clase 1 (05/08). |
 | [stengers_an_ecology_of_practices.pdf](teorico/campus/stengers_an_ecology_of_practices.pdf) · <a class="ocr-md" href="teorico/campus/stengers_an_ecology_of_practices.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | Ver pack teórico clase 1 (05/08); Stengers sí aparece en otras entradas del programa (p. ej. Despret–Stengers, U2 complementaria). |
+
+
+## Externos · práctico (`practica/externos/`)
+
+Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`).
+
+- Turing, *Computing Machinery and Intelligence* — <a class="ocr-md" href="practica/externos/a_m_turing/computing_machinery_and_intelligence.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Dennett, “Can Machines Think?” — <a class="ocr-md" href="practica/externos/daniel_dennett/can_machines_think_deep_blue_and_beyond.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Dennett / Hofstadter, *El ojo de la mente* — <a class="ocr-md" href="practica/externos/daniel_dennett/el_ojo_de_la_mente.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Puga González, “Adicción, salud y autonomía…” — <a class="ocr-md" href="practica/externos/cristian_puga_gonzalez/adiccion_salud_y_autonomia_una_defensa_normativa_de_la_legalizacion_de_algunos_narcoticos_para_fines_recreativos.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Escohotado, “Carta a la madre de un toxicómano” — <a class="ocr-md" href="practica/externos/antonio_escohotodo/carta_a_la_madre_de_un_toxicomano.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Hofstadter, *Gödel, Escher, Bach* — <a class="ocr-md" href="practica/externos/douglas_r_hofstadter/godel_escher_bach_an_eternal_golden_braid.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+
+## Externos · teórico (`teorico/externos/`)
+
+Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`). El lote OCR todavía no cubre todos.
+
+- Krenak, *Ideas para postergar el fin del mundo* — <a class="ocr-md" href="teorico/externos/ailton_krenak/ideas_para_postergar_el_fin_del_mundo.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Stiegler, *La técnica y el tiempo I* — <a class="ocr-md" href="teorico/externos/bernard_stiegler/la_tecnica_y_el_tiempo_1_el_pecado_de_epimeteo.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Latour, *Cara a cara con el planeta* — <a class="ocr-md" href="teorico/externos/bruno_latour/cara_a_cara_con_el_planeta_una_nueva_mirada_sobre_el_cambio_climatico_alejada_de_las_posiciones_apocalipticas.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Latour, *Cogitamus* — <a class="ocr-md" href="teorico/externos/bruno_latour/cogitamus_seis_cartas_sobre_las_humanidades_cientificas.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Latour, *Nunca fuimos modernos* — <a class="ocr-md" href="teorico/externos/bruno_latour/nunca_fuimos_modernos.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Lonzi, *Escupamos sobre Hegel* — <a class="ocr-md" href="teorico/externos/carla_lonzi/escupamos_sobre_hegel_y_otros_escritos.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Ribeiro, *Lugar de enunciación* — <a class="ocr-md" href="teorico/externos/djamila_ribeiro/lugar_de_enunciacion_feminismos_plurales_no_1_spanish_edition.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Haraway, *Manifiesto de las especies de compañía* — <a class="ocr-md" href="teorico/externos/donna_j_haraway/manifiesto_de_las_especies_de_compania.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Haraway, *Seguir con el problema* — <a class="ocr-md" href="teorico/externos/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Haraway, *Testigo modesto…* — <a class="ocr-md" href="teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Viveiros de Castro, *La inconstancia del alma salvaje* — <a class="ocr-md" href="teorico/externos/eduardo_viveiros_de_castro/la_inconstancia_del_alma_salvaje.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Hegel, *Fenomenología del espíritu* (ed. biblioteca) — <a class="ocr-md" href="teorico/externos/g_w_f_hegel/fenomenologia_del_espiritu.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Lovink, *Tristes por diseño* — <a class="ocr-md" href="teorico/externos/geert_lovink/tristes_por_diseno_las_redes_sociales_como_ideologia.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Bataille, *La felicidad, el erotismo y la literatura* — <a class="ocr-md" href="teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Bataille, *Lascaux o el nacimiento del arte* — <a class="ocr-md" href="teorico/externos/georges_bataille/lascaux_o_el_nacimiento_del_arte.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Deleuze y Guattari, *¿Qué es la filosofía?* — <a class="ocr-md" href="teorico/externos/gilles_deleuze/que_es_la_filosofia.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>

@@ -1,6 +1,6 @@
 # Turing — *Computing Machinery and Intelligence* (1950)
 
-Fuente: [PDF pack práctico](../../bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf) · [trad. ES (md)](../../bibliografia/practica/turing_maquinaria_computacional_e_inteligencia_es.md) · [externo EN](../../books/a_m_turing/computing_machinery_and_intelligence.pdf).  
+Fuente: [PDF pack práctico](../../bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf) · [trad. ES (md)](../../bibliografia/practica/turing_maquinaria_computacional_e_inteligencia_es.md) · <a class="ocr-md" href="../../bibliografia/practica/externos/a_m_turing/computing_machinery_and_intelligence.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (EN).  
 Cursada: [README](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [apunte práctico 10/08](../../cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.md).
 
 ---

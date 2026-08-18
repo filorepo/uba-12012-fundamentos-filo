@@ -68,7 +68,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - **`bibliografia/` = fuentes originales.** Excepción: `sk ocr` deja `libro.md` **al lado** de `libro.pdf`; imágenes en `.assets/<stem>/`. `sk summary` / `say` / `lecture` van en `resumenes/<stem>/`. Al citar una fuente con OCR: PDF + MD (`<a class="ocr-md">` + `assets/ai-sparkle.svg`).
 - Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).
 - En bibliografía, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
-- Links **(externo)**: usar `books/…` (symlink local gitignored a My Drive/books). No usar paths absolutos `/Users/…` (el preview de Cursor los resuelve mal).
+- Links **(externo)** ya volcados: `bibliografia/{practica,teorico}/externos/<autor>/` (MD + `.assets/<stem>/`). Los que faltan del lote OCR siguen en `books/…` (symlink gitignored) hasta el próximo volcado. No usar paths absolutos `/Users/…`.
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 - **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json`. No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
 

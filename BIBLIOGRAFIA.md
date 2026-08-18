@@ -11,7 +11,7 @@ Fuente: [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf).
 Para cada lectura:
 
 - **(bibliografia)** — PDF en `bibliografia/{practica,teorico/unidad_N,teorico/campus}/`. Índice: [`bibliografia/README.md`](bibliografia/README.md). Para prácticos com. 1, preferir el pack Zeller en `practica/` frente a `(externo)`. Si hay OCR, el icono AI abre el `.md` al lado del PDF.
-- **(externo)** — ruta relativa `books/…` (symlink local a `/Users/jcancela/My Drive/books`, gitignored). Abre en Cursor preview y en el viewer local; no funciona en GitHub.
+- **(externo)** — libro de biblioteca personal en `bibliografia/{practica,teorico}/externos/<autor>/` (MD vía `sk ocr`; imágenes en `.assets/<stem>/`). Los que aún no se volcaron siguen como `books/…` (symlink local gitignored) hasta el próximo lote.
 - **(web)** — URL pública (p. ej. Stanford Encyclopedia).
 - **(resumen)** — resumen-tutor en `resumenes/<libro_snake>/…` (contrato uba-filo-base).
 - **n/a** — no disponible en esa fuente
@@ -51,12 +51,12 @@ Para cada lectura:
 
 - \*Stiegler, B. (2002) “El hígado de Prometeo” en *La técnica y el tiempo I*, Buenos Aires, Cultura libre, 2ª parte, 1, pp. 271-300.
   - (bibliografia) [PDF](bibliografia/teorico/campus/stiegler_la_tecnica_y_el_tiempo_i.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/stiegler_la_tecnica_y_el_tiempo_i.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [bernard\_stiegler/la\_tecnica\_y\_el\_tiempo\_1\_el\_pecado\_de\_epimeteo.pdf](books/bernard_stiegler/la_tecnica_y_el_tiempo_1_el_pecado_de_epimeteo.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/bernard_stiegler/la_tecnica_y_el_tiempo_1_el_pecado_de_epimeteo.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Bataille, G. (2011) *Lascaux o el nacimiento del arte*, Córdoba, Alción, pp. 17-54.
   - (bibliografia) [PDF](bibliografia/teorico/campus/bataille_lascaux_o_el_nacimiento_del_arte.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/bataille_lascaux_o_el_nacimiento_del_arte.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [georges\_bataille/lascaux\_o\_el\_nacimiento\_del\_arte.pdf](books/georges_bataille/lascaux_o_el_nacimiento_del_arte.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/georges_bataille/lascaux_o_el_nacimiento_del_arte.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Deleuze, G. y Guattari, F. (2005) *¿Qué es la filosofía?*, capítulo 1, Barcelona, Anagrama.
-  - (externo) [gilles\_deleuze/que\_es\_la\_filosofia.pdf](books/gilles_deleuze/que_es_la_filosofia.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gilles_deleuze/que_es_la_filosofia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Deleuze, G. (2008) “¿Qué es un acto de creación?” en *Dos regímenes de locos. Textos y entrevistas (1975-1995)*, Valencia, Pre-textos.
   - (externo) n/a
 
@@ -64,14 +64,14 @@ Para cada lectura:
 
 - \*Turing, A. M. (1950) *Computing Machinery and Intelligence* (en prácticos; en programa también como “Los aparatos de computación y la inteligencia” en Hofstadter–Dennett, *El ojo de la mente*).
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.pdf) · <a class="ocr-md" href="bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [a\_m\_turing/computing\_machinery\_and\_intelligence.pdf](books/a_m_turing/computing_machinery_and_intelligence.pdf) · [daniel\_dennett/el\_ojo\_de\_la\_mente.epub](books/daniel_dennett/el_ojo_de_la_mente.epub)
+  - (externo) <a class="ocr-md" href="bibliografia/practica/externos/a_m_turing/computing_machinery_and_intelligence.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · <a class="ocr-md" href="bibliografia/practica/externos/daniel_dennett/el_ojo_de_la_mente.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (resumen) [resumenes/turing_maquinas/turing_maquinas.md](resumenes/turing_maquinas/turing_maquinas.md)
 - \*Searle, J. (1980) “Mentes, cerebros y programas” / *Minds, Brains and Programs* en Hofstadter, D. y Dennett, D., *El ojo de la mente*, Buenos Aires, Sudamericana.
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/searle_mentes_y_cerebros_sin_programas.pdf) · <a class="ocr-md" href="bibliografia/practica/searle_mentes_y_cerebros_sin_programas.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (ed. Rabossi 1995: “Mentes y cerebros sin programas”)
-  - (externo) [daniel\_dennett/el\_ojo\_de\_la\_mente.epub](books/daniel_dennett/el_ojo_de_la_mente.epub)
+  - (externo) <a class="ocr-md" href="bibliografia/practica/externos/daniel_dennett/el_ojo_de_la_mente.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Dennett, D. (1985) “Can Machines Think? DEEP BLUE and Beyond” (prácticos: respuestas a Searle).
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/dennett_can_machines_think.pdf) · <a class="ocr-md" href="bibliografia/practica/dennett_can_machines_think.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [daniel\_dennett/can\_machines\_think\_deep\_blue\_and\_beyond.pdf](books/daniel_dennett/can_machines_think_deep_blue_and_beyond.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/practica/externos/daniel_dennett/can_machines_think_deep_blue_and_beyond.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Mitchell, M. (2019) *Artificial Intelligence: A Guide for Thinking Humans* (traducción interna de la cátedra), Farrar, Straus and Giroux.
   - (externo) [melanie\_mitchell/artificial\_intelligence\_a\_guide\_for\_thinking\_humans.pdf](books/melanie_mitchell/artificial_intelligence_a_guide_for_thinking_humans.pdf)
   - Nota práctico Zeller: en el cronograma vigente la clase 5 lee Destéfano–Wajnerman (Skidelsky cap. 4), no Mitchell.
@@ -88,7 +88,7 @@ Para cada lectura:
   - (externo) n/a
 - \*Lovink, G. (2019) *Tristes por diseño: las redes sociales como ideología* (selección), Bilbao, Consonni.
   - (bibliografia) [PDF · U1](bibliografia/teorico/unidad_1/lovink_tristes_por_diseno.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/lovink_tristes_por_diseno.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [geert\_lovink/tristes\_por\_diseno\_las\_redes\_sociales\_como\_ideologia.pdf](books/geert_lovink/tristes_por_diseno_las_redes_sociales_como_ideologia.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/geert_lovink/tristes_por_diseno_las_redes_sociales_como_ideologia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Zuboff, S. (2019) *The Age of Surveillance Capitalism…* (selección y traducción de la cátedra), New York, PublicAffairs-Hachette.
   - (externo) n/a
 - \*Morozov, E. (2014) *To save everything, click here…* (traducción de la cátedra), *J. Inf. Policy* 4, pp. 173-175.
@@ -124,13 +124,13 @@ Para cada lectura:
 - Haraway, D. (2022) *Visiones primates*, Introducción, Buenos Aires, Heckt.
   - (externo) n/a
 - Latour, B. (2017) *Cara a cara con el planeta*, Buenos Aires, Siglo XXI.
-  - (externo) [bruno\_latour/cara\_a\_cara\_con\_el\_planeta\_una\_nueva\_mirada\_sobre\_el\_cambio\_climatico\_alejada\_de\_las\_posiciones\_apocalipticas.pdf](books/bruno_latour/cara_a_cara_con_el_planeta_una_nueva_mirada_sobre_el_cambio_climatico_alejada_de_las_posiciones_apocalipticas.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/bruno_latour/cara_a_cara_con_el_planeta_una_nueva_mirada_sobre_el_cambio_climatico_alejada_de_las_posiciones_apocalipticas.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Latour, B. (2012) “Cuarta carta” en *Cogitamus*, Buenos Aires, Paidós.
-  - (externo) [bruno\_latour/cogitamus\_seis\_cartas\_sobre\_las\_humanidades\_cientificas.pdf](books/bruno_latour/cogitamus_seis_cartas_sobre_las_humanidades_cientificas.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/bruno_latour/cogitamus_seis_cartas_sobre_las_humanidades_cientificas.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Latour, B. (2018) *Sobre el culto moderno de los dioses factiches…*, “Primera parte…”, Buenos Aires, Dedalus.
   - (externo) n/a
 - Latour, B. (2022) *Nunca fuimos modernos*, Cap. 1, pp. 30-59, Buenos Aires, Siglo XXI.
-  - (externo) [bruno\_latour/nunca\_fuimos\_modernos.epub](books/bruno_latour/nunca_fuimos_modernos.epub)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/bruno_latour/nunca_fuimos_modernos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Stengers, I., “Introductory notes on an ecology of practices” (material de teórico 05/08/2026; no es ítem obligatorio del programa para esa fecha).
   - (bibliografia) [PDF](bibliografia/teorico/campus/stengers_an_ecology_of_practices.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/stengers_an_ecology_of_practices.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Colli, G., *El nacimiento de la filosofía* (material de teórico 05/08/2026; no listado en programa 2026).
@@ -147,7 +147,7 @@ Para cada lectura:
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.pdf) · <a class="ocr-md" href="bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Hofstadter, D. (1987) *Gödel, Escher, Bach*, Madrid, DeBolsillo, cap. XII (prácticos).
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/hofstadter_godel_escher_bach_cap_xii.pdf) · <a class="ocr-md" href="bibliografia/practica/hofstadter_godel_escher_bach_cap_xii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [douglas\_r\_hofstadter/godel\_escher\_bach\_an\_eternal\_golden\_braid.epub](books/douglas_r_hofstadter/godel_escher_bach_an_eternal_golden_braid.epub)
+  - (externo) <a class="ocr-md" href="bibliografia/practica/externos/douglas_r_hofstadter/godel_escher_bach_an_eternal_golden_braid.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - *Filosofía de la inteligencia artificial*, México, Fondo de Cultura Económica, 1994.
   - (externo) n/a
 - Hayles, K. (2024) *Lo impensado…*, Buenos Aires, Caja Negra.
@@ -173,16 +173,16 @@ Para cada lectura:
 
 - Hegel, G. W. (1992) *Fenomenología del espíritu*, B. Autoconciencia… señorío y servidumbre, pp. 117-121, Buenos Aires, FCE.
   - (bibliografia) [selección](bibliografia/teorico/campus/hegel_fenomenologia_del_espiritu_seleccion.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/hegel_fenomenologia_del_espiritu_seleccion.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [completo · U2](bibliografia/teorico/unidad_2/hegel_fenomenologia_del_espiritu.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/hegel_fenomenologia_del_espiritu.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [g\_w\_f\_hegel/fenomenologia\_del\_espiritu.pdf](books/g_w_f_hegel/fenomenologia_del_espiritu.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/g_w_f_hegel/fenomenologia_del_espiritu.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Rikap, C. (2026) *Teoría de la dependencia digital*, Buenos Aires, Caja Negra (selección).
   - (externo) n/a
 
 **2.3**
 
 - Haraway, D. (2021) “Testigo_Modesto@Segundo_Milenio” en *Testigo_Modesto@SegundoMilenio…*, Buenos Aires, Rara Avis.
-  - (externo) [donna\_j\_haraway/testigo\_modesto\_segundo\_milenio\_hombrehembra\_conoce\_oncoraton\_feminismo\_y\_tecnociencia.pdf](books/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Haraway, D. J. (2020) *Seguir con el problema*, Cap. 3, Consonni.
-  - (externo) [donna\_j\_haraway/seguir\_con\_el\_problema\_generar\_parentesco\_en\_el\_chthuluceno.pdf](books/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Vega, J. (2022) “La segunda persona en epistemología”, *Teorema* Vol. XLI/2, pp. 231-248.
   - (externo) n/a
 - \*Winner, L. (2017) “Do artifacts have politics?” en *Computer ethics*, Routledge, pp. 177-192.
@@ -201,7 +201,7 @@ Para cada lectura:
 <summary>U2 · Complementaria</summary>
 
 - Bataille, G. (2015) “Hegel, la muerte y el sacrificio” en *La felicidad, el erotismo y la literatura*, Buenos Aires, Adriana Hidalgo.
-  - (externo) [georges\_bataille/la\_felicidad\_el\_erotismo\_y\_la\_literatura\_ensayos\_1944\_1961.pdf](books/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Blanchot, M. (2016) “La comunidad literaria” en *La comunidad inconfesable*, Madrid, Arena.
   - (bibliografia) [PDF](bibliografia/teorico/campus/blanchot_la_comunidad_inconfesable.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/blanchot_la_comunidad_inconfesable.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) [maurice\_blanchot/la\_comunidad\_inconfesable.pdf](books/maurice_blanchot/la_comunidad_inconfesable.pdf)
@@ -210,7 +210,7 @@ Para cada lectura:
 - Galazzi, L. (2012) *Mirando conceptos…*, “Primera secuencia…”, pp. 35-72.
   - (externo) [laura\_galazzi/mirando\_conceptos.pdf](books/laura_galazzi/mirando_conceptos.pdf)
 - Haraway, D. (2016) *Manifiesto de las especies de compañía*, Victoria-Gasteiz, Sans soleil.
-  - (externo) [donna\_j\_haraway/manifiesto\_de\_las\_especies\_de\_compania.pdf](books/donna_j_haraway/manifiesto_de_las_especies_de_compania.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/donna_j_haraway/manifiesto_de_las_especies_de_compania.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Lyotard, J.-F. (1984) “¿Por qué desear?” en *¿Por qué filosofar?*, Barcelona, Paidós.
   - (externo) [jean\_francois\_lyotard/por\_que\_filosofar.pdf](books/jean_francois_lyotard/por_que_filosofar.pdf)
 - Vals Plana, R. (1971) *Del yo al nosotros…*, “La dialéctica del señor y el siervo…”, pp. 115-152.
@@ -239,7 +239,7 @@ Para cada lectura:
   - (externo) n/a
 - \*Puga González, C. (2013) “Adicción, salud y autonomía…”, *Política y Gobierno* 20(2), pp. 309–334.
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.pdf) · <a class="ocr-md" href="bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [cristian\_puga\_gonzalez/adiccion\_salud\_y\_autonomia.pdf](books/cristian_puga_gonzalez/adiccion_salud_y_autonomia_una_defensa_normativa_de_la_legalizacion_de_algunos_narcoticos_para_fines_recreativos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/practica/externos/cristian_puga_gonzalez/adiccion_salud_y_autonomia_una_defensa_normativa_de_la_legalizacion_de_algunos_narcoticos_para_fines_recreativos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Thomas Szasz (1973) *Drogas y ritual*. Prefacio, prólogo e introducción.
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.pdf) · <a class="ocr-md" href="bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) [thomas\_szasz/drogas\_y\_ritual.pdf](books/thomas_szasz/drogas_y_ritual.pdf)
@@ -260,7 +260,7 @@ Para cada lectura:
   - (externo) n/a
 - \*Antonio Escohotado (1988) “Carta a la madre de un toxicómano”.
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.pdf) · <a class="ocr-md" href="bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [antonio\_escohotodo/carta\_a\_la\_madre\_de\_un\_toxicomano.pdf](books/antonio_escohotodo/carta_a_la_madre_de_un_toxicomano.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/practica/externos/antonio_escohotodo/carta_a_la_madre_de_un_toxicomano.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Paul B. Preciado (2008) “La era farmacopornográfica”, en *Testo yonqui*, Barcelona, Anagrama.
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/preciado_la_era_farmacopornografica.pdf) · <a class="ocr-md" href="bibliografia/practica/preciado_la_era_farmacopornografica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) n/a
@@ -274,7 +274,7 @@ Para cada lectura:
 - Kilomba, G. (2023) *Memorias de la plantación*, cap. 2 ¿Quién puede hablar?, Buenos Aires, Tinta Limón.
   - (externo) [grada\_kilomba/memorias\_de\_la\_plantacion\_episodios\_de\_racismo\_cotidiano.pdf](books/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.pdf)
 - Lonzi, C. (2017) *Escupamos sobre Hegel*, Buenos Aires, Tinta Limón.
-  - (externo) [carla\_lonzi/escupamos\_sobre\_hegel\_y\_otros\_escritos.pdf](books/carla_lonzi/escupamos_sobre_hegel_y_otros_escritos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/carla_lonzi/escupamos_sobre_hegel_y_otros_escritos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Noble, S. U. (2018) *Algorithms of Oppression…*, Introducción (traducción de la cátedra).
   - (externo) n/a
 - \*Benjamin, R. (2019) *Race After Technology…* (selección y traducción de la cátedra).
@@ -303,7 +303,7 @@ Para cada lectura:
 - García Gual, C. (1990) *La secta del perro*, Madrid, Alianza.
   - (externo) n/a
 - Krenak, A. (2021) *Ideas para postergar el fin del mundo*, Buenos Aires, Prometeo.
-  - (externo) [ailton\_krenak/ideas\_para\_postergar\_el\_fin\_del\_mundo.pdf](books/ailton_krenak/ideas_para_postergar_el_fin_del_mundo.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/ailton_krenak/ideas_para_postergar_el_fin_del_mundo.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Mársico, C. (2019) *Cínicos*, Buenos Aires, Galerna.
   - (externo) n/a
 - Onfray, M. (2002) *Cinismos…*, Buenos Aires, Paidós.
@@ -315,11 +315,11 @@ Para cada lectura:
 - Rabossi, E. (2008) *En el comienzo Dios creó el canon*, Cap. 3, Buenos Aires, Gedisa.
   - (externo) n/a
 - Ribeiro, D. (2020) *Lugar de enunciación*, Buenos Aires, Ediciones Ambulantes.
-  - (externo) [djamila\_ribeiro/lugar\_de\_enunciacion\_feminismos\_plurales\_no\_1\_spanish\_edition.pdf](books/djamila_ribeiro/lugar_de_enunciacion_feminismos_plurales_no_1_spanish_edition.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/djamila_ribeiro/lugar_de_enunciacion_feminismos_plurales_no_1_spanish_edition.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Rivera Cusicanqui, S. (2018) *Un mundo ch’ixi es posible*, Buenos Aires, Tinta Limón.
   - (externo) n/a
 - Viveiros de Castro, E. (2018) *La inconstancia del alma salvaje*, UNGS.
-  - (externo) [eduardo\_viveiros\_de\_castro/la\_inconstancia\_del\_alma\_salvaje.pdf](books/eduardo_viveiros_de_castro/la_inconstancia_del_alma_salvaje.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/eduardo_viveiros_de_castro/la_inconstancia_del_alma_salvaje.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Zeller, M. (2024) “La importancia de llamar a las drogas por su nombre”, *Eleusis* (prácticos).
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.pdf) · <a class="ocr-md" href="bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) n/a
