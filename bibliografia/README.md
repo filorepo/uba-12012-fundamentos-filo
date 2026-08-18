@@ -50,6 +50,14 @@ Pack recibido 2026-08-07.
 
 Sin PDFs en el pack recibido (2026-08-07). Ver [unidad_3/README.md](teorico/unidad_3/README.md). Textos de U3 en pack práctico Zeller Parte 2 (`practica/`).
 
+## Práctico — apoyo de lectura (Platón)
+
+Pasado por el práctico (2026-08-18). **No** figura en el programa 2026 ni en el cronograma Zeller clase a clase: es un apunte de cátedra (ISP J. V. González / Historia de la Filosofía Antigua) para orientar la lectura de los diálogos.
+
+| Archivo | Ítem | Notas |
+| --- | --- | --- |
+| [forciniti_para_leer_a_platon_apunte_de_catedra.pdf](practica/forciniti_para_leer_a_platon_apunte_de_catedra.pdf) · <a class="ocr-md" href="practica/forciniti_para_leer_a_platon_apunte_de_catedra.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | Forciniti (2023), «Para leer a Platón» | Apunte de cátedra · [resumen](../resumenes/forciniti_para_leer_a_platon_apunte_de_catedra/para_leer_a_platon.md) |
+
 ## Práctico Zeller — Parte 1 (IA / mente) (`practica/`)
 
 Pack de cátedra (2026-08-06). Secuencia: clases 1–6 del [cronograma](../administracion/cronograma_practica.pdf).
@@ -115,6 +123,7 @@ PDFs pasados en teórico del 05/08 (además de *Ion*). **No** figuran como lectu
 | [colli_el_nacimiento_de_la_filosofia.pdf](teorico/campus/colli_el_nacimiento_de_la_filosofia.pdf) · <a class="ocr-md" href="teorico/campus/colli_el_nacimiento_de_la_filosofia.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | Ver pack teórico clase 1 (05/08). |
 | [la_palabra_y_la_ciudad_intro.pdf](teorico/campus/la_palabra_y_la_ciudad_intro.pdf) · <a class="ocr-md" href="teorico/campus/la_palabra_y_la_ciudad_intro.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | Ver pack teórico clase 1 (05/08). |
 | [stengers_an_ecology_of_practices.pdf](teorico/campus/stengers_an_ecology_of_practices.pdf) · <a class="ocr-md" href="teorico/campus/stengers_an_ecology_of_practices.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | Ver pack teórico clase 1 (05/08); Stengers sí aparece en otras entradas del programa (p. ej. Despret–Stengers, U2 complementaria). |
+| [forciniti_para_leer_a_platon_apunte_de_catedra.pdf](practica/forciniti_para_leer_a_platon_apunte_de_catedra.pdf) · <a class="ocr-md" href="practica/forciniti_para_leer_a_platon_apunte_de_catedra.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> | Apunte de cátedra pasado por el práctico (18/08); no listado en programa 2026. |
 
 
 ## Externos · práctico (`practica/externos/`)

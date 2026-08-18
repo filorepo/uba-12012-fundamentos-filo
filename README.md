@@ -93,6 +93,7 @@ Raíz: [`resumenes/`](resumenes/). Perfil **filosofía**. Contrato: [`../uba-fil
 | Turing (1950), *Computing Machinery and Intelligence* | [resumenes/turing_maquinas/turing_maquinas.md](resumenes/turing_maquinas/turing_maquinas.md) |
 | SEP — *The Turing Test* (trad. ES, parte 1) | [resumenes/…/sep_turing_test_parte1.md](resumenes/turing_test_stanford_encyclopedia_traduccion_parte1/sep_turing_test_parte1.md) |
 | Searle, «Mentes y cerebros sin programas» | [resumenes/searle_mentes_y_cerebros_sin_programas/…](resumenes/searle_mentes_y_cerebros_sin_programas/mentes_cerebros_sin_programas.md) |
+| Forciniti, «Para leer a Platón» (apunte de cátedra, 2023) | [resumenes/forciniti_para_leer_a_platon_apunte_de_catedra/para_leer_a_platon.md](resumenes/forciniti_para_leer_a_platon_apunte_de_catedra/para_leer_a_platon.md) |
 
 ## Apuntes de clase
 
