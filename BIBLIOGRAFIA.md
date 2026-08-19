@@ -35,11 +35,11 @@ Para cada lectura:
 
 - Platón, *Ion*, en *Diálogos* I, Madrid, Gredos.
   - (bibliografia) [PDF · U1](bibliografia/teorico/unidad_1/platon_ion.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/platon_ion.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [platon/platon\_i\_gredos.epub](books/platon/platon_i_gredos.epub)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/platon/platon_i_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (resumen) [resumenes/platon_i_gredos/platon_ion.md](resumenes/platon_i_gredos/platon_ion.md)
 - Platón, *Fedro* (244a-252a, 274c-279c), en *Diálogos* III, Madrid, Gredos.
   - (bibliografia) [Fedro · U1](bibliografia/teorico/unidad_1/platon_fedro.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/platon_fedro.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [Diálogos III · U2](bibliografia/teorico/unidad_2/platon_dialogos_iii_fedon_banquete_fedro_gredos.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_2/platon_dialogos_iii_fedon_banquete_fedro_gredos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [platon/dialogos\_iii.epub](books/platon/dialogos_iii.epub)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/platon/dialogos_iii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Platón, *República*, Libro VII, Madrid, Alianza.
   - (bibliografia) [PDF · U1](bibliografia/teorico/unidad_1/platon_republica_libro_vii.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/platon_republica_libro_vii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/platon/la_republica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
@@ -218,7 +218,7 @@ Para cada lectura:
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/jean_francois_lyotard/por_que_filosofar.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Vals Plana, R. (1971) *Del yo al nosotros…*, “La dialéctica del señor y el siervo…”, pp. 115-152.
   - (bibliografia) [cap. 4 · PDF](bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap04.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap04.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [cap. 3 · contexto](bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap03.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap03.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [ramon\_valls\_plana/del\_yo\_al\_nosotros\_lectura\_de\_la\_fenomenologia\_del\_espiritu\_de\_hegel.pdf](books/ramon_valls_plana/del_yo_al_nosotros_lectura_de_la_fenomenologia_del_espiritu_de_hegel.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/ramon_valls_plana/del_yo_al_nosotros_lectura_de_la_fenomenologia_del_espiritu_de_hegel.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Wayar, M. (2021) *Furia travesti*, “Nostredad”, Buenos Aires, Paidós.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/marlene_wayar/furia_travesti_diccionario_de_la_t_a_la_t.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
@@ -245,7 +245,7 @@ Para cada lectura:
   - (externo) <a class="ocr-md" href="bibliografia/practica/externos/cristian_puga_gonzalez/adiccion_salud_y_autonomia_una_defensa_normativa_de_la_legalizacion_de_algunos_narcoticos_para_fines_recreativos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Thomas Szasz (1973) *Drogas y ritual*. Prefacio, prólogo e introducción.
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.pdf) · <a class="ocr-md" href="bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [thomas\_szasz/drogas\_y\_ritual.pdf](books/thomas_szasz/drogas_y_ritual.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/practica/externos/thomas_szasz/drogas_y_ritual.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Pickard, H. (2021) *Addiction and the Self* (prácticos; cronograma: Helen Pickard).
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/pickard_la_adiccion_y_el_yo.pdf) · <a class="ocr-md" href="bibliografia/practica/pickard_la_adiccion_y_el_yo.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) <a class="ocr-md" href="bibliografia/practica/externos/hanna_pickard/addiction_and_the_self.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
@@ -273,7 +273,7 @@ Para cada lectura:
 **3.3**
 
 - Buck-Morss, S. (2005) *Hegel y Haití*, Buenos Aires, Norma, caps. 1, 6 y 7.
-  - (externo) [susan\_buck\_morss/hegel\_y\_haiti\_la\_dialectica\_amo\_esclavo\_una\_interpretacion\_revolucionaria.pdf](books/susan_buck_morss/hegel_y_haiti_la_dialectica_amo_esclavo_una_interpretacion_revolucionaria.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/susan_buck_morss/hegel_y_haiti_la_dialectica_amo_esclavo_una_interpretacion_revolucionaria.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kilomba, G. (2023) *Memorias de la plantación*, cap. 2 ¿Quién puede hablar?, Buenos Aires, Tinta Limón.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Lonzi, C. (2017) *Escupamos sobre Hegel*, Buenos Aires, Tinta Limón.
@@ -300,7 +300,7 @@ Para cada lectura:
 <summary>U3 · Complementaria</summary>
 
 - Benjamin, W. (2010) *Sobre el concepto de historia* en *Estética y política*, Buenos Aires, Las cuarenta.
-  - (externo) [walter\_benjamin/sobre\_el\_concepto\_de\_historia\_seguido\_de\_anexos.pdf](books/walter_benjamin/sobre_el_concepto_de_historia_seguido_de_anexos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/walter_benjamin/sobre_el_concepto_de_historia_seguido_de_anexos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Bustos, A. J. y Ordoqui, F. (2023) “Tejiendo historias en espiral…” en *Filosofías herejes…*, Buenos Aires, CFP24.
   - (externo) n/a
 - García Gual, C. (1990) *La secta del perro*, Madrid, Alianza.
@@ -312,9 +312,9 @@ Para cada lectura:
 - Onfray, M. (2002) *Cinismos…*, Buenos Aires, Paidós.
   - (externo) n/a
 - Preciado, P. B. (2021) *Yo soy el monstruo que os habla*, Barcelona, Anagrama.
-  - (externo) [paul\_preciado/yo\_soy\_el\_monstruo\_que\_os\_habla.epub](books/paul_preciado/yo_soy_el_monstruo_que_os_habla.epub)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/paul_preciado/yo_soy_el_monstruo_que_os_habla.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Rivera Cusicanqui, S. (2010) *Ch’ixinakax utxiwa*, Buenos Aires, Tinta Limón.
-  - (externo) [silvia\_rivera\_cusicanqui/ch\_ixinakax\_utxiwa\_una\_reflexion\_sobre\_practicas\_y\_discursos\_descolonizadores.pdf](books/silvia_rivera_cusicanqui/ch_ixinakax_utxiwa_una_reflexion_sobre_practicas_y_discursos_descolonizadores.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/silvia_rivera_cusicanqui/ch_ixinakax_utxiwa_una_reflexion_sobre_practicas_y_discursos_descolonizadores.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Rabossi, E. (2008) *En el comienzo Dios creó el canon*, Cap. 3, Buenos Aires, Gedisa.
   - (externo) n/a
 - Ribeiro, D. (2020) *Lugar de enunciación*, Buenos Aires, Ediciones Ambulantes.

@@ -138,6 +138,7 @@ Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`)
 - Hofstadter, *Gödel, Escher, Bach* — <a class="ocr-md" href="practica/externos/douglas_r_hofstadter/godel_escher_bach_an_eternal_golden_braid.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Mitchell, *Artificial Intelligence: A Guide for Thinking Humans* — <a class="ocr-md" href="practica/externos/melanie_mitchell/artificial_intelligence_a_guide_for_thinking_humans.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Pickard, *Addiction and the Self* — <a class="ocr-md" href="practica/externos/hanna_pickard/addiction_and_the_self.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Szasz, *Drogas y ritual* — <a class="ocr-md" href="practica/externos/thomas_szasz/drogas_y_ritual.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 ## Externos · teórico (`teorico/externos/`)
 
@@ -167,3 +168,10 @@ Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`)
 - Lyotard, *¿Por qué filosofar?* — <a class="ocr-md" href="teorico/externos/jean_francois_lyotard/por_que_filosofar.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Wayar, *Furia travesti* — <a class="ocr-md" href="teorico/externos/marlene_wayar/furia_travesti_diccionario_de_la_t_a_la_t.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Kilomba, *Memorias de la plantación* — <a class="ocr-md" href="teorico/externos/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Platón, *Diálogos* I (Gredos) — <a class="ocr-md" href="teorico/externos/platon/platon_i_gredos.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Platón, *Diálogos* III (Gredos) — <a class="ocr-md" href="teorico/externos/platon/dialogos_iii.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Valls Plana, *Del yo al nosotros* — <a class="ocr-md" href="teorico/externos/ramon_valls_plana/del_yo_al_nosotros_lectura_de_la_fenomenologia_del_espiritu_de_hegel.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Buck-Morss, *Hegel y Haití* — <a class="ocr-md" href="teorico/externos/susan_buck_morss/hegel_y_haiti_la_dialectica_amo_esclavo_una_interpretacion_revolucionaria.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Benjamin, *Sobre el concepto de historia* — <a class="ocr-md" href="teorico/externos/walter_benjamin/sobre_el_concepto_de_historia_seguido_de_anexos.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Preciado, *Yo soy el monstruo que os habla* — <a class="ocr-md" href="teorico/externos/paul_preciado/yo_soy_el_monstruo_que_os_habla.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Rivera Cusicanqui, *Ch’ixinakax utxiwa* — <a class="ocr-md" href="teorico/externos/silvia_rivera_cusicanqui/ch_ixinakax_utxiwa_una_reflexion_sobre_practicas_y_discursos_descolonizadores.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
