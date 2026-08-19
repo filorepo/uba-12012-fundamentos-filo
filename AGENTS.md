@@ -72,7 +72,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - En bibliografía, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
 - Links **(externo)** ya volcados: `bibliografia/{practica,teorico}/externos/<autor>/` (MD + `.assets/<stem>/`). Los que faltan del lote OCR siguen en `books/…` (symlink gitignored) hasta el próximo volcado. No usar paths absolutos `/Users/…`.
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
-- **Trabajos prácticos (entrega).** Plantilla canónica: `uba-filo-base/templates/TEMPLATE_TP.md`. Override local, si hace falta: `templates/TEMPLATE_TP.md` (este repo). Al **agregar un TP**: copiar la plantilla vigente a `tps/<nn>_<slug>/entrega.md` (o `consigna_NN.md` si hay varias entregas); completar carátula; no redactar el desarrollo salvo pedido; linkear esa copia en [`tps/README.md`](tps/README.md) **y** en `tps/<nn>_<slug>/README.md`.
+- **Trabajos prácticos (entrega).** Plantilla canónica: `uba-filo-base/templates/TEMPLATE_TP.md`. Override local, si hace falta: `templates/TEMPLATE_TP.md` (este repo). Al **agregar un TP**: copiar la plantilla vigente a `tps/<nn>_<slug>/entrega.md` (o `consigna_NN.md` si hay varias entregas); completar carátula (DNI 30926897); **sin links a archivos del repo** (el MD se exporta a PDF); no redactar «Respuestas» salvo pedido; linkear esa copia en [`tps/README.md`](tps/README.md) **y** en `tps/<nn>_<slug>/README.md`.
 - **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json`. No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
 
 ## Qué no hacer
