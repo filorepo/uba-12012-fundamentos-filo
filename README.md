@@ -2,7 +2,7 @@
 
 > Repositorio personal de cursada. Actualizar con programa oficial, bibliografía definitiva, links del campus, notas de clase y evaluaciones a medida que avance el cuatrimestre.
 
-Pendientes: [`TODO.md`](TODO.md) · cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md) · bibliografía: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
+Pendientes: [`TODO.md`](TODO.md) · cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md) · TPs: [`tps/README.md`](tps/README.md) · calificaciones: [`CALIFICACIONES.md`](CALIFICACIONES.md) · bibliografía: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 
 El programa reconstruye la complejidad de la pregunta filosófica y las constantes de los modos de hacer filosofía, invitando a trazar coordenadas más allá del canon. Las unidades se agrupan en tres zonas problemáticas:
 1. filosofía, práctica y técnica
@@ -69,6 +69,7 @@ Equipo (programa): JTPs Balmaceda, Tomás; Bianchini, Eduardo; Ayudante Zeller, 
 ## Calendario de la materia
 
 Horario semanal, fechas de clases/parciales y PDFs de cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md).
+TPs: [`tps/README.md`](tps/README.md). Notas: [`CALIFICACIONES.md`](CALIFICACIONES.md).
 
 ## Bibliografía
 

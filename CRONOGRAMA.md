@@ -1,6 +1,6 @@
 # Cronograma
 
-Pendientes: [`TODO.md`](TODO.md) · datos: [`README.md`](README.md) · bibliografía: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
+Pendientes: [`TODO.md`](TODO.md) · datos: [`README.md`](README.md) · TPs: [`tps/README.md`](tps/README.md) · calificaciones: [`CALIFICACIONES.md`](CALIFICACIONES.md) · bibliografía: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 
 ## Horario semanal y fechas
 

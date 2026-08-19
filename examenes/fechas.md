@@ -5,6 +5,7 @@ ISO `YYYY-MM-DD`. Si no está confirmada: `TBD`.
 
 Volcado humano: [`CRONOGRAMA.md`](../CRONOGRAMA.md). Origen: cronogramas PDF (teóricos + práctico Zeller).
 Las ventanas de parcial se anclan al **primer día** de cada tramo (más una fecha extra si el práctico cae otro día).
+TPs: [`tps/README.md`](../tps/README.md). Notas: [`CALIFICACIONES.md`](../CALIFICACIONES.md).
 
 | Instancia | Fecha | Tipo | Estado |
 | --- | --- | --- | --- |
