@@ -136,6 +136,8 @@ Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`)
 - Puga González, “Adicción, salud y autonomía…” — <a class="ocr-md" href="practica/externos/cristian_puga_gonzalez/adiccion_salud_y_autonomia_una_defensa_normativa_de_la_legalizacion_de_algunos_narcoticos_para_fines_recreativos.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Escohotado, “Carta a la madre de un toxicómano” — <a class="ocr-md" href="practica/externos/antonio_escohotodo/carta_a_la_madre_de_un_toxicomano.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Hofstadter, *Gödel, Escher, Bach* — <a class="ocr-md" href="practica/externos/douglas_r_hofstadter/godel_escher_bach_an_eternal_golden_braid.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Mitchell, *Artificial Intelligence: A Guide for Thinking Humans* — <a class="ocr-md" href="practica/externos/melanie_mitchell/artificial_intelligence_a_guide_for_thinking_humans.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Pickard, *Addiction and the Self* — <a class="ocr-md" href="practica/externos/hanna_pickard/addiction_and_the_self.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 ## Externos · teórico (`teorico/externos/`)
 
@@ -157,3 +159,11 @@ Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`)
 - Bataille, *La felicidad, el erotismo y la literatura* — <a class="ocr-md" href="teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Bataille, *Lascaux o el nacimiento del arte* — <a class="ocr-md" href="teorico/externos/georges_bataille/lascaux_o_el_nacimiento_del_arte.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Deleuze y Guattari, *¿Qué es la filosofía?* — <a class="ocr-md" href="teorico/externos/gilles_deleuze/que_es_la_filosofia.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Platón, *República* (ed. biblioteca) — <a class="ocr-md" href="teorico/externos/platon/la_republica.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Derrida, *La diseminación* — <a class="ocr-md" href="teorico/externos/jacques_derrida/la_diseminacion.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Coeckelbergh, *Filosofía política de la inteligencia artificial* — <a class="ocr-md" href="teorico/externos/mark_coeckelbergh/filosofia_politica_de_la_inteligencia_artificial.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Blanchot, *La comunidad inconfesable* — <a class="ocr-md" href="teorico/externos/maurice_blanchot/la_comunidad_inconfesable.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Galazzi, *Mirando conceptos* — <a class="ocr-md" href="teorico/externos/laura_galazzi/mirando_conceptos.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Lyotard, *¿Por qué filosofar?* — <a class="ocr-md" href="teorico/externos/jean_francois_lyotard/por_que_filosofar.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Wayar, *Furia travesti* — <a class="ocr-md" href="teorico/externos/marlene_wayar/furia_travesti_diccionario_de_la_t_a_la_t.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Kilomba, *Memorias de la plantación* — <a class="ocr-md" href="teorico/externos/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>

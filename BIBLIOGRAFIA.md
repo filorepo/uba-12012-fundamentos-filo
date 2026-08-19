@@ -42,10 +42,10 @@ Para cada lectura:
   - (externo) [platon/dialogos\_iii.epub](books/platon/dialogos_iii.epub)
 - Platón, *República*, Libro VII, Madrid, Alianza.
   - (bibliografia) [PDF · U1](bibliografia/teorico/unidad_1/platon_republica_libro_vii.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/platon_republica_libro_vii.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [platon/la\_republica.pdf](books/platon/la_republica.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/platon/la_republica.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Derrida, J. (1975) *La diseminación*, Madrid, Fundamentos, “La farmacia de Platón”, pp. 92-110.
   - (bibliografia) [PDF · U1](bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [jacques\_derrida/la\_diseminacion.pdf](books/jacques_derrida/la_diseminacion.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/jacques_derrida/la_diseminacion.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 **1.2**
 
@@ -73,7 +73,7 @@ Para cada lectura:
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/dennett_can_machines_think.pdf) · <a class="ocr-md" href="bibliografia/practica/dennett_can_machines_think.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) <a class="ocr-md" href="bibliografia/practica/externos/daniel_dennett/can_machines_think_deep_blue_and_beyond.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Mitchell, M. (2019) *Artificial Intelligence: A Guide for Thinking Humans* (traducción interna de la cátedra), Farrar, Straus and Giroux.
-  - (externo) [melanie\_mitchell/artificial\_intelligence\_a\_guide\_for\_thinking\_humans.pdf](books/melanie_mitchell/artificial_intelligence_a_guide_for_thinking_humans.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/practica/externos/melanie_mitchell/artificial_intelligence_a_guide_for_thinking_humans.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - Nota práctico Zeller: en el cronograma vigente la clase 5 lee Destéfano–Wajnerman (Skidelsky cap. 4), no Mitchell.
 
 **1.4**
@@ -117,10 +117,10 @@ Para cada lectura:
 - Barad, K. (2023) “Performatividad posthumanista…” en *Cuadernos materialistas* Vol. 8.
   - (externo) n/a
 - Coeckelbergh, M. (2023) *Filosofía política de la inteligencia artificial*, Ediciones Cátedra.
-  - (externo) [mark\_coeckelbergh/filosofia\_politica\_de\_la\_inteligencia\_artificial.pdf](books/mark_coeckelbergh/filosofia_politica_de_la_inteligencia_artificial.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/mark_coeckelbergh/filosofia_politica_de_la_inteligencia_artificial.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Derrida, J. (1975) *La diseminación*, “La farmacia de Platón”, pp. 92-262.
   - (bibliografia) [PDF · U1](bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [jacques\_derrida/la\_diseminacion.pdf](books/jacques_derrida/la_diseminacion.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/jacques_derrida/la_diseminacion.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Haraway, D. (2022) *Visiones primates*, Introducción, Buenos Aires, Heckt.
   - (externo) n/a
 - Latour, B. (2017) *Cara a cara con el planeta*, Buenos Aires, Siglo XXI.
@@ -207,20 +207,20 @@ Para cada lectura:
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Blanchot, M. (2016) “La comunidad literaria” en *La comunidad inconfesable*, Madrid, Arena.
   - (bibliografia) [PDF](bibliografia/teorico/campus/blanchot_la_comunidad_inconfesable.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/blanchot_la_comunidad_inconfesable.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [maurice\_blanchot/la\_comunidad\_inconfesable.pdf](books/maurice_blanchot/la_comunidad_inconfesable.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/maurice_blanchot/la_comunidad_inconfesable.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Despret, V. y Stengers, I. *Las que hacen historias…*, cap. 3 “Crear un nosotras”, pp. 35-39, Buenos Aires, Heckht, 2023.
   - (externo) n/a
 - Galazzi, L. (2012) *Mirando conceptos…*, “Primera secuencia…”, pp. 35-72.
-  - (externo) [laura\_galazzi/mirando\_conceptos.pdf](books/laura_galazzi/mirando_conceptos.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/laura_galazzi/mirando_conceptos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Haraway, D. (2016) *Manifiesto de las especies de compañía*, Victoria-Gasteiz, Sans soleil.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/donna_j_haraway/manifiesto_de_las_especies_de_compania.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Lyotard, J.-F. (1984) “¿Por qué desear?” en *¿Por qué filosofar?*, Barcelona, Paidós.
-  - (externo) [jean\_francois\_lyotard/por\_que\_filosofar.pdf](books/jean_francois_lyotard/por_que_filosofar.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/jean_francois_lyotard/por_que_filosofar.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Vals Plana, R. (1971) *Del yo al nosotros…*, “La dialéctica del señor y el siervo…”, pp. 115-152.
   - (bibliografia) [cap. 4 · PDF](bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap04.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap04.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [cap. 3 · contexto](bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap03.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap03.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) [ramon\_valls\_plana/del\_yo\_al\_nosotros\_lectura\_de\_la\_fenomenologia\_del\_espiritu\_de\_hegel.pdf](books/ramon_valls_plana/del_yo_al_nosotros_lectura_de_la_fenomenologia_del_espiritu_de_hegel.pdf)
 - Wayar, M. (2021) *Furia travesti*, “Nostredad”, Buenos Aires, Paidós.
-  - (externo) [marlene\_wayar/furia\_travesti\_diccionario\_de\_la\_t\_a\_la\_t.epub](books/marlene_wayar/furia_travesti_diccionario_de_la_t_a_la_t.epub)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/marlene_wayar/furia_travesti_diccionario_de_la_t_a_la_t.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 </details>
 
@@ -248,7 +248,7 @@ Para cada lectura:
   - (externo) [thomas\_szasz/drogas\_y\_ritual.pdf](books/thomas_szasz/drogas_y_ritual.pdf)
 - \*Pickard, H. (2021) *Addiction and the Self* (prácticos; cronograma: Helen Pickard).
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/pickard_la_adiccion_y_el_yo.pdf) · <a class="ocr-md" href="bibliografia/practica/pickard_la_adiccion_y_el_yo.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-  - (externo) [hanna\_pickard/addiction\_and\_the\_self.pdf](books/hanna_pickard/addiction_and_the_self.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/practica/externos/hanna_pickard/addiction_and_the_self.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*MacNamara, M. (2021) “I am a heroin user. I do not have a drug problem”, *Nautilus* (traducción disponible).
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/macnamara_soy_consumidor_de_heroina.pdf) · <a class="ocr-md" href="bibliografia/practica/macnamara_soy_consumidor_de_heroina.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) n/a
@@ -275,7 +275,7 @@ Para cada lectura:
 - Buck-Morss, S. (2005) *Hegel y Haití*, Buenos Aires, Norma, caps. 1, 6 y 7.
   - (externo) [susan\_buck\_morss/hegel\_y\_haiti\_la\_dialectica\_amo\_esclavo\_una\_interpretacion\_revolucionaria.pdf](books/susan_buck_morss/hegel_y_haiti_la_dialectica_amo_esclavo_una_interpretacion_revolucionaria.pdf)
 - Kilomba, G. (2023) *Memorias de la plantación*, cap. 2 ¿Quién puede hablar?, Buenos Aires, Tinta Limón.
-  - (externo) [grada\_kilomba/memorias\_de\_la\_plantacion\_episodios\_de\_racismo\_cotidiano.pdf](books/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.pdf)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Lonzi, C. (2017) *Escupamos sobre Hegel*, Buenos Aires, Tinta Limón.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/carla_lonzi/escupamos_sobre_hegel_y_otros_escritos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Noble, S. U. (2018) *Algorithms of Oppression…*, Introducción (traducción de la cátedra).

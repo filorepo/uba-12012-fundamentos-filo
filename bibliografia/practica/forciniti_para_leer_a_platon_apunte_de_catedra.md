@@ -36,17 +36,12 @@ En los próximos tres capítulos distinguiré tres problemas textuales básicos 
 
 Las soluciones ofrecidas a cada uno de estos problemas han dado nacimiento a las diversas tradiciones hermenéuticas a las que me he referido. Así, con respecto a 1) se han adoptado las posiciones de a) pro-portavoz, ya sea i) irrestricta o ii) restringida, y b) anti-portavoz. En relación a 2), encontramos por un lado la a) sistemática-doctrinaria, por otro la b) no doctrinaria (escéptica/dramática) y, finalmente, la c) tercera vía. Por último, en el caso de 3) pueden identificarse las tradiciones a) evolucionista, b) pluralista, y c) unitaria. Sostengo que, ya sea explícita o implícitamente, todo estudioso de los textos platónicos asume alguna de las soluciones mencionadas con respecto a cada uno de los problemas 1 . Si bien las soluciones se excluyen entre sí en torno a un mismo problema -no se podría adoptar a la vez las posturas pro-portavoz y anti-portavoz, o sistemática-doctrinaria y escéptica-dramática, etc.-, pueden articularse de manera transversal: por ejemplo, una lectura pro-portavoz podría ser a la vez doctrinaria y evolucionista. De hecho, ese ha sido el modo hegemónico en que se ha respondido a los tres problemas durante gran parte del siglo XX, como veremos. Es por ello que se encuentra indicada en el cuadro con una "H".
 
-|    |                         | 1. Locus            |    | de |    |                     |    |     |          |          |
-|----|-------------------------|---------------------|----|----|----|---------------------|----|-----|----------|----------|
-|    |                         | enunciación         | de | la |    |                     |    |     |          |          |
-|    |                         | filosofía platónica |    |    |    |                     |    |     |          |          |
-|    |                         |                     |    |    | 2. | Características     | de |     |          |          |
-|    |                         |                     |    |    | la | filosofía platónica |    |     |          |          |
-|    |                         |                     |    |    |    |                     |    | 3.  | Relación | entre    |
-|    |                         |                     |    |    |    |                     |    | los |          | diversos |
-|    | i)Irrestricta           | H                   |    |    |    |                     |    |     |          |          |
-| b) | Anti-portavoz           |                     |    |    |    |                     |    |     |          |          |
-| a) | Sistemática-doctrinaria |                     |    |    | H  |                     |    |     |          |          |
+| Problemas / Tradiciones-Soluciones | 1. *Locus* de enunciación de la filosofía platónica | 2. Características de la filosofía platónica | 3. Relación entre los diversos diálogos |
+|---|---|---|---|
+| **a) Pro-portavoz** — i) Irrestricta | H |  |  |
+| **a) Pro-portavoz** — ii) Restringida |  |  |  |
+| **b) Anti-portavoz** |  |  |  |
+| **a) Sistemática-doctrinaria** |  | H |  |
 
 <sup>1</sup> Cuando tales soluciones no son tematizadas, pasan a formar parte de lo que Gadamer (1998, p. 26), apoyándose en Heidegger, denomina "pre-comprensión", es decir, la expectativa de sentido que antecede e influye de manera decisiva en la comprensión de los textos.
 
@@ -56,12 +51,13 @@ Las soluciones ofrecidas a cada uno de estos problemas han dado nacimiento a las
 
 
 
-| b) | No doctrinaria |     |
-|----|----------------|-----|
-| c) | Tercera        | Vía |
-| a) | Evolucionista  | H   |
-| b) | Pluralista     |     |
-| c) | Unitaria       |     |
+| Tradiciones / Soluciones | 1. *Locus* de enunciación de la filosofía platónica | 2. Características de la filosofía platónica | 3. Relación entre los diversos diálogos |
+|---|---|---|---|
+| **b) No doctrinaria** |  |  |  |
+| **c) Tercera Vía** |  |  |  |
+| **a) Evolucionista** |  |  | H |
+| **b) Pluralista** |  |  |  |
+| **c) Unitaria** |  |  |  |
 
 Queda así desplegado un mapa mínimo de decisiones interpretativas que debe adoptar un especialista contemporáneo para analizar los diálogos de Platón. Explicaré a continuación en qué consiste cada uno de los problemas enumerados y luego describiré las soluciones ofrecidas por las diversas tradiciones hermenéuticas, señalando las principales limitaciones de cada una y explicitando mis acuerdos y desacuerdos con ellas. Considero pertinente aclarar que el orden de los problemas y de las tradiciones que propongo aquí es meramente expositivo. Entiendo que los problemas están intrínsecamente relacionados entre sí y no difieren en cuanto a su prioridad; a su vez, que las soluciones a ellos se adoptan simultáneamente, ya sea de manera consciente o inconsciente, explícita o implícita.
 
