@@ -25,7 +25,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Programa oficial | `administracion/programa/` |
 | Cronogramas (PDF) | `administracion/cronograma_teoricos.pdf`, `administracion/cronograma_practica.pdf` |
 | Inscripción / trámites | `administracion/inscripcion/` |
-| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4}` + opcional `notas.md` |
+| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4}` + `notas.md` corto |
 | Índice de clases | [`cursada/README.md`](cursada/README.md) |
 | Teórico-práctico | `cursada/teorico-practico/` (esta materia no aplica; ver `NO_APLICA.md`) |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
@@ -61,7 +61,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 ## Convenciones
 
 - Artefactos de clase **solo** en `cursada/<teorico|practico>/<YYYY-MM-DD>/…`. Preferir `sk transcribe` / `sk lecture`. Contrato: `uba-filo-base/docs/agent-contratos/apuntes-clase.md`.
-- Opcional por fecha: `notas.md` = **suplemento corto** (de qué se trató + ideas en two-liners + links + espacio libre). Cabecera con **ficha** o `TBD`. Plantilla: `uba-filo-base/templates/TEMPLATE_NOTAS_CLASE.md`. Indexar en [`cursada/README.md`](cursada/README.md).
+- Al crear un apunte de clase: **siempre** `notas.md` corto (de qué se trató + two-liners + links + espacio libre; cabecera con **ficha** o `TBD`; plantilla `uba-filo-base/templates/TEMPLATE_NOTAS_CLASE.md`) **y** fila en [`cursada/README.md`](cursada/README.md). Si [`CRONOGRAMA.md`](CRONOGRAMA.md) tiene fila de esa fecha, linkear el apunte. No esperar “actualizá refs / README”.
 - **No** crear `notas.md` vacío. Si la fecha no tiene contenido, dejar la carpeta (`.gitkeep` si hace falta); el viewer no muestra carpetas vacías.
 - **No** usar `notas.md` como segundo apunte ni como resumen-bib; no reescribir notas legacy largas salvo pedido.
 - En apuntes y notas cortas: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.
