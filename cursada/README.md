@@ -7,6 +7,7 @@ Hay carpetas de fecha para todo el cuatrimestre; **este índice y el viewer solo
 | --- | --- | --- | --- |
 | 2026-08-05 | teorico | [teorico_practica_filosofica_gesto_ion.md](teorico/2026-08-05/teorico_practica_filosofica_gesto_ion.md) | [notas.md](teorico/2026-08-05/notas.md) |
 | 2026-08-10 | practico | [practico_pueden_pensar_las_maquinas.md](practico/2026-08-10/practico_pueden_pensar_las_maquinas.md) · [practico_pueden_pensar_las_maquinas.mp4](practico/2026-08-10/practico_pueden_pensar_las_maquinas.mp4) · [practico_pueden_pensar_las_maquinas.txt](practico/2026-08-10/practico_pueden_pensar_las_maquinas.txt) | [notas.md](practico/2026-08-10/notas.md) |
+| 2026-08-19 | teorico | [teorico_educacion_tecnica_lenguaje_e_imagen.md](teorico/2026-08-19/teorico_educacion_tecnica_lenguaje_e_imagen.md) · [teorico_educacion_tecnica_lenguaje_e_imagen_parte_2.txt](teorico/2026-08-19/teorico_educacion_tecnica_lenguaje_e_imagen_parte_2.txt) | [notas.md](teorico/2026-08-19/notas.md) |
 
 ## Convención
 

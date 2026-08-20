@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "source": "cursada/teorico/2026-08-19/teorico_educacion_tecnica_lenguaje_e_imagen.md",
+  "annotations": [
+    {
+      "id": "eacd1b60-cfb8-414d-973a-9dcc7a03506d",
+      "type": "highlight",
+      "quote": "En el Ion la relación trabajada es educación → técnica (téchne) → práctica. La téchne no consiste simplemente en poder hacer algo. Implica una práctica, supone conocimiento, y quien la posee puede justificar y explicar lo que hace. Por eso se diferencia de una actividad realizada únicamente por inspiración.",
+      "prefix": "la poesía (Ion)\nDefinición desarrollada\n",
+      "suffix": "\nFunción dentro de la clase\nSirve de pri",
+      "created": "2026-08-19T19:40:49.444Z",
+      "updated": "2026-08-19T19:40:49.444Z"
+    },
+    {
+      "id": "f952789b-ab01-4cd0-9428-f953ccd2c52f",
+      "type": "comment",
+      "quote": "hypómnema",
+      "prefix": "hne (medio técnico) con mediación y con ",
+      "suffix": ". Prepara la crítica de la escritura: co",
+      "created": "2026-08-19T19:42:52.499Z",
+      "updated": "2026-08-19T19:42:52.499Z",
+      "comment": "**Hypómnēma** (ὑπόμνημα, plural *hypomnḗmata*) significa literalmente **“recordatorio”, “nota” o “apunte”**.\n\nEn la Grecia antigua designaba escritos destinados principalmente a **conservar información para poder recordarla y reutilizarla**: notas personales, registros, apuntes de lectura, listas, citas, reflexiones, etc.\n\nEn sentido filosófico —especialmente en autores como Foucault— los *hypomnḗmata* eran una especie de **cuaderno personal de trabajo intelectual**: uno anotaba ideas, fragmentos y reflexiones no simplemente para archivarlos, sino para **volver sobre ellos, meditarlos e incorporarlos a la propia manera de pensar y vivir**.\n\n**En simple:** *hypómnēma* ≈ **cuaderno de apuntes para la memoria y la reflexión**.\n\nEtimológicamente está relacionado con **mnḗmē** (μνήμη, “memoria”), la misma raíz que aparece en *anámnēsis* (ἀνάμνησις, “reminiscencia”).\n"
+    },
+    {
+      "id": "134969ce-0a38-408f-af68-6264f32a8f38",
+      "type": "highlight",
+      "quote": "hypómnema",
+      "prefix": "hne (medio técnico) con mediación y con ",
+      "suffix": ". Prepara la crítica de la escritura: co",
+      "created": "2026-08-19T19:42:58.917Z",
+      "updated": "2026-08-19T19:42:58.917Z"
+    },
+    {
+      "id": "5cd12632-46f0-4ae7-a86b-8d74b9741819",
+      "type": "highlight",
+      "quote": "Definición desarrollada\nLa educación no consiste en introducir conocimiento en un alma ignorante, como si se colocara visión en unos ojos ciegos. Consiste en reorientar el alma. La imagen fundamental es la de hacer girar (periagogé).",
+      "prefix": "ducación como periagogé (República VII)\n",
+      "suffix": "\nLos prisioneros están encadenados, sólo",
+      "created": "2026-08-19T19:43:34.031Z",
+      "updated": "2026-08-19T19:43:34.032Z"
+    },
+    {
+      "id": "c5b73a11-1eb0-4902-81ff-f75a145fcd6c",
+      "type": "comment",
+      "quote": "periagogé",
+      "prefix": "magen fundamental es la de hacer girar (",
+      "suffix": ").\nLos prisioneros están encadenados, só",
+      "created": "2026-08-19T19:43:58.293Z",
+      "updated": "2026-08-19T19:43:58.293Z",
+      "comment": "**Periagōgḗ** (περιαγωγή) significa literalmente **“giro”, “conversión” o “volverse hacia otra dirección”**.\n\nEn Platón, especialmente en la *República* y la **alegoría de la caverna**, designa el **giro del alma** desde lo aparente hacia lo verdadero. Educar no consiste simplemente en “meter” conocimientos en alguien, sino en **orientar correctamente una capacidad de conocer que el alma ya posee**.\n\n> **En simple:** *periagōgḗ* = **hacer que el alma cambie la dirección de su mirada**, pasando de las apariencias hacia la verdad.\n\nPor eso la educación platónica puede entenderse como una **conversión u orientación del alma**, más que como una mera transmisión de información.\n"
+    },
+    {
+      "id": "127f20fe-0c50-498c-8031-835838023878",
+      "type": "highlight",
+      "quote": "Educar significa hacer volver / girar / orientar el órgano del alma para que aprenda hacia dónde debe mirar. Hay un trabajo sobre el alma, no una simple transferencia de información.",
+      "prefix": "funden aquello que ven con la realidad. ",
+      "suffix": "\nFunción dentro de la clase\nDesplaza el ",
+      "created": "2026-08-19T19:44:17.856Z",
+      "updated": "2026-08-19T19:44:17.856Z"
+    },
+    {
+      "id": "f52e95ec-10c4-47ad-93b8-a44eb6deb32d",
+      "type": "highlight",
+      "quote": "Función dentro de la clase\nDesplaza el modelo “llenar un recipiente vacío”. El problema educativo deja de ser sólo qué se muestra y pasa a ser cómo se transforma la mirada.",
+      "prefix": "na simple transferencia de información.\n",
+      "suffix": "\nRelaciones\nSe articula con doxa (lo que",
+      "created": "2026-08-19T19:44:50.200Z",
+      "updated": "2026-08-19T19:44:50.200Z"
+    },
+    {
+      "id": "01b33cf3-7576-4cd0-8547-53389168cc64",
+      "type": "highlight",
+      "quote": "La salida de la caverna implica abandonar progresivamente la doxa —ámbito de la opinión y de las apariencias— y aprender a orientarse hacia aquello que verdaderamente es. Esa transformación requiere una disposición del sujeto: no basta con mostrarle algo verdadero.",
+      "prefix": "al conocimiento\nDefinición desarrollada\n",
+      "suffix": "\nCadena: educación → orientación → dispo",
+      "created": "2026-08-19T19:45:23.566Z",
+      "updated": "2026-08-19T19:45:23.566Z"
+    },
+    {
+      "id": "e33333cb-5a39-4a8e-b7bd-6648e661a00d",
+      "type": "comment",
+      "quote": "hypómnema",
+      "prefix": "n: recitar bien ≠ saber.\nRelaciones\nCon ",
+      "suffix": ", con jardines de Adonis, con discurso v",
+      "created": "2026-08-19T19:47:24.688Z",
+      "updated": "2026-08-19T19:47:24.688Z",
+      "comment": "**Hypómnēma** (ὑπόμνημα, plural *hypomnḗmata*) significa literalmente **“recordatorio”, “nota” o “apunte”**.\n\nEn la Grecia antigua designaba escritos destinados principalmente a **conservar información para poder recordarla y reutilizarla**: notas personales, registros, apuntes de lectura, listas, citas, reflexiones, etc.\n\nEn sentido filosófico —especialmente en autores como Foucault— los *hypomnḗmata* eran una especie de **cuaderno personal de trabajo intelectual**: uno anotaba ideas, fragmentos y reflexiones no simplemente para archivarlos, sino para **volver sobre ellos, meditarlos e incorporarlos a la propia manera de pensar y vivir**.\n\n**En simple:** *hypómnēma* ≈ **cuaderno de apuntes para la memoria y la reflexión**.\n\nEtimológicamente está relacionado con **mnḗmē** (μνήμη, “memoria”), la misma raíz que aparece en *anámnēsis* (ἀνάμνησις, “reminiscencia”).\n"
+    }
+  ]
+}
