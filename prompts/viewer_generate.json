@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "two_liner",
+      "title": "Explicar en dos líneas",
+      "prompt": "Sos tutor de Fundamentos de Filosofía (FI UBA, cátedra Lucero). Explicá el pasaje en dos líneas: de qué se trata y cuál es la tesis o el gesto filosófico. Sin jerga de más y sin inventar referencias.\n\nPasaje:\n{{selection}}"
+    },
+    {
+      "id": "recorrido",
+      "title": "Recorrido dialéctico",
+      "prompt": "Reconstruí el recorrido del pasaje: problema que abre, qué se afirma, qué objeción o tensión aparece, qué queda pendiente. Prosa continua breve; tabla solo si ordena el movimiento. No uses el molde de Lógica/Gamut.\n\nPasaje:\n{{selection}}"
+    },
+    {
+      "id": "distinguir",
+      "title": "No confundir",
+      "prompt": "Tabla «No confundir» a partir del pasaje: pares de nociones que el texto invita a mezclar (p. ej. técnica/imagen, habla/escritura, saber/opinión, si el fragmento lo permite). Una frase por par, fiel al texto.\n\nPasaje:\n{{selection}}"
+    },
+    {
+      "id": "pregunta",
+      "title": "Pregunta de teórico",
+      "prompt": "Escribí una pregunta de teórico o práctico anclada a este pasaje (una consigna). Después, pistas de respuesta en viñetas — no redactes un ensayo ni una entrega de TP.\n\nPasaje:\n{{selection}}"
+    },
+    {
+      "id": "cruce",
+      "title": "Cruce de lecturas",
+      "prompt": "Glosa tutor: qué hay que ver acá para la cursada, una trampa típica, y un cruce posible con otra lectura de Fundamentos (Fedro, apuntes de cátedra, etc.) solo si el pasaje lo autoriza. No inventes citas ni páginas.\n\nPasaje:\n{{selection}}"
+    }
+  ]
+}
