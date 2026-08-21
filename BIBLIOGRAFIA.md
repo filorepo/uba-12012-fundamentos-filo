@@ -11,7 +11,7 @@ Fuente: [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf).
 Para cada lectura:
 
 - **(bibliografia)** — PDF en `bibliografia/{practica,teorico/unidad_N,teorico/campus}/`. Índice: [`bibliografia/README.md`](bibliografia/README.md). Para prácticos com. 1, preferir el pack Zeller en `practica/` frente a `(externo)`. Si hay OCR, el icono AI abre el `.md` al lado del PDF.
-- **(externo)** — libro de biblioteca personal en `bibliografia/{practica,teorico}/externos/<autor>/` (MD vía `sk ocr`; imágenes en `.assets/<stem>/`). Los que aún no se volcaron siguen como `books/…` (symlink local gitignored) hasta el próximo lote.
+- **(externo)** — libro de biblioteca personal en `bibliografia/{practica,teorico}/externos/<autor>/` (MD vía `sk ocr`; imágenes en `.assets/<stem>/`).
 - **(web)** — URL pública (p. ej. Stanford Encyclopedia).
 - **(resumen)** — resumen-tutor en `resumenes/<libro_snake>/…` (contrato uba-filo-base).
 - **n/a** — no disponible en esa fuente
@@ -292,7 +292,7 @@ Para cada lectura:
 
 - Audiovisuales: Encina, P. (2022) *Eami*
 - Literarios: Cabezón Cámara, G. (2017) *Las aventuras de la China Iron*.
-  - (externo) [gabriela\_cabezon\_camara/las\_aventuras\_de\_la\_china\_iron.epub](books/gabriela_cabezon_camara/las_aventuras_de_la_china_iron.epub)
+  - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/gabriela_cabezon_camara/las_aventuras_de_la_china_iron.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 
 </details>
 

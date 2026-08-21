@@ -142,7 +142,7 @@ Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`)
 
 ## Externos · teórico (`teorico/externos/`)
 
-Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`). El lote OCR todavía no cubre todos.
+Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`).
 
 - Krenak, *Ideas para postergar el fin del mundo* — <a class="ocr-md" href="teorico/externos/ailton_krenak/ideas_para_postergar_el_fin_del_mundo.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Stiegler, *La técnica y el tiempo I* — <a class="ocr-md" href="teorico/externos/bernard_stiegler/la_tecnica_y_el_tiempo_1_el_pecado_de_epimeteo.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
@@ -155,6 +155,7 @@ Libros de biblioteca personal (MD vía `sk ocr`; imágenes en `.assets/<stem>/`)
 - Haraway, *Seguir con el problema* — <a class="ocr-md" href="teorico/externos/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Haraway, *Testigo modesto…* — <a class="ocr-md" href="teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Viveiros de Castro, *La inconstancia del alma salvaje* — <a class="ocr-md" href="teorico/externos/eduardo_viveiros_de_castro/la_inconstancia_del_alma_salvaje.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Cabezón Cámara, *Las aventuras de la China Iron* — <a class="ocr-md" href="teorico/externos/gabriela_cabezon_camara/las_aventuras_de_la_china_iron.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Hegel, *Fenomenología del espíritu* (ed. biblioteca) — <a class="ocr-md" href="teorico/externos/g_w_f_hegel/fenomenologia_del_espiritu.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Lovink, *Tristes por diseño* — <a class="ocr-md" href="teorico/externos/geert_lovink/tristes_por_diseno_las_redes_sociales_como_ideologia.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Bataille, *La felicidad, el erotismo y la literatura* — <a class="ocr-md" href="teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md"><img src="../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>

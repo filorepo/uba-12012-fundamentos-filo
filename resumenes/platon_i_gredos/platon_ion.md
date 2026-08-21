@@ -241,13 +241,13 @@ Voz tutor/estudiante (no del texto):
 - **Próximo paso:** *Fedro* (pasajes del programa) + seguir el hilo performance / escritura.
 - **Pendientes:** edición exacta usada en clase por Lucero; confirmar locus “palabras adecuadas”.
 
-[epub]: ../../books/platon/platon_i_gredos.epub
-[530a]: ../../books/platon/platon_i_gredos.epub
-[531a]: ../../books/platon/platon_i_gredos.epub
-[533c]: ../../books/platon/platon_i_gredos.epub
-[536d]: ../../books/platon/platon_i_gredos.epub
-[536e]: ../../books/platon/platon_i_gredos.epub
-[539e]: ../../books/platon/platon_i_gredos.epub
-[541a]: ../../books/platon/platon_i_gredos.epub
-[541d]: ../../books/platon/platon_i_gredos.epub
-[542b]: ../../books/platon/platon_i_gredos.epub
+[epub]: ../../bibliografia/teorico/externos/platon/platon_i_gredos.md
+[530a]: ../../bibliografia/teorico/externos/platon/platon_i_gredos.md
+[531a]: ../../bibliografia/teorico/externos/platon/platon_i_gredos.md
+[533c]: ../../bibliografia/teorico/externos/platon/platon_i_gredos.md
+[536d]: ../../bibliografia/teorico/externos/platon/platon_i_gredos.md
+[536e]: ../../bibliografia/teorico/externos/platon/platon_i_gredos.md
+[539e]: ../../bibliografia/teorico/externos/platon/platon_i_gredos.md
+[541a]: ../../bibliografia/teorico/externos/platon/platon_i_gredos.md
+[541d]: ../../bibliografia/teorico/externos/platon/platon_i_gredos.md
+[542b]: ../../bibliografia/teorico/externos/platon/platon_i_gredos.md
