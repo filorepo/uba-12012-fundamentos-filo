@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "source": "resumenes/derrida_la_farmacia_de_platon/resumen.md",
+  "annotations": [
+    {
+      "id": "f0b676be-4d03-436d-81ef-1141e24bb2d1",
+      "type": "highlight",
+      "quote": "¿qué valor tiene la escritura?",
+      "prefix": "arentemente bastante acotado del Fedro: ",
+      "suffix": "\nLa respuesta tradicional sería aproxima",
+      "created": "2026-08-23T16:52:18.074Z",
+      "updated": "2026-08-23T16:52:18.074Z"
+    },
+    {
+      "id": "97a1ada5-d061-479d-9ac2-3ef0604113fb",
+      "type": "highlight",
+      "quote": "Platón privilegia el habla viva frente a la escritura, porque el habla está vinculada con la presencia del hablante, el conocimiento y la verdad, mientras que la escritura es una copia exterior, muerta e incapaz de responder.",
+      "prefix": "radicional sería aproximadamente esta:\n\n",
+      "suffix": "\n\nDerrida muestra que esta interpretació",
+      "created": "2026-08-23T16:52:30.098Z",
+      "updated": "2026-08-23T16:52:30.098Z"
+    },
+    {
+      "id": "c22672d1-df6f-48a5-b444-f7ad5b17453a",
+      "type": "highlight",
+      "quote": "La escritura, que debía permanecer en el exterior del lógos, reaparece dentro del propio lógos. La memoria necesita repetición; la verdad necesita signos; el discurso vivo termina siendo descrito como una escritura en el alma; la dialéctica necesita huellas; la ley necesita escritura para conservarse; incluso Platón sólo puede condenar la escritura escribiendo.",
+      "prefix": "olutamente separadas estas oposiciones.\n",
+      "suffix": "\nEl concepto decisivo que permite a Derr",
+      "created": "2026-08-23T16:55:12.039Z",
+      "updated": "2026-08-23T16:55:12.039Z"
+    },
+    {
+      "id": "fa6a88c2-12d0-4acc-bd44-f7e378780dfb",
+      "type": "comment",
+      "quote": "La escritura, que debía permanecer en el exterior del lógos, reaparece dentro del propio lógos. La memoria necesita repetición; la verdad necesita signos; el discurso vivo termina siendo descrito como una escritura en el alma; la dialéctica necesita huellas; la ley necesita escritura para conservarse; incluso Platón sólo puede condenar la escritura escribiendo.",
+      "prefix": "olutamente separadas estas oposiciones.\n",
+      "suffix": "\nEl concepto decisivo que permite a Derr",
+      "created": "2026-08-23T16:55:45.505Z",
+      "updated": "2026-08-23T16:55:45.505Z",
+      "comment": "Se trata de cómo la **escritura**, que Platón quería mantener fuera del **lógos**, reaparece dentro del propio discurso: la memoria, la verdad, la ley y la dialéctica terminan necesitando signos o huellas.  \nLa tesis o gesto filosófico: mostrar la *contradicción* del rechazo platónico —Platón condena la escritura pero la practica— y señalar que lo que se pretende exterior al **lógos** está constitutivamente inscrito en él, desestabilizando la oposición interior/exterior."
+    },
+    {
+      "id": "7f0da660-a64a-45df-98d8-4a185799ba22",
+      "type": "highlight",
+      "quote": "La escritura es precisamente presentada en el Fedro como un phármakon. \n",
+      "prefix": "os contextos, materia/color pictórico.\n\n",
+      "suffix": "La tesis fundamental de Derrida será ent",
+      "created": "2026-08-24T01:12:31.720Z",
+      "updated": "2026-08-24T01:12:31.720Z"
+    },
+    {
+      "id": "80678725-400d-4c96-af62-3f220a246b8e",
+      "type": "highlight",
+      "quote": "La escritura no puede ser simplemente clasificada como buena o mala, remedio o veneno, porque el phármakon es aquello que hace posible esa misma oscilación entre los contrarios.",
+      "prefix": " fundamental de Derrida será entonces:\n\n",
+      "suffix": "\n\nPor eso Derrida llega a sostener que e",
+      "created": "2026-08-24T01:12:42.019Z",
+      "updated": "2026-08-24T01:12:42.019Z"
+    },
+    {
+      "id": "b4a3b157-80b5-4142-90df-2c8562e501ee",
+      "type": "highlight",
+      "quote": "Por eso Derrida llega a sostener que el phármakon no posee una esencia estable: no es simplemente una sustancia que posteriormente pueda producir dos efectos diferentes. Su ambivalencia pertenece a su funcionamiento mismo.",
+      "prefix": "misma oscilación entre los contrarios.\n\n",
+      "suffix": " \n\n2. El método de lectura: el texto com",
+      "created": "2026-08-24T01:13:00.260Z",
+      "updated": "2026-08-24T01:13:00.260Z"
+    },
+    {
+      "id": "f8f207e0-5d6e-4389-be23-8be3b87805fc",
+      "type": "highlight",
+      "quote": "Antes de entrar en Platón, Derrida explica indirectamente cómo debe leerse un texto.\n",
+      "prefix": "método de lectura: el texto como tejido\n",
+      "suffix": "Un texto no ofrece inmediatamente la ley",
+      "created": "2026-08-24T01:13:08.118Z",
+      "updated": "2026-08-24T01:13:08.118Z"
+    },
+    {
+      "id": "f7f2d87c-f70e-45d8-ae44-ec28f724517b",
+      "type": "highlight",
+      "quote": "La lectura debe seguir los hilos que el propio texto proporciona, incluso aquellos que el autor quizá no haya tematizado conscientemente.",
+      "prefix": "bitrariamente cualquier interpretación.\n",
+      "suffix": "\nPor eso Derrida sostiene que leer y esc",
+      "created": "2026-08-24T01:13:37.182Z",
+      "updated": "2026-08-24T01:13:37.182Z"
+    },
+    {
+      "id": "101042ae-adb9-4109-8125-00b375840159",
+      "type": "highlight",
+      "quote": "Por eso Derrida sostiene que leer y escribir se encuentran relacionados: toda lectura interviene sobre la trama textual, pero esa intervención tiene que estar rigurosamente regulada por las relaciones que efectivamente existen en el texto.",
+      "prefix": "izá no haya tematizado conscientemente.\n",
+      "suffix": " \nEsto es importante para entender todo ",
+      "created": "2026-08-24T01:13:51.223Z",
+      "updated": "2026-08-24T01:13:51.223Z"
+    },
+    {
+      "id": "3d27ed53-a2bd-463f-81d4-acd65fddfda8",
+      "type": "highlight",
+      "quote": "¿Qué relaciones produce el texto platónico, incluso más allá de aquello que Platón explícitamente declara?",
+      "prefix": "e yo digo”.\n\nSu pregunta es diferente:\n\n",
+      "suffix": "\n\nPor eso sigue palabras, familias semán",
+      "created": "2026-08-24T01:15:25.663Z",
+      "updated": "2026-08-24T01:15:25.663Z"
+    },
+    {
+      "id": "f5b529da-ecc7-4a56-9928-fbdb800a1e91",
+      "type": "comment",
+      "quote": "Fedro 274b ss.",
+      "prefix": " la discusión final sobre la escritura —",
+      "suffix": "— no es un apéndice agregado al final.\nE",
+      "created": "2026-08-24T01:16:07.314Z",
+      "updated": "2026-08-24T01:16:07.314Z",
+      "comment": "Se trata de la escena mítica en que **Theuth** ofrece la *invención de la escritura* a **Thamus**, quien la rechaza argumentando que la escritura no conserva la *memoria verdadera* sino que provoca *olvido* y solo da la apariencia de conocimiento.  \nLa tesis/gesto filosófico es presentar la escritura como **pharmakon** —a la vez *remedio* y *veneno*— que pone en crisis la primacía de la palabra hablada y problematiza la idea de **presencia** y autoridad del saber."
+    },
+    {
+      "id": "57311dc0-1507-4dc2-9aac-342efae12b86",
+      "type": "highlight",
+      "quote": "El problema de la escritura atraviesa retrospectivamente todo el diálogo. \n",
+      "prefix": ".— no es un apéndice agregado al final.\n",
+      "suffix": "Esto significa que temas aparentemente d",
+      "created": "2026-08-24T01:16:35.325Z",
+      "updated": "2026-08-24T01:16:35.325Z"
+    },
+    {
+      "id": "62372d68-c3be-42f7-85bb-10d5f703fc3e",
+      "type": "highlight",
+      "quote": "¿es vergonzoso escribir discursos?\n\n",
+      "prefix": "ntral aparece aproximadamente en 257c:\n\n",
+      "suffix": "Sócrates no responde simplemente que sí.",
+      "created": "2026-08-24T01:17:02.207Z",
+      "updated": "2026-08-24T01:17:02.207Z"
+    },
+    {
+      "id": "94d6ece4-1d7d-4316-9086-dac0a1d8e32c",
+      "type": "highlight",
+      "quote": "¿qué significa escribir bien y escribir mal?\n\n",
+      "prefix": "de simplemente que sí.\nEl problema es:\n\n",
+      "suffix": "Esta pregunta atraviesa el resto del diá",
+      "created": "2026-08-24T01:17:07.664Z",
+      "updated": "2026-08-24T01:17:07.664Z"
+    },
+    {
+      "id": "e6d9db83-0ba2-4104-a8e7-accb5e2ab4b0",
+      "type": "comment",
+      "quote": "el mito del rapto de Oritía por Bóreas. Oritía estaba jugando con Farmacia (Pharmákeia).",
+      "prefix": "edro caminan junto al Iliso y recuerdan ",
+      "suffix": "\n¿Por qué Derrida presta tanta atención ",
+      "created": "2026-08-24T01:18:31.147Z",
+      "updated": "2026-08-24T01:18:31.147Z",
+      "comment": "Sócrates y Fedro caminan fuera de Atenas, junto al río Iliso. Fedro señala el lugar donde, según la tradición, **Bóreas**, el viento del norte, habría raptado a **Oritía (Ōreíthyia)**, hija del rey ateniense Erecteo. Sócrates recuerda una versión según la cual Oritía estaba jugando con una compañera llamada **Farmacia —Pharmákeia (Φαρμάκεια)—** cuando fue arrebatada.\n\nPlatón introduce además una cuestión filosófica importante. Fedro pregunta si Sócrates cree que el mito es verdadero. Sócrates responde que podría **racionalizarlo**: en vez de decir que Bóreas, un dios-viento, raptó a Oritía, podría suponerse que **una ráfaga de viento la hizo caer desde unas rocas y morir**; posteriormente, el acontecimiento habría sido transformado en mito. Pero Sócrates rechaza dedicar su tiempo a ese tipo de explicaciones racionalizadoras porque todavía tiene pendiente algo más fundamental: **conocerse a sí mismo** (*gnōthi seautón*).\n\nY acá empieza a cobrar importancia **Pharmákeia** para Derrida. El nombre no es inocente. Pertenece a la misma familia semántica que **phármakon (φάρμακον)**: droga, remedio, medicina, veneno, filtro, etc. Derrida encuentra así que, **antes incluso de que aparezca explícitamente el phármakon de la escritura en el mito de Theuth**, la problemática farmacológica ya está insinuada en la escena del *Fedro* mediante Pharmákeia.\n\nDicho esquemáticamente:\n\n**Pharmákeia → Oritía → Bóreas → desplazamiento/rapto → exterior de Atenas**\n\ny, más adelante:\n\n**phármakon → escritura → Theuth → suplemento exterior → remedio/veneno**\n\nPara Derrida, esta resonancia contribuye a mostrar que el **phármakon no aparece accidentalmente al final del diálogo**: toda la arquitectura del *Fedro* está atravesada por desplazamientos, exterioridades, seducciones y sustancias ambiguas. Incluso los discursos escritos que Fedro lleva consigo funcionan como algo que **atrae a Sócrates fuera de la ciudad**, casi como una droga o un señuelo.\n\nHay además una sutileza: **Pharmákeia no es simplemente “la Farmacia” en nuestro sentido moderno**. *Pharmákeia* puede remitir a la administración o utilización de *phármaka*, y por extensión a drogas, pociones, filtros, encantamientos o prácticas mágicas. Derrida explota precisamente esa **polisemia**, porque le permite evitar reducir *phármakon* unilateralmente a “remedio” o a “veneno”.\n\nPor eso la aparición aparentemente anecdótica de una muchacha llamada **Pharmákeia jugando con Oritía** es, para Derrida, una especie de **primera inscripción del motivo del *phármakon*** que después dominará su lectura del *Fedro*.\n"
+    },
+    {
+      "id": "76333362-29c1-4754-b6c6-e37a27ad8bd7",
+      "type": "highlight",
+      "quote": "Sócrates casi nunca abandona Atenas. Su lugar propio es la ciudad porque aprende de los hombres, no de los árboles.\nSin embargo, Fedro consigue sacarlo fuera de las murallas.\n¿Cómo?\nMediante los escritos de Lisias.\nLos discursos escritos funcionan literalmente como una droga que seduce a Sócrates y lo conduce fuera de su espacio habitual. Sócrates mismo utiliza phármakon para describir ese poder. \nLa escritura aparece entonces asociada desde el comienzo con:\nescritura → phármakon → seducción → desplazamiento → exterioridad → salida de sí.\nEsto anticipa una de las grandes oposiciones que Derrida reconstruirá:\n\ninterior / exterior\n\nEl phármakon introduce algo exterior en el interior y, al mismo tiempo, hace salir al interior fuera de sí.\nPor eso resulta tan difícil asignarle un lugar fijo.\n",
+      "prefix": "ismo\nLa escena posee otra peculiaridad.\n",
+      "suffix": "\n6. El problema de la traducción de phár",
+      "created": "2026-08-24T01:22:00.233Z",
+      "updated": "2026-08-24T01:22:00.233Z"
+    },
+    {
+      "id": "5a5666d3-eeea-443a-9ea5-08670894c70f",
+      "type": "highlight",
+      "quote": "Derrida insiste en conservar phármakon precisamente para evitar resolver anticipadamente su ambigüedad. La polisemia permite ver una estructura que las traducciones distribuyen entre palabras diferentes.",
+      "prefix": "Platón utiliza la misma palabra griega.\n",
+      "suffix": " \nNo estamos simplemente ante una palabr",
+      "created": "2026-08-24T01:22:35.614Z",
+      "updated": "2026-08-24T01:22:35.614Z"
+    },
+    {
+      "id": "6449659c-f3c1-4367-80f4-aea04135dcad",
+      "type": "highlight",
+      "quote": "Luego presenta sus inventos al rey Zamus.\nCuando llega a la escritura, Zeuz afirma que ha descubierto:\n\nun phármakon para la memoria y la sabiduría.\n\nEs decir:\nescritura = remedio para la memoria.\nPero el rey invierte inmediatamente la valoración.\nLa escritura no fortalecerá la memoria.\nLa debilitará.\nLos hombres confiarán en signos exteriores en lugar de ejercitar su memoria interior. \nPor tanto:\nZeuz: escritura → remedio.\nZamus: escritura → veneno.\nPero ambos hablan del mismo phármakon.\nAquí aparece exactamente el problema que interesa a Derrida.",
+      "prefix": "metría;\nastronomía;\njuegos;\nescritura.\n\n",
+      "suffix": "\n\n8. El rey como padre del lógos\nDerrida",
+      "created": "2026-08-24T01:23:34.119Z",
+      "updated": "2026-08-24T01:23:34.119Z"
+    },
+    {
+      "id": "fbccb64d-148d-4803-a818-c671a4b5516c",
+      "type": "highlight",
+      "quote": "el padre está presente en el habla; la escritura aparece cuando el padre está ausente.\n\n",
+      "prefix": "aquí surge una estructura fundamental:\n\n",
+      "suffix": "\n9. El lógos como hijo\nDerrida reconstru",
+      "created": "2026-08-24T01:24:11.958Z",
+      "updated": "2026-08-24T01:24:11.958Z"
+    },
+    {
+      "id": "c528432e-0016-4baf-9146-3229cd8551cd",
+      "type": "highlight",
+      "quote": "hijo huérfano.",
+      "prefix": "do el padre ya no está.\nPor eso es un:\n\n",
+      "suffix": "\n\nSócrates afirma precisamente que el di",
+      "created": "2026-08-24T01:28:13.369Z",
+      "updated": "2026-08-24T01:28:13.369Z"
+    },
+    {
+      "id": "4e0711ea-b2c9-451e-b805-64004923739f",
+      "type": "highlight",
+      "quote": "Platón afirma que un buen discurso debe estar organizado como un:\n\nζῷον (zôon), un ser vivo.",
+      "prefix": "onecta con otra estructura fundamental.\n",
+      "suffix": "\n\nDebe poseer:\n\ncabeza;\ncuerpo;\nmiembros",
+      "created": "2026-08-24T01:28:53.524Z",
+      "updated": "2026-08-24T01:28:53.524Z"
+    },
+    {
+      "id": "125d1ffe-8385-4bc4-b35b-d504519e99b6",
+      "type": "comment",
+      "quote": "10. El lógos como organismo vivo",
+      "prefix": "o exterior → incapacidad de responder.\n\n",
+      "suffix": "\nLa metáfora familiar se conecta con otr",
+      "created": "2026-08-24T01:33:56.015Z",
+      "updated": "2026-08-24T01:33:56.015Z",
+      "comment": "La metáfora familiar se conecta con otra estructura fundamental del *Fedro*. En **264c**, Sócrates sostiene que todo buen discurso debe estar compuesto como un **ζῷον (*zôon*)**, es decir, como un **ser vivo**: debe poseer un cuerpo propio, con cabeza, extremidades y partes intermedias proporcionadas entre sí y respecto del conjunto. No se trata simplemente de que el discurso tenga «introducción, desarrollo y conclusión», sino de una exigencia más fuerte: **cada parte debe ocupar necesariamente su lugar dentro de una totalidad orgánica**. Un *lógos* verdadero no es una acumulación arbitraria de fragmentos; posee una unidad interna semejante a la de un organismo.\n\nDerrida advierte que esta metáfora orgánica se superpone con la **metáfora genealógica** que atraviesa el diálogo. El buen *lógos* no sólo tiene un «cuerpo»: también **nace de un padre**, el hablante que conoce aquello de lo que habla. Por eso pueden conectarse **lógica, dialéctica, biología y genealogía**: la verdad del discurso aparece asociada a la vida, la generación legítima y la presencia de un origen capaz de responder por aquello que engendró. El *lógos* vivo **nace, está organizado, permanece junto a su padre y puede defenderse** mediante nuevas explicaciones cuando es interrogado.\n\nAhí se vuelve problemática la **escritura**. El texto escrito conserva aparentemente el cuerpo del discurso, pero lo **separa de su principio viviente de generación**. Una vez escrito, circula sin su padre: no sabe ante quién debe hablar, no puede explicar lo que quiso decir y, si alguien lo ataca o interpreta incorrectamente, necesita que su autor venga en su auxilio (*Fedro*, 275d–e). Para Derrida, por eso la oposición platónica **habla/escritura** no es meramente técnica: reproduce una serie mucho más profunda de oposiciones:\n\n**vida / muerte — presencia / ausencia — padre / huérfano — organismo / fragmentación — generación legítima / reproducción sin origen presente.**\n\nLa escritura resulta inquietante precisamente porque **parece viva sin estar viva**: conserva las palabras y permite que se reproduzcan y circulen, pero lo hace en ausencia del padre que garantizaría su sentido. Esa condición ambigua es una de las razones por las que Derrida podrá pensarla bajo la figura del ***phármakon***: aquello que conserva la vida del *lógos* y, simultáneamente, amenaza su concepción platónica de la vida.\n"
+    },
+    {
+      "id": "d1015155-b216-4db0-8cba-30a695f138dc",
+      "type": "highlight",
+      "quote": "La escritura amenaza esta organicidad porque separa al discurso de la presencia viviente que lo produjo.\n",
+      "prefix": "ado;\npuede defenderse;\npermanece vivo.\n\n",
+      "suffix": "\n11. Padre, Bien, Sol y capital\nDerrida ",
+      "created": "2026-08-24T01:34:08.673Z",
+      "updated": "2026-08-24T01:34:08.673Z"
+    },
+    {
+      "id": "9f7783ba-011a-43f3-bbe5-056ce66df73b",
+      "type": "comment",
+      "quote": "11. Padre, Bien, Sol y capital\n",
+      "prefix": " la presencia viviente que lo produjo.\n\n",
+      "suffix": "Derrida extiende ahora la estructura pat",
+      "created": "2026-08-24T01:35:04.291Z",
+      "updated": "2026-08-24T01:35:04.291Z",
+      "comment": "## 11. Padre, Bien, Sol y capital\n\nDerrida amplía la estructura **paternal y genealógica** del *Fedro* hacia otros diálogos, especialmente *República* VI. Allí Sócrates, en lugar de definir directamente qué es el **Bien**, propone hablar de aquello que llama su **«hijo» o «vástago» (*ékgonos*)**: el **Sol**. La relación es analógica:\n\n**Bien : mundo inteligible :: Sol : mundo visible.**\n\nAsí como el Sol hace posible que las cosas **sean visibles** y que el ojo pueda verlas, el Bien hace posible que las cosas inteligibles **sean cognoscibles** y que el intelecto pueda conocerlas. Pero Platón va todavía más lejos: el Bien no sólo hace posible el conocimiento y la verdad, sino que proporciona a los objetos conocidos su **ser y esencia**, aunque él mismo esté «más allá de la esencia» (*epékeina tês ousías*, *Rep.* 509b).\n\nAquí Derrida reconoce nuevamente la lógica del **padre**: el principio no es simplemente una cosa más entre las cosas que produce, sino aquello **de lo cual procede su posibilidad misma**. De ahí la cadena:\n\n**padre → Bien → Sol → origen → producción → valor.**\n\nLa referencia al **capital** explota además el vocabulario económico que Derrida detecta alrededor de la paternidad: el padre es un principio que **produce, engendra y genera rendimiento**. Como un capital que produce intereses sin agotarse simplemente en ellos, el origen produce algo que depende de él pero que no se identifica con él. El hijo remite al padre; el Sol remite al Bien; lo visible remite a aquello que hace posible su visibilidad.\n\nPero aparece entonces una dificultad decisiva. **El principio que hace posible la presencia no puede presentarse él mismo del mismo modo que aquello que hace presente.** No podemos mirar directamente al Sol sin quedar deslumbrados; análogamente, el Bien no puede convertirse sencillamente en un objeto inteligible entre otros. Por eso Sócrates habla de él indirectamente, mediante su «hijo».\n\nDerrida encuentra aquí una **tensión interna en la metafísica de la presencia**: el sistema busca un origen que garantice verdad, ser e inteligibilidad, pero ese origen último **se sustrae a la presencia plena**. Paradójicamente:\n\n> **lo que permite que todo aparezca no puede aparecer simplemente como una cosa más.**\n\nEl fundamento de la presencia contiene, por tanto, una cierta **retirada o ausencia**. Y esta dificultad será crucial para Derrida: la propia estructura platónica comienza a desestabilizar la oposición aparentemente simple entre **presencia y ausencia** que parecía sostenerla.\n"
+    },
+    {
+      "id": "43654e3e-40f9-4fd3-b913-1be6e55e215a",
+      "type": "comment",
+      "quote": "Pero Derrida intentará mostrar que esta jerarquía no consigue mantenerse pura porque la diferencia, la repetición y la huella que se atribuyen a la escritura operan ya dentro del habla.\n",
+      "prefix": "encuentran más próximos al pensamiento.\n",
+      "suffix": "\n14. Memoria verdadera y simple recordat",
+      "created": "2026-08-24T02:12:29.750Z",
+      "updated": "2026-08-24T02:12:29.750Z",
+      "comment": "La frase quiere decir que Platón intenta separar dos cosas:\n\n**habla viva = presencia, cercanía, control del sentido**\n**escritura = ausencia, repetición, riesgo de deformación**\n\nDerrida dice: el problema es que esa separación no funciona perfectamente, porque **las características “problemáticas” que Platón atribuye a la escritura también existen en el habla**.\n\nPor ejemplo, la **repetición**. Una palabra hablada funciona porque puede repetirse. Si yo digo “justicia”, vos entendés esa palabra porque no es un sonido absolutamente único: es reconocible como la misma palabra que escuchaste otras veces. Entonces, incluso la palabra viva depende de la posibilidad de repetirse. Y justamente esa repetibilidad es lo que permite que una palabra se independice de una situación concreta.\n\nCon la **diferencia** pasa algo parecido. “Perro” significa lo que significa porque se diferencia de “gato”, “árbol”, “casa”, etc. El significado no está simplemente encerrado dentro de la palabra como un contenido puro: depende de sus relaciones con otros signos. Eso ocurre tanto cuando escribo “perro” como cuando lo digo en voz alta.\n\nY la **huella** es un paso más sutil. Cuando digo una palabra, en su significado están presentes, de algún modo, otras palabras que no estoy pronunciando. Si digo “día”, la diferencia con “noche” está operando para que “día” tenga sentido, aunque yo no diga “noche”. Hay, en el término presente, una especie de marca o **huella de lo ausente**.\n\nEntonces Derrida llega a algo importante: Platón quería decir que la escritura es peligrosa porque funciona **en ausencia** del autor. Pero Derrida responde: incluso cuando estamos hablando cara a cara, el significado nunca depende exclusivamente de mi presencia. Las palabras que estoy usando existían antes que yo, pueden ser repetidas por otros, pueden ser citadas fuera de contexto y pueden significar más de lo que yo pretendía.\n\nAhí está el punto central de esa frase: **la escritura no introduce desde afuera un problema que el habla no tenía**. La escritura vuelve especialmente visible una característica que ya pertenecía al lenguaje.\n\nPor eso Derrida no concluye: “la escritura es superior al habla”. Su movimiento es más interesante: **cuestiona la jerarquía misma**. Si aquello que supuestamente hacía inferior a la escritura —repetición, diferencia, ausencia, posibilidad de separación respecto del autor— ya está funcionando dentro del habla, entonces ya no podemos decir limpiamente:\n\n**habla = presencia / escritura = ausencia.**\n\nHay ausencia dentro de la presencia. Hay repetición dentro del acontecimiento único. Hay una cierta “escritura”, en el sentido derridiano amplio, **dentro de la propia oralidad**.\n\nY ahí volvemos al *phármakon*: esa capacidad de las palabras para **separarse de nosotros y repetirse** es precisamente lo que hace posible la comunicación, pero también lo que hace imposible controlar completamente lo comunicado. **La misma propiedad produce el beneficio y el riesgo.** Esa es la conexión fuerte entre *phármakon*, escritura, habla y crítica del logocentrismo.\n"
+    },
+    {
+      "id": "c8ab491a-1c93-46fd-b992-939fba45b5aa",
+      "type": "comment",
+      "quote": "13. ¿Qué es el logocentrismo?",
+      "prefix": "cial para comprender el logocentrismo.\n\n",
+      "suffix": "\nAunque el ensayo no se reduce a definir",
+      "created": "2026-08-24T02:34:47.448Z",
+      "updated": "2026-08-24T02:34:47.448Z",
+      "comment": "### Derrida: habla, escritura, repetición y huella\n\nDerrida cuestiona la jerarquía platónica entre **habla y escritura**. Para Platón, el habla sería un *lógos* vivo: el hablante está presente, puede explicar lo que quiso decir y defender su discurso. La escritura, en cambio, queda separada de su autor: circula sola, puede repetirse en contextos diferentes y está expuesta al malentendido.\n\nDerrida no niega estas características de la escritura. Su argumento es que **también están presentes en el habla**. Por eso la oposición platónica no puede mantenerse de manera pura.\n\nPodemos distinguir tres ideas:\n\n* **Repetición:** una palabra funciona porque puede ser reconocida y repetida. “Justicia” puede ser pronunciada por distintas personas y en situaciones diferentes. Esta repetibilidad permite la comunicación, pero también hace posible que una expresión sea citada, desplazada o interpretada de otra manera.\n* **Diferencia:** ninguna palabra posee su significado de manera completamente aislada. Significa por sus diferencias y relaciones con otras palabras. “Día”, por ejemplo, adquiere sentido en relación con “noche”, “mañana”, “tarde”, etc.\n* **Huella:** aquello que está ausente sigue interviniendo en lo presente. Cuando digo “día”, no necesito decir “noche”, pero la diferencia respecto de “noche” participa en la constitución de su significado. Por eso la presencia nunca es absolutamente pura: contiene **huellas de lo que no está presente**.\n\nEsto permite entender mejor el ***phármakon***. La capacidad del lenguaje de **separarse de su origen, repetirse y circular** es simultáneamente una ventaja y un riesgo. Gracias a ella podemos conservar y transmitir conocimiento; pero, por esa misma razón, nunca podemos controlar completamente cómo será recibido e interpretado.\n\nPor eso el *phármakon* es **remedio y veneno a la vez**: no son dos propiedades accidentales, sino dos consecuencias de una misma estructura.\n\nLa crítica de Derrida al **logocentrismo** apunta justamente a la creencia de que existe un lugar de presencia plena —la voz, el autor, la conciencia, el origen— capaz de garantizar definitivamente el significado. Derrida muestra que incluso el habla depende de diferencias, repeticiones, ausencias y mediaciones.\n\n**Idea central:** la escritura no introduce desde afuera la ausencia y la inestabilidad en un lenguaje originalmente puro. Más bien, **hace visible una condición que ya estaba operando dentro del habla**. Por eso Derrida no invierte simplemente la jerarquía diciendo que la escritura es superior: cuestiona la posibilidad misma de mantener una oposición pura entre **habla/escritura, presencia/ausencia, interior/exterior y original/copia**.\n"
+    },
+    {
+      "id": "b00c51b2-bada-4399-888d-db1918cabb16",
+      "type": "comment",
+      "quote": "14. Memoria verdadera y simple recordatorio",
+      "prefix": " escritura operan ya dentro del habla.\n\n",
+      "suffix": "\nLlegamos a una de las distinciones más ",
+      "created": "2026-08-24T02:52:47.763Z",
+      "updated": "2026-08-24T02:52:47.763Z",
+      "comment": "Sí. Estos dos puntos son casi **el corazón del argumento de Derrida**, y además el punto 15 corrige o desestabiliza al 14. Conviene verlos juntos.\n\n### 14. Memoria verdadera vs. simple recordatorio\n\nPrimero pensemos **desde Platón**, todavía no desde Derrida.\n\nEn el mito del *Fedro*, Theuth presenta la escritura como un *phármakon* para la memoria: gracias a ella podremos conservar lo que sabemos. Pero el rey Thamus —o Zamus— responde: no, la escritura no fortalece realmente la memoria; produce **recordatorios**.\n\nLa diferencia sería esta:\n\n**mnḗmē → recuerdo desde dentro**\n**hypómnēsis → señal exterior que me hace recordar**\n\nUn ejemplo muy sencillo. Supongamos que sabés de memoria el teléfono de alguien. Te pregunto el número y lo recordás. Eso sería, simplificando mucho, **mnḗmē**.\n\nAhora imaginá que no lo recordás y lo buscás en tu agenda. La agenda contiene el número por vos. Eso sería **hypómnēsis**: un soporte exterior que conserva aquello que vos ya no necesitás conservar interiormente.\n\nY Platón sospecha que hay un peligro ahí. Cuanto más delegamos la memoria en el soporte exterior, menos necesitamos ejercitarla.\n\nPero hay algo todavía más importante: para Platón, esto se relaciona con la diferencia entre **tener conocimiento** y simplemente **tener acceso a signos que representan conocimiento**.\n\nImaginá alguien que tiene una biblioteca gigantesca sobre filosofía, pero que no comprende ninguno de esos libros. Posee físicamente miles de discursos verdaderos, pero eso no significa que **sepa** aquello que contienen.\n\nAhí aparece la famosa crítica: la escritura puede producir una **apariencia de sabiduría**. Uno puede repetir palabras de Platón sin comprender a Platón.\n\nPor eso tu esquema dice:\n\n**memoria → eîdos → verdad**\n\nfrente a:\n\n**hypómnēsis → signo → apariencia.**\n\nLa primera repetición sería una especie de **reactualización de la verdad en el alma**. La segunda simplemente reproduce signos externos.\n\nY por eso tu última frase es importante: Platón quiere distinguir entre **volver a hacer presente una verdad** y simplemente **volver a presentar el signo que alguna vez representó esa verdad**.\n\nPor ejemplo: una cosa es que entiendas realmente qué significa el teorema de Pitágoras y puedas reconstruir su demostración. Otra cosa es que recuerdes visualmente que en el manual decía “a² + b² = c²”.\n\nEn ambos casos hay repetición, pero Platón quiere decir que **no son la misma clase de repetición**.\n\n---\n\n### 15. Y acá Derrida encuentra el problema\n\nAhora viene el giro.\n\nDerrida pregunta algo bastante incómodo para esa distinción:\n\n**¿La memoria interior puede funcionar sin repetición?**\n\nY la respuesta parece ser que no.\n\nPara recordar algo, aquello que ocurrió antes tiene que poder **volver**.\n\nSupongamos que ayer aprendiste el concepto de *phármakon*. Hoy yo te pregunto qué significa y vos lo recordás.\n\nPara que eso sea memoria, tenés que poder reconocer:\n\n> “Esto que estoy pensando ahora es aquello que aprendí ayer.”\n\nEs decir, algo tiene que **repetirse conservando cierta identidad**.\n\nY ahí Derrida detecta el problema: Platón había colocado la repetición del lado sospechoso de la escritura, pero resulta que **la memoria viva también necesita repetición**.\n\nPodemos representarlo así.\n\nPlatón querría:\n\n**interior → memoria → presencia → verdad**\n\n**exterior → escritura → repetición → signo**\n\nPero Derrida descubre:\n\n**interior → memoria → repetición → ...**\n\n¡La repetición reapareció adentro!\n\nEse es exactamente el movimiento que veníamos hablando antes sobre **interior y exterior**.\n\nPlatón quiere expulsar cierta característica hacia el exterior: “eso pertenece a la escritura”. Derrida muestra que esa misma característica **ya estaba funcionando en el interior** de aquello que Platón quería mantener puro.\n\n### Un ejemplo todavía más sencillo\n\nImaginá que reconocés a un amigo en la calle.\n\nLo ves y decís:\n\n> “Ah, es Juan.”\n\n¿Cómo podés reconocerlo?\n\nPorque esta percepción nueva puede relacionarse con percepciones anteriores de Juan. Nunca ves exactamente la misma imagen: cambió la ropa, envejeció, tiene otra expresión, está en otro lugar.\n\nY, sin embargo, reconocés:\n\n**“Es el mismo Juan.”**\n\nEntonces la identidad misma necesita una combinación bastante extraña:\n\n**diferencia + repetición.**\n\nTiene que haber diferencias —Juan hoy no es idéntico a ninguna imagen pasada— pero también suficiente repetibilidad como para reconocerlo como **el mismo**.\n\nEso le interesa muchísimo a Derrida.\n\nLa repetición no es simplemente una degradación de un original puro. En cierto sentido, **necesitamos repetibilidad para que algo pueda tener identidad**.\n\nY ahí llegamos a la frase más importante de tu punto 15:\n\n> **“Aquello que Platón atribuye a la escritura como amenaza exterior ya funciona dentro de aquello que pretende proteger.”**\n\nAhora podemos traducirla a lenguaje cotidiano:\n\nPlatón dice aproximadamente: **“La escritura es peligrosa porque repite.”**\n\nDerrida responde:\n\n**“De acuerdo. Pero tu memoria también necesita repetir. Tu lenguaje también necesita repetir. Incluso para reconocer algo como ‘lo mismo’, necesitás que pueda repetirse.”**\n\nEntonces Derrida **no concluye**:\n\n> escritura buena / habla mala.\n\nEso simplemente invertiría a Platón.\n\nDice algo mucho más fuerte: **la frontera que permitía separar limpiamente las dos cosas ya no funciona.**\n\nY esto conecta perfectamente con lo que veníamos viendo:\n\n**escritura → repetición → ausencia → riesgo**\n\npero también:\n\n**habla → repetición → ausencia → riesgo**\n\ny ahora:\n\n**memoria → repetición → ausencia → riesgo.**\n\nLa escritura resulta tan importante para Derrida porque **hace extremadamente visible una estructura que después descubrimos operando también en la memoria, el habla y el significado**.\n\nY por eso el *phármakon* vuelve a aparecer: la repetibilidad que Platón teme es también **condición de posibilidad** de aquello que quiere preservar. Sin repetición no habría escritura, sí; pero **tampoco habría memoria, reconocimiento, lenguaje ni identidad del significado**.\n\nEsa última idea es la que yo subrayaría en tus apuntes.\n"
+    },
+    {
+      "id": "82b86db0-b4c3-45b5-93f5-d5955d6f561e",
+      "type": "highlight",
+      "quote": "Derrida vincula esto con la anámnēsis platónica.\nLa verdadera repetición permite recuperar la verdad del eîdos.\nLa escritura, en cambio, repite simplemente signos.\nPor eso distingue:\nrepetición verdadera → memoria → eîdos → verdad\nfrente a\nrepetición exterior → hypómnēsis → signo → apariencia.\nDerrida formula esta oposición como diferencia entre una repetición que presenta nuevamente la verdad y otra que simplemente re-presenta una presentación.",
+      "prefix": " de sabiduría sin verdadera sabiduría.\n\n",
+      "suffix": " \n\n15. El problema: la memoria también n",
+      "created": "2026-08-24T02:53:02.722Z",
+      "updated": "2026-08-24T02:53:02.722Z"
+    },
+    {
+      "id": "a920b66a-4148-4139-a131-77b87879ed85",
+      "type": "highlight",
+      "quote": "La filosofía constituye su identidad determinando a la sofística como su otro.",
+      "prefix": "implemente dos regiones independientes.\n",
+      "suffix": " \n\n17. Gorgias: el propio lógos como phá",
+      "created": "2026-08-24T02:53:43.798Z",
+      "updated": "2026-08-24T02:53:43.798Z"
+    },
+    {
+      "id": "addd3b6b-d4c2-450c-8461-0f5c33e4f8bd",
+      "type": "highlight",
+      "quote": "El veneno se transforma en remedio.",
+      "prefix": "ón de posibilidad de la investigación.\n\n",
+      "suffix": "\n\n20. Farmakeús contra farmakeús\nPor eso",
+      "created": "2026-08-24T03:14:10.460Z",
+      "updated": "2026-08-24T03:14:10.460Z"
+    },
+    {
+      "id": "23caeccf-c2ac-468c-a7f6-5286ac1aad37",
+      "type": "highlight",
+      "quote": "La ironía socrática no destruye simplemente el hechizo desde una razón exterior y transparente. Derrida dice que hace entrar un phármakon en contacto con otro phármakon y vuelve su poder contra sí mismo.",
+      "prefix": "akon filosófico vs phármakon sofístico.\n",
+      "suffix": " \n\n21. Dialéctica como antídoto\n¿Cuál es",
+      "created": "2026-08-24T03:14:53.310Z",
+      "updated": "2026-08-24T03:14:53.310Z"
+    }
+  ]
+}

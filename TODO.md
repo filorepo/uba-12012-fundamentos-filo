@@ -17,3 +17,18 @@
 - [x] Incorporar PDFs teórico 05/08 (Colli, Stengers ecology of practices, *La palabra y la ciudad* intro) · 2026-08-07
 - [x] Confirmar autor/edición de `la_palabra_y_la_ciudad_intro.pdf` · 2026-08-07
 - [x] Pack biblio U1–U2 en `bibliografia/teorico/unidad_{1,2,3}/` + refs · 2026-08-07 (layout 2026-08-11: `practica/` + `teorico/`)
+- [x] Derrida, “La farmacia de Platón” — PDF FineReader + OCR · 2026-08-23
+  - [PDF](bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- [ ] Pack examen vs programa 2026 — copias / OCR faltantes
+  - Deleuze, “¿Qué es un acto de creación?” — sin copia (sí está [*¿Qué es la filosofía?*](bibliografia/teorico/externos/gilles_deleuze/que_es_la_filosofia.md))
+  - Deleuze, “Posdata sobre las sociedades de control” — sin copia
+  - Zuboff, *The Age of Surveillance Capitalism* (selección) — sin copia
+  - Morozov, *To save everything, click here…* — sin copia
+  - Rikap, *Teoría de la dependencia digital* — sin copia
+  - Vega, “La segunda persona en epistemología” — sin copia
+  - Winner, “Do artifacts have politics?” — sin copia
+  - Diógenes Laercio, *Vidas…* (cinismo) — sin copia
+  - Foucault, *El coraje de la verdad* (clase 29 de febrero) — sin copia
+  - Foucault, *Historia de la locura* I, caps. 1–2 — sin copia
+  - Derrida, “Retóricas de la droga” — sin copia
+  - Lonzi, *Escupamos sobre Hegel* — sin copia

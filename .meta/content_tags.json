@@ -1,0 +1,644 @@
+{
+  "version": 1,
+  "tags": [
+    {
+      "id": "primer_parcial",
+      "name": "primer_parcial",
+      "label": "1º parcial",
+      "examen": "1º parcial",
+      "role": "exam"
+    },
+    {
+      "id": "segundo_parcial",
+      "name": "segundo_parcial",
+      "label": "2º parcial",
+      "examen": "2º parcial",
+      "role": "exam"
+    },
+    {
+      "id": "primaria",
+      "name": "primaria",
+      "label": "Primaria",
+      "role": "kind",
+      "examen": null
+    },
+    {
+      "id": "secundaria",
+      "name": "secundaria",
+      "label": "Secundaria",
+      "role": "kind",
+      "examen": null
+    },
+    {
+      "id": "optativa",
+      "name": "optativa",
+      "label": "Optativa",
+      "role": "kind",
+      "examen": null
+    }
+  ],
+  "assignments": [
+    {
+      "id": "0ba79c67-79a4-49c5-a8e3-b2decff91fa9",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_1/platon_ion.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "433d3db6-db5f-433f-93cf-4ff95388307e",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/platon_ion.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "c4463073-46ff-4590-8595-d799f09c5156",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_1/platon_fedro.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "2a28ff43-1e5c-4a5d-b93e-5e6f3f6ef61e",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/platon_fedro.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "eeadbdae-5358-48aa-b4a8-eccada2a232d",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_1/platon_republica_libro_vii.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "5fd322c0-37b7-4b6a-8e4f-601fd859ab23",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/platon_republica_libro_vii.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "5cb6030d-a287-41e3-8f3f-8d9d6814fce7",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "c8eb4618-6761-45e4-9f0c-ff270074d8a3",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "c1bd8db6-9508-4156-858f-ecc26ea8036d",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_1/foucault_tecnologias_del_yo_y_otros_textos_afines.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "f8fd999b-70d4-43c6-bade-e3a95cf58a8b",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/foucault_tecnologias_del_yo_y_otros_textos_afines.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "9a8c6f18-5cd1-4369-b321-68db13483c28",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_1/schwarzbock_los_monstruos_mas_frios.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "54ed9bd5-5c9e-4c47-9c22-038e10b3ae5b",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/schwarzbock_los_monstruos_mas_frios.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "32d0aba2-8525-4687-80a2-b07dc0398c09",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_1/lovink_tristes_por_diseno.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "6029e0e8-9cbf-4d37-8145-73344979fbce",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/lovink_tristes_por_diseno.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "1aa20225-53ec-44af-8786-27f9b05f4d20",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/campus/stiegler_la_tecnica_y_el_tiempo_i.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "bdd40cd7-21ac-49cc-96ef-4f203053b710",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/campus/stiegler_la_tecnica_y_el_tiempo_i.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "9a18ea52-62b5-40fb-a166-b7f58fa2475f",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/campus/bataille_lascaux_o_el_nacimiento_del_arte.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "ac70f91c-a0f3-413f-a62a-7d2dcf033cf7",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/campus/bataille_lascaux_o_el_nacimiento_del_arte.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "93d9bca4-9ac7-4d8a-a151-0568a3c49f5e",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/externos/gilles_deleuze/que_es_la_filosofia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "d2ac4337-c96c-49a7-bfc2-f44a26978257",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/externos/gilles_deleuze/que_es_la_filosofia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "4988a3d7-c0d0-4e2d-ae88-83beba9417d9",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_2/platon_dialogos_iii_fedon_banquete_fedro_gredos.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "01128f7d-cc29-4f0b-b743-1c51762591f2",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_2/platon_dialogos_iii_fedon_banquete_fedro_gredos.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "40384cdf-d668-415d-825d-0690347a8b38",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/campus/hegel_fenomenologia_del_espiritu_seleccion.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "3ef828ef-977e-4b75-81b6-2cd3fa240077",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/campus/hegel_fenomenologia_del_espiritu_seleccion.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "6a64bfaa-c8e2-45e6-b06f-5faf74d54f4b",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "c2f2ac0d-142e-4c7c-9403-0074587ba585",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "e12dfeba-6d3f-48d3-b337-17141f567229",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "9d68039d-2c39-4e86-a0c9-dc722eb5e9f6",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "c67b2815-0e19-45c1-b881-d320aff09af0",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "d1350f5d-f62b-4385-ba45-56a2573bf328",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "890871e7-f170-477a-94bf-c649cf8953c1",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/dennett_can_machines_think.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "4cdaa8a0-504b-471b-a1ab-7a376a57f6dd",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/dennett_can_machines_think.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "1b32c73b-4492-4864-8fb7-c80a1e18ffc7",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "7a110559-4793-474c-9cb3-175b2d8ca36a",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "f8a5cd1a-1a6a-46d0-bb53-c9347a904af6",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "530c3c31-2d64-45c0-a77c-a267015e15b5",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "697a0a9c-cc0b-48db-8ff5-e3faf2e4fc16",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/hofstadter_godel_escher_bach_cap_xii.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "7a2cd566-af14-48ac-9019-ebe2d24ed404",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/hofstadter_godel_escher_bach_cap_xii.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "d19b06ca-090f-4393-a0bd-869b49c056c3",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/campus/agamben_infancia_e_historia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "5ce68dd2-7dbf-4ce3-88dc-7b394477411a",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/campus/agamben_infancia_e_historia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "42517881-4729-4b1f-b0c4-5a592c8edd38",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/campus/stengers_an_ecology_of_practices.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "a8f2cc63-6743-4ede-a1e9-f3b0654745aa",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/campus/stengers_an_ecology_of_practices.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "7ad192be-5530-413b-9ccb-5f59dbebbe98",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/campus/colli_el_nacimiento_de_la_filosofia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "d7180bd1-629c-439b-9a7d-3826afe5a74f",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/campus/colli_el_nacimiento_de_la_filosofia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "86bf4a8e-630b-46f5-9213-534c80cec81e",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/campus/la_palabra_y_la_ciudad_intro.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "ca8df75e-a0ae-468b-8452-1fba96174ca7",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/campus/la_palabra_y_la_ciudad_intro.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "6b3e7bfa-0770-463f-89f4-375c721cb3a8",
+      "tag_id": "optativa",
+      "path": "bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "ef1e4cfe-ec07-40df-b27b-409d0fae92c1",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "51866445-f790-4a2c-aeb6-69096ae1564e",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_2/hegel_fenomenologia_del_espiritu.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "68b8476f-07c8-48ce-97e5-eb342f284a2f",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/unidad_2/hegel_fenomenologia_del_espiritu.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "04c0c938-0b63-42f4-ad37-a1d42860cb68",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "e14c8a16-2519-4f79-846c-835cb753f84b",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "4e883d1c-2bca-4221-8da1-7736dfe38576",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "88e52aee-afa6-4e5a-bfb0-9e5168871b0f",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "c90126ec-b839-4ada-8d5a-1e9e45d9065d",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "604d5bcb-0821-4a96-970c-887bad2c60b9",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "f749c16a-b647-4b51-af3c-9a195d72bd41",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "a82468de-2ae5-41d5-80dd-6b0a311db558",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "56266a72-1fa2-455f-874b-9cce970de9e2",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "95c33c8c-4b46-4035-8cfd-3e19e16209d0",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "16d002f3-9488-4907-afb4-912acfed4178",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "97c95278-d34d-446f-9ad1-58931a926ef4",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "e17ccb24-d54d-4676-96ce-96770e5e266a",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "2f5765a4-a137-425a-b16b-bd782daa305a",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "da8d8de1-99c1-482d-8967-22ac8f2fbc5f",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/preciado_la_era_farmacopornografica.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "a3c1d76e-e0a5-4d98-8fc1-0f6a6472d1a9",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/preciado_la_era_farmacopornografica.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "6ba6749a-1a74-44a7-8dae-103354072462",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/macnamara_soy_consumidor_de_heroina.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "15afd598-802b-4743-a7f2-0d6555d096b1",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/macnamara_soy_consumidor_de_heroina.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "4ea29b79-9439-415d-a669-d94660a408ae",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/herrera_ramos_droga_cultura_y_farmacolonialidad.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "869d3e0e-2696-425b-86b9-80ccc08ab9d8",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/herrera_ramos_droga_cultura_y_farmacolonialidad.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "b45ba33e-2730-47f8-88d2-a750df8ddb84",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/carneiro_la_fabricacion_del_vicio.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "711baa27-2ce5-4952-8dab-de68a0363d9e",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/carneiro_la_fabricacion_del_vicio.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "6b7ef1e8-6b54-472f-aa74-4d7f5183c8ca",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/sedgwick_epidemias_de_la_voluntad.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "165f3942-3145-4c44-bc2e-0577ec1bcd26",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/practica/sedgwick_epidemias_de_la_voluntad.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "b9099814-10fb-4d9d-a6b9-eec7bf343508",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap04.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "c0f1d0cc-7849-4edd-8384-9d825c3d544e",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap04.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "3ca12feb-7f75-419b-9a31-59d2bcec1395",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap03.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "bebc3fb5-e304-4828-9c82-086714fb53ba",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap03.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "4873de59-adcd-4d8f-b193-7513ebd7e419",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/campus/blanchot_la_comunidad_inconfesable.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "0c6b239b-3bb1-4be8-8e54-419e51e127bc",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/campus/blanchot_la_comunidad_inconfesable.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "aea1042b-18c0-467e-adf6-15c78c9e725b",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "e55de604-df0d-440b-9034-666e04d6073e",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "f7e15656-f917-452a-a7c9-712aea4c771a",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/externos/susan_buck_morss/hegel_y_haiti_la_dialectica_amo_esclavo_una_interpretacion_revolucionaria.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "d2f1edcb-e4d5-4849-9cbd-62254b684d8d",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/externos/susan_buck_morss/hegel_y_haiti_la_dialectica_amo_esclavo_una_interpretacion_revolucionaria.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "5d4005af-a0af-4c14-860f-e5de0e72aa64",
+      "tag_id": "optativa",
+      "path": "bibliografia/teorico/externos/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "f50263f7-fdf9-4ea8-a823-9e5f63eb18d1",
+      "tag_id": "segundo_parcial",
+      "path": "bibliografia/teorico/externos/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.md",
+      "full": true,
+      "ranges": []
+    }
+  ]
+}

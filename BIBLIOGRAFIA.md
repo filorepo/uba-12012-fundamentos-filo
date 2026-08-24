@@ -46,6 +46,7 @@ Para cada lectura:
 - Derrida, J. (1975) *La diseminación*, Madrid, Fundamentos, “La farmacia de Platón”, pp. 92-110.
   - (bibliografia) [PDF · U1](bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/jacques_derrida/la_diseminacion.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (resumen) [resumenes/derrida_la_farmacia_de_platon/resumen.md](resumenes/derrida_la_farmacia_de_platon/resumen.md)
 
 **1.2**
 
@@ -121,6 +122,7 @@ Para cada lectura:
 - Derrida, J. (1975) *La diseminación*, “La farmacia de Platón”, pp. 92-262.
   - (bibliografia) [PDF · U1](bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/jacques_derrida/la_diseminacion.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+  - (resumen) [resumenes/derrida_la_farmacia_de_platon/resumen.md](resumenes/derrida_la_farmacia_de_platon/resumen.md)
 - Haraway, D. (2022) *Visiones primates*, Introducción, Buenos Aires, Heckt.
   - (externo) n/a
 - Latour, B. (2017) *Cara a cara con el planeta*, Buenos Aires, Siglo XXI.

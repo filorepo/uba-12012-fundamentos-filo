@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "source": "bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md",
+  "annotations": [
+    {
+      "id": "2d71950c-a32f-4e3e-a77b-d1095e70cf91",
+      "type": "comment",
+      "quote": "Un texto no es un texto más que si esconde a la primera mirada, al primer llegado la ley de su composición y la regla de su juego. Un texto permanece además siempre imperceptible. La ley y la regla no se esconden en lo inaccesible de un secreto, simplemente no se entregan nunca, en el presente, a nada que rigurosamente pueda ser denominado una percepción.",
+      "prefix": "(R. Claf; cf.: R. Gluf, cavar, rascar).\n",
+      "suffix": "\nA riesgo siempre y por esencia de perde",
+      "created": "2026-08-23T17:28:23.461Z",
+      "updated": "2026-08-23T17:28:23.461Z",
+      "comment": "Derrida (La farmacia de Platón) plantea que un texto solo es texto si oculta a primera vista la **ley de su composición** y la **regla de su juego**, permaneciendo además siempre en parte **imperceptible**.  \nLa tesis/gesto filosófico: sostener que el sentido textual nunca se entrega a la percepción presente —es constitutivamente *no dado*— y por eso la lectura exige un trabajo de desocultamiento crítico."
+    }
+  ]
+}
