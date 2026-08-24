@@ -78,6 +78,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - **Generar (viewer):** al seleccionar texto, el spark abre **5** prompts de [`prompts/viewer_generate.json`](prompts/viewer_generate.json) (título + prompt + selección + documento abierto → OpenAI → nota sin encabezados; no se guarda en el repo salvo «Agregar como comentario»). Contrato: `uba-filo-base/docs/agent-contratos/viewer-generate.md`. Atajo **RESÚMENES** del menú → [`resumenes/README.md`](resumenes/README.md).
 - **Packs de examen (viewer):** etiquetas en [`.meta/content_tags.json`](.meta/content_tags.json). Kind: `primaria` / `secundaria` / `optativa`. Examen: `primer_parcial` / `segundo_parcial` (`examen` = prefijo de `CALIFICACIONES.md`). Multi-tag = varios assignments al mismo path. No marcar el `.md` fuente. Contrato: `uba-filo-base/docs/agent-contratos/content-tags.md`. Si falta la copia → `TODO.md`.
 - **Fichas de clase (viewer HOME):** si la cátedra entrega fichas, `bibliografia/` con stem `ficha_de_clase_<slug>` (PDF + OCR MD) y `- Ficha de clase: …` en [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md). El HOME las lista después de Exámenes solo si hay alguna.
+- **Ejercicios (viewer):** sección opt-in. Allowlist: `EJERCICIOS_REPOS` en `uba-filo-base/viewer/static/app.js` (hoy: Lógica 12005). Esta materia **no** está en la lista: no crear `ejercicios/` ni agregar el atajo salvo pedido.
 
 ## Qué no hacer
 
