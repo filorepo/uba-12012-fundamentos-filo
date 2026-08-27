@@ -1,200 +1,108 @@
-## Resumen — Geert Lovink, Tristes por diseño, selección completa
+## Resumen — Geert Lovink, “Tristes por diseño”, tramo pp. 1–14
 
-Fuente: [PDF/EPUB][src] · pp. 1–5 ([PDF 1][p1]).
-Cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).
-Siguiente: [README Fundamentos](../../README.md)
+Fuente: [Fragmento completo (MD)](../../bibliografia/teorico/unidad_1/lovink_tristes_por_diseno.md).  
+Cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
+Siguiente: [Bibliografía y lecturas complementarias](../../BIBLIOGRAFIA.md).
 
-### Objetivo
-Plantear y sostener que la tristeza contemporánea —esa melancolía difusa y omnipresente que acompaña la vida mediada por pantallas— no es mero efecto individual o cultural desligado de lo técnico: muchas de sus formas están producidas, estilizadas y explotadas por el diseño de las plataformas digitales. El texto identifica los mecanismos técnicos (interfaces, métricas, algoritmos) que configuran afectos, distingue la tristeza digital de otros estados anímicos y propone pistas para respuestas críticas y políticas.
+Objetivo  
+Analizar cómo el diseño de las plataformas digitales produce, modela y explota una forma contemporánea de tristeza —una tristeza técnica o “por diseño”— que difiere de la melancolía histórica y que opera mediante arquitecturas de atención, métricas relacionales y dispositivos de retroalimentación. El texto plantea: ¿qué tipo de afecto es este, cómo lo generan características concretas (algoritmos, notificaciones, funciones) y qué posibilidades críticas o políticas quedan para enfrentar esa fabricación afectiva?
 
-### Frase‑síntesis (examen)
-La tristeza actual es, en gran medida, una tristeza “por diseño”: producida, amplificada y codificada por arquitecturas de plataforma que transforman estados afectivos en datos, atención y valor neoliberal.
+Frase‑síntesis (examen)  
+Las plataformas sociales no sólo amplifican estados de ánimo existentes: estructuran condiciones de interacción —a través de diseño, métricas y economía de la atención— que convierten la tristeza en un efecto colectivo, previsible y explotable.
 
-### Prioridad para aprobar
+Prioridad para aprobar
 
-| Elemento clave | Por qué importa | Páginas (referencia en la selección) |
-| --- | ---: | ---: |
-| Tesis central: tristeza por diseño | Marco interpretativo que reorganiza causas (de lo individual a lo sociotécnico) | pp. 1–2 |
-| Mecanismo causal (interfaz → algoritmo → emoción) | Permite reconstruir la cadena que va del diseño al afecto | pp. 2–4 |
-| Distinción tristeza digital vs depresión/agotamiento | Evita sobremedicalizar y permite diagnóstico social | p. 5 |
-| Temporalidad: perpetuo ahora vs ritual lento | Explica cómo cambian las experiencias del tiempo y la memoria | p. 3 |
-| Ejemplos de UI (ticks, snapstreaks, stories) | Evidencian el punto empírico sobre diseño que causa presión relacional | pp. 3–4 |
-| Lecturas políticas (Sad Girl Theory, contracultura emocional) | Ofrece alternativas interpretativas y riesgos de cooptación | pp. 4–5 |
+| Elemento clave | Qué hay que saber | Loci / cómo lo revisar |
+| --- | ---: | --- |
+| Definición operativa de “realidad social” | “Realidad social” = híbrido entre medios portátiles y estructura psíquica del usuario; clasificación social distribuida | pp. 1–3 |
+| Modo de producción de la tristeza | Diseño algorítmico y features específicas (snapstreaks, double‑check, swipe) inducen vigilancia recíproca y ansiedad | pp. 3–9 |
+| Distinción tristeza técnica vs. depresión/melancolía | Tristeza: estado difuso, posdopamínico, efímero pero generalizado; no siempre patológico | pp. 4–7, 10–11 |
+| Casos y ejemplos analizados | Lanier, Greenfield; Snapchat, WhatsApp, Tinder; Melissa Broder como figura literaria de la “internet‑subject” | pp. 2–13 |
+| Recursos críticos propuestos | Desvinculación estratégica, contracultura emocional, diseño que expone consecuencias en vez de causas | pp. 13–14 |
 
-### Recorrido
-A continuación se presenta el desarrollo sección por sección del fragmento: tesis local, razones y transiciones. Cada bloque mantiene el orden y la progresión argumental del autor para que el lector pueda reconstruir el movimiento del texto.
+Recorrido
 
-#### 1) Apertura y diagnóstico inicial (pp. 1–2)
-Tesis local
-- Lovink abre con la afirmación de que las redes y el smartphone han devenido en una “realidad social” distribuida que mezcla tecnología y psique; esto produce una forma específica de tristeza.
+La realidad social como arquitectura del yo  
+Lovink inicia describiendo la “realidad social”: no es un sinónimo del mundo real, sino una forma sociotécnica en la que perfil, seguidores y gustos se constituyen en la medida del valor social del sujeto. Esa realidad social opera como una clasificación distribuida entre pares (peer‑to‑peer) y como infraestructura emocional: las métricas (likes, seguidores, “última conexión”) devienen elementos de juicio sobre el estatus personal. El autor toma herramientas críticas de autores como Lanier y Greenfield para mostrar que dicha arquitectura no es neutral: está diseñada para captar y explotar estados afectivos, y una consecuencia recurrente es la producción de tristeza personalizada.
 
-Razones
-- Cita testimonios y pensadores contemporáneos (Lanier, Greenfield, Twenge) para mostrar que no es una intuición aislada: hay correlaciones entre el aumento del tiempo en pantalla y el bienestar autodeclarado en determinados grupos.
-- Introduce la noción de “humedad” del sistema: las plataformas clasifican, amplifican y distribuyen información emocional, lo que produce juicio público automatizado y humillación estructural.
+Qué entiende por tristeza por diseño  
+Lovink diferencia la tristeza “técnica” de afectos previos. Caracteriza esta tristeza como un destello posdopamínico que surge tras interacciones digitales fallidas o insuficientes; es un efecto espejo del mecanismo de autopromoción algorítmica: la brecha entre la representación ideal en la plataforma y la precariedad factual del sujeto provoca una caída momentánea en el ánimo. Esta tristeza es ubicua —“el estado mental predeterminado de los miles de millones en línea”— y, según el autor, se transforma de una intensidad episódica a una atmósfera crónica, una melancolía difusa que atraviesa la cotidianidad conectada.
 
-Transición
-- Desde la observación empírica y testimonial el autor se desplaza a definir conceptos operativos: realidad social distribuida; tristeza como etiqueta/vehículo que organiza interacciones.
+Diseños y funciones que la inducen: ejemplos concretos  
+Lovink recorre funciones de plataformas y cómo cada una condiciona un tipo de dependencia o ansiedad:
 
-Ejemplos/objeciones
-- Menciona el caso de Caroline Nevejan como estrategia deliberada de desconexión: ejemplo práctico que anticipa la objeción de que la solución es “apagar el teléfono”.
+- YouTube y la economía del creador: la frecuencia y el algoritmo imponen una sobreexposición que termina en burnouts. Los creadores se convierten en trabajadores cuya estabilidad emocional depende de mantener la “engagement” que requiere la plataforma, lo que genera colapsos psíquicos programados por el diseño comercial.
+- Snapchat (Snapstreaks): la racha diaria transforma la interacción en una obligación ritualizada; perderla implica la sensación de haber dilapidado capital social. Esto obliga a una presencia constante, impidiendo pausas offline y reforzando la temporalidad del “perpetuo ahora”.
+- WhatsApp (doble check azul, “última conexión”): indicadores aparentemente triviales generan sospecha, celos y una presión relacional por explicar omisiones. La transparencia forzada en el tiempo de lectura añade una obligación de respuesta inmediata que produce ansiedad y sentimientos de rechazo.
+- Apps de citas (Tinder, OkCupid): el diseño de swipes y matches gamifica el deseo y la oferta, entregando microdescargas de dopamina seguidas por periodos de espera y parálisis social; la interfaz estetiza y reduce la interacción a opciones que simultáneamente prometen y desenganchan.
 
-#### 2) Definición de términos y diferenciaciones iniciales (p. 2–3)
-Tesis local
-- Definir qué se entiende por tristeza digital: no es mera nostalgia ni una patología médica unívoca; es una atmósfera afectiva producida y sostenida por prácticas técnicas.
+Lovink subraya que estas características no son accidentes: son decisiones de diseño alineadas con modelos de negocio que monetizan la atención y la emocionalidad. En las cuentas personales y en la “performatividad” del yo online (vloggers, escritores‑tuiteros), la subjetividad se externaliza como contenido y se vuelve terreno de acumulación valorativa.
 
-Razones
-- Distinción entre la tristeza como categoría comunicativa (etiqueta, contenedor que legitima ciertas formas de interacción) y la tristeza como enfermedad clínica.
-- Introducción de conceptos operativos: tecnología de amplificación de imbéciles (mecanismos que aumentan la humillación pública) y posdopamina (estado posterior a la búsqueda de gratificación instantánea).
+La tristeza no es depresión: matices conceptuales esenciales  
+El autor insiste en separar tristeza técnica de condiciones clínicas (depresión, suicidio) y de figuras históricas como la melancolía. La tristeza de la que habla es a menudo breve, reactiva y ligada a interacciones; su diferencia crucial con la melancolía clásica es temporal y espacial: mientras la melancolía tradicional remite a un retraimiento reflexivo y una relación prolongada con la pérdida, la tristeza digital acontece en medio de interacciones sobrecargadas, “enredada” con otros y con la inmediatez de la plataforma. Sin embargo, Lovink reconoce la frontera resbaladiza: lo temporal puede sedimentarse y patologizarse, y los límites pueden borrarse.
 
-Transición
-- A partir de esas definiciones el texto discute la temporalidad que dichas tecnologías imponen: la sincronía en tiempo real (perpetuo ahora) que anula los ritmos lentos de ritual e iniciación.
+Tristeza como estilo cultural y arma política  
+El texto atiende a lecturas culturales y políticas: cita la “Sad Girl Theory” de Audrey Wollen, que propone la tristeza como forma de resistencia feminista —usar el dolor para interrumpir patrones de dominación—; pero advierte que esa estrategia puede ser desactivada cuando las plataformas codifican la afectividad, convirtiéndola en dato y mercancía. Melissa Broder se presenta como figura paradigmal: su “twitteratura” convierte el abatimiento en producto cultural, moldeando una voz pública que explota la confesión como modo de atención y monetización. Lovink toma ambos movimientos (política de la tristeza y su comercialización) para mostrar la ambivalencia: la tristeza puede ser herramienta de crítica o, paradójicamente, instrumentalizada por la economía de la atención.
 
-Ejemplos/objeciones
-- Cita a Adam Greenfield sobre Internet de las cosas con “tenor emocional” de tristeza y a Byung‑Chul Han en la discusión de la distinción amigo/enemigo en plataformas; la estrategia es mostrar que la tecnología no es neutral sino que trae aparejada una sensibilidad.
+Melancolía clásica vs. soledad conectada  
+Al comparar con la tradición de la melancolía (Benjamin, Sontag, Aristóteles), Lovink propone que la tecnología ha alterado las condiciones de acceso al recogimiento reflexivo. La melancolía solía permitir un retiro temporal propicio para la contemplación; la infraestructura digital, en cambio, impide las treguas y transforma la experiencia en un “perpetuo ahora” que cancela el tiempo reflexivo. La consecuencia es que la tristeza contemporánea no es el retiro contemplativo sino la sobreexposición que impide el distanciamiento, generando un tipo de soledad febril: “solos juntos”.
 
-#### 3) Mecanismos técnicos que producen tristeza (pp. 2–4)
-Tesis local
-- Identifica la cadena causal operativa: diseño de interfaz y métricas → comparación social amplificada → emociones negativas personalizadas → bucle de atención (posdopamina) → fatiga y sensación de tristeza de fondo.
+Respuestas críticas y propuestas de diseño emancipador  
+El autor rechaza soluciones paternalistas o moralizantes. Propone, siguiendo a Silvio Lorusso y otros, dos caminos complementarios: 1) tácticas individuales y colectivas de desligamiento (posponer la participación para reducir la dependencia), y 2) un diseño que haga visibles las consecuencias de la arquitectura (no sólo las causas técnicas), promoviendo transparencia y opciones que no penalicen la desconexión. Además sugiere una contracultura emocional que cuestione el entusiasmo obligatorio y la automatización del ánimo, y una actitud más combativa —por ejemplo, la afirmación del odio a un mundo que se presenta como inmutable, según Andrew Culp— como forma de romper la ingenuidad tecnológica.
 
-Razones y exposición detallada
-- Interfaz y métricas: likes, seguidores, read‑receipts, rachas (snapstreaks) y otras affordances convierten actos privados en señales públicas y medibles.
-- Algoritmos de amplificación: priorizan contenidos que generan engagement; elevan la fricción social y reducen umbrales (un pequeño desaire se siente como gran evento).
-- Economía de la atención: transforma la atención en recurso económico, penalizando la pausa o la desconexión (pérdida de alcance, rachas, posición en feeds).
-- Psicodinámica resultante: búsqueda constante de señales de validación; gratificación instantánea seguida de un vacío (posdopamina); acumulación que termina en agotamiento estructural.
+Mapa conceptual (flujo)
 
-Transición
-- Desde la mecánica se pasa a hablar de efectos temporales y existenciales: cómo la “marca de la lectura” o la “racha perdida” reconfiguran expectativas relacionales.
-
-Ejemplos/objeciones
-- WhatsApp: ticks azules → presión relacional para responder; desactivarlos es posible, pero tiene un costo social (castigo de no ver).
-- Snapchat: Snapstreaks como capital social que obliga a uso diario; perder la racha es una sanción intersubjetiva.
-- La objeción determinista (que todo se debe a Silicon Valley) es repudiada: hay continuidad histórica con formas anteriores de tristeza, pero las tecnologías las estilizan.
-
-#### 4) Temporalidad y experiencia: el perpetuo ahora (p. 3)
-Tesis local
-- Las plataformas introducen un “perpetuo ahora” que borra rituales lentos y la posibilidad de proyección temporal, alterando radicalmente la experiencia del tiempo y de la nostalgia.
-
-Razones
-- Las historias efímeras, las actualizaciones constantes y la inmediatez transforman eventos en micro‑picos que sustituyen procesos formativos más lentos (rituales de paso, iniciación).
-- La pérdida de ritmos largos impide la elaboración simbólica de las experiencias, produciendo una tristeza fragmentaria y recurrente.
-
-Transición
-- Esta transformación temporal ayuda a entender por qué ciertas estrategias culturales que antes funcionaban (retirada contemplativa, rituales) hoy no aseguran reparación afectiva.
-
-Ejemplos/objeciones
-- Historias de Instagram: efimeridad que satiriza la nostalgia; la “memoria” se atomiza en fragmentos que no se integran narrativamente.
-
-#### 5) Performatividad, economía y politización de la tristeza (pp. 4–5)
-Tesis local
-- La tristeza se vuelve performativa: puede ser reivindicación política (Sad Girl Theory) y, al mismo tiempo, commodity (monetizable y explotable por las plataformas).
-
-Razones
-- Sad Girl Theory (Audrey Wollen): plantea que la exhibición de dolor puede ser forma de agencia y de bloqueo frente a expectativas normativas; convierte el afecto en materia de valor político y cultural.
-- Sin embargo, el autor advierte que las infraestructuras técnicas comprimen esas estrategias en métricas: el dolor como recurso que genera atención y, por tanto, renta.
-
-Transición
-- Esto conduce a la tensión central: ¿es la tristeza performativa una forma de resistencia o ha sido cooptada y reorientada por las plataformas?
-
-Ejemplos/objeciones
-- Melissa Broder y el fenómeno “So Sad Today”: composición de escritura pública que puede ser tanto denuncia como brand, lo que complica lecturas unívocas.
-- Advertencia metodológica: evitar paternalismo que mira a los usuarios como individuos necesitados de salvación; en su lugar, problematizar condiciones técnicas y económicas.
-
-#### 6) Estrategias de respuesta y prescripciones (pp. 4–5, notas)
-Tesis local
-- Las respuestas oscilan entre desconexión individual deliberada y propuestas colectivas/políticas que interroguen diseño y economía de la atención.
-
-Razones
-- Desconexión (ej. Nevejan) muestra una estrategia válida pero con costos: pérdida de información, penalización social y profesional; por tanto no es panacea.
-- Alternativas políticas y culturales: contraculturas emocionales, reconstrucción de imaginarios, interrogación de plataformas como instituciones disciplinarias (analogía foucaultiana).
-
-Transición
-- De la crítica a la propuesta: es necesario pensar diseño crítico que ponga énfasis en consecuencias materiales y afectivas, no sólo en usabilidad o engagement.
-
-Ejemplos/objeciones
-- Citas a Preciado, Lorusso y Culp: reivindican respuestas colectivas, rechazo del entusiasmo obligatorio y lectura de desesperanza como diagnóstico político.
-
-#### 7) Cierre: límites metodológicos y advertencias (p. 5)
-Tesis local
-- Mantener cautela: no hay una causalidad única y directa entre uso de plataformas y depresión clínica; hay continuidades históricas, pero también novedades que ameritan análisis propio.
-
-Razones
-- El texto insiste en no medicalizar de más ni seguir el determinismo tecnológico; la explicación debe integrar factores culturales, económicos y técnicos.
-
-Ejemplos/objeciones
-- Diferenciar tristeza de depresión mayor, suicidio o burnout clínico; reconocer que algunos extremos requieren intervención médica y que el análisis sociotécnico coexiste con la consideración clínica.
-
-Mapa conceptual (momento → operación → consecuencia)
-
-| Momento | Operación técnica / social | Consecuencia afectiva/social |
+| Momento (función) | Operación técnica | Efecto relacional / subjetivo |
 | --- | --- | --- |
-| Interface (ticks, likes, rachas) | Traducir acciones en señales públicas y medibles | Presión relacional; ansiedad ante recepción |
-| Algoritmo | Amplificar contenidos con engagement | Comparación social intensificada; humillación estructural |
-| Economía de la atención | Monetizar visibilidad; penalizar pausa | Bucle de búsqueda de validación; posdopamina |
-| Temporalidad digital | Immediación y efimeridad (stories, feeds) | Perpetuo ahora; pérdida de ritual y memoria integrada |
-| Performance pública | Exhibición de tristeza como estrategia | Posibilidad de agencia política pero riesgo de cooptación |
+| Snapstreaks (racha) | Señalización de continuidad diaria | Obligación ritual → presencia compulsiva → pérdida de pausas offline |
+| Double‑check / última conexión | Indicadores públicos de lectura/actividad | Vigilancia recíproca → ansiedad, sospecha, presión por responder |
+| Swipe / match (apps de citas) | Gamificación de opciones | Dopamina breve → parálisis comunicativa → sensación de vacío |
+| Algoritmo de recomendación (YouTube, feed) | Priorización por engagement | Necesidad de producir contenido constante → burnout de creadores |
+| Confesión pública (Twitter, vlogs) | Monetización de la intimidad | Externalización del yo → visibilidad que puede generar explotación afectiva |
 
-### No confundir
+No confundir
 
-| Conceptos que se confunden | Distinción clara |
-| --- | --- |
-| Tristeza digital vs depresión clínica | Tristeza digital: estado socialmente producido, difuso, a veces breve; depresión: diagnóstico clínico con criterios y tratamientos específicos. |
-| Agotamiento (Deleuze) vs cansancio | Agotamiento: erosión profunda e irreparable de recursos psíquicos; cansancio: recuperable con reposo. |
-| Performance afectiva vs autenticidad | La exhibición de tristeza puede ser táctica cultural/estética y, al mismo tiempo, auténtica; no son mutuamente excluyentes. |
-| Determinismo tecnológico vs continuidad histórica | Las tecnologías estilizan y amplifican, pero hay continuidades con formas previas de melancolía. |
-| Desconexión como cura vs estrategia con costos | Desconectarse puede proteger, pero acarrea pérdidas informativas y sanciones sociales/económicas. |
+| Concepto | Qué es | Qué no es |
+| --- | --- | --- |
+| Tristeza por diseño | Estado afectivo generado o amplificado por arquitecturas digitales y features específicas; efímero pero generalizado | No es sinónimo automático de depresión clínica |
+| Melancolía (tradicional) | Retracción reflexiva, a menudo duradera; vinculada a la historia cultural y literaria | No equivale a la tristeza posdopamina que surge tras interacción digital |
+| Agotamiento (burnout) | Desgaste crónico por producción/participación exigida por plataformas | No es lo mismo que un cansancio recuperable tras descanso breve |
+| Anti‑experiencia | Estrategia cultural de reducir intensidad afectiva como respuesta a la sobreestimulación | No es desinterés pasivo: puede ser un gesto deliberado de defensa |
 
-### Esquemas argumentales (accesorio)
-Esquema lógico resumido (premisas → conclusión)
+Esquemas argumentales (accesorio)
 
-Premisa 1: Las plataformas incorporan mecanismos de clasificación y visibilización (likes, followers, read‑receipts).
-Premisa 2: Estos mecanismos son amplificados por algoritmos que priorizan engagement y frecuencia.
-Premisa 3: La visibilidad pública y la comparación social generan emociones negativas personalizadas (vergüenza, humillación, vacío).
-Premisa 4: La economía de la atención convierte esos afectos en recursos explotables y penaliza la pausa.
-Conclusión: Por tanto, gran parte de la tristeza contemporánea es un efecto estructural y funcional del diseño y la lógica de las plataformas (tristeza por diseño).
+Argumento principal (sintético)
 
-Tabla de polaridades (útil para memorizar contrastes)
+- Premisa 1: Las plataformas sociales están diseñadas para maximizar atención y compromiso medible.  
+- Premisa 2: Diseño y métricas (notificaciones, badges, indicadores de lectura, gamificación) condicionan comportamientos relacionales y temporales.  
+- Premisa 3: Estos comportamientos generan experiencias de expectativa, comparación y fallo recurrente que afectan el ánimo.  
+- Conclusión: Por tanto, la tristeza contemporánea es en parte un producto del diseño sociotécnico de las plataformas y requiere respuestas técnicas, culturales y políticas.
 
-| Polo A | Polo B |
-| --- | --- |
-| Rituales lentos, memoria integrada | Perpetuo ahora, historias efímeras |
-| Tristeza como experiencia privada/reflexiva | Tristeza performativa/mediatizada |
-| Diagnóstico clínico individual | Diagnóstico sociotécnico colectivo |
-| Desconexión individual | Intervención política/arquitectónica |
+Puente a lo que sigue  
+Este tramo plantea la anatomía afectiva de la era digital y prepara la discusión sobre arquitecturas más amplias: cómo medio, red y plataforma reorganizan poder, subjetividad y trabajo emocional. El siguiente tema a abordar debería examinar esas tres capas con detalle institucional y disciplinario: ¿cómo funcionan las plataformas como instituciones de autocontrol y qué herramientas políticas permiten desactivarlas o regularlas?
 
-### Puente a lo que sigue
-El análisis abre la necesidad de vincular diagnóstico afectivo con práctica política y diseño: la etapa siguiente en el programa debe explorar cómo intervenir en las arquitecturas de plataforma (normativas, diseño centrado en consecuencias, alternativas tecnológicas y movimientos sociales) y cómo articular una crítica que sea simultáneamente clínica, cultural y técnica.
+Autotest (preguntas cortas para autoevaluar comprensión)
 
-### Autotest
-Contesta brevemente (ideal para repasar antes del parcial).
+1. ¿Qué diferencia plantea Lovink entre tristeza técnica y depresión?  
+   - Respuesta: la primera es mayormente reactiva, vinculada al diseño; la segunda es clínica y sostenida.
+2. ¿Por qué el doble check de WhatsApp produce ansiedad social?  
+   - Respuesta: porque hace visible el acto de lectura y crea una obligación relacional inmediata.
+3. ¿Qué efecto tienen los algoritmos sobre la salud mental de los creadores de contenido?  
+   - Respuesta: imponen ritmo y frecuencia, favorecen el engagement sobre el bienestar y generan burnouts.
+4. ¿Cómo resignifica la “Sad Girl Theory” la tristeza?  
+   - Respuesta: como gesto político de resistencia femenina, aunque susceptible de ser cooptada por plataformas.
+5. ¿Qué propone Lovink frente al entusiasmo obligatorio?  
+   - Respuesta: una contracultura emocional y diseños que permitan negarse al trabajo afectivo automatizado.
 
-1. ¿Qué significa “tristeza por diseño”?
-2. Nombra tres mecanismos de interfaz que Lovink señala como productores de presión relacional.
-3. ¿Qué es posdopamina y cómo se relaciona con los algoritmos?
-4. Explica la distinción entre tristeza digital y depresión clínica.
-5. ¿Por qué la “desconexión” no es una solución completa según el texto?
-6. ¿Qué aporta la Sad Girl Theory a la lectura de la tristeza online y cuál es la objeción principal que el autor le plantea?
-7. Describe el “perpetuo ahora” y da un ejemplo concreto.
-8. ¿Qué papel juega la economía de la atención en la producción de afectos?
-9. ¿Cómo confluyen diseño y política en la propuesta de Lovink?
-10. Propone una intervención de diseño (breve) que responda a una de las fallas diagnosticadas.
+Una página para el examen (resumen ejecutivo para llevar al evaluador)
 
-(Respuestas: buscar en las secciones correspondientes; en el parcial se pide desarrollar 3 de estas en 10–15 líneas cada una.)
+- Definición breve: tristeza por diseño = efecto socio‑técnico producido por arquitecturas de plataformas que monetizan atención y relaciones.  
+- Núcleo crítico: plataformas transforman interacción en métrica; la brecha entre representación y realidad provoca estados afectivos negativos, amplificados por features concretas.  
+- Ejemplos clave: Snapstreaks (obligación ritual), double‑check (vigilancia temporal), swipe (gamificación del deseo), algoritmos de recomendación (presión productiva).  
+- Distinción metodológica: separar tristeza digital de patologías clínicas y de la melancolía histórica, sin minimizar riesgos de cronificación.  
+- Propuesta práctica: promover desconexión colectiva, diseñar con transparencia sobre consecuencias (no solo causas), construir contraculturas emocionales y repensar la política de la visibilidad.
 
-### Una página para el examen
-- Tesis central: la tristeza contemporánea es en buena medida producida por el diseño de plataformas (interfaces + algoritmos + economía de la atención).
-- Mecanismo clave: interfaz pública → algoritmo de amplificación → posdopamina/vacío → retorno compulsivo → atmósfera de tristeza.
-- Distinción crítica: tristeza digital ≠ depresión clínica; agotamiento ≠ cansancio reparable.
-- Temporalidad: las tecnologías fomentan un “perpetuo ahora” que impide rituales y procesamientos simbólicos lentos.
-- Política: la tristeza puede ser performativa (Sad Girl Theory) pero corre el riesgo de ser cooptada y convertida en commodity; la respuesta debe combinar desconexión estratégica y transformación arquitectónica.
-- Ejemplos imprescindibles: ticks azules (WhatsApp), Snapstreaks (Snapchat), stories (Instagram), compra de seguidores/performatividad (influencers, Melissa Broder).
-
-Estudia estos cinco nodos; con ellos puedes reconstruir el argumento en el examen.
-
-### Comentario / dudas
-- Duda típica a discutir en clase: ¿hasta qué punto la explicación técnica desaloja la agencia individual? El texto aboga por evitar reduccionismos —ni paternalismo ni acusaciones morales— y por combinar responsabilidad individual con crítica estructural.
-- Para profundizar en la discusión de políticas públicas y diseño: ver las lecturas complementarias sugeridas en la bibliografía del programa (lecturas sobre economía de la atención, ética del diseño, y estudios sobre salud mental y plataformas).
-
-Vínculo con la cursada: este resumen conecta directamente con los módulos de “Medios y subjetividad” y “Ética del diseño” del programa; servirá de base para el debate y la práctica crítica de diseño que siguen en semana posterior.
+Comentario / dudas y vínculo con la cursada  
+Si querés profundizar en cómo traducir estas observaciones en ejercicios prácticos para la cátedra (mapas de features → impacto psíquico, análisis UX crítico, propuestas de rediseño ético), proponé un caso (por ejemplo: WhatsApp o Snapchat) y armamos una consignación para el trabajo práctico. Para coordinaciones y material adicional ver: [README Fundamentos](../../README.md).
 
 [src]: ../../bibliografia/teorico/unidad_1/lovink_tristes_por_diseno.md
-[PDF 1][p1]: ../../bibliografia/teorico/unidad_1/lovink_tristes_por_diseno.md#page=1

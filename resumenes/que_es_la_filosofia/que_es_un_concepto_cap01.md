@@ -1,149 +1,97 @@
-## Resumen — ¿Qué es la filosofía?, Cap. 1: ¿Qué es un concepto?
+## Resumen — Que es la filosofía, capítulo 1
 
-Fuente: [PDF/EPUB][src] · capítulo 1 ([PDF 1][p1]).
-Cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).
-Siguiente: Cap. 2 — Plano de inmanencia.
+Fuente: [Fragmento completo (MD)](../../bibliografia/teorico/externos/gilles_deleuze/que_es_la_filosofia.md).  
+Cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
+Siguiente: capítulo 2
 
-### Objetivo
-Responder a la pregunta radical que abre el libro: ¿qué hace específicamente la filosofía? El capítulo plantea que la filosofía no es contemplación, ni mero análisis de conceptos ajenos, ni simple comunicación de opiniones, sino la práctica cuyo objeto y acto definitorio es crear conceptos. El texto demuestra esa tesis delineando qué es un concepto filosófico (sus rasgos, su anatomía interna), qué condiciones exigen su aparición (planos, personajes, firma) y por qué confundirlo con proposiciones, universales o productos sociales conduce a errores interpretativos.
+Objetivo — ¿qué hace este capítulo?
+El primer capítulo plantea y defiende la proposición central del libro: la filosofía es, por esencia y por práctica, la creación de conceptos. A partir de esa afirmación despliega una teoría del concepto (su estructura, dinamismo e historia), del plano en el que opera (el plano de inmanencia), y de los operadores que hacen posible la creación (los “personajes conceptuales”). El capítulo pretende mostrar en qué sentido crear conceptos es distinto de contemplar, reflexionar o comunicar, y por qué esa diferencia exige procedimientos, estilos y criterios propios.
 
-### Frase‑síntesis (examen)
-La filosofía es el arte y oficio de crear conceptos: entidades compuestas, autoposicionales y dependientes de un plano y de personajes conceptuales, que no se reducen a proposiciones ni a universales.
+Frase‑síntesis (examen)
+La filosofía no es la reflexión sobre conceptos ajenos sino la invención de conceptos singulares: crear conceptos exige un plano que los sostenga, un autor que los firme y una técnica estética y práctica que los haga operar.
 
-### Prioridad para aprobar
-| Qué aprender | Por qué importa | Cómo se evalúa en el examen |
-| --- | ---: | --- |
-| Tesis central: la filosofía crea conceptos | Define la especificidad del oficio filosófico frente a la ciencia, el arte y la opinión | Explicar en 2–3 minutos por qué crear un concepto no equivale a enunciar una proposición |
-| Definición de concepto (cifra, componentes, sobrevuelo) | Permite identificar y analizar un concepto en ejemplos históricos | Descomponer el cogito o el concepto del Otro en componentes y zonas de proximidad |
-| Condiciones de creación: plano, personajes, firma | Muestra que crear exige medios (suelo, intuición, heterónimos) | Dar un ejemplo de personaje conceptual y explicar su papel |
-| Errores a evitar (confundir con proposición, mercadotecnia) | Evita lecturas reduccionistas que invalidan la tarea filosófica | Señalar 2 trampas y defender por qué no sirven para la filosofía |
-| Procedimiento operativo de análisis | Instrumento para reconstruir cualquier concepto filosófico | Aplicar el procedimiento a un caso propuesto por el profesor |
-
-### Recorrido
-
-El capítulo organiza su desarrollo en etapas: definición inicial, rasgos formales del concepto, condiciones y operadores de creación, ejemplos ilustrativos y trampas a evitar. A continuación se sigue el orden argumental del texto, sección por sección, con énfasis en las transiciones inferenciales.
-
-#### 1. Apertura: la tarea de la filosofía — crear conceptos
-Tesis local: La filosofía no está esencialmente dedicada a contemplar Ideas, a hacer crítica reflexiva ni a comunicar consensos; su tarea definitoria es fabricar conceptos.
-Razones: Deleuze y Guattari parten de una crítica de las nociones comunes (contemplación platónica, reflexión kantiana, conversación democrática) que suelen suponer que los conceptos están dados o que la filosofía debe aspirar a sistemas de proposiciones. Frente a ello proponen una inversión: la filosofía es una praxis productiva.
-Transición: Para sostener esta afirmación se requiere precisar qué se entiende por “concepto”: no una representación, sino un artefacto singular con una estructura y condiciones propias.
-
-#### 2. ¿Qué es un concepto? — definición y rasgos formales
-Tesis local: Un concepto filosófico es una creación; es autoposicional, compuesto por un número finito de componentes heterogéneos y se articula por zonas de indiscernibilidad y un punto de sobrevuelo.
-Elementos y demarcaciones:
-- Cifra del concepto: la “cifra” es la configuración o conjunto finito de componentes que definen el perímetro del concepto. Ej.: el cogito tiene como cifra componentes que giran en torno a dudar / pensar / ser.
-- Componentes heterogéneos: cada componente no actúa como una variable matemática neutra, sino como una ordenada intensiva —cada uno admite fases y variaciones (p. ej. duda sensible vs duda metódica).
-- Zonas de proximidad / umbrales: entre dos componentes hay zonas donde se vuelven parcial o transicionalmente indiscernibles; estas zonas garantizan la endoconsistencia (coherencia interna) del concepto.
-- Sobrevuelo: el punto o la operación del filósofo que recorre incesantemente los componentes y los articula en una totalidad: no es una síntesis discursiva sino una operación de “velocidad infinita” que hace existir el concepto como acontecimiento.
-- Autoposición (autopoiésis): el concepto se plantea a sí mismo; no remite a una instancia extra‑conceptual que lo explique.
-- Endo/exoconsistencia: endoconsistencia = cohesión interna; exoconsistencia = relaciones y puentes con otros conceptos en el mismo plano.
-
-Razón-transición: A partir de esa anatomía queda claro que un concepto no puede equipararse con una proposición lógica o con un mero nombre: tiene una estructura interna dinámica y una historia productiva.
-
-#### 3. Distinción crucial: concepto vs proposición / universal / representación
-Tesis local: Confundir concepto con proposición (científica o lógica), con vocabulario de la mercadotecnia o con “universales” empobrecen la filosofía.
-Motivos:
-- La proposición es extensional y referencial: trabaja con variables que pueden independizarse y ser sometidas a cálculo. El concepto está hecho de variaciones inseparables.
-- Los universales no explican: un Universal sirve de etiqueta, pero no sustituye el trabajo de creación; afirmar que el Universal “explica” es desplazar la necesidad de construir la cifra del concepto.
-- Enunciación distinta: la enunciación filosófica no intenta informar del objeto sino configurar un instrumento conceptual; por eso las reglas de corrección de la lógica o de la ciencia no bastan para juzgar un concepto.
-Transición: Si el concepto es un acontecimiento autorreferente, hay que decir qué condiciones hacen posible que surja: el plano, los personajes y la firma.
-
-#### 4. Condiciones de la creación: plano, personajes conceptuales y firma
-Tesis local: Crear un concepto exige tres condiciones articuladas: un plano o intuición propia, personajes conceptuales que encarnan conflictos y tensiones, y una firma lingüística singular que lo bautiza.
-Explicación:
-- Plano / intuición: no es un simple método ni una teoría psicológica; es el “suelo” o el medio donde los gérmenes conceptuales pueden asentarse. El plano delimita lo que puede ser pensado y cómo se pueden establecer puentes entre conceptos.
-- Personajes conceptuales: figuras internas al pensamiento (amigo, amante, rival, idiota, juez, poeta, etc.) que funcionan como operadores o “heterónimos” —no son meras metáforas históricas ni tipos sociales, sino instancias conceptuales que hacen posible la enunciación y la transformación. Ej.: el “amigo” en Grecia, el “idiota” cartésiano.
-- Firma del concepto: el bautismo léxico —neologismo, término recuperado, etimología— que ofrece al concepto su marca singular; la forma del nombre contribuye a su identidad.
-Transición: Con estas condiciones, la creación es tanto técnica como estética: el filósofo inventa la cifra y la rubricación del concepto.
-
-#### 5. Función histórica y periodizaciones del concepto
-Tesis local: La historia de la filosofía no es sólo una sucesión de proposiciones, sino la variación y el inventario de conceptos y planos; existen modos históricos del trato al concepto (enciclopedia, pedagogía, formación profesional).
-Desarrollo:
-- Período enciclopédico: tendencia a universalizar el concepto, a homologar el pensamiento con un catálogo omnivoraz en que la filosofía deviene enciclopedia y pierde especificidad creadora.
-- Pedagogía del concepto: una actitud modesta que analiza condiciones de creación y evita pretensiones de hegemonía.
-- Formación profesional / mercantilización: el riesgo contemporáneo de convertir el concepto en mercancía, en marca, en “producto” o en procedimiento utilitario (concepto de diseño, de marketing).
-Transición: Conocer estas modalidades permite detectar degeneraciones y preservar la creación como acto no consumible.
-
-#### 6. Ejemplos analíticos: cogito, concepto del Otro y otros paradigmas
-Tesis local: Analizar ejemplos permite mostrar cómo se articulan cifra, componentes y sobrevuelo.
-Desarrollo por casos:
-- Cogito cartesiano: cifra tripartita (dudar / pensar / ser) con zonas de proximidad (no puedo dudar de que pienso; para pensar hay que ser). Cada componente abre fases internas (duda sensible, duda metódica; modos de pensamiento; tipos de ser). El cogito es un buen caso porque muestra cómo un concepto concentra componentes heterogéneos y cómo, mediante puentes (idea del infinito), produce otros conceptos (Dios).
-- Concepto del Otro: constituido por tres componentes inseparables propuestos en el capítulo: mundo posible, rostro (o expresión) y lenguaje; se muestra cómo la percepción y la expresión forman una red de indiscernibilidades que permiten transiciones perceptivas (longitud → profundidad).
-- Platón y la Idea: paradoja histórica: Platón “contempla” Ideas, pero para que la Idea funcione como concepto ha debido fabricarla; su caso sirve para mostrar la fragilidad de las genealogías que atribuyen a la idea una existencia previa.
-Transición: Estos ejemplos no son exhaustivos pero permiten practicar el procedimiento de descomposición.
-
-#### 7. Procedimiento práctico para analizar un concepto
-Tesis local: El capítulo ofrece una técnica operativa para reconstruir conceptos: identificar componentes, localizar umbrales, describir el sobrevuelo y detectar puentes/exoconsistencias.
-Pasos:
-1. Identificar la cifra: reunir los componentes (C1…Cn) que aparecen como necesarios para que el término tenga sentido filosófico.
-2. Delinear zonas de proximidad entre componentes y señalar umbrales de indiscernibilidad.
-3. Describir las fases internas de cada componente (variaciones intensivas).
-4. Localizar el punto de sobrevuelo —la operación (intuición, figura, estilo) que recorre y condensa los componentes.
-5. Buscar puentes con otros conceptos en el mismo plano: cómo se conectan, qué dependencias crean.
-Ejemplo pedagógico: aplicar el procedimiento al cogito o al concepto del Otro (ver sección 6).
-Transición: saber el procedimiento permite también diagnosticar trampas y límites.
-
-#### 8. Trampas y objeciones — qué evitar
-Tesis local: El autor despliega una lista de errores conceptuales que obstruyen la filosofía: confundir concepto con proposición; creer en conceptos “dados”; someter la creación al cálculo científico o al mercado; buscar conceptos “simples”.
-Enumeración y razones:
-- Concepto = proposición: impide ver la intensidad, las zonas de indiscernibilidad y la autoposición.
-- Conceptos preexistentes: la confianza en “dotes” o en herencias conceptuales (según Nietzsche) elimina la responsabilidad creadora del filósofo.
-- Mercantilización: convierte la rúbrica en etiqueta publicitaria y transforma el concepto en presentación.
-- Buscar simplicidad: los conceptos son, por principio, compuestos y heterogéneos; perseguir la simpleza elimina rasgos necesarios.
-Transición final: el capítulo concluye que crear conceptos exige un oficio: gusto filosófico, medios (plano) y disposición a inventar firmas y personajes conceptuales.
-
-### Mapa conceptual (momento → operación → consecuencia)
-| Momento | Operación | Consecuencia práctica |
-| --- | --- | --- |
-| Problema/plano | Trazar o intuir un plano de inmanencia (suelo) | Determina qué combinaciones de componentes son posibles |
-| Invención de personajes | Inventar heterónimos/figuras (amigo, idiota, rival) | Condicionan enunciaciones y tensiones conceptuales |
-| Composición de la cifra | Seleccionar componentes heterogéneos (C1…Cn) | Crea el perímetro del concepto |
-| Sobrevuelo | Operación de condensación (intuición, estilo) | Autoposición y endoconsistencia del concepto |
-| Puentes | Construir exoconsistencias con otros conceptos | Formación de familias conceptuales y planes de verdad |
-| Rubricación | Elegir la firma/ nombre | Singulariza el concepto y posibilita su transmisión |
-
-### No confundir (tabla de distinciones frecuentes)
-| Par que suele confundirse | Qué es (según Deleuze & Guattari) | Diferencia clave |
-| --- | ---: | --- |
-| Concepto vs proposición | Concepto = acontecimiento compuesto e intensivo | Proposición = enunciado referencial/extensional |
-| Concepto vs universal | Concepto = creado; Universal = etiqueta explicativa insuficiente | Universal no explica la cifra ni el sobrevuelo |
-| Creación de conceptos vs reflexión | Crear = inventar cifra + plano; reflexionar = describir o pulir | Reflexión puede ser secundaria, no fundante |
-| Personaje conceptual vs personaje histórico | Personaje conceptual = operador interno al pensamiento | No coincide con biografía ni con tipo sociológico |
-| Plano vs concepto | Plano = medio/condición; concepto = producto en ese medio | Confundirlos invierte la prioridad creadora |
-
-### Esquemas argumentales (accesorio)
-Argumento central — premisas → conclusión
-1. Premisa 1: La filosofía carece de especificidad si se la define como mera contemplación, reflexión o comunicación.
-2. Premisa 2: Hay prácticas que, cuando se examinan, producen entidades que no son proposiciones ni universales sino configuraciones singulares (cogito, Idea, etc.).
-3. Premisa 3: Estas entidades requieren condiciones de aparición (plano), figuras operativas (personajes) y una marca lingüística (firma).
-4. Conclusión: Por tanto, la especificidad de la filosofía es crear conceptos; ésta se ejerce mediante la invención de cifras, el sobrevuelo y la inscripción en un plano.
-
-Polaridades (tabla de retención rápida)
-| Polo A | Polo B |
+Prioridad para aprobar
+| Tema | Qué hay que saber |
 | --- | --- |
-| Proposición científica (extensión) | Concepto filosófico (intensión/autoposición) |
-| Universal explicativo | Cifra compuesta y singular |
-| Contemplación / consenso | Creación / firma / personaje |
+| Definición operativa de filosofía | Filosofía = creación de conceptos (no contemplación, no mera reflexión ni comunicación). |
+| Naturaleza del concepto filosófico | Multiplicidad intensiva: componentes heterogéneos, zonas de indiscernibilidad, sobrevuelo autorreferente. |
+| Plano de inmanencia | Medio no‑conceptual pero constitutivo donde se instituyen conexiones y movimientos infinitos. |
+| Personajes conceptuales | Figuras que encarnan la posibilidad creadora (amigo, amante, idiota, etc.) y permiten la firma del concepto. |
+| Relaciones con ciencia y arte | Ciencia → proposiciones/funciones; Arte → perceptos/afectos; filosofía → conceptos. |
+| Peligros históricos | Enciclopedismo, mercantilización del concepto, reducción a proposiciones lógicas o a la doxa. |
 
-### Puente a lo que sigue
-Este capítulo inaugura la orientación metodológica del libro: haber definido qué es un concepto y cómo se crea, el siguiente paso es analizar el medio que los hace posibles (el plano de inmanencia) y las operaciones que permiten su consistencia colectiva. La lectura del Cap. 2 (plano) mostrará cómo los conceptos no flotan en abstracto sino que pueblan y cruzan su propio suelo.
+Recorrido — desarrollo ordenado por temas del capítulo
 
-### Autotest
-1. ¿Por qué Deleuze & Guattari dicen que la filosofía “crea” conceptos y no los descubre? (Respuesta corta).
-2. Enumere la cifra del cogito cartesiano y describa una zona de proximidad.
-3. Explique con sus palabras qué es un personaje conceptual y dé un ejemplo que no sea histórico.
-4. Señale dos errores que resultan de confundir concepto con proposición, y por qué son peligrosos para la filosofía.
-5. Liste los pasos del procedimiento para analizar un concepto y aplíquelo brevemente al concepto del Otro.
+1) La propuesta inicial: filosofía como creación de conceptos  
+Deleuze abre con la afirmación programática: lo que distingue la filosofía es la producción de conceptos nuevos. Esto no es una metáfora retórica sino una definición operativa: un concepto filosófico es una entidad creada, con autoría, que no puede equipararse a una mera generalización, a una representación psicológica o a una proposición científica. La razón práctica es que los conceptos, en su fuerza, transforman problemas: son soluciones que reconfiguran planos de preguntas y hacen aparecer nuevos objetos de pensamiento. La oposición directa se establece con tres actividades que suelen confundirse con la filosofía: la contemplación (ver lo que ya está), la reflexión (operación interna que puede pertenecer a muchas disciplinas) y la comunicación (consenso de opiniones). Ninguna de ellas garantiza creación: pueden reproducir universales o encubrir el hecho productor del concepto.
 
-(Respuestas esperadas: 1. Porque el concepto exige inventar componentes, establecer umbrales y una firma; no es mera detección. 2. Dudar/pensar/ser — zona: no puedo dudar de que pienso. 3. “El Amigo” que estructura la relación filosófica; opera como operador de lealtades y rivalidades; no es persona histórica. 4. Reduce la riqueza intensiva y convierte la filosofía en ciencia o en mercadotecnia. 5. Ver sección anterior.)
+2) ¿Qué es un concepto filosófico? — estructura y propiedades  
+Un concepto filosófico no es simple ni unitario; es una multiplicidad compuesta por componentes heterogéneos. Cada concepto tiene una cifra —un número finito de componentes— y se caracteriza por: (a) endoconsistencia: la inseparabilidad interna de sus componentes; (b) exoconsistencia: puentes o conexiones con otros conceptos en el mismo plano; (c) zonas de proximidad o umbrales donde los componentes se solapan y resultan indiscernibles; (d) sobrevuelo: figura metafórica para indicar que el concepto recorre simultáneamente sus componentes, dando la impresión de una infinitud que no contradice su finitud composicional. Así concebido, el concepto es un acontecimiento: no una cosa ni una proposición, sino una superficie o volumen intensivo que produce resonancias y abre problemas.
 
-### Una página para el examen
-- Tesis central en una frase: La filosofía es la disciplina cuya tarea específica es crear conceptos, esto es, formar cifras compuestas por componentes heterogéneos que se autoposicionan sobre un plano mediante personajes y una firma.
-- Tres claves que hay que poder explicar: cifra (qué componentes), sobrevuelo (qué operación articula), plano/personaje (qué medios hacen posible la cifra).
-- Esquema mnemotécnico: Plano ← Personaje → Cifra → Sobrevuelo → Firma.
+3) El bautismo del concepto y la firma del autor  
+Parte del trabajo conceptual consiste en nombrar: la elección léxica (neologismo, recuperación, etimología) es un acto estilístico y cognitivo que imprime singularidad al concepto. Deleuze insiste en la noción de «firma»: el concepto filosófico lleva la marca del creador (p. ej. sustancia–Aristóteles; cogito–Descartes). Esa firma no es ego ni biografía simplista: garantiza la responsabilidad, el estilo y la coherencia de la invención. Además, la nomenclatura no es azarosa: opera como instrumento de clarificación y como dispositivo de apertura hacia otros problemas y planos.
 
-### Comentario / dudas
-Si necesitás, en la cursada practicamos el procedimiento con un concepto contemporáneo (p. ej. “pueblo venidero” o “devenir-animal”) para ver cómo se seleccionan componentes y se localizan umbrales; traé un texto breve y lo descomponemos en clase. Para consultas sobre la bibliografía del programa consultá [Bibliografía](../../BIBLIOGRAFIA.md).
+4) Plano de inmanencia: condición y medio de la creación  
+La creación conceptual exige un suelo: el plano de inmanencia. No se trata de un concepto absoluto que englobaría a todos los conceptos, sino del medio o tamiz que hace posible la aparición de conexiones y movimientos infinitos. El plano es «prefilosófico» en cuanto presupuesto interno del pensamiento: no es método, ni estado cerebral, ni opinión histórica. Es la imagen del pensamiento que posibilita la coexistencia de velocidades infinitas y de pliegues; funciona como máquina abstracta sobre la que se pueblan los conceptos. Deleuze distingue entre las características diagramáticas del plano (direcciones, movimientos infinitos, curvaturas) y las características intensivas de los conceptos (superficies/volúmenes fragmentarios). Es crucial no confundir plano con concepto: el primero instaura las condiciones, el segundo actúa en esas condiciones.
+
+5) Personajes conceptuales: operadores creadoras del pensamiento  
+Para que un concepto nazca es necesario que lo haga alguien —no siempre un autor humano en sentido biográfico, sino un “personaje conceptual”: figura que sostiene y enuncia el movimiento conceptual. Ejemplos de figuras: el amigo, el amante, el idiota, el juez‑legislador, el loco, el juez. Estas figuras no son meras máscaras literarias; son potencias del pensamiento que realizan operaciones —hacer evidencia, provocar contraposiciones, asumir una postura ética o estilística— y que permiten la modificación del plano. El capítulo muestra cómo los personajes atraviesan la historia filosófica y cambian su función según el plano (p. ej. Sócrates/Platón, el idiota cartesiano, Dioniso en Nietzsche).
+
+6) Concepto vs proposición y la crítica de la proposicionalización  
+Deleuze aclara por qué no conviene reducir el concepto a una proposición lógica o científica. La proposición opera en un plano referencial, con variables independientes y correspondencias; el concepto filosófico opera por ordenadas intensivas, por resonancias y por un sobrevuelo que no admite separación simple de variables. Transformar un concepto en función proposicional implica pérdida de autorreferencia, de cifra y de capacidad de producir acontecimientos nuevos. La crítica interpela la tradición lógica (Frege, Russell) que tiende a transformar el pensamiento filosófico en reconocición de enunciados: para Deleuze, esa operación empobrece y desautoriza la creación.
+
+7) Historia, geofilosofía y contingencia del surgimiento filosófico  
+El capítulo rechaza explicaciones teleológicas u origenistas que asignen a Grecia una «necesidad» interior para el surgimiento de la filosofía. La aparición de la filosofía es contingente: exige la conjunción de un plano de inmanencia con condiciones sociales y geográficas (medio de inmanencia). Grecia ofreció una cierta desterritorialización relativa (la polis, la sociabilidad, el agon) que, junto con la desterritorialización absoluta del pensamiento, posibilitó la invención conceptual. Deleuze propone una geohistoria de la filosofía: cada gran filosofía instaura o modifica un plano, y la configuración concreta depende de factores contingentes (colonizaciones, configuraciones políticas, costumbres). La lección metodológica es resistir historicismos que confieren a la aparición filosófica una inevitabilidad.
+
+8) Arte, ciencia y opinión: tríada y antagonismos  
+El capítulo sitúa la filosofía frente a dos modos de producción distintos: la ciencia (que produce proposiciones/funciones y trabaja por desaceleración y límites) y el arte (que produce perceptos y afectos, bloques de sensación). Además, identifica la opinión (doxa) como un modo de pensamiento que vincula percepciones y afecciones para producir consensos y normas. Cada uno de estos ámbitos tiene procedimientos y criterios propios: la ciencia exige referencias y sistemas de coordenadas; el arte trabaja la conservación del percepto/afecto; la filosofía crea conceptos. El riesgo para la filosofía es doble: ser subsumida por la cientificidad (concepto convertid o en función) o por la mercantilización/comunicación (concepto convertido en marca u oferta).
+
+9) El acontecimiento y la consistencia del concepto  
+Un concepto filosófico es también un acontecimiento: tiene una temporalidad peculiar (entre‑tiempo) que le permite repetición y adsorción por distintos estados de cosas. La filosofía no construye proposiciones universales atemporales sino acontecimientos que se actualizan en un plano y producen puentes a otros conceptos. Deleuze distingue entre virtualidad caótica (fuente de potencias) y virtualidad consistente (acontecimiento conceptual), insistiendo en que la filosofía debe conservar lo infinito sin reducirlo a datos empíricos.
+
+10) Riesgos, trampas y condiciones de trabajo filosófico  
+El capítulo enumera riesgos concretos: confundir concepto con representación/imagen, reducirlo a proposición lógica, mercantilizarlo (convertirlo en producto) o universalizarlo en un enciclopedismo poskantiano que absorba las ciencias y las artes. También advierte sobre la falsa identificación entre amistad empírica y la “amistad” como figura conceptual. La respuesta normativa de Deleuze es una pedagogía del concepto: enseñar a plantear problemas, escoger componentes, bautizar con gusto léxico y verificar la consistencia interna y las resonancias externas del concepto.
+
+Mapa conceptual (flujo)
+| Momento | Operación | Consecuencia |
+| --- | ---:| --- |
+| Problema planteado en un plano | Elección de componentes + bautismo léxico | Creación de una cifra conceptual (acontecimiento) |
+| Creación (autor/personaje) | Sobrevuelo autorreferente sobre componentes | Endoconsistencia; zonas de indiscernibilidad |
+| Concepto creado | Establecimiento de puentes | Exoconsistencia: integración en el plano con otros conceptos |
+| Persistencia histórica | Reajuste por adición/quita de componentes | Devenir histórico del concepto (mutación) |
+
+No confundir — distinciones frecuentes
+| Pareja a aclarar | Cómo distinguir |
+| --- | --- |
+| Concepto filosófico / proposición científica | Concepto = multiplicidad intensiva, autorreferente; proposición = función referencial con variables. |
+| Plano de inmanencia / método o estado cerebral | Plano = condición abstracta del pensamiento; no es técnica ni psicología. |
+| Personaje conceptual / personaje literario | El primero opera como operador del plano; el segundo es figura narrativa sin necesariamente producir conceptos. |
+| Percepto/afecto (arte) / concepto (filosofía) | Arte → bloques de sensación; filosofía → eventos conceptuales. |
+| Crear / inventar / formar | Crear implica firma y autonomía del concepto; formar o fabricar puede ser mera técnica sin novedad conceptual. |
+
+Esquemas argumentales (accesorio)
+- Esquema básico que sostiene la tesis central  
+  1) Premisa 1: La filosofía busca no repetir sino producir modos nuevos de pensar.  
+  2) Premisa 2: La producción auténtica de pensamiento es creación de conceptos que resuelven problemas en planos determinados.  
+  3) Premisa 3: Los conceptos no son proposiciones ni representaciones; son multiplicidades intensivas con firma.  
+  → Conclusión: La filosofía, entendida correctamente, se define como la disciplina que crea conceptos; su método exige planos, personajes y estilos específicos.
+
+Puente a lo que sigue
+El capítulo 1 instala las herramientas conceptuales necesarias para los desarrollos posteriores: comprender cómo se crea un concepto (procedimientos, ejemplos históricos, técnicas de bautismo) y cómo se instala un plano de inmanencia permitirá analizar en los capítulos siguientes casos concretos, tensiones entre planos y la relación entre filosofía y práctica política (utopía, reterritorialización). El lector debe salir con dos tareas prácticas: (a) poder identificar la cifra y los componentes de un concepto filosófico; (b) aprender a problematizar el plano que lo hizo posible.
+
+Autotest — preguntas para comprobar comprensión
+1. ¿Por qué Deleuze afirma que la filosofía no es contemplación ni mera reflexión?  
+2. Describí la estructura interna de un concepto filosófico: ¿qué son componentes, umbrales y sobrevuelo?  
+3. ¿Qué función cumple la «firma» del autor en la creación conceptual?  
+4. Diferenciá plano de inmanencia y proposición científica con un ejemplo.  
+5. ¿Qué peligros corre la filosofía cuando el «concepto» se convierte en mercancía?
+
+Una página para el examen — lectura rápida y accionable
+- Definición sintética: filosofía = creación de conceptos; concepto = multiplicidad intensiva (componentes heterogéneos + sobrevuelo) → acontecimiento.  
+- Procedimiento para analizar un concepto: identificar problema que lo genera → enumerar componentes → señalar zonas de indiscernibilidad → localizar la firma/estilo → trazar puentes exoconsistentes.  
+- Criterio de valor: un buen concepto abre problemas y produce resonancias útiles en su plano; un mal concepto se limita a enunciar la doxa o a reactivar universales petrificados.
+
+Comentario / dudas y vínculo con la cursada
+Si te quedaron dudas sobre cómo aplicar estos criterios a un ejemplo histórico (p. ej. el cogito, la sustancia, el concepto de voluntad de poder), proponé un concepto concreto y lo trabajamos paso a paso: identificamos sus componentes, buscamos la firma, delimitamos su plano, y evaluamos sus puentes con otros conceptos. Para consultas de la cursada: escribime con la referencia del seminario y la clase.
 
 [src]: ../../bibliografia/teorico/externos/gilles_deleuze/que_es_la_filosofia.md
-[PDF 1][p1]: ../../bibliografia/teorico/externos/gilles_deleuze/que_es_la_filosofia.md#page=1

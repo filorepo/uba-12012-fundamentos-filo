@@ -1,133 +1,116 @@
-## Resumen — Forciniti, «Para leer a Platón», apunte de cátedra (tramo completo)
+## Resumen — Forciniti, Para leer a Platón (apunte de cátedra), fragmento
 
-Fuente: [PDF][src] · <a class="ocr-md" href="../../bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.md"><img src="../../assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · pp. 1–44 ([PDF 1][p1]).  
+Fuente: [Fragmento completo (MD)][src] · pp. …  
 Cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
-Siguiente: Platón, [*Ion*](../platon_i_gredos/platon_ion.md) (teórico U1.1).
+Siguiente: …
 
-### Objetivo
-Plantear y desentrañar tres problemas textuales básicos para leer a Platón —el locus de enunciación (¿quién habla por Platón?), las características de la filosofía platónica (¿es un sistema doctrinario?) y la relación entre los diálogos (¿hay una evolución cronológica?)—, y recorrer las tradiciones interpretativas que ofrecen respuestas (pro‑/anti‑portavoz; sistemática/no‑doctrinaria/tercera vía; evolucionismo/pluralismo/unitarismo), señalando argumentos, variantes y riesgos hermenéuticos que condicionan cualquier lectura responsable del corpus.
+Objetivo — qué pregunta responde este fragmento  
+El apunte aborda el problema hermenéutico central que plantean los diálogos platónicos: ¿desde dónde puede afirmarse con justificación que se habla “en nombre de Platón”? A partir de esa pregunta se clasifican las grandes tradiciones interpretativas, se examinan sus fundamentos y riesgos metodológicos, y se propone una vía intermedia que preserve la relevancia tanto de la forma dramática como de la posibilidad de identificar contenidos filosóficos significativos en los textos.
 
-### Frase‑síntesis (examen)
-No hay acceso directo e inmediato a una “mente platónica” en los diálogos; todo intento de identificarla requiere mediaciones teóricas (portavoz, forma dramática, periodización) cuya justificación hay que evaluar críticamente.
+Frase‑síntesis (examen)  
+La lectura viable de Platón exige reconocer que los diálogos son obras dramáticas anónimas cuya forma condiciona la enunciación, pero que esa condición no impide —siempre que se apliquen criterios hermenéuticos explícitos— extraer contenidos recurrentes y prácticas filosóficas que permiten hablar de una orientación platónica sin transformar el corpus en un tratado monológico.
 
-### Prioridad para aprobar
-| Qué aprender | Nivel de prioridad | Por qué |
+Prioridad para aprobar
+
+| Qué hay que dominar | Por qué importa | Dónde localizarlo en el apunte |
 | --- | ---: | --- |
-| Definir “locus de enunciación” y diferenciar pro‑portavoz / anti‑portavoz | Alta | Es la clave metodológica para atribuir (o no) doctrinas a Platón. |
-| Conocer las tres familias interpretativas sobre la naturaleza de la filosofía platónica | Alta | Determina si se busca sistema doctrinario o lectura performativa. |
-| Entender las posiciones sobre la relación entre diálogos (evolucionismo / pluralismo / unitarismo) | Media‑alta | Afecta datación, coherencia y lectura intertextual. |
-| Reconocer las trampas hermenéuticas más frecuentes (falacia de transparencia, vivisección, circularidad estilométrica) | Alta | Evita errores que desvirtúan la exégesis. |
-| Identificar ejemplos y autores citados (Vlastos, Kraut, Gerson, Nails, Kahn, etc.) | Media | Permite situar argumentos y contestarlos en el examen. |
+| Distinción pro‑portavoz / anti‑portavoz y sus variantes | Determina si se atribuye a un personaje la voz del autor o si la forma dramatizada exige lectura holística | Sección "El problema del locus de enunciación" |
+| Críticas al evolucionismo y a la estilometría | Evitan dataciones y reconstrucciones cronológicas no justificadas | Sección "Evolucionismo, estilometría y la crítica de Nails" |
+| La «tercera vía» (lectura integradora/enactment) | Ofrece herramientas para leer argumento + dramatización sin descontextualizar proposiciones | Sección "Forma, contenido y performatividad" |
+| Conceptos: élenchos, aporía, formas/Ideas, reminiscencia, enactment | Son categorías operativas para analizar diálogos concretos | Definiciones en cada sección y en la "Una página para el examen" |
+| Principios hermenéuticos: holismo, contextualismo, organicismo | Guían la metodología de lectura en la cursada | Secciones "Principios metodológicos" y "Puente a lo que sigue" |
 
-### Recorrido
-Forciniti organiza el apunte alrededor de los tres problemas textuales y despliega las tradiciones que los responden; el avance es deliberadamente crítico: primero formula los problemas, luego presenta las opciones interpretativas y, finalmente, muestra las trampas y las mediaciones necesarias.
+Recorrido
 
-#### 1) Problema: locus de enunciación
-- Punto de partida: Platón no se presenta en primera persona como autor‑personaje; los diálogos son obras dramáticas. ¿Desde dónde se enuncia la “filosofía platónica”?  
-- Tradiciones analizadas:
-  - Pro‑portavoz: supone que algún personaje (normalmente Sócrates o el interlocutor principal) transmite las convicciones de Platón. Dos sub‑familias:
-    - Irrestricta (ej.: Vlastos en su versión fuerte): lo que dice el portavoz = lo que Platón piensa en ese periodo; suele combinarse con evolucionismo.
-    - Restringida (ej.: Rowe, Kraut en variantes): sólo ciertos diálogos/tipos de pasajes o sólo Sócrates son portavoces; se emplean criterios textuales y tipológicos.
-  - Anti‑portavoz: niega la identificación automática autor↔personaje; enfatiza la mimesis dramática y la distancia autor‑personaje (Frede, Kosman, Nails).
-- Argumentos a favor del pro‑portavoz: tradición antigua, utilidad heurística (comprender el corpus como desarrollo intelectual unitario), argumento por el absurdo (si se niega, se abren lecturas insostenibles).  
-- Contraargumentos anti‑portavoz: la forma dialogal, la ironía y la aporía impiden atribuciones directas; recurrir a biografías o testimonios posteriores (Aristóteles, Diógenes Laercio) es problemático.
+### El problema del locus de enunciación
+El apunte parte del reconocimiento formal: Platón no aparece como autor‑personaje con voz propia dentro de la mayor parte de los diálogos, y la forma dialogal crea una distancia entre autor y enunciados. Desde aquí se despliegan dos respuestas contrapuestas. La postura que identifica a un interlocutor principal (especialmente Sócrates) como portavoz del autor adopta dos tonos: una versión irrestricta que equipara sin matices la voz del personaje con la de Platón, y una versión restringida que atribuye a Platón solo algunas declaraciones seleccionadas según criterios hermenéuticos (tipo de diálogo, coherencia con la tradición indirecta, etc.). A favor de esa línea se invocan argumentos históricos (la supuesta influencia de Sócrates), retóricos (la neutralidad que multiplicidad de interlocutores ofrecería a una doctrina) y pragmáticos (es más operativo suponer que Platón quiso enunciar ciertas convicciones). Frente a ello, la alternativa que rechaza la idea de un portavoz único subraya que el diálogo es una forma dramática mimética: la voz que importa es la del conjunto teatral, la puesta en escena y el procedimiento dialéctico; atribuir mecánicamente a un personaje la autoría doctrinal ignora la distancia autor–personaje y la función performativa del texto.
 
-Tabla: mapa de la decisión interpretativa sobre el locus
-| Elección | Criterio central | Consecuencia hermenéutica |
+En este tramo se examinan pasajes y datos textuales que complican la identificación simple: la persistencia de Sócrates en diálogos en los que, por contenido, algunos intérpretes esperarían su sustitución; la ausencia de recursos como la parábasis (usada en la comedia para romper la ficción) en Platón; y el uso, en algunos diálogos tardíos, de otros interlocutores que desplazan a Sócrates (Extranjero de Elea, Timeo, Extranjero ateniense). Estos hechos constituyen dificultades para quienes sostienen una correspondencia inmediata entre personaje y autor.
+
+### La disputa entre sistemática‑doctrinaria y lectura dramática (no‑doctrinal)
+Una tradición larga y potente —desde la vieja Academia hasta buena parte de la historia moderna de la interpretación— reconstruye en Platón un sistema: Formas, teoría del conocimiento por reminiscencia, inmortalidad del alma, implicaciones políticas (gobierno de filósofos). Esa reconstrucción asume que elementos recurrentes en los textos permiten extraer proposiciones doctrinales y ensamblarlas en un sistema coherente. Contra esto, la lectura dramática o no‑doctrinaria sostiene que los diálogos ponen en acto prácticas filosóficas: el significado reside en la experiencia argumentativa, la ironía y el procedimiento, no en proposiciones aisladas. Entre ambos extremos se articula una tercera vía que reclama la integración: reconocer contenidos y regularidades doctrinales sin neutralizar la fuerza performativa del diálogo.
+
+La discusión se ilustra con autores representativos: defensores de la sistematicidad (Ross, Cornford, Irwin) frente a críticos que subrayan la mimésis y la distancia autoral (Nails, Press, Frede, Kosman). Press propone un método de lectura en tres pasos —captar el primer plano argumental, captar el trasfondo dramático y unir ambos en una lectura de enactment— que evita tanto la vivisección doctrinal como la resignación a un vacío proposicional.
+
+### Evolucionismo, pluralismo y unitarismo: cómo relacionar los diálogos entre sí
+Una dimensión esencial del debate es la relación interna del corpus: ¿refleja un desarrollo histórico (evolucionismo), una pluralidad irreductible (pluralismo) o una unidad de conjunto (unitarismo, en sus variantes dramática y doctrinaria)? El evolucionismo clásico distingue etapas temprana, media y tardía, asociando rasgos metodológicos y doctrinales a cada fase: del élenchos socrático a la formulación de las Ideas y a la autocrítica tardía. Críticas agudas (Nails, Thesleff) cuestionan la fiabilidad de los criterios empleados: la estilometría es metodológicamente limitada y la reconstrucción cronológica por contenido adolece de circularidad. El pluralismo reclama tratar cada diálogo como composición autónoma; desde esa perspectiva, las “incompatibilidades” entre textos no son problemas a armonizar, sino indicios de la riqueza y pluralidad de la práctica platónica. El unitarismo dramático (Zuckert y afines) propone otra opción: ordenar los diálogos por la fecha dramática que la propia escena sugiere, leyendo el conjunto como episodios de una narrativa en torno a Sócrates.
+
+El apunte muestra cómo cada opción conlleva costos metodológicos: el evolucionismo a menudo necesita hipótesis ad hoc (revisiones editoriales, secretarios, escuelas) para explicar discontinuidades; la estilometría puede confirmar agrupamientos pero no una secuencia precisa; y el unitarismo dramático corre el riesgo de proyectar una narrativa homogénea sobre textos heterogéneos.
+
+### Críticas metodológicas decisivas: circularidad, falacia de transparencia y doble apertura
+Varias piezas del fragmento convergen en señalar trampas recurrentes. Primero, la circularidad en los métodos de datación estilométrica: la selección de marcadores depende de supuestos sobre direccionalidad estilística que luego “confirmarán” la narrativa elegida. Segundo, la falacia de transparencia, que consiste en suponer que la voz dramática permite leer sin mediación la mente del autor. Tercero, la crítica de Nails al evolucionismo: las categorías analíticas (por ejemplo, Sócrates temprano/medio) funcionan bien como tipos ideales, pero no justifican una cronología precisa ni una atribución doctrinal automática. Como alternativa positiva, Nails propone concebir la obra mediante el principio de doble apertura indefinida: los diálogos tienden a mantener abiertas tanto las conclusiones como los presupuestos, lo que explica la recurrencia de variaciones temáticas sin obligar a una línea evolutiva unívoca.
+
+### Forma, contenido y performatividad: una propuesta integradora para la lectura
+El apunte reclama principios metodológicos explícitos: holismo (leer diálogos como totalidades), contextualismo (situar textos en su marco cultural y discursivo) y organicismo (reconocer la interdependencia de partes). En la práctica hermenéutica, eso se traduce en pasos de lectura: identificar el plano argumental, analizar la escena dramática y evaluar cómo la puesta en escena modifica el sentido de afirmaciones puntuales. Press aporta recursos operativos: cuatro modos de articulación entre lo argumentativo y lo dramático (intensificar, clarificar, contrabalancear, invertir) y ejemplos de cómo un mito, una ironía o un gesto en la escena pueden transformar la fuerza terapéutica o demostrativa de un argumento. González y Mara complementan esto insistiendo en la reflexividad del método: el modo en que se conduce la investigación en el diálogo revela algo sobre la orientación filosófica del autor o de la comunidad académica que produce el texto.
+
+Mapa conceptual (flujo interpretativo)
+
+| Momento problemático | Operación hermenéutica | Consecuencia interpretativa |
 | --- | --- | --- |
-| Pro‑portavoz irrestricta | Identidad portavoz‑autor + evolucionismo | Buscar doctrinas homogéneas y periodizarlas |
-| Pro‑portavoz restringida | Tipología de diálogos / personaje portador | Atribuir a Platón sólo pasajes seleccionados |
-| Anti‑portavoz | Forma dramática / dramatización de escenas | Leer los diálogos como textos miméticos con distancia |
+| Anonimato y forma dialogal | Determinar criterio de locus de enunciación (personaje vs diálogo como conjunto) | Elegir marco: pro‑portavoz (atribución) / anti‑portavoz (holismo) |
+| Contradicciones entre pasajes | Evaluar evidencia (estilométrica, dramática, tradición indirecta) con principios explícitos | Clasificar como afinidad temática, revisión editorial o variación programática |
+| Diálogos aporéticos | Analizar el efecto performativo del cierre aporético | Reconocer enseñanza metodológica / crítica a la sistematización doctrinal |
+| Sustitución de Sócrates | Explorar función del nuevo interlocutor en la escena | Identificar desplazamiento retórico o cambio de práctica filosófica |
 
-#### 2) Problema: ¿qué clase de filosofía es la platónica?
-- Tradición sistemática‑doctrinaria: reconstruye un sistema (Formas, reminiscencia, epistemología, política); tiende a operar junto con posturas pro‑portavoz y, a menudo, con evolucionismo (Gerson, Kraut, Tubinga).
-- Tradición no‑doctrinaria / dramática / escéptica: enfatiza la práctica, el carácter performativo y la apertura aporética de muchos diálogos (Grote, Hyland, Nails). La filosofía aquí es más experiencia, método y modo de vida que proposiciones aisladas.
-- Tercera vía / integradora (Press, González, Mara): sostiene que hay contenidos doctrinarios, pero éstos se manifiestan mediante métodos “en acto” (enactment); la lectura debe integrar argumento y puesta en escena.
+No confundir
 
-#### 3) Problema: relación entre los diálogos
-- Evolucionismo: división clásica en períodos (temprano/SE, medio/SM, tardío); busca cronología y desarrollo doctrinal (Vlastos, Kraut, algunos estilometristas).
-- Pluralismo: cada diálogo es una unidad autónoma; las contradicciones no se armonizan sin pruebas textuales claras (Grote, Nails, Tejera).
-- Unitarismo dramático: hay continuidad narrativa o dramática (p. ej. la historia de Sócrates) que sostiene una unidad distinta de la estricta sistematicidad doctrinal (Zuckert, Shorey).
-- Forciniti destaca que estas soluciones suelen articularse entre sí: pro‑portavoz ↔ sistemática ↔ evolucionismo fue la hegemonía del siglo XX; anti‑portavoz suele ir con lecturas dramáticas o pluralistas.
-
-Tabla resumen (relaciones entre tradiciones)
-| Tradición sobre locus | Tendencia sobre naturaleza | Tendencia sobre relación entre diálogos |
-| --- | --- | --- |
-| Pro‑portavoz (irrestricta) | Sistemática‑doctrinaria | Evolucionismo |
-| Pro‑portavoz (restringida) | Sistemática (selectiva) | Evolucionismo atenuado / pluralismo parcial |
-| Anti‑portavoz | No‑doctrinaria / dramática | Pluralismo o unitarismo dramático |
-| Tercera vía | Integración método/contenido | Puede admitir continuidad sin dogmatismo |
-
-### Conceptos clave (4 niveles)
-Nivel 1 — nociones centrales
-- Locus de enunciación; pro‑portavoz / anti‑portavoz; evolucionismo; pluralismo; sistemática‑doctrinaria.
-
-Nivel 2 — herramientas interpretativas
-- Tipología de diálogos (expositivos/agonísticos; aporéticos); doctrina no‑escrita / escuela de Tubinga; estilometría; fecha dramática.
-
-Nivel 3 — operaciones heurísticas
-- Falacia de transparencia; vivisección (lectura por fragmentos); doble apertura indefinida (double open‑endedness); enactment / performatividad.
-
-Nivel 4 — riesgos y controles críticos
-- Dependencia de testimonios indirectos; circularidad metodológica en estilometría; biografismo apresurado; selección ad hoc de pasajes para armonizar teorías.
-
-### No confundir
-| Lo que se confunde frecuentemente | Qué es en realidad |
+| Conceptos que se confunden | Distinción operativa |
 | --- | --- |
-| Autor Platón = voz de Sócrates en el diálogo | Identidad problemática: personaje dramático ≠ autor sin mediación |
-| Estilometría → cronología segura | Agrupa afinidades estilísticas; no prueba orden cronológico absoluto |
-| Aporía = ausencia total de contenido filosófico | Aporía puede ser método crítico con implicaciones doctrinales, no mero vacío |
-| Doctrina «no‑escrita» = prueba categórica de sistema | Testimonios orales requieren verificación crítica; son mediaciones históricas |
+| Pro‑portavoz irrestricta vs pro‑portavoz restringida | La irrestricta atribuye todo al autor; la restringida aplica criterios para autorizar atribuciones |
+| Autor ↔ personaje vs personaje ↔ argumento | Separar la relación autoral (identidad/enunciación) de la responsabilidad por una conclusión dentro del drama |
+| Estilometría (afinidad) vs cronología precisa | Agrupamiento estilístico no implica orden cronológico inequívoco |
+| Aporía como fracaso vs como estrategia pedagógica | Un cierre aporético puede ser una provocación para filosofar, no un defecto expositivo |
 
-### Esquemas argumentales (accesorio)
-1. Argumento pro‑portavoz (simplificado)
-- P1: Platón escribe diálogos y utiliza recurrentemente a Sócrates/interlocutores.
-- P2: Las repeticiones temáticas y metodológicas sugieren coherencia intencional.
-- P3: Testimonios antiguos y continuidad de preocupaciones apoyan atribuciones.
-- C: Es razonable atribuir a Platón las posiciones centrales expresadas por portavoces (en ciertos diálogos/periodos).
+Esquemas argumentales (accesorio)
 
-2. Contraargumento anti‑portavoz (simplificado)
-- P1: Los diálogos son obras dramáticas con ironía, personajes y aporías.
-- P2: La presencia del método socrático y finales aporéticos impide leer conclusiones como doctrinas firmes.
-- P3: Testimonios y biografías posteriores pueden distorsionar las intenciones literarias.
-- C: No es justificable atribuir sin más a Platón las proposiciones en boca de sus personajes; se requieren mediaciones y criterios textuales.
+- Versión simplificada del argumento pro‑portavoz restringido  
+  1) Premisa 1: Cuando un diálogo presenta exposiciones sistemáticas y rasgos expositivos (hiperegéticos), es más plausible que el autor respalde esos contenidos.  
+  2) Premisa 2: Algunos diálogos muestran dichos rasgos de modo estable (ej.: República en ciertos pasajes).  
+  3) Conclusión: En esos casos, con cautela y bajo criterios explícitos, se atribuirán ciertas afirmaciones a Platón.
 
-Tabla de polaridades (breve)
-| Polo | énfasis |
-| --- | --- |
-| Forma / drama | distancia autor↔personaje; performatividad |
-| Contenido / sistema | continuidad doctrinal; atribución de tesis |
+- Crítica tipo Nails a la periodización evolucionista  
+  1) Premisa 1: Las inferencias cronológicas deben apoyarse en evidencias independientes y no circulares.  
+  2) Premisa 2: La estilometría y la reconstrucción por contenido suelen depender de supuestos que ya presupone el evolucionismo.  
+  3) Conclusión: Las periodizaciones estrictas (SE vs SM con separación tajante) no están justificadas como verdades históricas; mejor hablar de afinidades y variaciones.
 
-### Puente a lo que sigue
-Este apunte es la base metodológica para leer cualquier diálogo en la práctica: antes de interpretar un pasaje, determine (1) si su criterio de atribución es pro‑o anti‑portavoz; (2) si prioriza forma o contenido; (3) qué pruebas textuales o externas admite como válidas. Para el práctico: aplicar estas distinciones a un pasaje (p. ej. Fedón, República o Parménides) y justificar la estrategia interpretativa.
+Puente a lo que sigue  
+Para aplicar estos criterios en la práctica de lectura de la cursada conviene: (a) seleccionar diálogos test donde contrastar enfoques (por ejemplo, Apología/Fedón vs República vs Parménides/Timeo); (b) practicar el método en tres pasos propuesto por Press; (c) comparar lecturas que favorecen la atribución doctrinal con lecturas que privilegian la puesta en acto; (d) revisar testimonios antiguos (Aristóteles, Diógenes Laercio) con cuidado crítico.
 
-### Autotest
-1. ¿Qué es la “falacia de transparencia”? — Creer que la forma dialogal permite acceder de modo directo a la mente del autor.  
-2. Diga dos argumentos a favor del pro‑portavoz. — (i) tradición testimonial antigua; (ii) heurística de coherencia doctrinal.  
-3. ¿Qué problema plantea la estilometría? — Puede agrupar por estilo pero su selección de variables es a menudo circular para confirmar hipótesis cronológicas.  
-4. Explique “double open‑endedness” en una frase. — La obra platónica mantiene abiertas tanto las conclusiones argumentativas como las asunciones de partida.  
-5. ¿Cómo entiende la tercera vía la relación entre argumento y drama? — Como una relación integrada: las doctrinas aparecen encarnadas en métodos y puestas en escena (enactment).  
-6. Mencione una trampa al usar testimonios antiguos. — Tomarlos como prueba directa de intención autoral sin evaluar fiabilidad y distancia histórica.
+Autotest (para comprobar comprensión rápida)
 
-Respuestas esperadas (breves): ver líneas de cada pregunta.
+1. ¿Qué pregunta central plantea el problema del locus de enunciación?  
+   - Respuesta: Desde qué instancia del texto (personaje, diálogo como forma, tradición indirecta) puede decirse que Platón “habla”.
 
-### Una página para el examen
-- Problema central: no hay autor‑voz explícita en los diálogos; hay que decidir cómo y cuándo atribuir afirmaciones a Platón.  
-- Tres problemas textuales: locus de enunciación; naturaleza de la filosofía platónica; relación entre diálogos.  
-- Tradiciones principales:
-  - Pro‑portavoz (irrestricta/restringida): atribuyen a un portavoz la voz de Platón; suelen reconstruir doctrinas y aceptar evolucionismo.
-  - Anti‑portavoz: enfatiza la forma dramática, la ironía y la aporía; desconfía de atribuciones directas.
-  - Tercera vía: integra contenido y forma; reconoce doctrinas encarnadas en métodos performativos.  
-- Relación entre diálogos:
-  - Evolucionismo: períodos (temprano, medio, tardío) con rupturas doctrinales.
-  - Pluralismo: cada diálogo es autónomo; las discrepancias no se armonizan sin evidencia.
-  - Unitarismo dramático: unidad narrativa/dramática (Sócrates como hilo).  
-- Riesgos metodológicos claves: vivisección de textos, falacia de transparencia, circularidad estilométrica, biografismo.  
-- Qué defender en el examen: explicitar la estrategia interpretativa antes de atribuir tesis a Platón; usar criterios textuales (tipología, coherencia interna, funciones dramáticas) y valorar testimonios externos con cautela.
+2. ¿En qué se diferencian la versión irrestricta y la restringida del pro‑portavoz?  
+   - Respuesta: La irrestricta atribuye todo lo dicho por el interlocutor principal al autor; la restringida solo atribuye cuando concurren criterios hermenéuticos justificatorios.
 
-### Comentario / dudas + vínculo con la cursada
-Comentario breve: Forciniti ofrece un marco crítico y práctico; no impone una solución, sino que enseña a pesar y justificar mediaciones hermenéuticas. Dudas frecuentes en el práctico suelen ser: “¿puedo asumir que Sócrates dice lo que Platón piensa en X pasaje?” — respuesta: sólo si explicitas y justificas los criterios (tipo de diálogo, lugar retórico, consistencia con otros pasajes, testimonio fiable). Para las consignas del práctico, aplicá la matriz locus/naturaleza/relación tratada aquí y consigná las evidencias textuales.  
-Vínculo con la cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md).
+3. ¿Qué es la falacia de transparencia?  
+   - Respuesta: Suponer que la voz dramática permite leer sin mediación la mente del autor.
 
-[src]: ../../bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.pdf
-[p1]: ../../bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.pdf#page=1
+4. ¿Qué riesgo metodológico principal se asocia a la estilometría?  
+   - Respuesta: Circularidad en la selección de variables y la suposición de un desarrollo lineal de estilo.
+
+5. ¿Qué aporta la noción de enactment a la lectura de un diálogo?  
+   - Respuesta: Permite integrar argumento y puesta en escena para entender qué efectos pretende producir el texto.
+
+6. Mencione dos criterios que usa la tradición restringida para atribuir afirmaciones a Platón.  
+   - Respuesta: Tipo de diálogo (expositivo vs agonístico) y coherencia con la tradición indirecta.
+
+7. ¿Qué propone la “doble apertura indefinida” de Nails?  
+   - Respuesta: Que los diálogos mantienen abiertas conclusiones y presupuestos, favoreciendo variación y pluralidad más que un sistema cerrado.
+
+8. ¿Qué principio hermenéutico evita extraer proposiciones aisladas?  
+   - Respuesta: Holismo (leer el diálogo como totalidad).
+
+Una página para el examen (síntesis operativa)
+
+- Problema central: identificar el locus de enunciación en los diálogos platónicos.  
+- Opciones principales: atribuir a un personaje (pro‑portavoz), atribuir al diálogo como forma (anti‑portavoz), o combinar ambas (tercera vía).  
+- Herramientas de evaluación: distinguir tipo de diálogo, examinar la escena dramática, contrastar con la tradición indirecta, exigir evidencias externas antes de aceptar cronologías.  
+- Peligros a evitar: leer diálogos como tratados monológicos; aplicar estilometría sin criterio; proyectar una cronología doctrinal sin pistas independientes; seleccionar pasajes para proteger una hipótesis previa.  
+- Procedimiento recomendado (resumido): 1) identificar el plano argumental; 2) analizar la puesta en escena; 3) integrar ambos niveles preguntando por la función performativa del texto; 4) ser explícito sobre la tradición interpretativa adoptada.
+
+Comentario / dudas y vínculo con la cursada  
+Si quedan dudas sobre la aplicación práctica de estas distinciones, conviene traer a clase un pasaje corto (Apología, Fedón, República o Parménides) y practicar la lectura en tres pasos. Para recursos adicionales y guías de trabajo, consultá la carpeta de la materia en [README Fundamentos](../../README.md).
+
+[src]: ../../bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.md

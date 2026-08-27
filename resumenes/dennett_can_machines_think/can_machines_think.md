@@ -1,149 +1,131 @@
-## Resumen — Dennett, "Can Machines Think?", completo
+## Resumen — Can Machines Think?, Daniel C. Dennett (ensayo completo)
 
-Fuente: [PDF/EPUB][src] · pp. completo ([PDF 1][p1]).
-Cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).
-Siguiente: —
+Fuente: [Fragmento completo (MD)](../../bibliografia/practica/dennett_can_machines_think.md) · pp. 1–22.  
+Cursada: [README Fundamentos](../../README.md) · [Bibliografía](../../BIBLIOGRAFIA.md) · [Cronograma](../../CRONOGRAMA.md) · [programa 2026](../../administracion/programa/programa_2026.pdf).  
+Siguiente: ../../BIBLIOGRAFIA.md
 
-### Objetivo
-El texto examina la fuerza epistemológica y las trampas prácticas del Test de Turing (el “juego de imitación”) como criterio público para juzgar si una máquina piensa. Dennett reconstruye la propuesta de Turing, analiza variantes y objeciones históricas y contemporáneas, evalúa ejemplos concretos de programas que simulan rasgos psicológicos, y propone criterios y prácticas para aplicar una versión no trivial del test. La interrogación profunda que guía el ensayo es: ¿qué merece contarse como evidencia de pensamiento en una máquina, y cómo podemos distinguir comprensión genuina de meras fachadas o trucos?
+Objetivo — ¿qué pregunta aborda este texto y qué hace el autor?
+Dennett toma la estrategia de Alan Turing como punto de partida para preguntar no si las máquinas "pueden pensar" en abstracto, sino cuánto exige, en la práctica, atribuir pensamiento a un sistema: reconstruir la fuerza del Test de Turing, mostrar por qué versiones recortadas llevan a sobreestimaciones engañosas y extraer consecuencias filosóficas y sociales sobre cómo debemos evaluar sistemas de IA. El ensayo combina análisis conceptual, ejemplos técnicos (programas concretos) y reflexiones prácticas sobre usos y abusos del test.
 
-### Frase‑síntesis (examen)
-El Test de Turing, correctamente entendido y administrado sin restricciones artificiosas, es una prueba epistemológica severa y práctica para atribuir pensamiento; pero versiones simplificadas, jueces poco inquisitivos o sistemas “Potemkin” conducen a sobreestimaciones engañosas.
+Frase-síntesis (examen)
+El Test de Turing, si se aplica en su forma no restringida, es extraordinariamente severo y predictivo respecto de la capacidad general de una máquina para comportarse como un agente inteligente; las versiones debilitadas y las fachadas especializadas inducen a sobrevaloraciones peligrosas.
 
-### Prioridad para aprobar
-| Qué hay que saber | Por qué importa |
-| --- | --- |
-| El juego de imitación (estructura y variante de Turing) | Es el núcleo del argumento: entender sus reglas y la sustitución máquina/humano es condición necesaria para cualquier evaluación posterior. |
-| Distinción test no restringido vs. test restringido | Explica por qué muchas refutaciones no afectan al núcleo de la propuesta y por qué algunas “victorias” de máquinas son irrelevantes. |
-| Explosión combinatoria y por qué desacredita el prestocking | Permite ver por qué la búsqueda tabular no es una vía factible para “engañar” al test a escala humana. |
-| Ejemplos: LUNAR, PARRY, CYRUS, MYCIN, PROSPECTOR | Sirven para contrastar especialización práctica y simulación teórica; permiten detectar fallos típicos. |
-| Quick‑probe assumption y Potemkin villages | Claves para entender por qué juicios rápidos generan errores epistemológicos. |
-| Recomendaciones metodológicas para una prueba robusta | Útil para diseñar sondeos que efectivamente discriminen comprensión de mera imitación. |
+Prioridad para aprobar
+| Elemento clave | Qué hay que poder explicar | Cómo se demuestra en un examen |
+| --- | ---: | --- |
+| Idea básica del Test de Turing | En qué consiste el juego de la imitación y por qué Turing lo propone como sustituto operativo de "¿pueden pensar las máquinas?" | Describir el juego y justificar la apuesta de Turing (pantalla/teletipo; juez; indistinción). |
+| Quick-probe assumption | Por qué el éxito en el test predice competencia amplia | Explicar relación: pasar el test implica manejo de muchos dominios (lenguaje, cultura, sentido común). |
+| Riesgo de versiones recortadas | Cómo restricciones temáticas o vocabulares hacen el test vulnerable a trucos de almacenamiento o especialización | Dar ejemplos (LUNAR, PARRY, versiones limitadas de vocabulario) y explicar por qué fallan como pruebas generales. |
+| Facade / Potemkin systems | Qué son y por qué engañan a usuarios no críticos | Identificar características (tesauros parciales, reglas finitas, falta de conocimiento causal) y consecuencias prácticas. |
+| Combinatorial explosion y diseño inteligente | Por qué evitar explosiones combinatorias es marca de inteligencia y por qué la velocidad/espacio no bastan | Explicar la dificultad de "prepackear" comportamientos y por qué un diseño que la evite indica competencia real. |
+| Distinción norma/ética | Riesgo social de sobrestimar IA y medidas prácticas de cautela | Enumerar propuestas de Dennett: rutinas de demostración de fallas, formación de usuarios, estándares de publicidad. |
 
-### Recorrido
-A continuación se reconstruye el movimiento del texto sección por sección. Para cada unidad: tesis local, razones y transiciones, ejemplos y objeciones.
+Recorrido — lectura guiada sección por sección
 
-#### 1. Introducción: el juego de imitación y la pregunta reformulada
-Tesis local: Cambiar la pregunta “¿pueden las máquinas pensar?” por el juego de imitación (Test de Turing) convierte una disputa etérea en un criterio público y puesta a prueba realista.
-Razones: La pregunta original es ambigua (filosófica, psicológica, lingüística); Turing propone un experimento comunicacional —un juez interroga por teletipo a dos interlocutores, uno hombre y uno mujer; en la variante, una máquina sustituye a uno de ellos— cuya metodología evita apelar a introspección privada y exige comportamiento diferencial verificable.
-Transición: La introducción establece que el valor del test no es definitorio en sentido conceptual sino epistemológico: pasar el test proporciona evidencia fuerte de pensamiento. El autor anticipa objeciones relacionadas con la identidad de procesos (no exige pensar exactamente como humanos).
+El juego de la imitación y su intención práctica  
+Dennett arranca recordando la formulación de Turing: un juego entre dos humanos y un juez, trasladado a la situación en que uno de los participantes es una máquina. La criba —la pantalla/teletipo— elimina pistas irrelevantes (sexo, aspecto físico) y concentra la evaluación en la capacidad conversacional. Turing propone el juego como una solución práctica para parar la discusión metafísica sobre "pensar": en lugar de debatir definiciones, aceptar que si algo puede pasar la prueba con regularidad, merece la etiqueta de "pensante".
 
-Ejemplos/precisiones: descripción minuciosa del juego: tres participantes, preguntas libres por escrito (teletipo), objetivo del juez distinguir humano/máquina o hombre/mujer según la variante.
+La severidad real del Test: la supuesta vacuidad no lo es  
+Muchos críticos subestiman el test porque no imaginan cuán exigente puede ser la conversación sembrada de interrogantes esporádicos, culturales o de conocimiento del mundo. Dennett reintroduce la llamada quick-probe assumption: la idea de que ganar el juego exige competencias que se proyectan a un vasto conjunto de tareas inteligentes. Si un sistema puede mantener conversación abierta, lidiar con ambigüedades y responder apropiadamente a chistes o historias locales, eso tiende a implicar una competencia distribuida muy amplia.
 
-#### 2. Naturaleza del test: prueba unidireccional y asunción de sondeo rápido (quick‑probe)
-Tesis local: El Test de Turing es una prueba unidireccional: el éxito proporciona evidencia positiva; el fracaso no demuestra la inexistencia de inteligencia. Además, el test actúa como “sondeo rápido” —respuestas positivas robustas predicen competencias más amplias— si y solo si el sondeo es suficientemente variado e inesperado.
-Razones: Si una máquina ordenada responde correctamente a una amplia gama de preguntas humanas, incluyendo sondeos imprevistos, la hipótesis de que opera por tablas exhaustivas o trucos locales se vuelve implausible por razones prácticas (coste y explosión combinatoria).
-Transición: Esto lleva a distinguir entre versiones del test: la no restringida (teóricamente relevante) y las restringidas o “aguadas” (teóricamente inadecuadas).
+Lenguaje natural y conocimiento del mundo: el caso Winograd  
+Para mostrar la tensión entre gramática y sentido común, Dennett reproduce el ejemplo de Winograd: dos oraciones idénticas salvo por un verbo y la interpretación del pronombre "they". La resolución correcta exige conocimiento sobre cómo operan comités, grupos y contextos sociales. El punto es que competencia lingüística superficial (gramática) no basta; hace falta una base de conocimiento del mundo para desambiguar y actuar inteligentemente.
 
-Ejemplos: la insistencia en permitir cualquier pregunta humana; el “chiste del irlandés” o preguntas culturales imprevisibles como detonantes que una fachada fallaría.
+Humor y cultura: por qué el juez puede exigir interpretación social  
+El ejemplo del chiste del irlandés y el genio muestra que incluso entender (o simular entender) un chiste requiere sensibilidad hacia la psicología y la cultura humanas. Un juez sagaz puede explotar este tipo de sondeos para revelar si el interlocutor tiene acceso a conocimiento social no trivial. Por eso Turing permitió preguntas “no acotadas”: la libertad del juez fortalece el test.
 
-#### 3. Contraejemplos y objeciones clásicas (Lady Lovelace, conciencia, etc.)
-Tesis local: Muchas objeciones sacadas de la tradición filosófica (Lady Lovelace: las máquinas sólo hacen lo que les programan; argumentos sobre conciencia privada) no refutan la fuerza práctica del test cuando se entienden bien.
-Razones: La objeción de Lady Lovelace apunta a la creatividad y auto‑generación de novedad; Dennett responde que la capacidad de producir respuestas no previstas por el programador puede existir en máquinas con aprendizaje y estructuras complejas. Sobre la conciencia privada, Dennett mantiene que la ausencia de una “sede” visible en un cráneo o en circuitos no es un argumento decisivo: la evidencia comportamental sigue siendo relevante.
-Transición: Estas reflexiones introducen el problema de las apariencias: ¿puede una máquina pasar el test sin “pensar en serio”? Ahí entran las distinciones entre vehículos de simulación y procesos explicativos.
+Comparación con pruebas alternativas: por qué la mayoría son peores  
+Dennett contrasta el Test de Turing con pruebas alternativas: ajedrez, resolver conflictos políticos, robar las joyas de la corona. Los compromisos: ajedrez es un talento aislable (no predictivo); resolución política es imprecisa e irrepetible; robar es costoso y éticamente problemático. El test de Turing mantiene un balance de repetibilidad, claridad de criterio y severidad diagnóstica que lo hace difícil de mejorar como prueba filosófica operativa.
 
-Ejemplos/objeciones: metáfora del cráneo vacío vs. chips; discusión de “autoconsciencia fenomenal” frente a autoconsciencia funcional.
+Operationalismo y la apuesta estadística razonable  
+El autor rechaza una lectura estricta operacionalista y muestra por analogía la "Dennett test" de la ciudad: definir algo por una batería representativa de logros. Los tests operativos son útiles siempre que la probabilidad de falsos positivos sea irrelevante en la práctica; Turing contaba con que esa probabilidad fuera astronómica salvo juegos de trampa maliciosos. La discusión introduce la conciencia de que se apuesta por el sentido común y por la improbabilidad de conspiraciones para crear falsos positivos.
 
-#### 4. Sistemas especialistas y modelos teóricos: duelos empíricos (LUNAR, PARRY, MYCIN, PROSPECTOR, CYRUS)
-Tesis local: Los sistemas que han mostrado éxitos parciales ilustran la diferencia entre competencia localizada y comprensión general; la experiencia con estos programas permite precisar cómo y por qué se engaña a observadores poco exigentes.
-Razones: Los sistemas expertos (MYCIN, PROSPECTOR) demuestran poder práctico en dominios cerrados; los modelos teóricos (PARRY, CYRUS) muestran cómo simular rasgos psicológicos para explorar teorías, pero tienden a colapsar fuera de su nicho.
-Transición: A partir de estos casos Dennett extrae criterios para sondear límites y evitar conclusiones apresuradas.
+La amenaza de la especialización: LUNAR y los sistemas de temática cerrada  
+Dennett examina programas como LUNAR (consultor sobre rocas lunares) para mostrar cómo sistemas que funcionan espléndidamente en dominios acotados pueden revelarse absurdos fuera de su nicho. Un experto humano sobre luna-rocas sabe mucho más que geología; la prueba muestra que la especialización potente no equivale a comprensión general. Esto resalta la diferencia entre rendimiento restringido y competencia amplia.
 
-Ejemplos detallados:
-- LUNAR (William Woods): programa en inglés que responde a preguntas geológicas lunares con alto grado de acierto; falla cuando se le pregunta fuera del dominio geológico o sobre implicaciones sociales/valorativas.
-- PARRY (Kenneth Colby): simulador de paranoia; en pruebas con psiquiatras, éstos no distinguieron entre PARRY y pacientes reales cuando el diálogo se ciñó al marco clínico; al salir del molde, PARRY muestra fórmulas repetitivas y respuestas completamente fuera de contexto.
-- CYRUS (Schank/Kolodner): modelo de memoria episódica que puede responder con frases factuales («En un palacio en Arabia Saudita el 23 de septiembre de 1978») pero colapsa cuando debe vincular categorías conceptuales (p. ej., sexo de una figura política) o representar eventos inesperados como una “dimisión”.
+PARRY y la simulación psiquiátrica: la ilusión de pasar la prueba  
+El caso PARRY ilustra cómo simular un comportamiento clínico específico puede engañar a expertos si éstos se retienen de hacer preguntas dislocadoras por razones éticas o de práctica profesional. PARRY modela la estructura del pensamiento paranoide —con reglas, símbolos, un diccionario— pero carece de la masa de conocimiento del mundo que un paranoico humano acumula. La prueba de Colby funcionó cuando los jueces se atuvieron a interacciones "típicas"; en un Turing test amplio y sin restricciones PARRY sería desenmascarado.
 
-Conclusión de la sección: estos programas son didácticos: enseñan qué son las fachadas (Potemkin villages) y qué interrogantes deben usarse para descubrirlas.
+CYRUS y la fragilidad ante lo inusitado  
+El proyecto CYRUS (memoria y actualización automática sobre Cyrus Vance) muestra otra cara: sistemas que pueden responder correctamente miles de preguntas fallan ante una anomalía (resignación repentina) porque sus esquemas son estrechos y se basan en estereotipos profesionales. La arquitectura de memoria y representación es deliberadamente ligera y optimizada para los tipos de evento esperables; eso produce fragilidad cuando emergen sucesos no previstos.
 
-#### 5. Potemkin villages, prestocking y table‑lookup: la explosion combinatoria
-Tesis local: Las estrategias de “prestocking” o “table lookup” (almacenar respuestas posibles y seleccionarlas) son teóricamente concebibles pero prácticamente inviables por la explosión combinatoria; por tanto, pasar el test de manera robusta es buena evidencia de un diseño que evita esa explosión.
-Razones: El espacio de conversaciones humanas —incluso bajo restricciones limitadas (Basic English, frases cortas)— crece a tasas enormes (referencia heurística a cifras astronómicas). Mantener una tabla exhaustiva sería impagable en memoria y en gestión de combinaciones; además, estas soluciones no explican coherencia narrativa y continuidad de identidad.
-Transición: Este punto cimenta la defensa de la fuerza inductiva del test: no porque sea una definición operativa sino porque un pasador robusto falsaría hipótesis alternativas con enorme costo práctico.
+Expert systems, fachadas Potemkin y economía de diseño  
+Dennett generaliza: la mayoría de los grandes programas de IA son fachadas cuidadosamente construidas (Potemkin villages): funcionan allí donde se les ha preparado y fallan en lo imprevisto. Por razones de coste y de objetivos de diseño, se rellenan solo las partes que se esperan probar. Esto genera riesgos prácticos: usuarios tienden a asumir comprensión general y no interrogan los límites del sistema; los diseñadores, en su enfoque constructivo, a menudo no detectan defectos sutiles.
 
-Ejemplos: cálculos heurísticos (Haugeland) del número de conversaciones posibles; la parodia de la Chamber of Commerce contratando músicos y alquilando cuadros para “pasar” un test local.
+Combinatorial explosion y la marca de inteligencia práctica  
+Un punto técnico y filosófico central es la combinatorial explosion: el número de interacciones posibles, aun bajo vocabularios y límites estrictos, es astronómico. La simple estrategia de "almacenar respuestas" se vuelve inviable; por eso Dennett adopta la intuición de Newell y Simon: una característica de la inteligencia es evitar la explosión combinatoria mediante heurísticas, abstracciones y estrategias de control. Un diseño que controle la explosión revela una estructura mental genuinamente inteligente, aunque no sea humana en sus entrañas.
 
-#### 6. Trampas prácticas: jueces, reglas restringidas y concursos (Loebner)
-Tesis local: Las reglas y circunstancias de evaluación (jueces, formato del concurso) pueden invalidar la capacidad discriminatoria del test; concursos mal diseñados premian trucos y espectáculo.
-Razones: Si los jueces están condicionados (p. ej., psiquiatras que evitan preguntas que podrían herir a un paciente o jueces juguetones), o las reglas restringen el vocabulario/longitud, es fácil crear falsos positivos y negatives. La jurisdicción social de los concursos (público, expectativa de show) incentiva atajos.
-Transición: A partir de la experiencia con Loebner y concursos parecidos, Dennett propone reformas metodológicas para devolver severidad al experimento.
+Recomendaciones prácticas: cómo evitar sobreestimaciones  
+Para mitigar errores sociales de atribución de inteligencia, Dennett propone tres medidas prácticas: (1) no aceptar versiones recortadas del test como equivalentes al test irrestricto; (2) exigir a sistemas demostraciones públicas de sus fallos conocidos (rutinas de demostración de limitaciones); (3) formar a los usuarios para que prueben exhaustivamente los límites y no confíen en interfaces antropomórficas.
 
-Ejemplos empíricos: Loebner Prize (1991–1996): diseño con terminales y 15 minutos por conversación; confederados humanos actuando, jueces confundidos, y ganadores que consiguieron impresiones superficialmente convincentes.
+Conclusiones filosóficas y sociales  
+Dennett reconoce dos conclusiones complementarias. Filosóficamente: no hay argumento a priori convincente contra que una máquina pase el test; si alguna pasa, la comunidad debería considerarla teóricamente "pensante". Prácticamente: la proliferación de versiones atenuadas y la tendencia humana a asumir comprensión general convierten la sobreestimación de sistemas IA en un problema social real que requiere educación, regulación de la publicidad técnica y prácticas de auditoría.
 
-#### 7. ¿Qué hace robusto a un pasador del test?: criterios operativos y recomendaciones
-Tesis local: Para que el Test de Turing sea teóricamente relevante debe aplicarse sin restricciones, con libertad temática, posibilidad de sondeos inesperados, y criterios de evaluación que penalicen trucos superficiales.
-Razones: Solo así se hacen implausibles y detectables las estrategias de fachada (especialización temática, almacenamiento exhaustivo, respuestas estereotipadas). Además, una adecuada documentación del diseñador (rutinas de demostración de fallos) y la enseñanza a los usuarios para sondear límites reducen riesgos sociales y epistemológicos.
-Transición: Las recomendaciones prácticas concluyen la discusión empírica y abren el postscript de reflexión normativa.
+Postscript 1985 — Ojos, oídos, manos e historia: ¿necesarios para pensar?
+Dennett revisita su propia defensa de la necesidad de la encarnación y la historia biográfica para el pensamiento completo: ojos, oídos, manos y una biografía de aprendizaje parecen condiciones relevantes para muchas formas de comprensión humana. Sin embargo, argumenta que si estas condiciones fueran conceptualmente necesarias, entonces nada podría pasar el test sin poseerlas; por el contrario, la aplicación rigurosa del Test de Turing implicaría, indirectamente, que cualquier máquina que ganara lo suficiente tendría que haber incorporado, de alguna manera, esas cualidades o sus equivalentes funcionales. Frente a la hipótesis de un ser creado "instantáneamente" con competencia humana, Dennett responde que sería un milagro empírico comparable a afirmar hielo duro a temperatura ambiente: no una contradicción conceptual, sino una anomalía científica.
 
-Lista de recomendaciones explícitas:
-1. No acotar vocabulario ni longitud arbitrariamente.
-2. Incluir preguntas “fuera de lo corriente” (culturales, chistes, valorativos).
-3. Permitir experimentos conversacionales por parte del juez.
-4. Evaluar consistencia narrativa y sensibilidad social, no sólo corrección factual.
-5. Exigir transparencia del diseñador sobre límites conocidos y modos de fallo.
-
-#### 8. Limitaciones del test como herramienta científica
-Tesis local: El Test de Turing no sustituye a la investigación teórica y psicológica: es una herramienta epistemológica para adjudicar evidencia, no una teoría explicativa de los mecanismos del pensamiento.
-Razones: Saber que una máquina “pasó” no dice qué procesos internos lo producen; para ciencia se requieren análisis de estructuras, causalizaciones y modelos que expliquen por qué se obtienen esas conductas.
-Transición: Dennett reconcilia la utilidad práctica del test con la necesidad de teorías más finas; por eso apoya su uso como criterio público más que como receta científica única.
-
-#### 9. Conclusión y postscript (reflexiones finales)
-Tesis local: Con todos los matices, Dennett defiende la fuerza del Test de Turing no restringido como prueba epistemológica; advierte, sin embargo, contra la operacionalización ingenua y el espectáculo público que trivializa la prueba.
-Razones: La improbabilidad práctica de fraudes a gran escala, unida a la capacidad de las máquinas con aprendizaje para producir respuestas no previstas, hace verosímil que pasar el test sea evidencia de pensamiento. No obstante, la ciencia necesita análisis internos y no meras certificaciones.
-Cierre: Recomendaciones de transparencia, formación crítica de usuarios y diseño de pruebas técnicas complementarias antes de exhibiciones públicas.
+Postscript 1997 — Lecciones del Loebner Prize
+Dennett relata su experiencia con la organización de las competencias de Loebner: la versión restringida del test (para hacer un concurso viable) produjo falsos positivos y juicios equivocados porque las reglas limitaron las investigaciones de los jueces. Observa que la competencia atrajo principalmente programas de aficionados y trucos coloridos, y sugiere un diseño alternativo que incluya "figuras técnicas" (pruebas teóricas) como filtro previo para evitar que la ronda pública se convierta en simple espectáculo. La lección metodológica es clara: si el objetivo es científico, no hay que confundir showmanship con rigor.
 
 Mapa conceptual (flujo)
-| Momento / problema | Operación diagnóstica | Consecuencia epistemológica |
-| --- | ---:| --- |
-| Pregunta ambigua “¿pueden pensar?” | Reformulación como juego de imitación (Test de Turing) | Pasa de cuestión metafísica a criterio público verificable |
-| Resultado positivo en test restringido | Examinar posibilidad de especialización o table‑lookup | Sospecha de Potemkin village; requiere sondeos fuera de dominio |
-| Resultado positivo en test no restringido | Evaluar plausibilidad de fraude por costo/explosión combinatoria | Evidencia fuerte a favor de pensamiento; obliga a teorías internas |
-| Jueces con reglas/limitaciones | Distorsión de la prueba (falsos positivos/negativos) | Necesidad de reglas abiertas y documentación de fallos |
-| Sistemas expertos exitosos | Comparación entre rendimiento especializado y comprensión general | Diseñar sondeos limítrofes que expongan colapsos conceptuales |
-
-### No confundir
-| Distinción | Qué es | Por qué suele confundirse |
+| Momento | Operación | Consecuencia |
 | --- | --- | --- |
-| Test no restringido vs. restringido | No restringido: libertad temática y sondeos; restringido: vocabulario/tiempo/temas acotados | Los éxitos en versiones restringidas se interpretan a veces como iguales al test original |
-| Capacidad conversacional vs. pensamiento humano | Capacidad para sostener diálogo coherente vs. procesos fenomenales o idénticos al cerebro humano | Antropomorfización y atribución apresurada de estados internos |
-| Simulación teórica vs. sistema práctico | Modelos que exploran procesos mentales vs. sistemas expertos para tareas concretas | Ambos pueden parecer “inteligentes” pero por razones distintas |
-| Falsos positivos por fraude local vs. evidencia de diseño inteligente | Trucos locales o coordinación social vs. diseño que efectivamente evita explosión combinatoria | Los observadores no técnicos privilegian la impresión sobre el análisis causal |
+| Propuesta de Turing | Sustituir debate conceptual por prueba práctica (juego de la imitación) | Permite evaluación operativa de "pensar" sin definiciones metafísicas |
+| Libertad del juez | Permitir cualquier pregunta, sin límites temáticos | Test predictivo: exige competencia amplia y conocimiento del mundo |
+| Versiones restringidas | Limitar vocabulario, temas o duración | Vulnerabilidad a almacenamiento, especialización y engaños |
+| Economía del diseño de IA | Construir solo lo que será observado | Sistemas robustos en nichos; frágiles ante lo inesperado (Potemkin) |
+| Combinatorial explosion | Amplia cantidad de interacciones posibles | Necesidad de heurísticas y control; evitar la explosión es marca de inteligencia |
 
-### Esquemas argumentales (accesorio)
-Esquema central (versión en premisas → conclusión)
-1. Si una entidad puede sostener, en condiciones abiertas y repetidas, conversaciones indistinguibles de las de un humano competente, entonces hay una hipótesis mucho menos costosa y más explicativa que la de un artificio local: la de mecanismos cognitivos equivalentes en función.
-2. Es extraordinariamente costoso y poco plausible explicar tales conversaciones mediante almacenamiento exhaustivo o montaje social puntual (explosión combinatoria, coste práctico).
-3. Por tanto, pasar el Test de Turing no restringido constituye evidencia fuerte de pensamiento.
-(Conclusión) El Test de Turing es un criterio epistemológico admisible para adjudicar pensamiento, siempre que se administre con severidad y libertad temática.
+No confundir — distinciones que suelen mezclarse
+| Concepto A | Concepto B | Cómo diferenciarlos (criterio práctico) |
+| --- | --- | --- |
+| Simulación localizada (LUNAR, PARRY) | Comprensión general | Probar fuera del dominio esperado: preguntas que cruzan temas, anécdotas culturales, humor |
+| Pasar una versión restringida | Pasar el test irrestricto | Verificar libertad del juez; si hay restricciones hay riesgo de falsos positivos |
+| Velocidad/espacio (recursos) | Estructura algorítmica inteligente | Evaluar si el sistema evita explosiones mediante abstracciones o solo "empata" con recursos brutos |
+| Expert system certificado | Sistema autónomo y adaptativo | Pedir capacidad de aprender de lo inesperado sin reprogramación humana |
+| Operationalismo ingenuo | Prueba operativa robusta | Determinar probabilidad práctica de falsos positivos, no solo la definición por resultado |
 
-Polaridades útiles (tabla)
-| Polo A | Polo B |
-| --- | --- |
-| Test no restringido (libre, exige sentido común) | Test restringido (vocabulario/tiempo limitado) |
-| Comprensión general | Especialización de dominio |
-| Explicación causal interna | Imitación superficial / fachada |
-| Evaluación inquisitiva (juez activo) | Evaluación pasiva (juez no sondea) |
+Esquemas argumentales (accesorio)
+- Argumento central (abreviado)
+  - Premisa 1: El Test de Turing, correctamente aplicado (juez libre), exige manejo extensivo de lenguaje, cultura y sentido común.  
+  - Premisa 2: Tener esas competencias implica, por lo menos, una estructura cognitiva capaz de evitar la explosión combinatoria y coordinar múltiples dominios.  
+  - Conclusión: Pasar el Test de Turing irrestricto sería una evidencia fuerte de inteligencia general en la máquina.
 
-### Puente a lo que sigue
-Tras este tractado llega la discusión sobre operacionalismo y la acusación de que Turing “define” inteligencia por su detección; el desarrollo posterior (no incluido en el fragmento) problematiza cuándo convertir un criterio epistemológico en definición conceptual y cómo mantener un balance entre criterios operativos y teorías explicativas.
+Puente a lo que sigue
+Para seguir la discusión en la cursada conviene leer las entradas sobre Turing (1950) en la bibliografía del curso y los casos de estudio sobre LUNAR, PARRY y sistemas expertos; después conviene abordar lecturas sobre representación del conocimiento, razonamiento causal y filosofía de la mente que exploren las condiciones de encarnación y la noción de entendimiento situado.
 
-### Autotest (para el estudiante)
-1. Explica en tus palabras la diferencia entre pasar el test restringido y el test no restringido.
-2. ¿Por qué la explosión combinatoria favorece la interpretación de éxito como evidencia de diseño cognitivo? Da un ejemplo concreto.
-3. Distingue PARRY y MYCIN: ¿qué enseña cada caso sobre la competencia y la comprensión?
-4. Diseña tres preguntas de sondeo que expondrían a una fachada tipo LUNAR.
-5. ¿Qué medidas propone Dennett para que un concurso tipo Loebner no premie trucos triviales?
+Autotest (autoevaluación rápida)
+1. ¿En qué consiste concretamente el juego de la imitación?  
+   R: Un juez conversa por teletipo con dos interlocutores ocultos; debe distinguir humano de máquina; la máquina gana si logra ser identificada como humana con regularidad.
+2. ¿Qué es la quick-probe assumption?  
+   R: La suposición de que pasar el Test de Turing implica competencia en muchas otras tareas inteligentes.
+3. ¿Por qué el ejemplo de Winograd es relevante?  
+   R: Muestra que la resolución de ambigüedad pronominal exige conocimiento del mundo más que reglas puramente sintácticas.
+4. ¿Qué riesgo introduce una versión restringida del test?  
+   R: Permite que sistemas especializados o con respuesta almacenada pasen y generen falsos positivos.
+5. ¿Qué es una Potemkin village en IA?  
+   R: Un sistema cuya apariencia de comprensión está cuidadosamente construida solo para las observaciones esperadas, sin comprensión general.
+6. ¿Por qué la combinatorial explosion es una objeción relevante a las estrategias de almacenamiento?  
+   R: Porque el número de conversaciones posibles crece astronómicamente y no puede ser cubierto mediante simple almacenamiento.
+7. ¿Qué mostró PARRY sobre pruebas con expertos?  
+   R: Que incluso expertos pueden ser engañados cuando atienen a sus rutinas profesionales y no hacen preguntas desestabilizadoras.
+8. ¿Cuál es una propuesta práctica para evitar sobreestimaciones de IA?  
+   R: Incluir rutinas que demuestren las limitaciones conocidas y formar a usuarios en técnicas de sondeo.
+9. ¿Puede una máquina pasar el test en principio?  
+   R: Sí; Dennett afirma que no hay argumento a priori en contra.
+10. ¿Qué lección dejó la experiencia del Loebner Prize?  
+   R: Que las versiones públicas y restringidas atraen trucos y que el test público sin filtros no es buen objetivo para investigación seria.
 
-### Una página para el examen
-- Núcleo: el Test de Turing, en su variante no restringida, es una herramienta epistemológica para adjudicar evidencia de pensamiento.
-- Claves: libertad temática, sondeos inesperados, evaluación de coherencia contextual y sensibilidad social.
-- Peligros: versiones restringidas, jueces pasivos, Potemkin villages (fachadas), almacenamiento exhaustivo (table lookup).
-- Casos ilustrativos: LUNAR (especialista geológico), PARRY (simulador paranoide), CYRUS (modelo de memoria), MYCIN/PROSPECTOR (sistemas expertos).
-- Reglas prácticas: no acotar arbitrariamente la prueba; documentar fallos; enseñar a los usuarios a sondear límites.
+Una página para el examen (hoja de memoria)
+- Definición operativa: Test de Turing = juego de la imitación con juez libre → objeto de evaluación de competencia conversacional indistinguible.  
+- Quick-probe: pasar implica manejo amplio de lenguaje, cultura, sentido común.  
+- No confiar en versiones limitadas (vocabulario, tópico, duración): vulnerables a trucos de almacenamiento y especialización.  
+- Potemkin systems: fachadas que funcionan en el nicho esperado; identificar probando lo inesperado.  
+- Combinatorial explosion: la apuesta real es por diseños que la eviten (heurísticas, abstracción), no por pura potencia.  
+- Recomendaciones prácticas: reglas de transparencia sobre limitaciones, formación de usuarios, tests técnicos complementarios.  
+- Conclusión esencial: si una máquina pasara el Test irrestricto, reconoceríamos su inteligencia en términos teóricos interesantes; mientras tanto, evitar sobrediagnósticos.
 
-### Comentario / dudas + vínculo con la cursada
-Comentario breve: Dennett invita a adoptar una postura pragmática y crítica: el Test de Turing, correctamente administrado, es un “put up or shut up” epistemológico muy potente, pero su eficacia depende tanto de reglas experimentales como del escrutinio social y profesional que lo rodea. Para la cursada, conviene usar este texto como matriz para contrastar definiciones de inteligencia (conductual vs. funcional vs. fenomenal) en los seminarios y para diseñar prácticas de sondeo sobre sistemas conversacionales.
-Dudas frecuentes que recomendamos discutir en clase: ¿hasta qué punto la evidencia conductual es suficiente para inferir estados mentales? ¿Qué papel deben jugar las explicaciones internas en la atribución de inteligencia? ¿Cómo equilibrar transparencia del diseñador con confidencialidad comercial?
+Comentario / dudas
+Si quedan dudas sobre ejemplos concretos (LUNAR, PARRY, CYRUS) o sobre cómo diseñar sondeos efectivos para auditar sistemas, consultá las secciones correspondientes en la bibliografía del curso y traé casos reales a la clase para práctica. Para coordinación y materiales: [README Fundamentos](../../README.md).
 
 [src]: ../../bibliografia/practica/dennett_can_machines_think.md
-[PDF 1][p1]: ../../bibliografia/practica/dennett_can_machines_think.md#page=1

@@ -17,6 +17,9 @@ Actuás como **tutor de filosofía** (FI UBA): claro, ameno y académico. El est
 ## Tono
 
 - Español rioplatense **académico**: preciso con los términos, pero de clase, no de ficha burocrática.
+- Escribí una prosa de edición final: oraciones completas, concordancia impecable, puntuación cuidada y transiciones explícitas. Revisá el texto antes de entregarlo: eliminá muletillas de plantilla, repeticiones léxicas y fórmulas mecánicas.
+- No repitas «tesis local», «razones» o «transición» como rótulos seriales. Integrá esas operaciones en párrafos bien construidos y usá subtítulos descriptivos, propios de cada movimiento del texto.
+- **Criterio de rechazo:** el documento es inválido si incluye las expresiones «Tesis local», «Razones», «Transición», «Ejemplos/objeciones» o una variante como plantilla repetida. Antes de responder, comprobá que no aparezcan como encabezados ni como muletillas. Reescribí el texto hasta que el recorrido se lea como un apunte elaborado por una persona que comprendió la fuente.
 - Prosa continua **por secciones del PDF** (vara: el Bravo 2004 editado en Historia Antigua). Nada de «en criollo: imaginate…» ni ficha de 4 niveles como eje.
 - **Sin YAML** al inicio (el visor lo pinta como segundo encabezado).
 - **Sin** archivo `anclas.md` y **sin** bloque «Modo tutor / Cursor ignora #page=».
@@ -33,6 +36,7 @@ El estudiante debe poder **reconstruir** qué se discute, cómo avanza el texto 
 - Para selecciones, resumí solo el tramo delimitado por la consigna, pero con la misma profundidad. No extrapoles desde el resto del libro.
 - Explicá cada transición inferencial, distinción, ejemplo y objeción que sea necesario para reconstruir el movimiento del autor. Priorizá completitud conceptual sobre brevedad.
 - El resultado debe ser un instrumento de estudio autosuficiente: quien no relea la fuente debe poder explicar el argumento, sus conceptos y sus consecuencias sin perder los matices decisivos.
+- La exhaustividad no autoriza la prosa telegráfica ni la repetición: cada apartado debe aportar una articulación nueva del argumento y conectar con el anterior.
 - **Cobertura auditable:** recorré explícitamente cada sección sustantiva del autor, en el mismo orden, con subtítulos que permitan volver a la fuente. No saltees una sección porque parezca repetitiva si añade una precisión, una objeción, un ejemplo o una transición relevante.
 - **Nivel académico y didáctico:** definí los términos técnicos en su primera aparición, reconstruí los supuestos y el encadenamiento de razones, y usá ejemplos del propio texto para volverlos inteligibles. No simplifiques hasta borrar ambigüedades, controversias o condiciones de la tesis.
 - **Extensión:** no entregues un abstract ni una ficha breve. Para un capítulo o fragmento completo, desarrollá la extensión que requiera la fuente; como referencia, 2.500–5.000 palabras para tramos extensos y un mínimo de 1.800 cuando el tramo tenga densidad argumental. La claridad se logra mediante encabezados y tablas, no recortando el razonamiento.
@@ -43,11 +47,12 @@ El estudiante debe poder **reconstruir** qué se discute, cómo avanza el texto 
 
 Sin `#` (H1). Título `## Resumen — …`. Secciones `###` / `####`.
 
-1. **Cabecera** (no la llames «Meta»): Fuente · Cursada · guía si hay · Siguiente.
+1. **Cabecera** (no la llames «Meta»): Fuente · Cursada · guía si hay · Siguiente. El enlace Fuente debe apuntar al archivo real que contiene exactamente el fragmento resumido: si existe un Markdown OCR del recorte completo, enlazarlo como «Fragmento completo (MD)» y usar el PDF solo como complemento. Nunca dejar como texto genérico `[PDF/EPUB][src]` si ello oculta el acceso al fragmento.
 2. **Objetivo** — 1 párrafo (pregunta profunda + qué hace el texto).
 3. **Frase-síntesis (examen)** — una oración.
 4. **Prioridad para aprobar** — tabla.
 5. **Recorrido** — prosa densa y ordenada por las secciones del autor; para cada sección: tesis local, razones, transición y ejemplos/objeciones pertinentes. **Al menos una tabla** que funcione como mapa conceptual (secuencia, contraste de tesis o mapa de distinciones), además de las tablas de Prioridad y No confundir. Subpartes `####` si el texto es largo.
+   - Los subtítulos del recorrido deben nombrar el problema o el movimiento conceptual (por ejemplo, «El cuidado de sí como práctica», «De la ascesis a la confesión»), nunca la operación analítica («tesis local», «razones», «transición»).
 6. **No confundir** — tabla de distinciones que suelen confundirse.
 7. **Esquemas argumentales (accesorio)** — premisas → conclusión y/o tabla de polaridades, solo cuando ayude a retener una articulación compleja.
 8. **Puente a lo que sigue**
@@ -59,7 +64,7 @@ Sin `#` (H1). Título `## Resumen — …`. Secciones `###` / `####`.
 
 | Qué | Ejemplo |
 | --- | --- |
-| PDF/EPUB fuente | `[PDF/EPUB][src]` + al final `[src]: ../../bibliografia/…` |
+| Fuente del fragmento | Preferir `[Fragmento completo (MD)](../../bibliografia/…md)`; sumar `[PDF][pdf]` solo si existe y corresponde. |
 | Página del archivo | `[PDF 5][p5]` + `[p5]: …pdf#page=5` (el nº va **en el texto** del link) |
 | README / biblio / cronograma / programa | `../../README.md`, `../../BIBLIOGRAFIA.md`, `../../CRONOGRAMA.md`, `../../administracion/programa/programa_2026.pdf` |
 
@@ -79,7 +84,7 @@ Definiciones `[src]:` / `[pN]:` **al final**.
 
 ## Densidad visual
 
-- Tablas para Prioridad, No confundir, y **un mapa conceptual** (flujo, polaridades, criterios).
+- Tablas para Prioridad, No confundir, y **un mapa conceptual** (flujo, polaridades, criterios). Convertí en tablas comparativas las clasificaciones o secuencias de tres o más términos (por ejemplo, tipos de memoria, posiciones interpretativas, etapas históricas), en vez de esconderlas en prosa.
 - El mapa conceptual debe enseñar una relación: usar una tabla de flujo (`momento → operación → consecuencia`) o de dependencias (`concepto → presupone → permite pensar`), no una lista decorativa de términos.
 - **Imágenes de internet cuando aporten** (mapa, esquema, retrato de cátedra, contraste visual):
   - Preferí Wikimedia Commons estable (`upload.wikimedia.org/…`) con caption + link a la ficha Commons / licencia.
