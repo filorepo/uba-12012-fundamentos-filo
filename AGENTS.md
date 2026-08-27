@@ -30,7 +30,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Teórico-práctico | `cursada/teorico-practico/` (esta materia no aplica; ver `NO_APLICA.md`) |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
-| Prompts de generación del viewer (5 ítems) | [`prompts/viewer_generate.json`](prompts/viewer_generate.json) |
+| Prompts de generación del viewer (6 ítems) | [`prompts/viewer_generate.json`](prompts/viewer_generate.json) |
 | PDFs/libros adicionales | `bibliografia/` |
 | Parciales / finales | `examenes/parciales/`, `examenes/finales/` |
 | Fechas de evaluación (parseable) | [`examenes/fechas.md`](examenes/fechas.md) |
@@ -49,6 +49,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - Preferir material del repo. Skill: `uba-filo-resumen-bib` (elige perfil por materia).
 - CLI preferida: `sk summary PATH` (OpenAI vía sk). Prompt: [`prompts/SUMMARY_PROMPT.md`](prompts/SUMMARY_PROMPT.md) + `--instruction`. Salida default: `resumenes/<stem>/<slug>.md`. Skill: `sk-summary`.
 - Formato: cabecera `##` + Fuente/Cursada (**sin YAML**, sin `anclas.md`); Prioridad/No confundir y mapas en **tablas**.
+- **Estándar de calidad por defecto:** para una fuente o tramo pedido como completo, generar un resumen académico de máximo nivel, **exhaustivo, detallado y didáctico**. Debe cubrir cada sección sustantiva en orden, reconstruir tesis, supuestos, razones, objeciones, ejemplos y transiciones relevantes, y definir los tecnicismos en contexto. No entregar abstracts ni fichas breves: la extensión debe ser proporcional a la lectura (referencia: 2.500–5.000 palabras en tramos extensos; mínimo 1.800 cuando su densidad lo requiera). Incluir tablas que funcionen como mapa conceptual o diagrama textual, además de Prioridad y No confundir. En selecciones, respetar estrictamente el recorte indicado con la misma profundidad; no resumir el resto de la obra.
 
 ## Desgrabaciones (`sk transcribe`)
 
@@ -58,6 +59,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - Naming: `<tipo>_<tema>.{txt,md,mp4}` (la fecha va en la carpeta).
 - Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture).
 - Skill: `sk-transcribe` / `sk-lecture`.
+- **Política editorial por defecto:** el apunte debe ser una **desgrabación académica depurada**, no un resumen breve. Conservar el orden pedagógico, los razonamientos, ejemplos, preguntas y precisiones relevantes; limpiar solo muletillas, silencios, falsos comienzos, repeticiones mecánicas e información ajena a la clase. El detalle y la extensión son proporcionales a la transcripción.
 
 ## Convenciones
 
@@ -85,7 +87,7 @@ cursada/<tipo>/<YYYY-MM-DD>/
 - Preferir editar Markdown existente antes de crear archivos nuevos en la raíz.
 - **Trabajos prácticos (entrega).** Plantilla canónica: `uba-filo-base/templates/TEMPLATE_TP.md`. Override local, si hace falta: `templates/TEMPLATE_TP.md` (este repo). Al **agregar un TP**: copiar la plantilla vigente a `tps/<nn>_<slug>/entrega.md` (o `consigna_NN.md` si hay varias entregas); completar carátula (DNI 30926897); **sin links a archivos del repo** (el MD se exporta a PDF); no redactar «Respuestas» salvo pedido; linkear esa copia en [`tps/README.md`](tps/README.md) **y** en `tps/<nn>_<slug>/README.md`.
 - **Anotaciones del viewer:** resaltado/comentario de un `.md` viven en `.meta/<ruta-relativa>.json`. No marcar el Markdown fuente; no borrar `.meta/` sin pedido.
-- **Generar (viewer):** al seleccionar texto, el spark abre **5** prompts de [`prompts/viewer_generate.json`](prompts/viewer_generate.json) (título + prompt + selección + documento abierto → OpenAI → nota sin encabezados; no se guarda en el repo salvo «Agregar como comentario»). Contrato: `uba-filo-base/docs/agent-contratos/viewer-generate.md`. Atajo **RESÚMENES** del menú → [`resumenes/README.md`](resumenes/README.md). Atajo **CURSADA** → [`cursada/README.md`](cursada/README.md) + calendario HOME (`#/12012/__cursada__`).
+- **Generar (viewer):** al seleccionar texto, el spark abre **6** prompts de [`prompts/viewer_generate.json`](prompts/viewer_generate.json), incluido «Explicación extendida» (título + prompt + selección + documento abierto → OpenAI → nota sin encabezados; no se guarda en el repo salvo «Agregar como comentario»). Contrato: `uba-filo-base/docs/agent-contratos/viewer-generate.md`. Atajo **RESÚMENES** del menú → [`resumenes/README.md`](resumenes/README.md). Atajo **CURSADA** → [`cursada/README.md`](cursada/README.md) + calendario HOME (`#/12012/__cursada__`).
 - **Menú del viewer:** una sola lista de atajos (sin bloque de carpetas): HOME, TODO, README, CRONOGRAMA, CURSADA, TPs, RESÚMENES, EXAMENES, BIBLIOGRAFIA, ADMINISTRACION, PROMPTS, ARCHIVOS (árbol; colapsado por default). Esta materia no tiene **EJERCICIOS**.
 - **Packs de examen (viewer):** etiquetas en [`.meta/content_tags.json`](.meta/content_tags.json). Kind: `primaria` / `secundaria` / `optativa`. Examen: `primer_parcial` / `segundo_parcial` (`examen` = prefijo de `CALIFICACIONES.md`). Multi-tag = varios assignments al mismo path. No marcar el `.md` fuente. Contrato: `uba-filo-base/docs/agent-contratos/content-tags.md`. Si falta la copia → `TODO.md`.
 - **Fichas de clase (viewer HOME):** si la cátedra entrega fichas, `bibliografia/` con stem `ficha_de_clase_<slug>` (PDF + OCR MD) y `- Ficha de clase: …` en [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md). El HOME las lista después de Exámenes solo si hay alguna.

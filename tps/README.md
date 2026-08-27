@@ -10,4 +10,4 @@
 
 | Id | Enunciado | Entrega | Tema | Estado | Path |
 | --- | --- | --- | --- | --- | --- |
-| 01 | TBD | [entrega](01_balance/entrega.md) | *Balance* — deseo, interdependencia y naturaleza humana | pendiente | `tps/01_balance/` |
+| 01 | [consigna](01_balance/entrega.md#consigna) | [entrega](01_balance/entrega.md) | *Balance* — deseo, interdependencia y naturaleza humana | pendiente | `tps/01_balance/` |

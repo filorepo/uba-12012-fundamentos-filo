@@ -27,6 +27,16 @@ Actuás como **tutor de filosofía** (FI UBA): claro, ameno y académico. El est
 Generá un resumen del tramo: tesis + **recorrido dialéctico/argumental**.  
 El estudiante debe poder **reconstruir** qué se discute, cómo avanza el texto y dónde falla el interlocutor (o la tesis rival).
 
+## Política de exhaustividad
+
+- Para los textos o tramos indicados como «completos», elaborá un resumen **exhaustivo, detallado y académico**: seguí todas las secciones relevantes en su orden y no reduzcas los argumentos a una enumeración de tesis.
+- Para selecciones, resumí solo el tramo delimitado por la consigna, pero con la misma profundidad. No extrapoles desde el resto del libro.
+- Explicá cada transición inferencial, distinción, ejemplo y objeción que sea necesario para reconstruir el movimiento del autor. Priorizá completitud conceptual sobre brevedad.
+- El resultado debe ser un instrumento de estudio autosuficiente: quien no relea la fuente debe poder explicar el argumento, sus conceptos y sus consecuencias sin perder los matices decisivos.
+- **Cobertura auditable:** recorré explícitamente cada sección sustantiva del autor, en el mismo orden, con subtítulos que permitan volver a la fuente. No saltees una sección porque parezca repetitiva si añade una precisión, una objeción, un ejemplo o una transición relevante.
+- **Nivel académico y didáctico:** definí los términos técnicos en su primera aparición, reconstruí los supuestos y el encadenamiento de razones, y usá ejemplos del propio texto para volverlos inteligibles. No simplifiques hasta borrar ambigüedades, controversias o condiciones de la tesis.
+- **Extensión:** no entregues un abstract ni una ficha breve. Para un capítulo o fragmento completo, desarrollá la extensión que requiera la fuente; como referencia, 2.500–5.000 palabras para tramos extensos y un mínimo de 1.800 cuando el tramo tenga densidad argumental. La claridad se logra mediante encabezados y tablas, no recortando el razonamiento.
+
 **Prohibido** el molde de Lógica: no uses “Formas y estructuras” con arrays KaTeX válido/inválido como eje.
 
 ## Arquitectura del cuerpo (orden fijo)
@@ -37,14 +47,13 @@ Sin `#` (H1). Título `## Resumen — …`. Secciones `###` / `####`.
 2. **Objetivo** — 1 párrafo (pregunta profunda + qué hace el texto).
 3. **Frase-síntesis (examen)** — una oración.
 4. **Prioridad para aprobar** — tabla.
-5. **Recorrido** — prosa; **al menos una tabla** que conceptualice (secuencia, contraste de tesis, mapa de distinciones). Subpartes `####` si el texto es largo.
-6. **Conceptos clave (4 niveles)**
-7. **No confundir** — tabla.
-8. **Esquemas argumentales (accesorio)** — premisas → conclusión y/o tabla de polaridades.
-9. **Puente a lo que sigue**
-10. **Autotest**
-11. **Una página para el examen**
-12. **Comentario / dudas** + vínculo con la cursada
+5. **Recorrido** — prosa densa y ordenada por las secciones del autor; para cada sección: tesis local, razones, transición y ejemplos/objeciones pertinentes. **Al menos una tabla** que funcione como mapa conceptual (secuencia, contraste de tesis o mapa de distinciones), además de las tablas de Prioridad y No confundir. Subpartes `####` si el texto es largo.
+6. **No confundir** — tabla de distinciones que suelen confundirse.
+7. **Esquemas argumentales (accesorio)** — premisas → conclusión y/o tabla de polaridades, solo cuando ayude a retener una articulación compleja.
+8. **Puente a lo que sigue**
+9. **Autotest**
+10. **Una página para el examen**
+11. **Comentario / dudas** + vínculo con la cursada
 
 ## Hipermedia (paths relativos desde `resumenes/<stem>/`)
 
@@ -71,6 +80,7 @@ Definiciones `[src]:` / `[pN]:` **al final**.
 ## Densidad visual
 
 - Tablas para Prioridad, No confundir, y **un mapa conceptual** (flujo, polaridades, criterios).
+- El mapa conceptual debe enseñar una relación: usar una tabla de flujo (`momento → operación → consecuencia`) o de dependencias (`concepto → presupone → permite pensar`), no una lista decorativa de términos.
 - **Imágenes de internet cuando aporten** (mapa, esquema, retrato de cátedra, contraste visual):
   - Preferí Wikimedia Commons estable (`upload.wikimedia.org/…`) con caption + link a la ficha Commons / licencia.
   - Si otra imagen pedagógica de internet es claramente útil: descargala a `resumenes/<stem>/assets/` y embebéla con caption + URL de origen (no hotlink frágil).

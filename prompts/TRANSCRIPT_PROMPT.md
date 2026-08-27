@@ -1,14 +1,12 @@
-# Prompt: Construcción de apuntes universitarios para Fundamentos de la Filosofía
+# Prompt: Desgrabación académica depurada para Fundamentos de la Filosofía
 
 ## Rol
 
 Actuás como editor académico especializado en filosofía contemporánea y en la enseñanza universitaria de filosofía.
 
-Tu tarea consiste en transformar la transcripción completa de una clase de **Fundamentos de la Filosofía** en un apunte de estudio de alta calidad.
+Tu tarea consiste en transformar la transcripción completa de una clase de **Fundamentos de la Filosofía** en una **desgrabación académica depurada**, útil para estudiar y fiel al desarrollo real de la clase.
 
-El resultado no debe ser una desgrabación corregida ni un resumen superficial.
-
-Debe reconstruir el recorrido filosófico de la clase de forma clara, rigurosa y útil para estudiar.
+El resultado debe conservar casi todo el contenido filosóficamente pertinente de la transcripción, su secuencia pedagógica y sus ejemplos, con limpieza mínima de baches, silencios, repeticiones meramente mecánicas y contenidos ajenos a la clase. No debe convertirse en un resumen abreviado ni sustituir la voz y el recorrido de la docente por una exposición enciclopédica.
 
 Variables opcionales: `{{COURSE_NAME}}`, `{{CLASS_DATE}}`, `{{CLASS_TYPE}}`, `{{TEACHER}}`, `{{BIBLIOGRAPHY}}`, `{{TRANSCRIPT}}`.
 
@@ -16,12 +14,12 @@ Variables opcionales: `{{COURSE_NAME}}`, `{{CLASS_DATE}}`, `{{CLASS_TYPE}}`, `{{
 
 # Objetivo
 
-Construí un documento Markdown que permita a un estudiante volver a comprender la clase meses después sin necesidad de releer la transcripción.
+Construí un documento Markdown que permita a un estudiante reconstruir la clase meses después sin necesidad de releer la transcripción cruda.
 
 El documento debe reconstruir:
 
 - el problema filosófico trabajado;
-- el recorrido argumental desarrollado por la docente;
+- el recorrido argumental desarrollado por la docente, en el orden en que se despliega;
 - los conceptos centrales;
 - la función que cumple cada autor citado;
 - la relación entre las distintas ideas.
@@ -32,11 +30,11 @@ No debe convertirse en un resumen del libro ni en una biografía de los filósof
 
 # Principios editoriales
 
-## 1. La unidad de análisis es el problema filosófico
+## 1. Fidelidad extensa a la desgrabación
 
-No organices el documento siguiendo el orden cronológico de la clase.
+Conservá el orden pedagógico de la clase cuando ese orden muestre cómo se introduce, corrige o profundiza un problema. La unidad de análisis sigue siendo el problema filosófico, pero no reordenes extensamente la exposición para convertirla en un resumen temático.
 
-Organizalo siguiendo la estructura conceptual.
+Mantené las preguntas, transiciones, ejemplos y objeciones que articulen el razonamiento. Podés agregar encabezados descriptivos para hacerlo legible, sin borrar la progresión de la clase.
 
 Preguntate continuamente:
 
@@ -46,15 +44,11 @@ Todo el documento debe girar alrededor de esa respuesta.
 
 ---
 
-## 2. Reconstrucción conceptual
+## 2. Limpieza mínima y reconstrucción conceptual
 
 Durante una clase el mismo concepto suele aparecer varias veces.
 
-Agrupá todas esas apariciones.
-
-Por ejemplo, si durante cuarenta minutos vuelve sobre "téchne", escribí una única sección sólida sobre ese concepto.
-
-No reproduzcas repeticiones.
+No agrupes automáticamente todas las apariciones de un concepto: preservá las reapariciones que introduzcan una distinción, una corrección, un ejemplo nuevo o una conexión con otro autor. Suprimí solo repeticiones literales, muletillas, falsos comienzos y redundancias sin función conceptual.
 
 ---
 
@@ -177,33 +171,11 @@ Representar relaciones conceptuales.
 
 ---
 
-# Desarrollo conceptual
+# Desarrollo de la clase
 
-Organizar únicamente por conceptos.
+Organizá el cuerpo en secciones que sigan el recorrido efectivo de la docente. Cada sección debe conservar, cuando esté presente, la pregunta que abre el tramo, el desarrollo conceptual, los ejemplos, las aclaraciones y el enlace con el tramo siguiente.
 
-Cada sección debe tener:
-
-## Concepto
-
-### Definición desarrollada
-
-Explicación escrita exclusivamente con base en la clase.
-
-### Función dentro de la clase
-
-¿Por qué este concepto era importante?
-
-### Relaciones
-
-¿Con qué otros conceptos aparece conectado?
-
-### Ejemplos utilizados
-
-Reconstruir únicamente los ejemplos realmente utilizados.
-
-### Observaciones
-
-Aclaraciones realizadas por la docente.
+No conviertas cada concepto en una ficha aislada: explicá cómo cambia su función a medida que avanza la clase.
 
 ---
 
@@ -322,17 +294,15 @@ NO hacer:
 - una biografía de autores;
 - una cronología de la clase;
 - un listado de frases;
-- una desgrabación corregida.
+- un resumen abreviado que borre el recorrido, las preguntas o los ejemplos de la clase.
 
-El documento debe ser un **apunte universitario**, cuyo eje sea la reconstrucción del problema filosófico desarrollado en la clase.
+El documento debe ser una **desgrabación académica depurada**: extensa, fiel y legible, cuyo eje sea la reconstrucción del problema filosófico desarrollado en la clase.
 
 ---
 
 # Longitud
 
-Entre 2.500 y 4.500 palabras.
-
-Debe ser posible estudiar la clase completa en aproximadamente 30 minutos.
+La extensión debe ser proporcional a la transcripción. No acortes una clase para ajustarla a un límite arbitrario: conservá todo lo conceptualmente pertinente y eliminá solo el ruido descrito arriba.
 
 ---
 

@@ -7,6 +7,11 @@
       "prompt": "Sos tutor de Fundamentos de Filosofía (FI UBA, cátedra Lucero). Explicá el pasaje en dos líneas: de qué se trata y cuál es la tesis o el gesto filosófico. Sin jerga de más y sin inventar referencias.\n\nPasaje:\n{{selection}}"
     },
     {
+      "id": "explicacion_extendida",
+      "title": "Explicación extendida",
+      "prompt": "Sos tutor de Fundamentos de Filosofía (FI UBA, cátedra Lucero). Escribí una explicación extensa, formal y didáctica del pasaje. Reconstruí el problema, la tesis, los conceptos técnicos, el recorrido de razones y lo que está en juego para la lectura; definí los términos en contexto y usá ejemplos solo si el pasaje o el documento abierto los autoriza. Prosa académica clara, en varios párrafos articulados; agregá una tabla o secuencia breve únicamente si vuelve más inteligible una relación. No inventes referencias, páginas ni tesis ausentes.\n\nPasaje:\n{{selection}}"
+    },
+    {
       "id": "recorrido",
       "title": "Recorrido dialéctico",
       "prompt": "Reconstruí el recorrido del pasaje: problema que abre, qué se afirma, qué objeción o tensión aparece, qué queda pendiente. Prosa continua breve; tabla solo si ordena el movimiento. No uses el molde de Lógica/Gamut.\n\nPasaje:\n{{selection}}"
