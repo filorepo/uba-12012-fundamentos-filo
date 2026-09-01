@@ -19,22 +19,22 @@
       "id": "primaria",
       "name": "primaria",
       "label": "Primaria",
-      "role": "kind",
-      "examen": null
+      "examen": null,
+      "role": "kind"
     },
     {
       "id": "secundaria",
       "name": "secundaria",
       "label": "Secundaria",
-      "role": "kind",
-      "examen": null
+      "examen": null,
+      "role": "kind"
     },
     {
       "id": "optativa",
       "name": "optativa",
       "label": "Optativa",
-      "role": "kind",
-      "examen": null
+      "examen": null,
+      "role": "kind"
     }
   ],
   "assignments": [
@@ -98,15 +98,25 @@
       "id": "c1bd8db6-9508-4156-858f-ecc26ea8036d",
       "tag_id": "primaria",
       "path": "bibliografia/teorico/unidad_1/foucault_tecnologias_del_yo_y_otros_textos_afines.md",
-      "full": true,
-      "ranges": []
+      "full": false,
+      "ranges": [
+        [
+          45,
+          94
+        ]
+      ]
     },
     {
       "id": "f8fd999b-70d4-43c6-bade-e3a95cf58a8b",
       "tag_id": "primer_parcial",
       "path": "bibliografia/teorico/unidad_1/foucault_tecnologias_del_yo_y_otros_textos_afines.md",
-      "full": true,
-      "ranges": []
+      "full": false,
+      "ranges": [
+        [
+          45,
+          94
+        ]
+      ]
     },
     {
       "id": "9a8c6f18-5cd1-4369-b321-68db13483c28",

@@ -71,7 +71,7 @@ Fuente: [administracion/cronograma_practica.pdf](administracion/cronograma_pract
 | 1 | Lun 10/08/2026 | ¿Pueden pensar las máquinas? | Turing (1950) + Stanford “Turing Test” (1ª parte) · [apunte](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.md) · [lecture](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.mp4) · [resumen Turing](resumenes/turing_maquinas/turing_maquinas.md) |
 | — | Lun 17/08/2026 | Feriado | — |
 | 2 | Lun 24/08/2026 | Crítica de Searle al funcionalismo | Searle (1980) + Stanford (2ª parte) · [apunte](cursada/practico/2026-08-24/practico_searle_habitacion_china.md) · [notas](cursada/practico/2026-08-24/notas.md) |
-| 3 | Lun 31/08/2026 | Respuestas a Searle | Dennett (1985) |
+| 3 | Lun 31/08/2026 | Respuestas a Searle | Dennett (1985) · [apunte](cursada/practico/2026-08-31/practico_respuestas_a_searle.md) · [lecture](cursada/practico/2026-08-31/practico_respuestas_a_searle.mp4) · [notas](cursada/practico/2026-08-31/notas.md) |
 | 4 | Lun 07/09/2026 | ¿Qué significa pensar? | Anthony (2009) “Thinking” |
 | 5 | Lun 14/09/2026 | El conexionismo | Destéfano y Wajnerman Paz (Skidelsky cap. 4) |
 | 6 | Lun 21/09/2026 | Conciencia, autorreferencia y sistemas simbólicos | Hofstadter, GEB cap. XII |

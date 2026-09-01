@@ -1,0 +1,1196 @@
+{
+  "version": 1,
+  "source": "bibliografia/practica/dennett_can_machines_think.md",
+  "annotations": [
+    {
+      "id": "4f6d529f-15ab-4e8a-8c3c-fbb2b6aede81",
+      "type": "highlight",
+      "quote": "Summary. Much has been written about the Turing Test in the last few years, some of it preposterously off the mark. People typically mis-imagine the test by orders of magnitude. This essay is an antidote, a prosthesis for the imagination, showing how huge the task posed by the Turing Test is, and hence how unlikely it is that any computer will ever pass it. It does not go far enough in the imagination-enhancement department, however, and I have updated the essay with a new postscript.",
+      "prefix": "for Cognitive Studies, Tufts University\n",
+      "suffix": "\n1 Can Machines Think?\nCan machines thin",
+      "created": "2026-09-01T12:55:18.345Z",
+      "updated": "2026-09-01T12:55:18.345Z"
+    },
+    {
+      "id": "5201d85d-5f13-44f1-93a5-01f897b81af9",
+      "type": "highlight",
+      "quote": "Can machines think? This has been a conundrum for philosophers for years, but in their fascination with the pure conceptual issues they have for the most part overlooked the real social importance of the answer.",
+      "prefix": "a new postscript.\n1 Can Machines Think?\n",
+      "suffix": " It is of more than academic importance ",
+      "created": "2026-09-01T12:55:36.144Z",
+      "updated": "2026-09-01T12:55:36.144Z"
+    },
+    {
+      "id": "42fdf5f8-23f6-4349-99a9-ca588c3499d6",
+      "type": "highlight",
+      "quote": "Over thirty years ago, at the dawn of the computer age, Turing began a classic article, \"Computing Machinery and Intelligence\" with the words: \"I propose to consider the question, 'Can machines think?'\"",
+      "prefix": "e today are in essence Turing machines. ",
+      "suffix": "\n\nbut then went on to say this was a bad",
+      "created": "2026-09-01T12:56:34.892Z",
+      "updated": "2026-09-01T12:56:34.892Z"
+    },
+    {
+      "id": "50b5106e-0ff7-40dd-ac84-e05f3908b22a",
+      "type": "highlight",
+      "quote": "First he described a parlor game of sorts, the \"imitation game,\" to be played by a man, a woman, and a judge (of either gender). ",
+      "prefix": "Collins Publishers Inc., New York.\n2\n\n\n\n",
+      "suffix": "The man and woman are hidden from the ju",
+      "created": "2026-09-01T12:57:13.273Z",
+      "updated": "2026-09-01T12:57:13.273Z"
+    },
+    {
+      "id": "cda93c07-b81e-491f-b7ac-f8e2346ed15e",
+      "type": "highlight",
+      "quote": "would be a computer that thinks - beyond any reasonable doubt",
+      "prefix": "dge in this game would be intelligent - ",
+      "suffix": ". Now, it is important to realize that f",
+      "created": "2026-09-01T12:58:46.953Z",
+      "updated": "2026-09-01T12:58:46.953Z"
+    },
+    {
+      "id": "adc85809-9e49-43ec-acf0-e0128c5921c2",
+      "type": "highlight",
+      "quote": "This is, then, a one-way test; failing it proves nothing.",
+      "prefix": "rtunity to decline to prove themselves. ",
+      "suffix": "\nFurthermore, Turing was not committing ",
+      "created": "2026-09-01T12:59:19.643Z",
+      "updated": "2026-09-01T12:59:19.643Z"
+    },
+    {
+      "id": "cc192676-e15f-4e49-9b22-f2176b48a307",
+      "type": "highlight",
+      "quote": "Men and women, and computers, may all have different ways of thinking. But surely, he thought, if one can think in one's own peculiar style well enough to imitate a thinking man or woman, one can think well, indeed. This imagined exercise has come to be known as the Turing test.",
+      "prefix": "nk, he must think exactly like a woman. ",
+      "suffix": "\nIt is a sad irony that Turing's proposa",
+      "created": "2026-09-01T13:00:22.541Z",
+      "updated": "2026-09-01T13:00:22.541Z"
+    },
+    {
+      "id": "fb57382f-a233-4e97-be04-3bc3a529df95",
+      "type": "highlight",
+      "quote": "It is a sad irony that Turing's proposal has had exactly the opposite effect on the discussion of that which he intended. Turing didn't design the test as a useful tool in scientific psychology, a method of confirming or disconfirming scientific theories or evaluating particular models of mental function; he designed it to be nothing more than a philosophical conversation-stopper.",
+      "prefix": "as come to be known as the Turing test.\n",
+      "suffix": " He proposed - in the spirit of\"Put up o",
+      "created": "2026-09-01T13:01:04.447Z",
+      "updated": "2026-09-01T13:01:04.447Z"
+    },
+    {
+      "id": "5beee2de-67cb-4e5e-8995-d90d436f6b40",
+      "type": "concept",
+      "quote": "Daniel C. Dennett",
+      "prefix": "1\nCan Machines Think?*\n",
+      "suffix": "\nCenter for Cognitive Studies, Tufts Uni",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "El texto está firmado por Daniel C. Dennett. Esa firma establece la autoría del ensayo."
+    },
+    {
+      "id": "8ec071d1-efd4-4c7c-a4d9-147e131c8940",
+      "type": "concept",
+      "quote": "Center for Cognitive Studies, Tufts University",
+      "prefix": "\nCan Machines Think?*\nDaniel C. Dennett\n",
+      "suffix": "\nSummary. Much has been written about th",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "El autor está afiliado al Center for Cognitive Studies de la Tufts University. Esa afiliación sitúa el trabajo en un contexto académico de estudios cognitivos."
+    },
+    {
+      "id": "1b230e18-33f9-415b-8b8e-bc54ac93d85d",
+      "type": "concept",
+      "quote": "Summary. Much has been written about the Turing Test in the last few years, some of it preposterously off the mark. People typically mis-imagine the test by orders of magnitude. This essay is an antidote, a prosthesis for the imagination, showing how huge the task posed by the Turing Test is, and hence how unlikely it is that any computer will ever pass it. It does not go far enough in the imagination-enhancement department, however, and I have updated the essay with a new postscript.",
+      "prefix": "for Cognitive Studies, Tufts University\n",
+      "suffix": "\n1 Can Machines Think?\nCan machines thin",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Se ha escrito mucho sobre la prueba de Turing en los últimos años y con frecuencia se la malinterpreta por órdenes de magnitud. Este ensayo actúa como antídoto y prótesis para la imaginación, mostrando lo enorme que es la tarea que plantea la prueba (Turing Test) y por qué es improbable que un ordenador la supere, y fue actualizado con un postscript que amplía esa puesta en escena."
+    },
+    {
+      "id": "f85916e1-eedf-4334-9ec6-3129d295f510",
+      "type": "concept",
+      "quote": "Can machines think? This has been a conundrum for philosophers for years, but in their fascination with the pure conceptual issues they have for the most part overlooked the real social importance of the answer. It is of more than academic importance that we learn to think clearly about the actual cognitive powers of computers, for they are now being introduced into a variety of sensitive social roles, where their powers will be put to the ultimate test: In a wide variety of areas, we are on the verge of making ourselves dependent upon their cognitive powers. The cost of overestimating them could be enormous.",
+      "prefix": "a new postscript.\n1 Can Machines Think?\n",
+      "suffix": "\nOne of the principal inventors of the c",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "¿Pueden las máquinas pensar? Aunque ha sido un enigma filosófico, los filósofos han descuidado la importancia social de la respuesta. Es crucial pensar con claridad sobre las capacidades cognitivas reales de los ordenadores porque se están incorporando a roles sociales sensibles y podríamos volvernos dependientes de ellos, con costos enormes si sobreestimamos sus capacidades."
+    },
+    {
+      "id": "997884e8-44d6-4a76-8253-30579f5e6e1a",
+      "type": "concept",
+      "quote": "One of the principal inventors of the computer was the great British mathematician Alan Turing. It was he who first figured out, in highly abstract terms, how to design a programmable computing device - what we now call a universal Turing machine. All programmable computers in use today are in essence Turing machines. Over thirty years ago, at the dawn of the computer age, Turing began a classic article, \"Computing Machinery and Intelligence\" with the words: \"I propose to consider the question, 'Can machines think?'\"",
+      "prefix": " overestimating them could be enormous.\n",
+      "suffix": "\n\nbut then went on to say this was a bad",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Alan Turing fue uno de los principales inventores conceptuales del ordenador y formuló, en términos abstractos, cómo diseñar un dispositivo programable conocido como máquina de Turing universal (universal Turing machine), de la que en esencia son todas las máquinas programables actuales. Hace más de treinta años Turing abrió su artículo clásico 'Computing Machinery and Intelligence' proponiendo considerar la pregunta '¿Pueden las máquinas pensar?'."
+    },
+    {
+      "id": "1fe45244-af34-4d04-87bf-03b962dc9275",
+      "type": "concept",
+      "quote": "* Originally appeared in Michael G. Shafto, editor, How We Know: Nobel Conference XX, Harper & Row, San Francisco, CA, 1985. Reprinted with permission of HarperCollins Publishers Inc., New York.",
+      "prefix": "ilosophic puzzler with which he began.\n\n",
+      "suffix": "\n2\nFirst he described a parlor game of s",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Este texto apareció originalmente en Michael G. Shafto (ed.), How We Know: Nobel Conference XX, Harper & Row, San Francisco, CA, 1985, y fue reimpreso con permiso de HarperCollins Publishers, Nueva York. La nota indica la procedencia editorial y los derechos de reimpresión."
+    },
+    {
+      "id": "62e8ca5f-83b9-4fc3-9dd2-a2bb953cc0bc",
+      "type": "concept",
+      "quote": "First he described a parlor game of sorts, the \"imitation game,\" to be played by a man, a woman, and a judge (of either gender). The man and woman are hidden from the judge's view but able to communicate with the judge by teletype; the judge's task is to guess, after a period of questioning each contestant, which interlocutor is the man and which the woman. The man tries to convince the judge he is the woman (and the woman tries to convince the judge of the truth), and the man wins in the judge makes the wrong identification. A little reflection will convince you, I am sure, that, aside from lucky breaks, it would take a clever man to convince the judge that he was woman - assuming the judge is clever too, of course.",
+      "prefix": "perCollins Publishers Inc., New York.\n2\n",
+      "suffix": "\nNow suppose, Turing said, we replace th",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Turing describió un juego de salón ('imitation game') en el que un hombre y una mujer, ocultos al juez, se comunican por teletipo con un interrogador que debe, tras preguntar a ambos, identificar cuál es cuál; el hombre intenta convencer al juez de que es la mujer mientras la mujer responde con la verdad. A menos que haya suerte, convencer a un juez perspicaz de que un hombre es mujer requeriría gran ingenio, lo que ilustra la dificultad del engaño bajo interrogación."
+    },
+    {
+      "id": "fd2e4bad-5f71-4870-bb16-929baa35b225",
+      "type": "concept",
+      "quote": "Now suppose, Turing said, we replace the man or woman with a computer, and give the judge the task of determining which is the human being and which is the computer. Turing proposed that any computer that can regularly or often fool a discerning judge in this game would be intelligent - would be a computer that thinks - beyond any reasonable doubt. Now, it is important to realize that failing this test is not supposed to be a sign of lack of intelligence. Many intelligent people, after all, might not be willing or able to play the imitation game, and we should allow computers the same opportunity to decline to prove themselves. This is, then, a one-way test; failing it proves nothing.",
+      "prefix": "ing the judge is clever too, of course.\n",
+      "suffix": "\nFurthermore, Turing was not committing ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Turing propuso sustituir a uno de los participantes por un ordenador y pedir al juez que distinga al humano del ordenador; cualquier ordenador que consiguiera engañar con regularidad a un juez perspicaz sería considerado por él como inteligente. Fracasar en esta prueba no implica necesariamente falta de inteligencia porque tanto personas como máquinas podrían negarse a participar, de modo que la prueba es unidireccional ('one-way test'): fallarla no prueba nada."
+    },
+    {
+      "id": "20610eee-fde1-42b3-86ab-4a4a70c283de",
+      "type": "concept",
+      "quote": "Furthermore, Turing was not committing himself to the view (although it is easy to see how one might think he was) that to think is to think just like a human being - any more than he was committing himself to the view that for a man to think, he must think exactly like a woman. Men and women, and computers, may all have different ways of thinking. But surely, he thought, if one can think in one's own peculiar style well enough to imitate a thinking man or woman, one can think well, indeed. This imagined exercise has come to be known as the Turing test.",
+      "prefix": "ne-way test; failing it proves nothing.\n",
+      "suffix": "\nIt is a sad irony that Turing's proposa",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Turing no sostenía que pensar equivalga a pensar exactamente como un humano, ni exigía que un hombre pensara igual que una mujer; hombres, mujeres y ordenadores pueden pensar de modos distintos. No obstante, argumentaba que si alguien piensa con suficiente destreza en su propio estilo como para imitar a una persona pensante, entonces piensa bien, y ese ejercicio imaginado dio lugar a lo que hoy llamamos la prueba de Turing."
+    },
+    {
+      "id": "b67287af-9bdb-49a1-96ee-dd45b98d6979",
+      "type": "concept",
+      "quote": "It is a sad irony that Turing's proposal has had exactly the opposite effect on the discussion of that which he intended. Turing didn't design the test as a useful tool in scientific psychology, a method of confirming or disconfirming scientific theories or evaluating particular models of mental function; he designed it to be nothing more than a philosophical conversation-stopper. He proposed - in the spirit of \"Put up or shut up!\"- a simple test for thinking that was surely strong enough to satisfy the sternest skeptic (or so he thought). He was saying, in effect,\"Instead of arguing interminably about the ultimate nature and essence of thinking, why don't we all agree that whatever that nature is, anything that could pass this test would surely have it; then we could turn to asking how or whether some machine could be designed and built that might pass the test fair and square. \"Alas, philosophers - amateur and professional - have instead taken Turing's proposal as the pretext for just the sort of definitional haggling and interminable arguing about imaginary counter examples he was hoping to squelch.",
+      "prefix": "as come to be known as the Turing test.\n",
+      "suffix": "\n3\nThis thirty-year preoccupation with t",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Es irónico que la propuesta de Turing haya provocado el tipo de discusión que él intentaba evitar: no concibió la prueba como herramienta de psicología experimental sino como un cierre de la discusión filosófica —un '¡o demuéstralo o cállate!'— destinado a satisfacer al escéptico más exigente. Su intención era que, aceptando que pasar la prueba sería prueba de pensar, la discusión se dirigiera a cómo diseñar máquinas capaces de pasarla; en cambio, filósofos la han usado como pretexto para regateos definitorios y debates interminables."
+    },
+    {
+      "id": "bcc8d427-1b55-4e59-b53b-08ae76f8b7bf",
+      "type": "concept",
+      "quote": "This thirty-year preoccupation with the Turing test has been all the more regrettable because it has focused attention on the wrong issues. There are real world problems that are revealed by considering the strengths and weaknesses of the Turing test, but these have been concealed behind a smokescreen of misguided criticisms. A failure to think imaginatively about the test actually proposed by Turing has led many to underestimate its severity and to confuse it with much less interesting proposals.",
+      "prefix": "er examples he was hoping to squelch.\n3\n",
+      "suffix": "\nSo first I want to show that the Turing",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "La prolongada atención al test de Turing ha sido perjudicial porque desvió el foco hacia cuestiones equivocadas y ocultó problemas reales que el test revela; críticas erradas crearon una cortina de humo. Muchas personas han subestimado la severidad del test y lo han confundido con propuestas mucho menos exigentes por no pensar el planteo de Turing con imaginación."
+    },
+    {
+      "id": "1b9dd374-ee22-4bde-bc61-3d684e17b7a8",
+      "type": "concept",
+      "quote": "It is indeed conceivable that a machine could be so made that it would utter words, and even words appropriate to the presence of physical acts or objects which cause some change in its organs; as, for example, if it was touched in some spot that it would ask what you wanted to say to it; if in another, that it would cry that it was hurt, and so on for similar things. But it could never modify its phrases to reply to the sense of whatever was said in its presence, as even the most stupid men can do.",
+      "prefix": "ty to hold an intelligent conversation:\n",
+      "suffix": "\nThis seemed obvious to Descartes in the",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Descartes concede que una máquina podría articular palabras apropiadas a estímulos físicos y reaccionar ante el contacto, pero sostiene que jamás podría modificar sus frases para responder al sentido de lo dicho en su presencia como incluso el hombre más torpe. Esa distinción propone que el mero ensamblaje de reacciones apropiadas no equivale a la capacidad de responder inteligentemente al discurso."
+    },
+    {
+      "id": "251fef78-475f-429e-87ba-2acef28c88b3",
+      "type": "concept",
+      "quote": "This seemed obvious to Descartes in the seventeenth century, but of course the fanciest machines he knew were elaborate clockwork figures, not electronic computers. Today it is far from obvious that such machines are impossible, but Descartes's hunch that ordinary conversation would put as severe a strain",
+      "prefix": "ce, as even the most stupid men can do.\n",
+      "suffix": "\n4\non artificial intelligence as any oth",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "La conclusión de Descartes parecía obvia en el siglo XVII porque sus modelos de máquina eran autómatas de relojería y no ordenadores electrónicos. Hoy ya no es evidente que tales máquinas sean imposibles, aunque la intuición cartesiana de que la conversación ordinaria somete a una prueba especialmente severa de pensamiento sigue siendo relevante."
+    },
+    {
+      "id": "a0d19c2c-3d05-4d92-aa0a-2d29915864b8",
+      "type": "concept",
+      "quote": "on artificial intelligence as any other test was shared by Turing. Of course there is nothing sacred about the particular conversational game chosen by Turing for his test; it is just a cannily chosen test of more general intelligence. The assumption Turing was prepared to make was this: Nothing could possible pass the Turing test by winning the imitation game without being able to perform indefinitely many other clearly intelligent actions. Let us call that assumption the quick-probe assumption. Turing realized, as anyone would, that there are hundreds and thousands of telling signs of intelligent thinking to be observed in our fellow creatures, and one could, if one wanted, compile a vast battery of different tests to assay the capacity for intelligent thought. But success on his chosen test, he thought, would be highly predictive of success on many other intuitively acceptable tests of intelligence. Remember, failure on the Turing test does not predict failure on those others, but success would surely predict success. His test was so severe, he thought, that nothing that could pass it fair and square would disappoint us in other quarters. Maybe it wouldn't do every thing we hoped - maybe it wouldn't appreciate ballet, or understand quantum physics, or have a good plan for world peace, but we'd all see that it was surely one of the intelligent, thinking entities in the neighborhood.",
+      "prefix": "ersation would put as severe a strain\n4\n",
+      "suffix": "\nIs this high opinion of the Turing test",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Turing compartía la idea de que la conversación es tan exigente para la inteligencia como cualquier otra prueba, y escogió un juego conversacional concreto como sonda eficaz pero no única. Su supuesto (que llamaré quick-probe) es que nada que pueda pasar el test de imitación podrá fallar en muchas otras acciones claramente inteligentes, de modo que el éxito en su prueba sería predictivo de éxito en otras pruebas intuitivamente válidas, aunque no garantice habilidades específicas como apreciar ballet o entender física cuántica."
+    },
+    {
+      "id": "8fafcda7-b070-4c27-8b4f-3f7207cc0b46",
+      "type": "concept",
+      "quote": "Is this high opinion of the Turing test's severity misguided? Certainly many have thought so - but usually because they have not imagined the test in sufficient detail, and hence have underestimated it. Trying to forestall this skepticism, Turing imagined several lines of questioning that a judge might employ in this game - about writing poetry, or playing chess - that would be taxing indeed, but with thirty years'experience with the actual talents and foibles of computers behind us, perhaps we can add a few more tough lines of questioning.",
+      "prefix": " thinking entities in the neighborhood.\n",
+      "suffix": "\nTerry Winograd, a leader in artificial ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "¿Es equivocada la alta estima por la severidad del test de Turing? Muchos piensan que sí, pero con frecuencia porque no han imaginado el test con suficiente detalle y por eso lo subestiman. Para despejar ese escepticismo Turing propuso líneas de interrogación muy exigentes —por ejemplo sobre poesía o ajedrez— y hoy, con la experiencia acumulada, podemos añadir aún más cuestiones duras."
+    },
+    {
+      "id": "16d278dd-5457-4edd-91bc-cd0f32865aea",
+      "type": "concept",
+      "quote": "Terry Winograd, a leader in artificial intelligence efforts to produce conversational ability in a computer, draws our attention to a pair of sentences [11]. They differ in only one word.",
+      "prefix": " a few more tough lines of questioning.\n",
+      "suffix": "\nThe first sentence is this:\nThe commit ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Terry Winograd, investigador destacado en esfuerzos por dotar a las máquinas de capacidad conversacional, llama la atención sobre una pareja de oraciones que ilustra un problema relevante. Esas dos oraciones difieren en una sola palabra, lo que sirve para evidenciar sutilezas en la comprensión lingüística que desafían a los sistemas computacionales."
+    },
+    {
+      "id": "9402d88c-99b4-4a84-8603-d0c68be34a14",
+      "type": "concept",
+      "quote": "The first sentence is this:",
+      "prefix": "ces [11]. They differ in only one word.\n",
+      "suffix": "\nThe commit tee denied the group a parad",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "A continuación se introduce la primera de las dos oraciones que Winograd emplea para mostrar la sutileza relevante. Esta oración inicial sirve como punto de comparación para revelar la significación que puede cambiar por un único término."
+    },
+    {
+      "id": "b5dda1b9-c239-42ed-94f1-294b4f181091",
+      "type": "concept",
+      "quote": "The commit tee denied the group a parade permit because they advocated violence.",
+      "prefix": "y one word.\nThe first sentence is this:\n",
+      "suffix": "\nHere's the second sente nce:\nThe commit",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Se presenta la primera oración de la pareja: \"The committee denied the group a parade permit because they advocated violence.\". Esa oración constituye el ejemplo concreto que se utilizará para ilustrar la diferencia significativa provocada por un solo término."
+    },
+    {
+      "id": "4670c485-d92e-45db-b56b-6d02a784ce51",
+      "type": "concept",
+      "quote": "Here's the second sente nce:",
+      "prefix": "permit because they advocated violence.\n",
+      "suffix": "\nThe committee denied the group a parade",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Presenta la segunda oración del ejemplo como introducción al caso que sigue. Cumple la función de señalar que a continuación se mostrará esa oración para analizar su ambigüedad."
+    },
+    {
+      "id": "531205f9-90ed-48a8-a02a-e3558ab1f2cb",
+      "type": "concept",
+      "quote": "The committee denied the group a parade permit because they feared violence.",
+      "prefix": " violence.\nHere's the second sente nce:\n",
+      "suffix": "\nThe difference is just in the verb - ad",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Oración ejemplo: “The committee denied the group a parade permit because they feared violence.”. Se utiliza para ilustrar la ambigüedad del pronombre they entre referirse al comité o al grupo."
+    },
+    {
+      "id": "f80b1cf1-c669-45c3-831c-a864f2773b44",
+      "type": "concept",
+      "quote": "The difference is just in the verb - advocated or feared. As Winograd points out, the pronoun they in each sentence is officially ambiguous. Both readings of the pronoun are always legal. Thus we can imagine a world in which governmental committees in charge of parade permits advocate violence in the streets and, for some strange reason, use this as their pretext for denying a parade permit. But the natural, reasonable, intelligent reading of",
+      "prefix": "de permit because they feared violence.\n",
+      "suffix": " \n5\nthe first sentence is that it's the ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "La diferencia en el verbo (advocated vs. feared) altera la interpretación del pronombre y, como señala Winograd, el pronombre they es oficialmente ambiguo y ambas lecturas son gramaticalmente posibles. Podemos imaginar mundos inusuales donde el comité abogue por violencia, aunque la lectura natural asigna la acción de abogar al grupo y el temor al comité."
+    },
+    {
+      "id": "88371511-3cc6-440d-a9ca-45c12cebb748",
+      "type": "concept",
+      "quote": "the first sentence is that it's the group that advocated violence, and of the second, that it's the committee that feared violence.",
+      "prefix": ", reasonable, intelligent reading of \n5\n",
+      "suffix": "\nNow if sentences like this are embedded",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "La lectura natural e inteligente de la primera oración es que el grupo abogó por la violencia, y de la segunda que quien temía la violencia era el comité. Esa interpretación se considera la más adecuada para comprender el sentido de los enunciados en contexto conversacional."
+    },
+    {
+      "id": "00b1d8d4-98ff-41be-bc95-0bd7c1b9443c",
+      "type": "concept",
+      "quote": "Now if sentences like this are embedded in a conversation, the computer must figure out which reading of the pronoun is meant, if it is to respond intelligently. But mere rules of grammar or vocabulary will not fix the right reading. What fixes the right reading for us is knowledge about the world, about politics, social circumstances, committees and their attitudes, groups that want to parade, how they tend to behave, and the like. One must know about the world, in short, to make sense of such a sentence.",
+      "prefix": "t's the committee that feared violence.\n",
+      "suffix": "\nIn the jargon of artificial intelligenc",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Para que un ordenador responda inteligentemente debe decidir cuál lectura del pronombre se pretende, y las reglas gramaticales o de vocabulario no bastan para ello. Lo que fija la lectura correcta es el conocimiento del mundo —sobre política, circunstancias sociales, comités, actitudes de grupos, etc.—, es decir, conocimiento enciclopédico necesario para interpretar la oración."
+    },
+    {
+      "id": "ed838913-f958-4851-abe7-3fe794f46cb0",
+      "type": "concept",
+      "quote": "In the jargon of artificial intelligence (AI), a conversational computer needs a lot of world knowledge to do its job. But, it seems, if somehow it is endowed with that world knowledge on many topics, it should be able to do much more with that world knowledge than merely make sense of a conversation containing just that sentence. The only way, it appears, for a computer to disambiguate that sentence and keep up its end of a conversation that uses that sentence would be for it to have a much more general ability to respond intelligently to information about social and political circumstances, and may other topics. Thus, such sentences, by putting a demand on such abilities, are good quick probes. That is, they test for a wider competence.",
+      "prefix": "hort, to make sense of such a sentence.\n",
+      "suffix": "\nPeople typically ignore the prospect of",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "En la jerga de la inteligencia artificial (AI), un ordenador conversacional necesita mucho conocimiento del mundo para desempeñarse y, si lo tuviera, podría utilizarlo más allá de desambiguar una frase concreta. Por eso oraciones como ésta sirven como pruebas rápidas (probes) que exigen y evalúan una competencia general para responder inteligentemente sobre circunstancias sociales, políticas y otros temas."
+    },
+    {
+      "id": "9cc2cc1f-94f9-4c00-812e-176254f3808e",
+      "type": "concept",
+      "quote": "People typically ignore the prospect of having the judge ask off-the-wall questions in the Turing test, and hence they underestimate the competence a computer would have to have to pass the test. But remember, the rul es of the imitation game as Turing presented it permit the judge to ask any question that could be asked of a human being - no holds barred. Suppose then we give a contestant in the game this question:",
+      "prefix": "t is, they test for a wider competence.\n",
+      "suffix": "\nAn Irishman found a genie in a bottle w",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Se suele subestimar la competencia requerida para pasar el test de Turing porque se olvida que el juez puede formular preguntas inesperadas según las reglas del juego de imitación (imitation game) que propuso Turing. Dado que el juez puede preguntar cualquier cosa que se le pueda preguntar a un humano, presento ahora una pregunta ejemplar que ilustra ese desafío."
+    },
+    {
+      "id": "f613b21b-b701-4a89-b05d-59f13b07bfed",
+      "type": "concept",
+      "quote": "An Irishman found a genie in a bottle who offered him two wishes.\"First I'll have a pint of Guinness,\"said the Irishman, and when it appeared he took several long drinks from it and was delighted to see that the glass filled itself magically as he drank.\"What about your second wish?\"asked the genie.\"Oh well,\"said the Irishman,\"that's easy. I'll have another one of these!\"- Please exp lain this story to me, and tell me if there is anything funny or sad about it.",
+      "prefix": "a contestant in the game this question:\n",
+      "suffix": "\nNow even a child could express, if not ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Relata un chiste: un irlandés pide dos deseos a un genio, pide una pinta que se rellena mágicamente y al segundo deseo pide otra igual, mostrando una comprensión literal que constituye el punto del chiste. Se pide explicar el cuento y decir si hay algo cómico o triste en él, lo cual demanda entender convenciones culturales y expectativas sobre lenguaje y deseos."
+    },
+    {
+      "id": "72eec011-5649-44f7-9199-b0dcf15111fc",
+      "type": "concept",
+      "quote": "Now even a child could express, if not eloquently, the understanding that is required to get this joke. But think of how much one has to know and understand about human culture, to put it pompously, to be able to give any account of the point of this joke. I am not supposing that the computer would have to laugh at, or be amused by, the joke. But if it wants to win the imitation game - and that's the test, after all - it had better know enough in its own alien, humorless way about human psychology and culture to be able to pretend effectively that it was amused and explain why.",
+      "prefix": "here is anything funny or sad about it.\n",
+      "suffix": "\nIt may seem to you that we could devise",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Aunque un niño puede expresar la comprensión básica del chiste, elaborar por qué funciona exige amplio conocimiento cultural y psicológico humano. No digo que la máquina deba reírse, pero si quiere ganar el juego de imitación debe conocer lo suficiente sobre la psicología y cultura humanas para fingir eficazmente estar divertida y poder explicar por qué."
+    },
+    {
+      "id": "c938764f-c9b0-4a00-bada-8cf1b3ab8f2c",
+      "type": "concept",
+      "quote": "It may seem to you that we could devise a better test. Let's compare the Turing test with some other candidates.",
+      "prefix": "ely that it was amused and explain why.\n",
+      "suffix": "\n6\nCandidate 1: A computer is intelligen",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Puede parecer que podríamos idear una prueba mejor que la de Turing para determinar si las máquinas piensan. A continuación se propone comparar el test de Turing con otros candidatos para evaluar esa posibilidad."
+    },
+    {
+      "id": "83135a93-b62e-4e5b-b2d8-4b6afb87c4bf",
+      "type": "concept",
+      "quote": "Candidate 1: A computer is intelligent if it wins the World Chess Championship.",
+      "prefix": "ring test with some other candidates.\n6\n",
+      "suffix": "\nThat'snot a good test, as it turns out.",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Propone como prueba que una computadora sea inteligente el hecho de ganar el Campeonato Mundial de Ajedrez. Esta formulación establece el criterio operativo de inteligencia igual a ganar ese campeonato."
+    },
+    {
+      "id": "79e7a4ce-e0cf-4c8b-a95d-246c635097c7",
+      "type": "concept",
+      "quote": "That'snot a good test, as it turns out. Chess prowess has proven to be an isolatable talent. There are programs today that can play fine chess but can do nothing else. So the quick probe assumption is false for the test of playing winning chess.",
+      "prefix": "f it wins the World Chess Championship.\n",
+      "suffix": "\nCandidate 2: The computer is intelligen",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Argumenta que ese no es un buen test porque la destreza ajedrecística es una habilidad aislable y existen programas que juegan muy bien pero no hacen nada más. Por eso la suposición de que un examen rápido basta (quick probe) fracasa en el caso de ganar al ajedrez."
+    },
+    {
+      "id": "4c1569e3-45ba-4938-a405-04f9963ec873",
+      "type": "concept",
+      "quote": "Candidate 2: The computer is intelligent if it solves the Arab-Israeli conflict.",
+      "prefix": " for the test of playing winning chess.\n",
+      "suffix": "\nThis is surely a more severe test that ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Plantea otra prueba: que una computadora sea inteligente si resuelve el conflicto árabe-israelí. La propuesta se presenta como un criterio mucho más exigente."
+    },
+    {
+      "id": "36f56da9-794b-44ae-8788-7ce010df6607",
+      "type": "concept",
+      "quote": "This is surely a more severe test that Turing's. But it has some defects: it is unrepeatable, if passed once; slow, no doubt; and it is not crisply clear what would count as passing it. Here's another prospect, then:",
+      "prefix": "if it solves the Arab-Israeli conflict.\n",
+      "suffix": "\nCandidate 3: A computer is intelligent ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Reconoce que ese test sería más severo que el de Turing pero señala defectos prácticos: si se aprobara una vez sería irrepetible, sería sin duda muy lento y no queda claro qué contaría como haberlo pasado. Esos problemas lo hacen inadecuado como alternativa operativa al test de Turing."
+    },
+    {
+      "id": "1ec76b5a-84a2-4934-bc35-29492219b67c",
+      "type": "concept",
+      "quote": "Candidate 3: A computer is intelligent if it succeeds in stealing the British crown jewels without the use of force or violence.",
+      "prefix": "sing it. Here's another prospect, then:\n",
+      "suffix": "\nNow this is better. First, it could be ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Sugiere como tercer candidato que una computadora sea inteligente si logra robar las joyas de la corona británica sin usar fuerza ni violencia. Es otra prueba extrema diseñada para poner a prueba la severidad del criterio."
+    },
+    {
+      "id": "3f5a320c-00b4-49c3-af20-2d420a723d1d",
+      "type": "concept",
+      "quote": "Now this is better. First, it could be repeated again and again, though of course each repeat test would presumably be harder - but this is a feature it shares with the Turing test. Second, the mark of success is clear - either you've got the jewels to show for your efforts or you don't. But it is expensive and slow, a socially dubious caper at best, and no doubt luck would play too great a role.",
+      "prefix": "s without the use of force or violence.\n",
+      "suffix": "\nWith ingenuity and effort one might be ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Se considera que esa propuesta mejora algunos aspectos porque podría repetirse y el éxito sería claro: o se tienen las joyas o no, aunque presumiblemente cada intento sería más difícil. Sin embargo, es costosa, lenta, socialmente dudosa y el elemento de suerte influiría demasiado."
+    },
+    {
+      "id": "3716bd1c-22e8-4c93-91f2-d35370b858bf",
+      "type": "concept",
+      "quote": "With ingenuity and effort one might be able to come up with other candidates that would equal the Turing test in severity, fairness, and efficiency, but I think these few examples should suffice to convince us that it would be hard to improve on Turing's original proposal.",
+      "prefix": "doubt luck would play too great a role.\n",
+      "suffix": "\nBut still, you may protest, something m",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Admite que con ingenio podrían concebirse otros tests que igualaran al test de Turing en severidad, justicia y eficiencia. No obstante, estos ejemplos bastan para sostener que resulta difícil mejorar la propuesta original de Turing."
+    },
+    {
+      "id": "f25f7780-f476-4199-b587-4fa90de8c132",
+      "type": "concept",
+      "quote": "But still, you may protest, something might pass the Turing test and still not be intelligent, not be a thinker. What does might mean here? If what you have in mind is that by cosmic accident, by a supernatural coincidence, a stupid person or a stupid computer might fool a clever judge repeatedly, well, yes, but so what? The same frivolous possibility\"in principle\"holds for any test whatever. A playful god, or evil demon, let us agree, could fool the world's scientific community about the presence of H20 in the Pacific Ocean. But still, the tests they rely on to establish that there is H20 in the Pacific Ocean are quite beyond reasonable criticism. If the Turing test fort hinking is no worse than any well-established scientific test, we can set skepticism aside and go back to serious matters. Is there any more likelihood of a\"false positive\"result on the Turing test than on, say, the test currently used for the presence of iron in an ore sample?",
+      "prefix": " improve on Turing's original proposal.\n",
+      "suffix": "\nThis question is often obscured by a\"mo",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Anticipa la objeción de que algo podría pasar el test de Turing y aun así no ser pensante, pero responde que la posibilidad de un engaño por casualidad cósmica o demoníaco es una fragilidad que afecta a cualquier prueba científica. Si el test de Turing no es peor que las pruebas bien establecidas —por ejemplo, las usadas para afirmar la presencia de H20 en el Pacífico o del hierro en una mena— podemos dejar de lado ese escepticismo y preguntar si realmente hay más probabilidad de falsos positivos en el test de Turing."
+    },
+    {
+      "id": "43ff7f2b-5eec-4135-87b8-bc258f297e0a",
+      "type": "concept",
+      "quote": "This question is often obscured by a\"move\"that philosophers have sometimes made called operationalism. Turing and those who think well of his test are often accused of being operationalists. Op erationalism is the tactic of defining the presence of some property, for instance, intelligence, as being established once and for all by the passing of some test. Let's illustrate this with a different example.",
+      "prefix": " the presence of iron in an ore sample?\n",
+      "suffix": "\n7\nSuppose I offer the following test - ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Señala que la discusión se ve oscurecida por la táctica del operacionalismo y que a Turing y a sus partidarios se les acusa de adoptarla. Define el operacionalismo (operationalism) como la estrategia de establecer la presencia de una propiedad, p. ej. la inteligencia, por el aprobado de un test único y anuncia que ilustrará esto con otro ejemplo."
+    },
+    {
+      "id": "028e012b-fc5b-49f4-9dab-470d6487efb0",
+      "type": "concept",
+      "quote": "Suppose I offer the following test - we'll call it the Dennett test - for being a great city:",
+      "prefix": "strate this with a different example.\n7\n",
+      "suffix": "\nA great city is one in which, on a rand",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Introduce un ejemplo diciendo que propone el siguiente test —que llamará el test de Dennett— para determinar si una ciudad es grande. Ese ejemplo servirá para poner a prueba las implicaciones del criterio operacional en otro dominio."
+    },
+    {
+      "id": "a3a378e8-2904-4734-9d2a-5b2a75aa45ba",
+      "type": "concept",
+      "quote": "A great city is one in which, on a randomly chosen day, one can do all three of the following:",
+      "prefix": " Dennett test - for being a great city:\n",
+      "suffix": "\nHear a symphony orchestra, see a Rembra",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Propone una definición operativa de ciudad «great» según la cual, en un día escogido al azar, uno debe poder realizar tres actividades concretas. Introduce así una prueba que enumerará esos tres criterios como muestra representativa de lo que cuenta como gran ciudad."
+    },
+    {
+      "id": "a523be59-6313-4599-8f80-1b9f60daab63",
+      "type": "concept",
+      "quote": "Hear a symphony orchestra, see a Rembrandt and a professional athletic contest, eat quenelles de brochet it la Nantua for lunch.",
+      "prefix": " one can do all three of the following:\n",
+      "suffix": "\nTo make the operationalist move would b",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Los tres criterios especificados son: escuchar una orquesta sinfónica, ver un Rembrandt y un espectáculo deportivo profesional, y almorzar quenelles de brochet à la Nantua. Estas actividades funcionan como indicadores operativos elegidos para caracterizar experimentalmente la grandeza de una ciudad."
+    },
+    {
+      "id": "d2aa0836-36fc-4040-bbcc-21b1f9065006",
+      "type": "concept",
+      "quote": "To make the operationalist move would be to declare that any city that passes the Dennett test is by definition a great city. What being a great city amounts to is just passing the Dennett test. Well then, if the Chamber of Commerce of Great Falls, Montana, wanted - and I can't imagine why to get their hometown on my list of great cities, they could accomplish this by the relatively inexpensive route of hiring full time about ten basketball players, forty musicians, and a quick-order quenelle chef and renting a cheap Rembrandt from some museum. An idiotic operationalist would then be stuck admitting that Great Falls, Montana, was in fact a great city, since all he or she cares about in great cities is that they pass the Dennett test.",
+      "prefix": "lles de brochet it la Nantua for lunch.\n",
+      "suffix": "\nSane operationalists (who for that very",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Se critica el operacionalismo ingenuo que identifica ser una gran ciudad únicamente con pasar la «Dennett test» (prueba de Dennett), porque así la característica puede ser fácilmente falsificada por intervenciones artificiales. Da el ejemplo del Chamber of Commerce que podría contratar músicos, deportistas y alquilar un Rembrandt y por tanto, según ese operacionalismo absurdo, obtener la etiqueta de gran ciudad."
+    },
+    {
+      "id": "98200744-cc27-4df2-a9c9-396306ef7d70",
+      "type": "concept",
+      "quote": "Sane operationalists (who for that very reason are perhap snot operationalists at all, since operationalist seems to be a dirty word) would cling confidently to their test, but only because they have what they consider to be very good reasons for thinking the odds against a false positive result, like the imagined Chamber of Commerce caper, are astronomical. I devised the Dennett test, of course, with the realization that no one would be both stupid and rich enough to go to such preposterous lengths to foil the test. In the actual world, wherever you find symphony orchestras, quenelles, Rembrandts, and professional sports, you also find daily newspapers, parks, repertory theaters, libraries, fine architecture, and all the other things that go to make a city great. My test was simply devised to locate a telling sample that could not help but be representative of the rest of the city's treasures. I would cheerfully run the minuscule risk of having my bluff called. Obviously, the test items are not all that I care about in a city. In fact, some of them I don't care a bout at all. I just think they would be cheap and easy ways of assuring myself that the subtle things I do care about in cities are present. Similarly, I think it would be entirely unreasonable to suppose that Alan Turing had an inordinate fondness for party games, or put too high a value on party game prowess in his test. In both the Turin gand the Dennett test, a very unrisky gamble is being taken: the gamble that the quick-probe assumption is, in general, safe.",
+      "prefix": "ies is that they pass the Dennett test.\n",
+      "suffix": "\nBut two can play this game of playing t",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Los operacionalistas razonables mantienen la prueba porque consideran que la probabilidad de falsos positivos tan extremos como la estafa imaginada es astronómica, y Dennett diseñó su prueba contando con que nadie intentaría ese montaje deliberado. En el mundo real la presencia de los elementos de la prueba (orquestas, Rembrandts, deportes, platos finos) suele correlacionar con otras instituciones culturales, de modo que la prueba actúa como una sonda rápida y de bajo riesgo, análoga a la apuesta que hace el test de Turing."
+    },
+    {
+      "id": "d9777990-05f2-4c8b-87c4-007e2942a66c",
+      "type": "concept",
+      "quote": "But two can play this game of playing the odds. Suppose some computer programmer happens to be, for whatever strange reason, dead set on tricking me into judging an entity to be a thinking, intelligent thing when it is not. Such a trickster could rely as well as I can on unlikelihood and take a few gambles. Thus, if the programmer can expect that it is not remotely likely that I, as the judge, will bring up the topic of children's birthday parties, or",
+      "prefix": "-probe assumption is, in general, safe.\n",
+      "suffix": "\n8\nbaseball, or moon rocks, then he or s",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Plantea la posibilidad de que un programador decidido a engañar explote las expectativas del juez y omita conscientemente conocimiento sobre temas que cree que no serán sacados a colación. Si el juez por azar plantea esos temas, el sistema quedará en blanco y será desenmascarado, lo que muestra el riesgo asociado a apostar por la improbabilidad de ciertas preguntas."
+    },
+    {
+      "id": "6eb2568f-7127-42fd-ba5b-5f24e1e72cfe",
+      "type": "concept",
+      "quote": "baseball, or moon rocks, then he or she can avoid the trouble of building world knowledge on those topics into the data base. Whereas if I do improbably raise these issues, the system will draw a blank and I will unmask the pretender easily. But given all the topics and words that I might raise, such a savings would no doubt be negligible. Turn the idea inside out, however, and the trickster would have a fighting chance. Suppose the programmer has reason to believe that I will ask only about children's birthday parties, or baseball, or moon rocks - all other topics being, for one reason or another, out of bounds. Not only does the task shrink dramatically, but there already exist systems or preliminary sketches of systems in artificial intelligence that can do a whiz-bang job of responding with apparent intelligence on just those specialized topics.",
+      "prefix": "ic of children's birthday parties, or\n8\n",
+      "suffix": "\nWilliam Wood's LUNAR program, to take w",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Aunque ahorrar conocimiento sobre temas poco probables suele ser insignificante dada la vastedad de tópicos posibles, el engañador obtiene ventaja si puede predecir que el juez restringirá las preguntas a un dominio muy limitado. Bajo esa condición acotada la tarea se reduce drásticamente y ya existen sistemas de inteligencia artificial capaces de responder con apariencia de inteligencia dentro de dominios especializados."
+    },
+    {
+      "id": "00c0df68-fde3-4c19-8ec2-886171aaa76a",
+      "type": "concept",
+      "quote": "William Wood's LUNAR program, to take what is perhaps the best example, answers scientists'questions - posed in ordinary English - about moon rocks. In one test it answered correctly and appropriately something like 90 percent of the questions that geologists and other experts thought of asking it about moon rocks. (In 12 percent of those correct responses there were trivial, correctable defects.) Of course, Wood's motive in creating LUNAR was not to trick unwary geologists into think they were conversing with an intelligent being. And if that had been his motive, his project would still be a long way from success.",
+      "prefix": "gence on just those specialized topics.\n",
+      "suffix": "\nFor it is easy enough to unmask LUNAR w",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "El programa LUNAR de William Woods responde en inglés corriente preguntas sobre muestras lunares y acertó aproximadamente el 90% de las preguntas que expertos en geología le plantearon, con defectos triviales en el 12% de las respuestas correctas. Woods no intentó que LUNAR pareciera un ente inteligente conversacional, y aun si lo hubiera intentado su proyecto estaría lejos de lograr un engaño convincente."
+    },
+    {
+      "id": "d36b9062-2146-440f-9d38-8744b222746d",
+      "type": "concept",
+      "quote": "For it is easy enough to unmask LUNAR without ever straying from the prescribed topic of moon rocks. Put LUNAR in one room and a moon rock specialist in another, and then ask them both their opinion of the social value of the moon-rocks-gathering expeditions, for instance. Or ask the contestants their opinion of the suitability of moon rocks as ashtrays, or whether people who have touched moon rocks are ineligible for the draft. Any intelligent person knows a lot more about moon rocks than their geology. Although it might be unfair to demand this extra knowledge of a computer moon rock specialist, it would be an easy way to get it to fail the Turing test.",
+      "prefix": "would still be a long way from success.\n",
+      "suffix": "\nBut just suppose that someone could ext",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Se propone desenmascarar a LUNAR planteándole preguntas sociales, valorativas o de sentido común sobre las expediciones o el uso de las muestras, cuestiones sobre las que un experto humano suele saber más que su mera especialidad técnica. Aunque pueda parecer injusto exigir ese conocimiento ampliado a un sistema especializado, esas indagaciones son un modo sencillo de forzar su fallo en la prueba de Turing (Turing test)."
+    },
+    {
+      "id": "06c7d808-a032-4161-a622-64081205ebc0",
+      "type": "concept",
+      "quote": "But just suppose that someone could extend LUNAR to cover itself plausibly on such probes, so long as the topic was still, however indirectly, moon rocks. We might come to think it was a lot more like the human moon rocks specialist than it really was. The moral we should draw is that as Turing test judges we should resist all limitations and waterings-down of the Turing test. They make the game too easy - vastly easier than the original test. Hence they lead us into the risk of overestimating the actual comprehension of the system being tested.",
+      "prefix": " way to get it to fail the Turing test.\n",
+      "suffix": "\nConsider a different limitation of the ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Si alguien extendiera LUNAR para cubrir plausiblemente esas sondeaciones indirectas pero manteniendo el tema lunar, podríamos sobrestimar su semejanza con un especialista humano. La lección es que debemos resistir toda limitación o debilitamiento del test de Turing, porque facilitar demasiado el juego aumenta el riesgo de sobrestimar la comprensión real del sistema probado."
+    },
+    {
+      "id": "1011aaa6-a72c-4954-b838-91be80065023",
+      "type": "concept",
+      "quote": "Consider a different limitation of the Turing test that should strike a suspicious chord in us as soon as we hear it. This is a variation on a theme developed in an article by Ned Block [1]. Suppose someone were to propose to restrict the judge to a vocabulary of, say, the 850 words of\"Basic English,\"and to single-sentence probes - that is\"moves\"- of no more than four words.",
+      "prefix": "mprehension of the system being tested.\n",
+      "suffix": "\n9\nMoreover, contestants must respond to",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Presenta la variación propuesta por Ned Block que restringe al juez a un vocabulario de las 850 palabras de \"Basic English\" y a sondeos de una sola oración de no más de cuatro palabras. Esa clase de limitación debería despertarnos sospechas de inmediato porque reduce drásticamente el poder discriminatorio de la prueba."
+    },
+    {
+      "id": "d2f1dec8-1341-48e7-8d8d-a4304a500b32",
+      "type": "concept",
+      "quote": "Moreover, contestants must respond to these probes with no more than four words per move, and a test may involve no more than forty questions.",
+      "prefix": "s\"moves\"- of no more than four words.\n9\n",
+      "suffix": "\nIs this an innocent variation on Turing",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Se imponen límites estrictos al juego de imitación: cada respuesta del concursante no puede exceder de cuatro palabras y la prueba no puede incluir más de cuarenta preguntas. Estas restricciones convierten esta versión del test en una situación claramente finita y acotada."
+    },
+    {
+      "id": "198b553e-2d36-4f20-9031-69bd0cd318ef",
+      "type": "concept",
+      "quote": "Is this an innocent variation on Turing's original test? These restrictions would make the imitation game clearly finite. That is, the total number of all possible permissible games is a large, but finite, number. One might suspect that such a limitation would permit the trickster simply to store, in alphabetical order, all the possible good conversations within the limits and beat the judge with nothing more sophisticated than a system of table lookup. In fact, that isn'tin the cards. Even with these severe and improbable and suspicious restricti ons imposed upon the imitation game, the number of legal games, though finite, is mind-bogglingly lar ge. I haven't bothered trying to calculate it, but it surely exceeds astronomically the number of possible chess games with no more than forty moves, and that number has been calculated. John Haugeland says it'sin the neighborhood of ten to the one hundred twentieth power. For comparison, Haugeland [4, p. 16] suggests that there have only been ten to the eighteenth seconds since the beginning of the universe.",
+      "prefix": "y involve no more than forty questions.\n",
+      "suffix": "\nOf course, the number of good, sensible",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Aunque estas restricciones hacen que el juego de imitación sea finito, uno podría sospechar que ello permitiría a un engañador ganar simplemente almacenando todas las conversaciones posibles y recurriendo a una búsqueda por tablas; sin embargo, el número total de juegos legales es extraordinariamente enorme, mucho mayor que el de partidas de ajedrez de cuarenta movimientos y del orden estimado por John Haugeland cercano a 10^120 frente a los ~10^18 segundos desde el origen del universo. Por tanto, la finitud no implica factibilidad práctica de esa trampa de almacenamiento y búsqueda exhaustiva."
+    },
+    {
+      "id": "e4e7ae4b-21c4-43f4-ada8-b38c552c6ea9",
+      "type": "concept",
+      "quote": "Of course, the number of good, sensible conversations under these limits is a tiny fraction, maybe one quadrillionth of the number of merely grammatically well formed conversations. So let's say, to be very conservative, that there are only ten to the fiftieth different smart conversations such a computer would have to store. Well, the task shouldn't take more than a few trillion yea rs - given generous government sup port. Finite numbers can be very large.",
+      "prefix": "ds since the beginning of the universe.\n",
+      "suffix": "\nSo though we needn't worry that this pa",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "El conjunto de conversaciones sensatas es una fracción minúscula de las conversaciones meramente gramaticales, y tomando una estimación conservadora se podría hablar de unas 10^50 conversaciones «inteligentes» que habría que almacenar. Aunque finito, ese número es tan grande que, incluso con recursos generosos, la tarea de almacenarlas y servirlas sería extremadamente larga, lo que subraya que los números finitos pueden ser inmensamente grandes."
+    },
+    {
+      "id": "12dca3e4-4f87-4060-a090-35ad033e0c3c",
+      "type": "concept",
+      "quote": "So though we needn't worry that this particular trick of storing all the smart conversations would work, we can appreciate that there are lots of ways of making the task easier that may appear innocent at first. We also get a reassuring measure of just how severe the unrest ricted Turing test is by reflecting on the more than astronomical size of even that severely restricted version of it.",
+      "prefix": "port. Finite numbers can be very large.\n",
+      "suffix": "\nBlock's imagined - and utt erly imp oss",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "No debemos preocuparnos de que almacenar todas las conversaciones inteligentes sea una táctica práctica, pero sí reconocer que existen muchas otras maneras aparentes y simplistas de facilitar la tarea que pueden parecer inocuas al principio. Reflexionar sobre lo gigantesco que resulta incluso este caso severamente restringido nos da una medida de cuán exigente es el test de Turing sin restricciones."
+    },
+    {
+      "id": "e402faf7-a157-4fbe-85a8-6803d8b056b0",
+      "type": "concept",
+      "quote": "Our brains are millions of ti mes bigger than the brains of gnats, but they are still, for all their vast complexity, compact, efficient, timely organs that somehow or other manage to perform all their tasks while avoiding combinatorial explosion. A computer a million times bigger or faster than a human brain might not look like the brain of a human being, or even be internally organized like the brain of a human being, but if, for all its",
+      "prefix": " one of the hall marks of intelligence.\n",
+      "suffix": " \n10\ndifferences, it somehow man aged to",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Nuestros cerebros, aun siendo millones de veces mayores que los de insectos como los tábanos, funcionan como órganos compactos, eficientes y oportunos que de algún modo evitan la explosión combinatoria en sus operaciones. Un ordenador mucho mayor o más rápido que un cerebro humano podría no asemejarse a éste en estructura interna, pero en principio podría diferir en organización y aun así enfrentarse al mismo problema de evitar la explosión combinatoria."
+    },
+    {
+      "id": "99ce829f-2a94-4b72-8344-76f2ed58de14",
+      "type": "concept",
+      "quote": "differences, it somehow man aged to control a wise and timely set of activities, it would have to be the beneficiary of a very special design that avoided combinatorial explosion, and whatever that design was, would we not be right to consider the entity intelligent?",
+      "prefix": " a human being, but if, for all its \n10\n",
+      "suffix": "\nTuring's test was designed to allow for",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Si, a pesar de sus diferencias estructurales, una máquina lograra dirigir un conjunto juicioso y oportuno de actividades sería porque dispone de un diseño muy especial que evita la explosión combinatoria (combinatorial explosion). Ese hecho justificaría que consideráramos a esa entidad como inteligente, independientemente de su apariencia o arquitectura interna."
+    },
+    {
+      "id": "dcfea951-4705-4912-b3cc-6046bd28e5dc",
+      "type": "concept",
+      "quote": "Turing's test was designed to allow for this possibility. His point was that we should not be species-chauvinistic, or anthropocentric, about the insides of an intelligent being, for there might be inhuman ways of being intelligent.",
+      "prefix": "ght to consider the entity intelligent?\n",
+      "suffix": "\nTo my knowledge, the only serious and i",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "El test de Turing fue concebido precisamente para permitir la posibilidad de formas no humanas de inteligencia y para impedir el chauvinismo de especie o la visión antropocéntrica respecto de los interiores de un ser inteligente. Debemos por tanto abstenernos de exigir semejanza con la mente humana como criterio de inteligencia, pues podrían existir modos inhumanos de ser inteligentes."
+    },
+    {
+      "id": "9a336db8-d14a-45e8-adec-97f955865c09",
+      "type": "concept",
+      "quote": "To my knowledge, the only serious and interesting attempt by any program designer to win even a severely mod ified Turing test has been Kenneth Colby's. Colby is a psychiatrist and intelligence artificer at UCLA. He has a program called PARRY, which is a computer simulation of a paranoid patient who has delusions about the Mafia being out to get him. As you do with other conversational programs, you interact with it by sitting at a terminal and typing questions and answers back and forth. A number of years ago, Colby put PARRY to a very restricted test. He had genuine psychiatrists interview PARRY. He did not suggest to them that they might be talking or typing to a computer; rather, he made up some plausible story about why they were communicating with a real live patient by teletype. He also had the psychiatrists interview real, human paranoids via teletype. Then he took a PARRY transcript, inserted it in a group of teletype transcripts from real patients, gave them to another group of experts - more psychiatrists - and said,\"One of these was a conversation wit ha computer. Can you figure out which one it was?\"They couldn't. They didn't do better than chance.",
+      "prefix": "t be inhuman ways of being intelligent.\n",
+      "suffix": "\nColby presented this with some huzzah, ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "El único intento serio y relevante que conozco para pasar incluso un test de Turing severamente modificado fue el de Kenneth Colby con su programa PARRY, una simulación por ordenador de un paciente paranoide con delirios sobre la mafia, con la que se interactuaba mediante terminal. En una prueba restringida Colby hizo que psiquiatras entrevistaran a PARRY creyendo que era un paciente real y mezcló transcripciones de PARRY con las de pacientes humanos; los expertos no distinguieron mejor que al azar entre las transcripciones."
+    },
+    {
+      "id": "3fc0b7e0-b8c6-4419-b5bc-c1a43144c123",
+      "type": "concept",
+      "quote": "Colby presented this with some huzzah, but critics scoffed at the suggestions that this was a legitimate Turing test. My favorite commentary on it was Joseph Weizenbaum's; in a letter to the Communications of the Association of Computing Machinery [10, p. 543], he said that, inspired by Colby, he has designed an even better program, which passed the same test. His also had the virtue of being a very inexpensive program, in these times of tight money. In fact you didn't even need a computer for it. All you needed was an elect ric typewriter. His pro gram mod eled infant autism. And the transcripts - you type in your questions, and the thing just sits there and hums - cannot be distinguished by experts from transcripts of real conversations with infantile autistic patients. What was wrong, of cour se, with Colby's test was that the unsuspecting int erviewers had no motivation at all to tryout any of the sorts of questions that easily would have unmasked PARRY.",
+      "prefix": "n't. They didn't do better than chance.\n",
+      "suffix": "\nColby was undaunted, and after his team",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Los críticos consideraron que la prueba de Colby no era un auténtico test de Turing, y Weizenbaum mostró su punto creando un programa aún más simple (modelo de autismo infantil) que también pasaba la misma prueba usando únicamente una máquina de escribir eléctrica. El defecto central de la experiencia fue que los entrevistadores no tenían ninguna motivación para formular las preguntas que habrían desenmascarado a PARRY, de modo que la falta de detección se debía a la situación experimental y no a una equivalencia plena entre máquina y paciente humano."
+    },
+    {
+      "id": "8bbd3807-bf68-469b-bfaf-e7d3a823c0b2",
+      "type": "concept",
+      "quote": "Colby was undaunted, and after his team had improved PARRY he put it to a much more severe test - a surprisingly severe test. This time, the interviewers - again, psychiatrists - were given the task at the outset of telling the computer from the real patient. They were set up in a classic Turing machine test: the patient in one room, the computer PARRY in the other room, with the judges conducting int erviews with both of them (on successive days). The judges'task was to find out which one was the computer and which one was the real patient. Amazingly, they didn't do much better,",
+      "prefix": " that easily would have unmasked PARRY.\n",
+      "suffix": "\n11\nwhich leads some people to say,\"Well",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Colby mejoró PARRY y lo sometió a una prueba al estilo de Turing en la que psiquiatras debían distinguir, mediante entrevistas realizadas en días sucesivos, al paciente real del programa informático. A pesar de ese diseño tan severo, los jueces no lograron identificar con claridad cuál era la máquina y cuál el paciente humano."
+    },
+    {
+      "id": "a9a4f60f-92a3-4f51-bd84-e9ad3c12350c",
+      "type": "concept",
+      "quote": "which leads some people to say,\"Well, that just confirms my impression of the intelligence of psychiatrists!\"",
+      "prefix": "azingly, they didn't do much better,\n11\n",
+      "suffix": "\nBut now, more seriously, was this an ho",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "El pobre desempeño de los jueces provocó comentarios burlones sobre la profesión psiquiátrica. Algunos dijeron directamente: «Eso confirma mi impresión sobre la inteligencia de los psiquiatras»."
+    },
+    {
+      "id": "d5a27aa7-0ef5-4943-be89-ac0714e4e047",
+      "type": "concept",
+      "quote": "But now, more seriously, was this an honest-to-goodness TUring test? Were there tacit restrictions on the lines of questioning of the judges? Like the geologists inter acting with LUNAR, the psychiatrists'professional preoccupati ons and habits kept them from asking the sorts of unlikely questions that would have easily unmasked PARRY. After all, they reali zed that since one of the contestants was a real, live paranoid person, medical ethics virtually forbade them from toying with, upsetting, or atte mpting to confuse their interlocutors. Moreover, they also knew that this was a test of a model of paranoia, so there were certain questions that wouldn't be deemed to be relevant to testing the model as a model ofparanoia. So, they asked just the sort of questions that therapists typically ask of such patients, and of course PARRY had been ingeniously and laboriously prepared to deal with just that sort of question.",
+      "prefix": " of the intelligence of psychiatrists!\"\n",
+      "suffix": "\nOne of the psychiatrist judges did, in ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Surge la duda de si esto fue realmente una prueba de Turing honesta, porque hábitos profesionales y restricciones éticas limitaron las preguntas de los jueces y evitaron sondeos inusuales que habrían desenmascarado a PARRY. Al saber que uno de los concursantes era un paranoico y que se probaba un modelo de paranoia, los entrevistadores formularon las preguntas típicas de la terapia, para las cuales PARRY había sido específicamente preparado."
+    },
+    {
+      "id": "1742c3ed-995a-4f56-a467-d206fc4b2ad5",
+      "type": "concept",
+      "quote": "One of the psychiatrist judges did, in fact, make a rather half-hearted at tempt to break out of the mold and ask some telling questions:\"Maybe you've heard of the saying'Don't cry over spilled milk. 'What does that mean to you?\"PARRY an swered:\"Maybe it means you have to watch out for the Mafia.\"When then asked\"Okay, now if you were in a movie theater watching a movie and smelled something like burning wood or rubber, what would you do?\"PARRY replied:\"You know, they know me.\"And the next questions was,\"If you found a stamped, addressed letter in your path as you were walking down the street, what would you do?\"PARRY replied:\"What else do you want to know?\"!",
+      "prefix": "o deal with just that sort of question.\n",
+      "suffix": "\nClearly PARRY was, you might say, parry",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Se ofrecen fragmentos de la transcripción donde, ante preguntas idiomáticas o hipotéticas, PARRY responde con asociaciones paranoides y evasivas, por ejemplo relacionar «no llores sobre la leche derramada» con la Mafia o contestar «They know me» ante un olor a quemado. Esos intercambios muestran respuestas no comprensivas y fórmulas estándar paranoides que evaden la comprensión situacional."
+    },
+    {
+      "id": "003146ff-1f04-4842-8d02-59cd618d730b",
+      "type": "concept",
+      "quote": "Clearly PARRY was, you might say, parrying these questions, which were incomprehensible to it, with more or less stock paranoid formulas. We see a bit of a dodge, which is apt to work, apt to seem plausible to the judge, only because the\"contestant\"is supposed to be paranoid, and such people are expected to respond uncooperatively on such occasions. These unimpressive responses didn't particularly arouse the suspicions of the judge, as a matter of fact, though probably they should have.",
+      "prefix": "plied:\"What else do you want to know?\"!\n",
+      "suffix": "\nPARRY, like all other large computer pr",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "PARRY «parry»—es decir, evita responder con comprensión—las preguntas incomprensibles recurriendo a fórmulas paranoides prefabricadas. Ese recurso funciona y parece plausible para los jueces precisamente porque se espera que un paranoico responda de forma poco cooperativa, de modo que las respuestas poco impresionantes no despertaron las sospechas que deberían haber suscitado."
+    },
+    {
+      "id": "57c0314c-188d-4798-8e89-ada849a7aa8a",
+      "type": "concept",
+      "quote": "PARRY, like all other large computer programs, is dramatically bound by limitations of cost-effectiveness. What was important to Colby and his crew was simulating his model of paranoia. This was a massive effort. PARRY has a thesaurus or dictionary of about 4500 words and 700 idioms and the grammatical competence to use it - a parser, in the jargon of computational linguistics. The entire PARRY program takes up about 200,000 words of computer memory, all laboriously installed by the programming team. Now once all the effort had gone into devising the model of paranoid thought",
+      "prefix": "fact, though probably they should have.\n",
+      "suffix": "\n1 I thank Kenneth Colby for providing m",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "PARRY ilustra las limitaciones impuestas por la relación costo-efectividad: Colby dedicó mucho esfuerzo a simular el modelo de la paranoia y a dotarlo de competencia lingüística, incluyendo un tesauro de unas 4.500 palabras, 700 modismos y un analizador sintáctico (parser). El programa entero ocupaba alrededor de 200.000 palabras de memoria, de modo que una gran parte de los recursos se consumieron en modelar los procesos paranoides y la lingüística."
+    },
+    {
+      "id": "561f4f9b-da52-4dd5-9359-cf1fe8159ea7",
+      "type": "concept",
+      "quote": "1 I thank Kenneth Colby for providing me with the complete transcripts (including the Judges'comme ntaries and reactions), from which these exchanges are quoted. The first published account of the experiment is Heiser, et al. [5, p. 149-162]. Colby [2, pp. 515-560] discusses PARRY and its implications.",
+      "prefix": " devising the model of paranoid thought\n",
+      "suffix": "\n12\nprocesses and linguistic ability, th",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Agradezco a Kenneth Colby por haber proporcionado las transcripciones completas, incluidas las observaciones y reacciones de los jueces, de las cuales se han extraído estos intercambios. La primera descripción publicada del experimento aparece en Heiser et al., y Colby trata PARRY y sus implicaciones en su propio trabajo."
+    },
+    {
+      "id": "f96a930a-378d-4188-b99b-a1342ae3d53a",
+      "type": "concept",
+      "quote": "processes and linguistic ability, there was little if any time, energy, money, or interest left over to build in huge amounts of world knowledge of the sort that any actual paranoid, of course, would have. (Not that anyone yet knows how to build in world knowledge in the first place.) Building in the world knowledge, if one could even do it, would no doubt have made PARRY orders of magnitude larger and slower. And what would have been the point, given Colby's theoretical aims?",
+      "prefix": "iscusses PARRY and its implications.\n12\n",
+      "suffix": "\nPARRY is a theoretician's model of a ps",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Una vez gastados los recursos en procesos y competencia lingüística apenas quedó tiempo, dinero ni interés para incorporar el amplio conocimiento del mundo que tendría cualquier paranoico, y además no existe aún una metodología clara para hacerlo. Incorporar ese conocimiento habría hecho a PARRY mucho más grande y lento, y dada la finalidad teórica de Colby no habría tenido sentido práctico añadirlo."
+    },
+    {
+      "id": "b3e635e4-8fa2-43d0-b644-fdb8c9778c32",
+      "type": "concept",
+      "quote": "PARRY is a theoretician's model of a psychological phenomenon: paranoia. It is not intended to have practical applications. But in recent year sa branch of AI (knowledge engineering) has appeared that develops what are now called expert systems. Expert systems are designed to be practical. They are software superspecialist consult ant s, typically, that can be asked to diagnose medical problems, to analyze geological data, to analyze the results of scientific experiments, and the like. Some of them are very impressive. SRI in California announced in the mid-eighties that PROSPECTOR, an SRI-developed expert syste min geology, had correctly predicted the existence of a large, important mineral deposit that had been entirely unanticipated by the human geologists who had fed it its data. MYCIN, perhaps the most famous of these expert systems, diagnoses infect ions of the blood, and it does probably as well as, maybe better than, any human consultants. And many other expert systems are on the way.",
+      "prefix": " point, given Colby's theoretical aims?\n",
+      "suffix": "\nAll expert systems, like all other larg",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "PARRY es un modelo teórico de un fenómeno psicológico (la paranoia) y no pretende aplicaciones prácticas, pero en la IA apareció una rama, la ingeniería del conocimiento (knowledge engineering), que desarrolla sistemas prácticos llamados sistemas expertos. Algunos de esos sistemas han conseguido éxitos notables en dominios restringidos —por ejemplo PROSPECTOR en geología y MYCIN en diagnóstico de infecciones sanguíneas— y pueden igualar o superar a consultores humanos en tareas específicas."
+    },
+    {
+      "id": "234f11be-b393-4c6c-b9aa-7f0d892bee87",
+      "type": "concept",
+      "quote": "All expert systems, like all other large AI programs, are what you might call Potemkin villages. That is, they are cleverly constructed facades, like cinema set s. The actual filling-in of details of AI programs is time-consuming, costly work, so economy dictates that only those sur faces of the phenomenon that are like to be probed or observed are represented.",
+      "prefix": "ny other expert systems are on the way.\n",
+      "suffix": "\nConsider, for example, the CYRUS progra",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Todos los sistemas expertos, como otros grandes programas de IA, funcionan en cierto modo como aldeas Potemkin: fachadas ingeniosamente construidas que simulan comprensión. Esa apariencia se debe a que rellenar todos los detalles reales es costoso y laborioso, de modo que sólo se representan las superficies del fenómeno que probablemente serán examinadas u observadas."
+    },
+    {
+      "id": "c1a00498-60d2-49f0-b442-8bd5d3feac3d",
+      "type": "concept",
+      "quote": "Consider, for example, the CYRUS program developed by Janet Kolodner in Roger Schank's AI group at Yale a few years ago (see Kolodner [6] [7, pp. 243-280] [8, pp. 281-328]). CYRUS stands (we are told) for Computerized Yale Retrieval Updating System, but surely it is no accident that CYRUS modeled the memory of Cyrus Vance, who was then secretary of state in the Cart er administration. The point of the CYRUS project was to devi se and test some plausible ideas about how people organize their memories of the events they participate in; hence it was meant to be a\"pure\"AI system, a scientific model, not an expert system intended for any practical purpose. CYRUS was updated daily by being fed all UPI wire service news stories that mentioned Vance, and it was fed them directly, with no doctoring and no human intervention. Thanks to an ingenious news-reading program called FRUMP, it could take any story just as it came in on the wire and could digest it an duse it to update its data base so that it could answer more questions. You could address questions to CYRUS in English by typing at a terminal. You addressed them in the second person, as if you were talking with Cyrus Vance himself. The results looked like this:",
+      "prefix": " be probed or observed are represented.\n",
+      "suffix": "\n13\nA: In a palace in Saudi Arabia on Se",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "El proyecto CYRUS (Computerized Yale Retrieval Updating System) fue diseñado por Janet Kolodner en el grupo de Roger Schank como un modelo de memoria humana más que como un sistema experto práctico, y fue deliberadamente inspirado en la memoria pública de Cyrus Vance. El sistema se actualizaba diariamente con noticias de la agencia UPI mediante un programa lector llamado FRUMP y permitía interrogarlo en inglés en segunda persona como si se conversara con Vance, produciendo respuestas automáticas a partir de su base de datos."
+    },
+    {
+      "id": "3b7cee40-2ffd-45f1-8dab-7eb82ff1a978",
+      "type": "concept",
+      "quote": "A: In a palace in Saudi Arabia on September 23, 1978. Q: Did you go sightseeing there? A: Yes, at an oilfield in Dharan on September 23, 1978. Q: Has your wife even met Mrs. Begin? A: Yes, most recently at a state dinner in Israel in January 1980.",
+      "prefix": "mself. The results looked like this:\n13\n",
+      "suffix": "\nCYRUS could correctly answer thousands ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "El intercambio mostrado ejemplifica la fluidez superficial de CYRUS al responder con lugares y fechas concretas sobre eventos personales y oficiales. Es una muestra de cómo el sistema puede generar respuestas aparentementemente coherentes y detalladas a preguntas en lenguaje natural."
+    },
+    {
+      "id": "411aa91f-c6bc-45fc-b0df-0ed51b352689",
+      "type": "concept",
+      "quote": "CYRUS could correctly answer thousands of questions - almost any fair question one could think of asking it. But if one actually set out to explore the boundaries of its facade and find the questions that overshot the mark, one could soon find them.\"Have you ever met a female head of state?\"was a question I asked it, wondering if CYRUS knew that Indira Gandhi and Margaret Thatcher were women. But for some reason the connection could not be drawn, and CYRUS failed to answer either yes or no. I had stumped it, in spite of the fact that CYRUS could handle a host of what you might call neighboring questions flawlessly. One soon learns from this sort of probing exercise that it is very hard to extrapolate accurately from a sample performance that one has observed to such a system's total competence. It's also very hard to keep from extrapolating much too generously.",
+      "prefix": "state dinner in Israel in January 1980.\n",
+      "suffix": "\nWhile I was visiting Schank's laborator",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Aunque CYRUS respondía correctamente a miles de preguntas, son fáciles de encontrar interrogantes en los que falla, como cuando no pudo determinar si Vance había conocido alguna jefa de Estado. De ese modo se destaca que la observación de rendimientos parciales no permite extrapolar con seguridad la competencia general de un sistema y que hay tendencia a sobreestimar sus capacidades."
+    },
+    {
+      "id": "6f08ff03-b0e7-4564-9491-d5ec0fea38b9",
+      "type": "concept",
+      "quote": "While I was visiting Schank's laboratory in the spring of 1980, something revealing happened. The real Cyrus Vance resigned suddenly. The effect on the program CYRUS was chaotic. It was utterly unable to cope with the flood of\"unusual\"news about Cyrus Van ce. The only sorts of episodes CYRUS could understand at all were diplomatic meetings, flights, press conferences, state dinners, and the like - less than two dozen general sorts of activities (the kinds that are newsworthy and typical of secretaries of state). It had no provision for sudden resignation. It was as if the UP I had reported that a wicked witch had turned Vance into a frog. It is distinctly possible that CYRUS would have taken that report more in stride that the actual news. One can imagine the conversation:",
+      "prefix": "from extrapolating much too generously.\n",
+      "suffix": "\nQ: Hello, Mr. Vance, what's new? A: I w",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "La renuncia repentina de Cyrus Vance desbordó a CYRUS porque el programa sólo entendía unas pocas clases típicas de episodios noticiosos (reuniones, viajes, cenas de Estado, etc.) y no estaba preparado para una baja inesperada. La anormalidad mostró que el sistema carecía de representaciones para eventos inusuales y, por tanto, no podía integrar ni explicar sucesos fuera de su repertorio estereotípico."
+    },
+    {
+      "id": "cf553176-b443-4a1b-b84f-0d7234b7b2e3",
+      "type": "concept",
+      "quote": "Q: Hello, Mr. Vance, what's new? A: I was turned into a frog yesterday.",
+      "prefix": "news. One can imagine the conversation:\n",
+      "suffix": "\nBut of course it wouldn't know enough a",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "El ejemplo imaginado —\"Me convirtieron en una rana ayer\"— ilustra que CYRUS puede producir enunciados literal y formalmente coherentes pero sin comprensión del sentido o de la plausibilidad del contenido. Ese tipo de salida pone de manifiesto una fluidez superficial sin las reacciones cognitivas humanas ante lo sorprendente o inexplicable."
+    },
+    {
+      "id": "a0a70998-12f9-4f8b-8a3b-ce8689e665bc",
+      "type": "concept",
+      "quote": "But of course it wouldn't know enough about what it had just written to be puzzled, or startled, or embarrassed. The reason is obvious. When you look inside CYRUS, you find that it has skeletal definitions of thousands of words, but these definitions are minimal. They contain as little as the system designers think that they can get away with. Thus, perhaps, lawyer would be defined as synonymous with attorney and legal counsel, but aside from that, all one would discover about lawyers is that they are adult human beings and that they perform various functions in legal areas. If you then traced out the path to human being, you'd find out various obvious things CYRUS\"knew\"about human beings (hence about lawyers), but that is not a lot. That lawyers are university graduates, that they are better paid than chambermaids, that",
+      "prefix": " A: I was turned into a frog yesterday.\n",
+      "suffix": "\n14\nthey know how to tie their shoes, th",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Al inspeccionar CYRUS se encuentra que posee definiciones esqueléticas (\"skeletal definitions\") de miles de palabras, minimizadas por los diseñadores para economizar recursos, y por eso sólo incorpora rasgos generales de conceptos como \"abogado\". Esa pobreza conceptual implica que muchas propiedades relevantes o asociativas de los conceptos humanos no están representadas, limitando la comprensión del sistema."
+    },
+    {
+      "id": "80658bf2-cda2-4b86-aea5-fa1dec0824c1",
+      "type": "concept",
+      "quote": "they know how to tie their shoes, that they are unlikely to be found in the company of lumberjacks - these trivial, if weird, facts about lawyers would not be explicit or implicit anywhere in this system. In other words, a very thin stereotype of a lawyer would be incorporated into the system, so that almost nothing you could tell it about a lawyer would surprise it.",
+      "prefix": " better paid than chambermaids, that\n14\n",
+      "suffix": "\nSo long as surprising things don't happ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Hechos triviales o asociaciones convencionales sobre categorías humanas —p. ej., formación universitaria, diferencias salariales o relaciones sociales— no aparecen ni implícita ni explícitamente en el sistema. En consecuencia, CYRUS incorpora un estereotipo muy delgado (\"very thin stereotype\") de los roles, de modo que casi nada referente a un abogado lo sorprendería."
+    },
+    {
+      "id": "5933ec2d-580a-4793-8bf6-0e1302cf0b8e",
+      "type": "concept",
+      "quote": "So long as surprising things don't happen, so long as Mr. Vance, for inst ance, leads a typical diplomat's life, attending state dinners, giving speeches, flying from Cairo to Rome, and so forth, this system works very well. But as soon as his path is crossed by an important anomaly, the system is unable to cope, and unable to recover without fairly massive human intervention. In the case of the sudden resignation, Kolodner and her associates soon had CYRUS up and running again, with a new talent - answering questions about Edmund Muskie, Vance's successor - but it was no less vulnerable to unexpected events. Not that it mattered particularly since CYRUS was a theoretical model, not a practical system.",
+      "prefix": "ll it about a lawyer would surprise it.\n",
+      "suffix": "\nThere area host of ways of improving th",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Mientras la vida pública de Vance permaneciera dentro de los tipos de episodio previstos, CYRUS funcionaba bien, pero ante una anomalía importante quedaba incapacitado y requería intervención humana masiva para recuperarse. Tras la corrección los diseñadores pudieron reentrenarlo para responder sobre el sucesor Muskie, pero la vulnerabilidad ante eventos inesperados persistía y no se debía a su condición teórica como modelo."
+    },
+    {
+      "id": "41ff6270-9569-4af5-a82a-a734d6af23b4",
+      "type": "concept",
+      "quote": "There area host of ways of improving the performance of such systems, and of course, some systems aremu ch better than others. But all AI programs in one way or another have this facadelike quality, simply for reasons of economy. For instance, most expert systems in medical diagnosis so far developed op erate with statistical information. They have no deep or even shallow knowl edge of the underlying causal mechanisms of the phenomena that they are diagnosing. To take an imaginary example, an expert system asked to diagnose an abdominal pain would be oblivious to the potential import of the fact that the patient had recently been employed as a sparring partner by Muhammed Ali - there being no st atistical data available to it on the rate of kidney stones among athlete's assistants. That'sa fanciful case no doubt - too obvious, perhaps, to lead to an actual failure of diagnosis and pr actice. But more subtle and hard-to-detect limits to comprehension are always present, and even experts, even the system's designers, can be uncertain of where and how these limits will interfere with the desired operation of the system. Again, steps can be taken and are being taken to correct these flaws. For instance, my form er colleague at Tufts, Benjamin Kuipers, is cur rently working on an expert system in nephrology - for diagnosing kidney ailments - that will be based on an elaborate system of causal reasoning about the phenomena being diagnosed. But this is a very ambit ious, long-range project of considerable theoretical difficulty. And even if all the reasonable, cost-effective steps are taken to minimize the superficiality of expert systems, they will still be facades, just somewhat thicker or wider fac ades.",
+      "prefix": "oretical model, not a practical system.\n",
+      "suffix": "\nWhen we were considering the fantastic ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Todos los programas de IA tienden a tener una cualidad de fachada por motivos de economía: muchos sistemas expertos funcionan con información estadística sin conocimiento causal profundo de los fenómenos que diagnostican. Esa superficialidad genera límites sutiles y a veces impredecibles (ilustrados por un ejemplo hipotético sobre un diagnóstico farmacológico), y aunque hay intentos de incorporar razonamiento causal —como el proyecto ambicioso de Benjamin Kuipers en nefrología—, incluso las mejoras razonables producirán fachadas más gruesas pero aún fachadas."
+    },
+    {
+      "id": "0c597b36-0e43-40c8-b9f5-d176b3f8d287",
+      "type": "concept",
+      "quote": "When we were considering the fantastic case of the crazy Chamber of Commerce of Great Falls, Montana, we couldn't imagine a plausible motive for anyone going to any sort of trouble to trick the Dennett test. The quick probe assumption for the Dennett test looked quite secure. But when we look at expert systems, we see that, however innocently, their designers do have motivation for doing exactly the sort of trick that would fool an unsuspi",
+      "prefix": "ust somewhat thicker or wider fac ades.\n",
+      "suffix": "\n15\ncious Turing tester. First, since ex",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Ante el caso hipotético del Chamber of Commerce de Great Falls parecía implausible que alguien quisiera engañar la prueba de Dennett (\"Dennett test\"), por lo que la suposición de un sondeo rápido parecía segura. Sin embargo, al considerar los sistemas expertos se reconoce que sus diseñadores, aun sin mala fe, pueden introducir exactamente los trucos que bastarían para engañar a la prueba."
+    },
+    {
+      "id": "6983b9a1-7fd3-4701-95ba-b30fa9d6dfa7",
+      "type": "concept",
+      "quote": "cious Turing tester. First, since expert systems are all superspecialists who are only supposed to know about some narrow subject, users of such systems, not having much time to kill, do not bother probing them at the boundaries at all. They don't bother asking\"silly\"or irrelevant questions. Instead, they concentrate - not unreasonably - on exploiting the system's strengths. But shouldn't they try to obtain a clear vision of such a system's weaknesses as well? The normal habit of human thought when conversing with one another is to ass ume general comprehension, to assume rationality, to assume, moreover, that the quick probe assumption is, in general, sound. This amiable habit of thought almost irr esist ibly leads to putting too much faith in computer systems, espe cially user-friendly systems that present themselves in a very anthropomorphic manner.",
+      "prefix": " of trick that would fool an unsuspi\n15\n",
+      "suffix": "\nPart of the solution to this problem is",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Los usuarios de sistemas expertos (expert systems) tienden a explotar sus puntos fuertes y no indagan en los límites del sistema, evitando preguntas «irrelevantes» o provocativas. La costumbre humana de asumir comprensión y racionalidad, junto con interfaces antropomórficas, conduce con facilidad a confiar en exceso en esos sistemas."
+    },
+    {
+      "id": "2b2026bd-998a-49fb-8571-a46092e1376f",
+      "type": "concept",
+      "quote": "Part of the solution to this problem is to teach all users of computers, espec ially users of expert systems, how to probe their systems before they rely on them, how to search out and explore the boundaries of the facade. This is an exercise that calls not only for intelligence and imagination, but also a bit of sp ecial understanding about the limitations and actual structure of computer programs. It would help, of course, if we had standards of truth in advert ising, in effect, for expert systems. For instance, each such system should come wit ha special demonstration routine that exhibits the sorts of shortcomings and failures that the designer knows the system to have. This would not be a substit ute, however, for an attitude of cautious, almost obsessive, skepticism on the part of the users, for designers are often, if not always, unaware of the subtler flaws in the products they produce. That is inevitable and natural, given the way system designers must think. They are trained to think positi vely - constructively, one might say - ab out the designs that they are construct ing.",
+      "prefix": "elves in a very anthropomorphic manner.\n",
+      "suffix": "\nI come, then, to my conclusions. First,",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Para remediar esto hay que enseñar a los usuarios a sondear los sistemas y explorar sus fronteras, lo que exige imaginación y conocimiento de la estructura y limitaciones de los programas. También sería útil que cada sistema incluyera una rutina de demostración que exhiba las fallas conocidas (y que los usuarios mantengan una actitud de escepticismo ante el inevitable desconocimiento sutil de los diseñadores)."
+    },
+    {
+      "id": "32f8f7a2-07ea-4bb4-bc80-67ab5d59aa0b",
+      "type": "concept",
+      "quote": "I come, then, to my conclusions. First, a philosophical or theoretical conclusion: The Turing test in un adulterated, unrestricted from, as Turing presented it, is plenty strong if well used. I am confident that no computer in the next twenty years is going to pass an unrestricted Turing test. They may well win the World Chess Championship or even a Nobel Prize in physics, but they won't pass the unrestricted Turing test. Nevertheless, it is not, I think, impossible in principle for a computer to pass the test, fair and square. I'm not running one of those a priori\"computers can't think\"arguments. I stand unabashedly ready, moreover, to declare that any computer that actually passes the unrestricted Turing test will be, in every theoretically interesting sense, a thinking thing.",
+      "prefix": "he designs that they are construct ing.\n",
+      "suffix": "\nBut remembe ring how very strong the Tu",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Mi conclusión teórica es que la prueba de Turing en su forma no restringida (unrestricted Turing test) es muy potente si se usa correctamente. No creo que ningún ordenador pase esa prueba en los próximos veinte años, aunque en principio no niego que sea posible y afirmo que uno que la pasara sería, en todo sentido teóricamente relevante, una cosa pensante."
+    },
+    {
+      "id": "9777fa68-1804-4dea-a790-edaf982325e4",
+      "type": "concept",
+      "quote": "But remembe ring how very strong the Turing test is, we must also recognize that there may also be interesting varieties of thinking or intelligence that are not well poised to play and win the imitation game. That no nonhuman Turing test winners are yet visible on the horizon docs not mean that there aren't machines that already exhibit some of the important features of thought. About them, it is probably futile to ask my title question, Do they",
+      "prefix": "ly interesting sense, a thinking thing.\n",
+      "suffix": "\n16\nthink? Do they really think? In some",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Reconociendo la fuerza de la prueba de Turing, cabe admitir que existen variedades interesantes de inteligencia o pensamiento que no están bien dotadas para ganar el juego de imitació n (imitation game). La ausencia de ganadores no humanos a la vista no implica que no haya máquinas que ya exhiban rasgos importantes del pensamiento, aunque para ellas preguntar simplemente «¿piensan?» probablemente sea infructuoso."
+    },
+    {
+      "id": "fb901846-6010-40f7-9816-a112615011c8",
+      "type": "concept",
+      "quote": "think? Do they really think? In some regards they do, and in some regards they don't. Only a detailed look at what they do, and how they are structured, will reveal what is interesting about them. The Turing test, not being a scientific test, is of scant help on that task, but there are plenty of other ways of exa mining such systems. Verdicts on their intelligence or capacity for thought or consciousness would be only as informative and persuasive as the theories of intelligence or thought or consciousness the verdicts are based on and since our task is to create such theories, we should get on with it and leave the Big Verdict for another occasion. In the meantime, should anyone want a surefire, almost-guaranteed-to-be-fail-safe test of thinking by a computer, the Turing test will do very nicely.",
+      "prefix": "le to ask my title question, Do they\n16\n",
+      "suffix": "\nMy second conclusion is more practical,",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Esos sistemas pueden pensar en algunos aspectos y no en otros, y solo un examen detallado de lo que hacen y cómo están estructurados revelará qué hay de interesante en ellos. La prueba de Turing, al no ser una prueba científica analítica, aporta poco a esa tarea; las valoraciones sobre inteligencia o conciencia dependen de las teorías que adoptemos, de modo que conviene desarrollar esas teorías antes de emitir un gran veredicto, aunque la prueba de Turing sigue siendo una forma segura de testar la capacidad de pensar."
+    },
+    {
+      "id": "3a495d47-ed71-4996-8c72-713cdf85bc0a",
+      "type": "concept",
+      "quote": "My second conclusion is more practical, and hence in one clear sense more important. Cheapened versions of the Turing test are everywhere in the air. Turing's test in not just effective, it is entirely natural - this is, after all, the way we assay the intelligence of each other every day. And since incautious use of such judgments and such tes ts is the norm, we are in some considerable danger of extrapolating too easily, and judging too generously, about the understanding of the systems we are using. The problem of overestimation of cognitive prowess, of comprehension, of intelligence, is not, then, just a philosophical problem, but a real social problem, and we should alert ourselves to it, and take steps to avert it.",
+      "prefix": "r, the Turing test will do very nicely.\n",
+      "suffix": "\n2 Post script [1985]: E yes, Ears, Hand",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Mi segunda conclusión es práctica: versiones degradadas de la prueba de Turing circulan por doquier y es natural que usemos ese tipo de juicios para evaluar inteligencia cotidiana. Ese uso incauto tiende a sobreestimar la comprensión y capacidades cognitivas de los sistemas, lo cual constituye un problema social real que debemos prevenir."
+    },
+    {
+      "id": "e1668583-d561-4c3a-a505-7928d04b63e9",
+      "type": "concept",
+      "quote": "My philosophical conclusion in this paper is that any computer that actually passes the Turing test would be a thinking thing in every theoretically interest ing sense. This conclusion seems to some people to fly in the face of what I have myself argued on other occasions. Peter Bieri, commenting on this paper at Boston University, noted that I have often claimed to show the importance to genuine understanding of a rich and intimate perceptual interconnection between an entity and its surrounding world - the need for something like eyes and ears - and a similarly complex active engagement with elements in that world - the need for something like hands with which to do things in that world. Moreover, I have often held that only a biography of sorts, a history of actual projects, learning experiences, and other bouts with reality, could produce the sorts of complexities (both external, or behavioral, and internal) that are needed to ground a principled interpret ation of an entity as a thinking thing, an entity with beliefs, desires, intentions, and other mental attit udes.",
+      "prefix": "[1985]: E yes, Ears, Hands, and History\n",
+      "suffix": "\nBut the opaque screen in the Turing tes",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Sostengo filosóficamente que cualquier ordenador que pase la prueba de Turing sería, en todo sentido teóricamente interesante, una entidad pensante, aunque eso parezca contradecir mis reivindicaciones sobre la importancia de una interconexión perceptiva rica (ojos y oídos) y una actividad motora compleja (manos) junto con una biografía de proyectos y aprendizajes. Esas condiciones —percepción, acción e historia— las he defendido como necesarias para fundamentar interpretaciones de una entidad como portadora de creencias, deseos e intenciones."
+    },
+    {
+      "id": "f09b8572-e203-4098-b794-8cd9e7467e83",
+      "type": "concept",
+      "quote": "But the opaque screen in the Turing test discounts or dismisses these factors altogether, it seems, by focusing attention on only the contemporaneous capacity to engage in one very limited sort of activity: verbal communication. (I have coined a pejorative label for such purely language-using systems: bedridden.) Am I going back on my earlier claims? Not at all. I am merely",
+      "prefix": "ntentions, and other mental attit udes.\n",
+      "suffix": "\n17\npointing out that the TUring test is",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "La pantalla opaca del test de Turing presta atención solo a la capacidad contemporánea de comunicación verbal y parece ignorar la necesidad de percepción, acción e historia, por lo que he llamado peyorativamente a tales sistemas puramente lingüísticos \"bedridden\". No estoy retractándome de mis afirmaciones previas sobre la importancia de la encarnación y la trayectoria histórica; lo que ocurr e es otra consideración sobre la fuerza del test."
+    },
+    {
+      "id": "fe79690a-88f9-49ae-9ead-549c17384f10",
+      "type": "concept",
+      "quote": "pointing out that the TUring test is so powerful that it will ensure indirectly that these conditions, if they are truly necessary, are met by any successful contestant.",
+      "prefix": "lier claims? Not at all. I am merely\n17\n",
+      "suffix": "\n\"You may well be right,\"Turing could sa",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Señalo que la prueba de Turing es tan exigente que, si ojos, oídos, manos e historia fueran realmente necesarios para pensar, cualquier concursante exitoso del test acabaría por poseerlos indirectamente. En ese sentido la potencia del test contrarresta la objeción de que sistemas \"bedridden\" podrían pasar sin la encarnación y la historia necesarias."
+    },
+    {
+      "id": "b8b93d31-3c72-40c9-bb7c-836ac84b7115",
+      "type": "concept",
+      "quote": "\"You may well be right,\"Turing could say,\"that eyes, ears, hands, and a history are necessary conditions for thinking. If so, then I submit that nothing could pass the TUring test that didn't have eyes, ears, hands, and a history. That is an empirical claim, which we can someday hope to test. If you suggest that these are conceptually necessary, not just practically or physically necessary, conditions for thinking, you make a philosophical claim that I for one would not know how, or care, to assess. Isn'tit more interesting and important in the end to discover whether or not it is true that no bedridden system could pass a demanding TUring test?\"",
+      "prefix": ", are met by any successful contestant.\n",
+      "suffix": "\nSuppose we put to TUring the suggestion",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "La réplica de Turing sería: si ojos, oídos, manos e historia son condiciones necesarias para pensar, entonces nada podría pasar la prueba de Turing sin tenerlas, y eso es una afirmación empírica sometible a prueba. Alegar que esas condiciones son conceptualmente necesarias es una cuestión filosófica distinta; más interesante sería investigar empíricamente si un sistema \"bedridden\" puede superar una prueba de Turing exigente."
+    },
+    {
+      "id": "5133409d-03f1-4405-8d04-3726e72fa385",
+      "type": "concept",
+      "quote": "Suppose we put to TUring the suggestion that he add another component to his test: Not only must an entity win the imitation game, but also must be able to identify - using whatever sensory apparatus it has available to it - a variety of familiar objects placed in its room: a tennis racket, a potted palm, a bucket of yellow paint, a live dog. This would ensure that somehow the other entity was capable of moving around and distinguishing things in the world. TUring could reply, I am asserting, that this is an utterly unnecessary addition to his test, making it no more demanding than it already was. A suitably probing conversation would surely establish, beyond a shadow of a doubt, that the contestant knew its way around the world. The imagined alternative of somehow\"prestocking\"a bedridden, blind computer with enough information, and a clever enough program, to trick the TUring test is science fiction of the worst kind - possible\"in principle\"but not remotely possible in fact, given the combinatorial explosion of possible variation such a system would have to cope with.",
+      "prefix": "em could pass a demanding TUring test?\"\n",
+      "suffix": "\n\"But suppose you're wrong. What would y",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Se propone añadir al Test de Turing un requisito de percepción y movimiento: que la entidad identifique objetos cotidianos en su habitación para garantizar que pueda distinguir y desplazarse en el mundo. Turing, según Dennett, diría que esto es innecesario porque una conversación bien dirigida bastaría para demostrar el conocimiento del mundo, y la alternativa de \"pre-alimentar\" a un ordenador ciego con toda la información necesaria es posible en principio pero inviable en la práctica por la explosión combinatoria de variaciones."
+    },
+    {
+      "id": "828fea01-fb6a-4cef-8494-a766dd59ef3e",
+      "type": "concept",
+      "quote": "\"But suppose you're wrong. What would you say of an entity that was created all at once (by some programmers, perhaps), an instant individual with all the conversational talents of an embodied, experienced human being?\"This is like the question:\"Would you call a hunk of H20 that was as hard as st eel at room temperature ice?\"I do not know what Turing would say, of cour se, so I will speak for myself. Faced with such an improbable violation of what I take to be the laws of nature, I would probably be speechless. The least of my worries would be about which lexicographical leap to take:",
+      "prefix": " such a system would have to cope with.\n",
+      "suffix": "\nA:\"It turns out, to my amazement, that ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Se plantea el experimento hipotético de una entidad creada de golpe que tuviera instantáneamente todas las habilidades conversacionales de un humano encarnado, y se compara la cuestión con preguntar si una masa de H2O que fuera tan dura como el acero sería 'hielo'. Ante una violación tan improbable de las leyes naturales, confieso que probablemente me quedaría sin palabras y que la elección de qué palabra usar —qué 'lexicographical leap' dar— sería una cuestión casi carente de sentido."
+    },
+    {
+      "id": "c3a867ef-3480-4114-a494-214c9812ddc8",
+      "type": "concept",
+      "quote": "A:\"It turns out, to my amazement, that something can think without hav-",
+      "prefix": "out which lexicographical leap to take:\n",
+      "suffix": "\ning had the benefit of eyes, ears, hand",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "La formulación A expresa asombro ante la posibilidad de que algo pueda pensar sin haber tenido ojos, oídos, manos ni una historia. La frase aparece interrumpida pero introduce la alternativa de atribuir pensamiento a una entidad desprovista de experiencia corporizada."
+    },
+    {
+      "id": "853239a4-4ed5-4bcd-bc9a-68abae584b1a",
+      "type": "concept",
+      "quote": "ing had the benefit of eyes, ears, hands, and a history.\"B:\"It turns out, to my amazement, that something can pass the Turing test without thinking.\"",
+      "prefix": ", that something can think without hav-\n",
+      "suffix": "\nChoosing between these ways of expressi",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "La formulación A afirma que es sorprendente pero posible que algo piense aun sin ojos, oídos, manos ni historia. La formulación B, en cambio, afirma con igual asombro que algo puede pasar el Test de Turing sin estar pensando, planteando así la distinción entre comportamiento imitativo y pensamiento genuino."
+    },
+    {
+      "id": "d60acc69-b72d-4846-a0f4-a086af14d72f",
+      "type": "concept",
+      "quote": "Choosing between these ways of expressing my astonishment would be asking myself a question\"too meaningless to deserve discussion.\"",
+      "prefix": "pass the Turing test without thinking.\"\n",
+      "suffix": "\n18\nDiscussion\nQ: Why was Turing interes",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Elegir entre esas maneras de expresar mi asombro sería plantear una cuestión demasiado carente de sentido para merecer discusión. La disputa sería sobre vocabulario y no aportaría aclaración sobre el hecho sorprendente en sí."
+    },
+    {
+      "id": "d886defe-75b8-466d-90ab-ef6b8189d74f",
+      "type": "concept",
+      "quote": "Q: Why was Turing interested in differentiating a man from a woman in his famous test? A: That was just an example. He described a parlor game in which a man would try to fool the judge by answering questions as a woman would answer. I suppose that Turing was playing on the idea that maybe, just maybe, there is a big difference between the way men think and the way women think. But of course they're both thinkers. He wanted to use that fact to make us realize that, even if there were clear differences between the way a computer and a person thought, they'd both still bet hinking. Q: Why does it seem that some people are upset by AI research? Does AI research threaten our self-esteem? A: I think Herb Simon has already given the canniest diagnosis of that. For many people the mind is the last refuge of mystery against the encroaching spread of science, and they don't like the idea of science engulfing the last bit of terra incognita. This means that they are threatened, I think irr ationally, by the prospect that researchers in artificial intelligence may come to understand the human mind as well as biologists understand the genetic code, or as well as physicists understand electricity and magnetism. This could lead to the\"evil scientist\"(to take a stock character from science fiction) who can control you because he or she has a deep understanding of what's going on in your mind. This seems to me to be a totally valueless fear, one that you can set aside, for the simple reason that the human mind is full of an extraordinary amount of detailed knowledge, as, for example, Roger Schank has been pointing out. As long as the scientist who is attempting to manipulate you does not share all your knowledge, his or her chances of manipulating you are minimal. People can always hit you over the head. They can do that now. We don't need artificial intelligence to manipulate people by putting them in chains or torturing them. But if someone tries to manipulate you by controlling your thoughts and ideas, that person will have to know what you know and more. The best way to keep yourself safe from that kind of manipulation is to be well informed. Q: Do you think we will be able to program self-consciousness into a computer? A: Yes, I do think that it's possible to program self-consciousness into a computer. Self-consciousness can mean many things. If you take the simplest, cru dest notion of self-consciousness, I suppose that would be the sort of self-consciousness that a lobster has: when it's hungry, it eats something, but it never eats itself. It has some way of distinguishing between it self and the rest of the world, and it has a rather special regard for itself. The lowly lobster is, in one regard, self-conscious. If you want to know whether or not you can create that on the computer, the answer is yes. It's",
+      "prefix": "s to deserve discussion.\"\n18\nDiscussion\n",
+      "suffix": "\n19\nno trouble at all. The computer is a",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "El ejemplo de Turing sobre distinguir un hombre de una mujer era sólo un recurso para mostrar que diferencias en la manera de pensar no niegan que ambos sean pensadores, y muchas personas temen la IA porque supone el fin del misterio mental ante la ciencia; ese miedo es, según Simon y Dennett, irracional porque el control psicológico exige compartir el vasto bagaje de conocimientos de la persona. Respecto a si puede programarse la autoconciencia, distingue un sentido mínimo (como el del marisco que se diferencia del mundo y actúa en consecuencia) que es sencillo de replicar en ordenador, y añade que las máquinas ya son dispositivos que se vigilan y supervisan a sí mismos."
+    },
+    {
+      "id": "a68902da-09f1-470e-a14e-b42a5101c29d",
+      "type": "concept",
+      "quote": "no trouble at all. The computer is already a self-watching, self-monitoring sort of thing. That is an established part of the technology",
+      "prefix": "he computer, the answer is yes. It's\n19\n",
+      "suffix": "\nBut, of course, most people have someth",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "No hay dificultad en crear esa clase de autoconciencia mínima porque el ordenador ya es un sistema que se observa y supervisa a sí mismo. Esa capacidad de vigilancia propia forma parte establecida de la tecnología."
+    },
+    {
+      "id": "c3092f7b-ab49-42b4-8aa2-0c3126ef229b",
+      "type": "concept",
+      "quote": "But, of course, most people have something more in mind when they speak of self-consciousness. It is that special inner light, that private way that it is with you that nobody else can share, something that is forever outside the bounds of computer science. How could a computer ever be conscious in this sense?",
+      "prefix": "s an established part of the technology\n",
+      "suffix": "\nThat belief, that very gripping, powerf",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Sin embargo la mayoría entiende por autoconciencia un 'luz interior' privada e irrepetible, ese modo de ser para uno mismo que parece imposible de compartir o capturar por la ciencia de la computación. La pregunta que queda es cómo podría una máquina ser consciente en ese sentido íntimo y aparentemente inaccesible."
+    },
+    {
+      "id": "ddf3e073-d7ed-4eda-a4cb-27a29d5612d1",
+      "type": "concept",
+      "quote": "That belief, that very gripping, powerful intuition is, I think, in the end simply an illusion of common sense. It is as gripping as the commonsense illusion that the earth stands still and the sun goes around the earth. But the only way that those of us who do not believe in the illusion will ever convince the general public that it is an illusion is by gradually unfolding a very difficult and fascinating story about just what is going on in our minds.",
+      "prefix": "mputer ever be conscious in this sense?\n",
+      "suffix": "\nIn the interim, people like me - philos",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Esa poderosa intuición de que la autoconciencia privada es inaccesible a las máquinas es, a mi juicio, una ilusión del sentido común comparable a creer que la Tierra está fija y el Sol gira a su alrededor. Los que no compartimos la ilusión sólo podremos persuadir al público desmontándola mediante una exposición gradual y compleja de lo que ocurre en nuestras mentes."
+    },
+    {
+      "id": "09dd0cdf-0611-488c-9cd2-33f8f4d833f6",
+      "type": "concept",
+      "quote": "In the interim, people like me - philosophers who have to live by our wits and tell a lot of stories - use what I call intuition pumps, little examples that help free up the imagination. I simply want to draw your attention to one fact. If you look at a computer - I don't care whether it'sa giant Cray or a personal computer - if you open up the box and look inside and see those chips, you say,\"No way could that be conscious. No way could that be self-conscious.\"But the same thing is true if you take the top off somebody's skull and look at the gray matter pulsing away in there. You think,\"That is conscious? No way could that lump of stuff be conscious.\"Of course, it makes no difference whether you look at it wit ha microscope or with a macroscope: At no level of inspection does a brain look like the seat of consciousness. Therefore, don't expect a computer to look like the seat of consciousness. If you want to get a grasp of how a computer could be conscious, it's no more difficult in the end than getting a grasp of how a brain could be conscious.",
+      "prefix": "out just what is going on in our minds.\n",
+      "suffix": "\nAs we develop good accounts of consciou",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Para ayudar la imaginación empleo 'intuition pumps' y subrayo que ni al abrir un ordenador ni al abrir un cráneo la cosa parece 'sede' de la conciencia: ambas visiones muestran meras piezas o materia que no parecen explicar el fenómeno. Por eso no hay razón para esperar que una computadora tenga el aspecto de la conciencia, y comprender cómo podría ser consciente una máquina es, en lo esencial, tan difícil y tan similar como entender cómo lo es un cerebro."
+    },
+    {
+      "id": "f9149161-4881-488a-9cdc-0a1044341abd",
+      "type": "concept",
+      "quote": "As we develop good accounts of consciousness, it will no longer seem so obvious to everyone that the idea of a self-conscious computer is a contradiction in terms. At the same time, I doubt that there will ever be self-conscious robots. But for boring reasons. There won't be any point in making them. Theoret ically, could we make a gall bladder out of atoms? In principle we could. A gall bladder is just a collection of atoms, but manufacturing one would cost the moon. It would be more expensive than every project NASA has ever dreamed of, and there would be no scientific payoff. We wouldn't learn anything new about how gall bladders work. For the sa me reason, I don't think we're going to see really humanoid robots, because practical, cost-effective robots don't need to be very humanoid at all. They need to be like the robots you can already see at General Motors, or like boxy little computers that do special-purpose things.",
+      "prefix": "rasp of how a brain could be conscious.\n",
+      "suffix": "\nThe theoretical issues will be studied ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "A medida que mejore nuestra comprensión de la conciencia, dejará de parecer una contradicción pensar en un ordenador autoconsciente (self-conscious), aunque yo dudo que lleguemos a ver robots realmente autoconscientes por razones prácticas. Fabricar robots humanoides sería prohibitivamente caro y sin ganancia científica, igual que fabricar una vesícula biliar artificial; por eso los robots prácticos serán diseños utilitarios y poco humanoides, como los que ya se usan en la industria automotriz."
+    },
+    {
+      "id": "61da8b10-62eb-4207-a5f6-e6cd7c740652",
+      "type": "concept",
+      "quote": "The theoretical issues will be studied by artificial intelligence researchers by looking at models that, to the layman, will show very little sign of humanity",
+      "prefix": "mputers that do special-purpose things.\n",
+      "suffix": " \n20\nat all, and it will be only by rath",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Las cuestiones teóricas sobre la mente serán investigadas por la inteligencia artificial mediante modelos que, a simple vista para el profano, no muestran rasgos de humanidad. Esos modelos servirán para explorar la organización mental sin necesitar apariencia o comportamiento humano evidentes."
+    },
+    {
+      "id": "5086532c-c6dd-4f22-956e-f1963d9cf2f1",
+      "type": "concept",
+      "quote": "at all, and it will be only by rather indirect arguments that anyone will be able to appreciate that these models cast light on the deep theoretical question of how the mind is organized.",
+      "prefix": "l show very little sign of humanity \n20\n",
+      "suffix": "\n3 Postscript [1997]\nIn 1991, the First ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Sólo a través de argumentos bastante indirectos podrán apreciarse que esos modelos iluminan la cuestión teórica profunda de cómo está organizada la mente (mind). Por lo tanto, entender su relevancia exige interpretación teórica más que simple semejanza superficial con los humanos."
+    },
+    {
+      "id": "8806407d-f560-49fc-95d3-9e00e8d03311",
+      "type": "concept",
+      "quote": "In 1991, the First Annual Loebner Prize Competition was held in Boston at the Computer Museum. Hugh Loebner, a New York manufacturer, had put up the money for a prize - a bronze medal and \\$100,000 - for the first computer program to pass the Turing Test fair and square. The Prize Committee, of which I was Chairman unt il my resignation after the third competition, recognized that no program on the horizon could come close to passing the unrestricted test - the only test that is of any theoretical interest at all, as this essay has explained. So to make the competition interesting during the early years, some restrictions were adopted (and the award for winning the restricted test was dropped to \\$2000). The first year there were ten terminals, with ten judges shuffling from terminal to terminal, each spending fifteen minutes in conversation with each terminal. Six of the ten contestants were programs, four were human\"confederates\"behind the scenes.",
+      "prefix": " mind is organized.\n3 Postscript [1997]\n",
+      "suffix": "\nEach judge had to rank order all tent e",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "En 1991 se celebró la primera Loebner Prize en Boston, con un premio para el primer programa que pasara el Test de Turing (Turing Test), pero el comité reconocía que ningún programa podría pasar la versión irrestricta que interesa teóricamente. Para hacer el concurso viable se impusieron restricciones y se redujo el premio, y en la primera edición hubo diez terminales, diez jueces que conversaron quince minutos por terminal y seis programas frente a cuatro humanos confederados."
+    },
+    {
+      "id": "83e69e8a-221c-4d00-9407-82a1c8e33d6e",
+      "type": "concept",
+      "quote": "Each judge had to rank order all tent erminals from most human to least human. The winner of the restricted test would be the computer with the highest mean rating. The winning program would not have to fool any of the judges, nor would fooling a judge be in it self grounds for winning; highest mean ranking was all. But just in case some program did fool a judge, we thought this fact should be revealed, so judges were required to draw a line somewhere across their rank ordering, separating the humans from the machines.",
+      "prefix": "e human\"confederates\"behind the scenes.\n",
+      "suffix": "\nWe on the Prize Committee knew the low ",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Cada juez debía ordenar los diez terminales de más humano a menos humano y el ganador del test restringido sería el programa con mayor promedio de calificaciones. Además, para revelar cualquier juez que hubiera sido engañado, se exigía que trazara una línea en su ordenación separando a los humanos de las máquinas."
+    },
+    {
+      "id": "ca8cb0c3-4b09-4c86-9406-40dcee6d2ed8",
+      "type": "concept",
+      "quote": "in persuading a majority to adopt the rul es I favored.) When the judges sat back passively, as instruct ed, and let the contestants lead them, they were readily taken in by the Potemkin village effect descri bed in the essay.",
+      "prefix": "mmittee, but I didn't always succeed\n21\n",
+      "suffix": "\nNone of the misjudgments counted as a r",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Cuando los jueces siguieron las instrucciones de permanecer pasivos y dejar que los concursantes los condujeran, fueron fácilmente engañados por apariencias superficiales. Ese comportamiento mostró claramente el efecto Potemkin descrito en el ensayo."
+    },
+    {
+      "id": "12c32124-fdad-4e36-b700-f108cd592ab6",
+      "type": "concept",
+      "quote": "None of the misjudgments counted as a real case of a computer passing the unrestricted Turing Test, but they were still surprising to me. In the second year of the competition, we uncovered another un anticipated loophole: due to faulty briefing of the confederates, several of them gave deliberately clunky, automaton-like answers. It turned out that they had decided to give the silicon contestants a sporting chance by acting as if they were programs! But once we'd straightened out these glitches in the rul es and procedures, the competition worked out just as I had originally pr edicted: the computers stood out like sore thumbs even though there were still huge restrictions on topic. In the third year, two of the judges - journalists - each mad ea false negative judgment, declaring one of the less eloquent human confederates to be a computer. On debriefing, their explanation showed just how vast the gulf was between the computer programs and the people: they reasoned that the competition would not have been held if there weren'tat least one halfway decent computer contestant, so they simply picked the least impressive human bein gand declared it to be a computer. But they could see the gap between the computers and the people as well as every bo dy else could.",
+      "prefix": "village effect descri bed in the essay.\n",
+      "suffix": "\nThe Loebner Prize Competit ion was a fa",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "Esos errores no constituyeron pases reales del Test de Turing irrestricto, sino que en parte provinieron de fallas procedimentales como confederados que respondieron deliberadamente como autómatas; al corregir esas fallas los ordenadores volvieron a distinguirse con claridad. Aun así se vieron casos aislados, como periodistas que etiquetaron a humanos poco elocuentes como máquinas porque asumieron la existencia de al menos un buen programa, lo que confirma la enorme distancia entre programas y personas."
+    },
+    {
+      "id": "9771b6ff-2d53-4b95-a756-a16d902d14ae",
+      "type": "concept",
+      "quote": "The Loebner Prize Competit ion was a fascinating social experiment, and some day I hope to write up the inside story - a tale of sometimes hilarious misadventure, bizarre characters, interesting technical challenges, and more. But it never succeeded in attracting serious contestants from the world's best AI labs. Why not? In part because, as the essay argues, passing the Turing Test is not a sensible research and development goal for serious AI. It requires too much Disney and not enough science. We might have corrected that flaw by introducing into the Loebner Competition something analogous to the\"school figures\"in ice-skating competion: theoretically interesting (but not crowd-pleasing) technical challenges such as parsing pron ouns, or dealing creatively with enthymemes (arguments with unst at ed premises). Only those programs that performed well in the school figures - the serious competition - would be permitted into the final show-off round, where they could dazzle and amuse the onlookers with some cute Disney touches. Some such change in the rules would have wiped out all but the most serious and dedicated of the home hobbyists, and made the Loebner Competition worth winning (and not too embarrassing to lose). When my proposals along these lines were rejected, however, I resigned from the committee. The annual competit ions continue, apparently, under the direction of Hugh Loebner. On the World Wide Web I just found the transcript of the conversation of the winning program in the 1996 competion. It was a scant improvement over 1991, still a bag of cheap tricks with no serious analysis of the meaning of the sentences. The Turing Test is too difficult for the real world.",
+      "prefix": "ople as well as every bo dy else could.\n",
+      "suffix": "\n22\nReferences\n\n\n\nBlock, N., 1982,\"Psych",
+      "created": "2026-09-01T13:14:27.053Z",
+      "updated": "2026-09-01T13:14:27.053Z",
+      "concept": "La Loebner Prize fue un experimento social interesante pero no atrajo a laboratorios de IA serios porque, según el ensayo, pasar el Test de Turing (Turing Test) no es un objetivo sensato de I+D: exige demasiado espectáculo y poca ciencia. Propuse introducir desafíos técnicos teóricamente relevantes (\"school figures\") para filtrar a los concursantes serios, pero al rechazar esas propuestas me retiré; el resultado es que la competición siguió produciendo programas de trucos sin análisis serio, y el Test de Turing resulta impráctico para el mundo real."
+    },
+    {
+      "id": "163527c2-47c1-40c9-831c-0ea6e7f4e645",
+      "type": "concept",
+      "quote": "So first I want to show that the Turing test, conceived as he conceived it, is (as he thought) plenty strong enough as a test of thinking. I defy anyone to improve upon it. But here is the point almost universally overlooked by the literature: There is a common misapplication of the sort of testing exhibited by the Turing test that often leads to drastic overestimation of the powers of actually existing computer systems. The follies of this familiar sort of thinking about computers can best be brought out by a reconsideration of the Turing test itself.",
+      "prefix": "t with much less interesting proposals.\n",
+      "suffix": "\nThe insight underlying the Turing test ",
+      "created": "2026-09-01T13:16:24.936Z",
+      "updated": "2026-09-01T13:16:24.936Z",
+      "concept": "Defiendo que la prueba de Turing, tal como la concibió Turing, es suficientemente exigente como prueba de pensamiento y pongo el reto a quien afirme poder mejorarla. Sin embargo, la literatura suele aplicar mal ese tipo de prueba, lo que conduce a sobrestimar drásticamente las capacidades de los sistemas informáticos actuales, y una reconsideración de la prueba de Turing revela esas equivocaciones."
+    },
+    {
+      "id": "97522dd8-bb43-43d5-8596-5b17819e1c32",
+      "type": "concept",
+      "quote": "The insight underlying the Turing test is the same insight that inspires the new practice among symphony orchestras of conducting auditions with an opaque screen between the jury and the musician. What matters in a musician, obviously, is musical ability and only musical ability; such features as sex, hair length, skin color, and weight are strictly irrelevant. Since juries might be biased - even innocently and unawares - by these irrelevant features, they are carefully screened off so only the essential feature, musicianship, can be examined. Turing recognized that people similarly might be biased in their judgments of intelligence by whether the contestant had soft skin, warm blood, facial features, hands and eyes - which are obviously not themselves essential components of intelligence - so he devised a screen that would let through only a sample of what really mattered: the capacity to understand, and think cleverly about, challenging problems. Perhaps he was inspi red by Descartes, who in his Discourse on Method [3] plausibly argued that there was no more demanding test of human mentality than the capacity to hold an intelligent conversation:",
+      "prefix": "onsideration of the Turing test itself.\n",
+      "suffix": "\nIt is indeed conceivable that a machine",
+      "created": "2026-09-01T13:16:24.936Z",
+      "updated": "2026-09-01T13:16:24.936Z",
+      "concept": "La intuición que subyace en la prueba de Turing es análoga a las audiciones a ciegas en orquestas: hay que aislar y examinar sólo la capacidad esencial (la musicalidad; en la prueba de Turing, la capacidad de entender y mantener una conversación inteligente) para evitar sesgos por rasgos irrelevantes. Turing ideó así una \"pantalla\" que deja pasar únicamente la muestra relevante de inteligencia comunicativa (Turing test), siguiendo una idea afín a la de Descartes sobre la conversación como prueba exigente de la mente."
+    },
+    {
+      "id": "5e4c9ce8-b616-45dc-800e-4e74cf10e0d4",
+      "type": "concept",
+      "quote": "Block's imagined - and utt erly imp ossible - program exhibits the dreaded feature know in computer science circles as combinatorial explosion. No conceivable computer could overpower a combinatorial explosion with sheer speed and size. Since the problem areas addressed by artificial intelligence are veritable min efields of combinato rial explosion, and since it has often proven difficult to find any solution to a problem that avoids them, there is considerable plausibility in Newell and Simon's proposal that avoi ding combinatorial explosion (by any means at all) be viewed as one of the hall marks of intelligence.",
+      "prefix": "that severely restricted version of it.\n",
+      "suffix": "\nOur brains are millions of ti mes bigge",
+      "created": "2026-09-01T13:16:24.936Z",
+      "updated": "2026-09-01T13:16:24.936Z",
+      "concept": "El programa imaginado por Block exhibe la peligrosa explosión combinatoria (combinatorial explosion), un crecimiento de posibilidades que ningún ordenador concebible podría dominar con mera velocidad o tamaño. Dado que los problemas de la IA están plagados de esas explosiones y con frecuencia sólo se resuelven evitando la explosión, Newell y Simon sostienen plausiblemente que la capacidad de sortear la explosión combinatoria es una marca de la inteligencia."
+    },
+    {
+      "id": "264605a8-8d1f-49a8-b525-ad0879554ab9",
+      "type": "concept",
+      "quote": "We on the Prize Committee knew the low quality of the contesting programs that first year, and it seemed obvious to us that no program would be so lucky as to fool a single judge, but on the day of the competition, I got nervous. Just to be safe, I thought, we should have some certificate prepared to award to any programmer who happened to pull off this unlikely feat. While the press and the audience were assembling for the beginning of the competition, I rushed into a back room at the Computer Museum with a member of the staff and we cobbled up a handsome certificate with the aid of a handy desktop publisher. In the event, we had to hand out three of these certificates, for a total of seven positive misjudgements out of a possible sixty! The gullibility of the judges was simply astonishing to me. How could they have misjudged so badly? Here I had commit ted the sin I'd so often found in others: treating a failure of imagination as an insight into necessity. But remember that in order to make the competition much easier, we had tied the judges'hands in various ways - too many ways. The judges had been forbidden to probe the contestants aggressively, to conduct conversational experiments. (I may have chaired the committee, but I didn't always succeed",
+      "prefix": "eparating the humans from the machines.\n",
+      "suffix": "\n21\nin persuading a majority to adopt th",
+      "created": "2026-09-01T13:16:24.936Z",
+      "updated": "2026-09-01T13:16:24.936Z",
+      "concept": "Aunque esperábamos que ningún programa engañara a los jueces, por precaución preparé un certificado para quien lo lograra y al final tuvimos que entregar tres, con siete juicios positivos erróneos sobre sesenta, lo que me sorprendió por la credulidad de los jueces. Reconocí que había incurrido en el error de tomar una falta de imaginación por una evidencia de imposibilidad y que además habíamos facilitado la tarea a los jueces al prohibirles sondear a los concursantes con rigor."
+    },
+    {
+      "id": "1ac13d26-6da8-4be1-8ba1-e98b206695fd",
+      "type": "highlight",
+      "quote": "Terry Winograd, a leader in artificial intelligence efforts to produce conversational ability in a computer, draws our attention to a pair of sentences [11]. They differ in only one word.\nThe first sentence is this:\nThe commit tee denied the group a parade permit because they advocated violence.\nHere's the second sente nce:\nThe committee denied the group a parade permit because they feared violence.\nThe difference is just in the verb - advocated or feared. As Winograd points out, the pronoun they in each sentence is officially ambiguous. Both readings of the pronoun are always legal. Thus we can imagine a world in which governmental committees in charge of parade permits advocate violence in the streets and, for some strange reason, use this as their pretext for denying a parade permit. But the natural, reasonable, intelligent reading of \n5\n\n\n\nthe first sentence is that it's the group that advocated violence, and of the second, that it's the committee that feared violence.",
+      "prefix": " a few more tough lines of questioning.\n",
+      "suffix": "\nNow if sentences like this are embedded",
+      "created": "2026-09-01T13:25:28.570Z",
+      "updated": "2026-09-01T13:25:28.570Z"
+    },
+    {
+      "id": "637da01f-1cf3-4d1f-a700-d9d44fdb0088",
+      "type": "comment",
+      "quote": "operationalists",
+      "prefix": " of his test are often accused of being ",
+      "suffix": ". Op erationalism is the tactic of defin",
+      "created": "2026-09-01T13:35:22.226Z",
+      "updated": "2026-09-01T13:35:22.226Z",
+      "comment": "El **operacionalismo** sostiene que una propiedad se define por las **operaciones o pruebas observables** mediante las cuales verificamos su presencia. En este caso, aplicado a la inteligencia, sería decir que **una máquina es inteligente simplemente porque logra pasar el Test de Turing**.\n\nEl problema que señala el texto es que eso puede confundir dos cosas distintas: **tener realmente una propiedad** y **comportarse de una manera que satisface cierto criterio externo**. Que una máquina responda de forma indistinguible de un humano puede ser una buena evidencia de inteligencia, pero el operacionalista da un paso más fuerte: identifica directamente la inteligencia con el éxito en esa prueba.\n"
+    },
+    {
+      "id": "6b4400f2-8342-4d74-ad96-e52096a667ac",
+      "type": "highlight",
+      "quote": "I come, then, to my conclusions. First, a philosophical or theoretical conclusion: The Turing test in un adulterated, unrestricted from, as Turing presented it, is plenty strong if well used. I am confident that no computer in the next twenty years is going to pass an unrestricted Turing test. They may well win the World Chess Championship or even a Nobel Prize in physics, but they won't pass the unrestricted Turing test. Nevertheless, it is not, I think, impossible in principle for a computer to pass the test, fair and square. I'm not running one of those a priori\"computers can't think\"arguments. I stand unabashedly ready, moreover, to declare that any computer that actually passes the unrestricted Turing test will be, in every theoretically interesting sense, a thinking thing.",
+      "prefix": "he designs that they are construct ing.\n",
+      "suffix": "\nBut remembe ring how very strong the Tu",
+      "created": "2026-09-01T13:51:19.094Z",
+      "updated": "2026-09-01T13:51:19.094Z"
+    }
+  ]
+}
