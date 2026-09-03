@@ -71,6 +71,10 @@ Equipo (programa): JTPs Balmaceda, Tomás; Bianchini, Eduardo; Ayudante Zeller, 
 Horario semanal, fechas de clases/parciales y PDFs de cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md).
 TPs: [`tps/README.md`](tps/README.md). Notas: [`CALIFICACIONES.md`](CALIFICACIONES.md).
 
+## Super Guía
+
+[`super_guia/README.md`](super_guia/README.md) organiza los 10 núcleos del programa oficial como banco exhaustivo de preguntas de examen y respuestas trazables a bibliografía, resúmenes y clases. Los exámenes de ejemplo calibran la forma de las consignas sin funcionar como fuente doctrinal. Cada consigna admite respuesta oral: se transcribe, se evalúa con la rúbrica estricta de [`prompts/study_questions.json`](prompts/study_questions.json) y se registra en PROGRESO como Nivel parcial. Los prompts independientes y versionados están en [`prompts/super_guia.json`](prompts/super_guia.json).
+
 ## Bibliografía
 
 Listado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).

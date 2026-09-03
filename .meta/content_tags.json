@@ -82,7 +82,7 @@
     },
     {
       "id": "5cb6030d-a287-41e3-8f3f-8d9d6814fce7",
-      "tag_id": "primaria",
+      "tag_id": "secundaria",
       "path": "bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md",
       "full": true,
       "ranges": []
@@ -232,7 +232,7 @@
     },
     {
       "id": "e12dfeba-6d3f-48d3-b337-17141f567229",
-      "tag_id": "primaria",
+      "tag_id": "secundaria",
       "path": "bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.md",
       "full": true,
       "ranges": []
@@ -274,7 +274,7 @@
     },
     {
       "id": "1b32c73b-4492-4864-8fb7-c80a1e18ffc7",
-      "tag_id": "primaria",
+      "tag_id": "optativa",
       "path": "bibliografia/practica/blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.md",
       "full": true,
       "ranges": []
@@ -288,7 +288,7 @@
     },
     {
       "id": "f8a5cd1a-1a6a-46d0-bb53-c9347a904af6",
-      "tag_id": "primaria",
+      "tag_id": "secundaria",
       "path": "bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.md",
       "full": true,
       "ranges": []
@@ -372,7 +372,7 @@
     },
     {
       "id": "6b3e7bfa-0770-463f-89f4-375c721cb3a8",
-      "tag_id": "optativa",
+      "tag_id": "secundaria",
       "path": "bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.md",
       "full": true,
       "ranges": []
@@ -624,7 +624,7 @@
     },
     {
       "id": "f7e15656-f917-452a-a7c9-712aea4c771a",
-      "tag_id": "optativa",
+      "tag_id": "primaria",
       "path": "bibliografia/teorico/externos/susan_buck_morss/hegel_y_haiti_la_dialectica_amo_esclavo_una_interpretacion_revolucionaria.md",
       "full": true,
       "ranges": []
@@ -638,7 +638,7 @@
     },
     {
       "id": "5d4005af-a0af-4c14-860f-e5de0e72aa64",
-      "tag_id": "optativa",
+      "tag_id": "primaria",
       "path": "bibliografia/teorico/externos/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.md",
       "full": true,
       "ranges": []
