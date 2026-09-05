@@ -25,11 +25,12 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 | Programa oficial | `administracion/programa/` |
 | Cronogramas (PDF) | `administracion/cronograma_teoricos.pdf`, `administracion/cronograma_practica.pdf` |
 | Inscripción / trámites | `administracion/inscripcion/` |
-| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4}` + `notas.md` corto |
+| Notas / desgrabado / lecture de una clase | `cursada/<tipo>/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4,vtt}` + `notas.md` corto |
 | Índice de clases | [`cursada/README.md`](cursada/README.md) · atajo **CURSADA** |
 | Teórico-práctico | `cursada/teorico-practico/` (esta materia no aplica; ver `NO_APLICA.md`) |
 | Prompt de enriquecimiento (`sk transcribe`) | `prompts/TRANSCRIPT_PROMPT.md` |
 | Prompt de resumen (`sk summary`) | `prompts/SUMMARY_PROMPT.md` |
+| Prompt de QA de subtítulos | `uba-filo-base/prompts/LECTURE_SUBTITLES_QA_PROMPT.md` (compartido por todas las materias) |
 | Prompts de generación del viewer (6 ítems) | [`prompts/viewer_generate.json`](prompts/viewer_generate.json) |
 | Prompt de conceptos masivos del viewer | [`prompts/viewer_concepts.json`](prompts/viewer_concepts.json) · contrato `uba-filo-base/docs/agent-contratos/viewer-concepts.md` |
 | Preguntas de estudio / niveles / rúbrica | [`prompts/study_questions.json`](prompts/study_questions.json) · contrato `uba-filo-base/docs/agent-contratos/study-progress.md` |
@@ -60,8 +61,8 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - CLI: `sk transcribe` (repo `~/Documents/personal/sk`).
 - Prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md).
 - Estructura del apunte = la del prompt (no hay `TEMPLATE_CLASE.md`).
-- Naming: `<tipo>_<tema>.{txt,md,mp4}` (la fecha va en la carpeta).
-- Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture).
+- Naming: `<tipo>_<tema>.{txt,md,mp4,vtt}` (la fecha va en la carpeta).
+- Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture y `.vtt` homónimo).
 - Skill: `sk-transcribe` / `sk-lecture`.
 - **Política editorial por defecto:** el apunte debe ser una **desgrabación académica depurada**, no un resumen breve. Conservar el orden pedagógico, los razonamientos, ejemplos, preguntas y precisiones relevantes; limpiar solo muletillas, silencios, falsos comienzos, repeticiones mecánicas e información ajena a la clase. El detalle y la extensión son proporcionales a la transcripción.
 
@@ -72,7 +73,7 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 
 ```text
 cursada/<tipo>/<YYYY-MM-DD>/
-  <tipo>_<tema>.{txt,md,mp4}
+  <tipo>_<tema>.{txt,md,mp4,vtt}
   notas.md          # suplemento corto: se crea junto con el apunte
   .gitkeep          # si la fecha todavía no tiene material
 ```
@@ -80,6 +81,7 @@ cursada/<tipo>/<YYYY-MM-DD>/
 `notas.md` no se crea vacío. Plantilla: `uba-filo-base/templates/TEMPLATE_NOTAS_CLASE.md`. Al agregar una clase: fila en Por fecha y en la tabla del tipo. Carpetas de fecha para todo el cuatrimestre; índice y viewer solo listan las que tienen contenido.
 - Al crear un apunte de clase: **siempre** `notas.md` corto (de qué se trató + two-liners + links + espacio libre; cabecera con **ficha** o `TBD`) **y** fila en [`cursada/README.md`](cursada/README.md) (**Por fecha** y **Por tipo**). Si [`CRONOGRAMA.md`](CRONOGRAMA.md) tiene fila de esa fecha, linkear el apunte. No esperar “actualizá refs / README”.
 - **No** crear `notas.md` vacío. Si la fecha no tiene contenido, dejar la carpeta (`.gitkeep` si hace falta); el viewer no muestra carpetas vacías.
+- **Lectures y subtítulos:** cada MP4 —incluida cada `_parteN`— debe llevar un VTT homónimo generado desde el video final. No usar `--no-subtitles` salvo pedido explícito. Antes de cerrar, ejecutar el gate técnico y el QA lingüístico conservador de `uba-filo-base/docs/agent-contratos/apuntes-clase.md` con `uba-filo-base/prompts/LECTURE_SUBTITLES_QA_PROMPT.md`; contrastar terminología filosófica y nombres con el apunte, no reescribir la oralidad ni modificar timestamps.
 - **No** usar `notas.md` como segundo apunte ni como resumen-bib; no reescribir notas legacy largas salvo pedido.
 - En apuntes y notas cortas: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.
 - En resúmenes-bib: si aporta, embeber imagen pedagógica en `resumenes/<stem>/assets/` (o Commons estable) + caption; ver contrato `resumenes-bib.md`.
