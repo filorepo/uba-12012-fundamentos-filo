@@ -2,6 +2,18 @@
 
 Pendientes: [`TODO.md`](TODO.md) · datos: [`README.md`](README.md) · cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md).
 
+## Cotejo del Campus — 08/09/2026
+
+Se revisaron Teóricos, sus materiales enlazados y Prácticos de los lunes (Zeller), incluyendo **todas las carpetas de Drive Parte 1, Parte 2 y Unidades 1–3**. Por indicación del estudiante, la bibliografía de este inventario es **obligatoria**, aunque el listado histórico del programa la denomine complementaria. Se respetan los recortes expresamente asignados; obligatoriedad no equivale a inclusión automática en el primer parcial. [Inventario y verificación](administracion/auditorias/2026-09-08-campus-bibliografia.md).
+
+### Incorporaciones y copias completas
+
+- Louise Antony, *Thinking*, traducción de M. Zeller: [MD](bibliografia/practica/antony_thinking_traduccion.md) · [PDF](bibliografia/practica/antony_thinking_traduccion.pdf). Práctico del 07/09, primer parcial. No es Blackburn.
+- Deleuze, *Posdata sobre las sociedades de control*: [MD](bibliografia/teorico/unidad_1/deleuze_postdata_sobre_las_sociedades_de_control.md) · [PDF](bibliografia/teorico/unidad_1/deleuze_postdata_sobre_las_sociedades_de_control.pdf). Teórico del 02/09.
+- Deleuze y Guattari, *¿Qué es la filosofía?*, copia Campus: [MD](bibliografia/teorico/unidad_1/deleuze_guattari_que_es_la_filosofia.md) · [PDF](bibliografia/teorico/unidad_1/deleuze_guattari_que_es_la_filosofia.pdf). Programa: capítulo 1.
+- Searle, *Mentes y cerebros sin programas*, **original Campus completo**: [MD](bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md) · [PDF](bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.pdf). Preferir esta copia a la versión local recortada; se conserva la [versión anterior con sus anotaciones](bibliografia/practica/searle_mentes_y_cerebros_sin_programas.md).
+- Derrida, *La diseminación*, selección publicada en Campus: [MD](bibliografia/teorico/unidad_1/derrida_la_diseminacion_campus.md) · [PDF](bibliografia/teorico/unidad_1/derrida_la_diseminacion_campus.pdf). No confundir sus páginas PDF con las de la copia FineReader de *La farmacia de Platón*, que se conserva.
+
 ## Listado
 
 > Listas colapsables con HTML details/summary **planos** (sin anidar). Funcionan en **GitHub** y en Cursor con **Markdown: Open Preview** (`⌘⇧V` o `⌘K V`). El botón Preview del toolbar de Cursor no los respeta ([limitación conocida](https://forum.cursor.com/t/cursor-md-preview-do-not-respect-details-summary-tags/163278)).
@@ -10,7 +22,7 @@ Fuente: [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf).
 
 Para cada lectura:
 
-- **(bibliografia)** — PDF en `bibliografia/{practica,teorico/unidad_N,teorico/campus}/`. Índice: [`bibliografia/README.md`](bibliografia/README.md). Para prácticos com. 1, preferir el pack Zeller en `practica/` frente a `(externo)`. Si hay OCR, el icono AI abre el `.md` al lado del PDF.
+- **(bibliografia)** — PDF en `bibliografia/{practica,teorico/unidad_N,teorico/campus}/`. Índice: [`bibliografia/README.md`](bibliografia/README.md). Para prácticos com. 1, preferir el pack Zeller en `practica/` frente a `(externo)`. Cada copia digitalizada ofrece un enlace MD al lado del PDF; el viewer muestra sus iconos por extensión.
 - **(externo)** — libro de biblioteca personal en `bibliografia/{practica,teorico}/externos/<autor>/` (MD vía `sk ocr`; imágenes en `.assets/<stem>/`).
 - **(web)** — URL pública (p. ej. Stanford Encyclopedia).
 - **(resumen)** — resumen-tutor en `resumenes/<libro_snake>/…` (contrato uba-filo-base).
@@ -68,7 +80,7 @@ Para cada lectura:
   - (externo) <a class="ocr-md" href="bibliografia/practica/externos/a_m_turing/computing_machinery_and_intelligence.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · <a class="ocr-md" href="bibliografia/practica/externos/daniel_dennett/el_ojo_de_la_mente.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (resumen) [resumenes/turing_maquinas/turing_maquinas.md](resumenes/turing_maquinas/turing_maquinas.md)
 - \*Searle, J. (1980) “Mentes, cerebros y programas” / *Minds, Brains and Programs* en Hofstadter, D. y Dennett, D., *El ojo de la mente*, Buenos Aires, Sudamericana.
-  - (bibliografia) [PDF · pack práctico](bibliografia/practica/searle_mentes_y_cerebros_sin_programas.pdf) · <a class="ocr-md" href="bibliografia/practica/searle_mentes_y_cerebros_sin_programas.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (ed. Rabossi 1995: “Mentes y cerebros sin programas”)
+  - (bibliografia) [PDF · pack práctico](bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.pdf) · <a class="ocr-md" href="bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> (ed. Rabossi 1995: “Mentes y cerebros sin programas”)
   - (externo) <a class="ocr-md" href="bibliografia/practica/externos/daniel_dennett/el_ojo_de_la_mente.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - \*Dennett, D. (1985) “Can Machines Think? DEEP BLUE and Beyond” (prácticos: respuestas a Searle).
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/dennett_can_machines_think.pdf) · <a class="ocr-md" href="bibliografia/practica/dennett_can_machines_think.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
@@ -133,20 +145,21 @@ Para cada lectura:
   - (externo) n/a
 - Latour, B. (2022) *Nunca fuimos modernos*, Cap. 1, pp. 30-59, Buenos Aires, Siglo XXI.
   - (externo) <a class="ocr-md" href="bibliografia/teorico/externos/bruno_latour/nunca_fuimos_modernos.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-- Stengers, I., “Introductory notes on an ecology of practices” (material de teórico 05/08/2026; no es ítem obligatorio del programa para esa fecha).
+- Stengers, I., “Introductory notes on an ecology of practices” (teórico 05/08/2026; obligatoria según alcance del cotejo Campus 08/09).
   - (bibliografia) [PDF](bibliografia/teorico/campus/stengers_an_ecology_of_practices.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/stengers_an_ecology_of_practices.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-- Colli, G., *El nacimiento de la filosofía* (material de teórico 05/08/2026; no listado en programa 2026).
+- Colli, G., *El nacimiento de la filosofía* (teórico 05/08/2026; obligatoria según alcance del cotejo Campus 08/09).
   - (bibliografia) [PDF](bibliografia/teorico/campus/colli_el_nacimiento_de_la_filosofia.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/colli_el_nacimiento_de_la_filosofia.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Forciniti (2023), «Para leer a Platón» (apunte de cátedra; pasado por el práctico; no listado en programa 2026).
   - (bibliografia) [PDF · práctico](bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.pdf) · <a class="ocr-md" href="bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (resumen) [resumenes/forciniti_para_leer_a_platon_apunte_de_catedra/para_leer_a_platon.md](resumenes/forciniti_para_leer_a_platon_apunte_de_catedra/para_leer_a_platon.md)
-- *La palabra y la ciudad* (introducción; autor a confirmar) — material de teórico 05/08/2026; no listado en programa 2026.
+- Spangenberg, Pilar y Livov, Gabriel, *La palabra y la ciudad* (introducción), La bestia equilátera, 2012 — teórico 05/08/2026; obligatoria según alcance del cotejo Campus 08/09.
   - (bibliografia) [PDF](bibliografia/teorico/campus/la_palabra_y_la_ciudad_intro.pdf) · <a class="ocr-md" href="bibliografia/teorico/campus/la_palabra_y_la_ciudad_intro.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
 - Entrada “Turing Test”, *Stanford Encyclopedia of Philosophy*.
   - (bibliografia) [trad. parte 1](bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.pdf) · <a class="ocr-md" href="bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a> · [completo EN](bibliografia/practica/turing_test_stanford_encyclopedia_english.pdf) · <a class="ocr-md" href="bibliografia/practica/turing_test_stanford_encyclopedia_english.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (web) [plato.stanford.edu/entries/turing-test](https://plato.stanford.edu/entries/turing-test/)
-- Anthony, L. (2009) “Thinking” (traducción de M. Zeller).
-  - (bibliografia) n/a — el pack Parte 1 trajo Blackburn, *Pensar* (selección): [PDF](bibliografia/practica/blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.pdf) · <a class="ocr-md" href="bibliografia/practica/blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
+- Antony, Louise (2009) “Thinking” (traducción de M. Zeller), obligatoria del práctico.
+  - (bibliografia) [PDF](bibliografia/practica/antony_thinking_traduccion.pdf) · [MD](bibliografia/practica/antony_thinking_traduccion.md).
+  - Copia histórica diferente (no reemplaza a Antony): [PDF](bibliografia/practica/blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.pdf) · <a class="ocr-md" href="bibliografia/practica/blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
   - (externo) n/a
 - Destéfano, M. y Wajnerman Paz, A., “Conexionismo y sistemas dinámicos” (Skidelsky, cap. 4) — cronograma práctico Zeller, clase 5 (no figura en el programa 2026).
   - (bibliografia) [PDF · pack práctico](bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.pdf) · <a class="ocr-md" href="bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>

@@ -177,16 +177,26 @@
     {
       "id": "93d9bca4-9ac7-4d8a-a151-0568a3c49f5e",
       "tag_id": "primaria",
-      "path": "bibliografia/teorico/externos/gilles_deleuze/que_es_la_filosofia.md",
-      "full": true,
-      "ranges": []
+      "path": "bibliografia/teorico/unidad_1/deleuze_guattari_que_es_la_filosofia.md",
+      "full": false,
+      "ranges": [
+        [
+          18,
+          35
+        ]
+      ]
     },
     {
       "id": "d2ac4337-c96c-49a7-bfc2-f44a26978257",
       "tag_id": "primer_parcial",
-      "path": "bibliografia/teorico/externos/gilles_deleuze/que_es_la_filosofia.md",
-      "full": true,
-      "ranges": []
+      "path": "bibliografia/teorico/unidad_1/deleuze_guattari_que_es_la_filosofia.md",
+      "full": false,
+      "ranges": [
+        [
+          18,
+          35
+        ]
+      ]
     },
     {
       "id": "4988a3d7-c0d0-4e2d-ae88-83beba9417d9",
@@ -247,14 +257,14 @@
     {
       "id": "c67b2815-0e19-45c1-b881-d320aff09af0",
       "tag_id": "primaria",
-      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas.md",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md",
       "full": true,
       "ranges": []
     },
     {
       "id": "d1350f5d-f62b-4385-ba45-56a2573bf328",
       "tag_id": "primer_parcial",
-      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas.md",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md",
       "full": true,
       "ranges": []
     },
@@ -330,7 +340,7 @@
     },
     {
       "id": "42517881-4729-4b1f-b0c4-5a592c8edd38",
-      "tag_id": "optativa",
+      "tag_id": "secundaria",
       "path": "bibliografia/teorico/campus/stengers_an_ecology_of_practices.md",
       "full": true,
       "ranges": []
@@ -344,7 +354,7 @@
     },
     {
       "id": "7ad192be-5530-413b-9ccb-5f59dbebbe98",
-      "tag_id": "optativa",
+      "tag_id": "secundaria",
       "path": "bibliografia/teorico/campus/colli_el_nacimiento_de_la_filosofia.md",
       "full": true,
       "ranges": []
@@ -358,7 +368,7 @@
     },
     {
       "id": "86bf4a8e-630b-46f5-9213-534c80cec81e",
-      "tag_id": "optativa",
+      "tag_id": "secundaria",
       "path": "bibliografia/teorico/campus/la_palabra_y_la_ciudad_intro.md",
       "full": true,
       "ranges": []
@@ -647,6 +657,55 @@
       "id": "f50263f7-fdf9-4ea8-a823-9e5f63eb18d1",
       "tag_id": "segundo_parcial",
       "path": "bibliografia/teorico/externos/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-86-primaria",
+      "tag_id": "primaria",
+      "path": "bibliografia/practica/antony_thinking_traduccion.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-87-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/antony_thinking_traduccion.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-88-primaria",
+      "tag_id": "primaria",
+      "path": "bibliografia/teorico/unidad_1/deleuze_postdata_sobre_las_sociedades_de_control.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-89-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/teorico/unidad_1/deleuze_postdata_sobre_las_sociedades_de_control.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-90-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_english.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-91-primer_parcial",
+      "tag_id": "primer_parcial",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_english.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "campus-20260908-92-secundaria",
+      "tag_id": "secundaria",
+      "path": "bibliografia/teorico/unidad_1/derrida_la_diseminacion_campus.md",
       "full": true,
       "ranges": []
     }

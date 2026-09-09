@@ -20,7 +20,7 @@ Cronogramas PDF:
 
 ### Fechas clave
 
-Fuente parseable (viewer HOME): [`examenes/fechas.md`](examenes/fechas.md). Las ventanas de parcial se anclan al primer día de cada tramo.
+Fuente parseable (viewer HOME): [`examenes/fechas.md`](examenes/fechas.md). El primer parcial tiene fecha confirmada; las demás ventanas siguen siendo tentativas.
 
 | Instancia | Fecha aprox. | Origen |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ Fuente parseable (viewer HOME): [`examenes/fechas.md`](examenes/fechas.md). Las 
 | Feriado (sin práctico) | Lun 17/08/2026 | Cronograma práctica |
 | TP teóricos 1 | Mié 29/08/2026 | Cronograma teóricos (PDF) |
 | Entrega TP 1 teóricos (foro campus) | Mié 16/09/2026 | Cronograma teóricos (PDF) |
-| 1º parcial (teóricos / práctica) | 23–26/09 y 28/09/2026 | Ambos cronogramas (PDF) |
+| 1º parcial (práctica, lunes) | Lun 28/09/2026 | Confirmado por el estudiante el 08/09/2026; reemplaza la ventana tentativa |
 | TP teóricos 2 | Mié 30/09/2026 | Cronograma teóricos (PDF) |
 | Feriado (sin práctico) | Lun 12/10/2026 | Cronograma práctica |
 | Fecha límite entrega TP 2 teóricos | Mié 14/10/2026 | Cronograma teóricos (PDF) |
@@ -49,7 +49,7 @@ Fuente: calendario de teóricos (cátedra) · PDF: [administracion/cronograma_te
 | 2 | Mié 12/08/2026 | Conocimiento fundado e inspiración. El mito de Theuth en *Fedro*: la escritura como técnica y *pharmakon*. La alegoría de la caverna y el problema de la simulación. La técnica pedagógica y la conversión del alma. | Platón, *Fedro*; Derrida, “La farmacia de Platón”; Platón, *República* VII |
 | 3 | Mié 19/08/2026 | El problema de la creación en el contexto filosófico. Clase efectiva: Platón (*téchne*, caverna, *Fedro*: erós / retórica / *pharmakon*); Deleuze **no** se trabajó. | Deleuze, *¿Qué es la filosofía?*; Deleuze, “¿Qué es un acto de creación?” · [apunte](cursada/teorico/2026-08-19/teorico_educacion_tecnica_lenguaje_e_imagen.md) · [crudo 2ª parte](cursada/teorico/2026-08-19/teorico_educacion_tecnica_lenguaje_e_imagen_parte_2.txt) |
 | 4 | Mié 26/08/2026 | Crítica de la ideología técnica. Redes sociales: el diseño de sí y la producción contemporánea de subjetividades. | Foucault, “Tecnologías del yo” · [apunte](cursada/teorico/2026-08-26/teorico_ideologia_tecnica_redes_sociales_y_subjetividad.md) · [lecture](cursada/teorico/2026-08-26/teorico_ideologia_tecnica_redes_sociales_y_subjetividad.mp4) |
-| 5 | Mié 02/09/2026 | Vigilancia y control. | Deleuze, “Post-data a las sociedades de control”; Schwarzböck, *Los monstruos más fríos* (selección) |
+| 5 | Mié 02/09/2026 | Vigilancia y control. | [Deleuze, “Posdata sobre las sociedades de control”](bibliografia/teorico/unidad_1/deleuze_postdata_sobre_las_sociedades_de_control.md); Schwarzböck, *Los monstruos más fríos* (selección) |
 | 6 | Mié 09/09/2026 | El amor y el deseo en *Banquete*. Eros y saber. | Platón, *Banquete* (trad. Claudia Mársico, Miluno) |
 | 7 | Mié 16/09/2026 | Yo y nosotros como despliegue de la verdad en el planteo moderno. Reconocimiento y autoconciencia. La dialéctica del amo y el esclavo. La función emancipatoria del esclavo. | Hegel, *Fenomenología del espíritu*, B. Autoconciencia… señorío y servidumbre, pp. 117–121 (FCE) |
 | 8 | Mié 23/09/2026 | Continuación: reconocimiento, autoconciencia, amo y esclavo. | Hegel, *Fenomenología…* (mismo tramo) |
@@ -72,7 +72,7 @@ Fuente: [administracion/cronograma_practica.pdf](administracion/cronograma_pract
 | — | Lun 17/08/2026 | Feriado | — |
 | 2 | Lun 24/08/2026 | Crítica de Searle al funcionalismo | Searle (1980) + Stanford (2ª parte) · [apunte](cursada/practico/2026-08-24/practico_searle_habitacion_china.md) · [notas](cursada/practico/2026-08-24/notas.md) |
 | 3 | Lun 31/08/2026 | Respuestas a Searle | Dennett (1985) · [apunte](cursada/practico/2026-08-31/practico_respuestas_a_searle.md) · [lecture](cursada/practico/2026-08-31/practico_respuestas_a_searle.mp4) · [notas](cursada/practico/2026-08-31/notas.md) |
-| 4 | Lun 07/09/2026 | ¿Qué significa pensar? | Anthony (2009) “Thinking” |
+| 4 | Lun 07/09/2026 | ¿Qué significa pensar? Descartes, Turing e intencionalidad | [Antony (2009), “Thinking”](bibliografia/practica/antony_thinking_traduccion.md) · [apunte](cursada/practico/2026-09-07/practico_turing_descartes_intencionalidad.md) · [lecture](cursada/practico/2026-09-07/practico_turing_descartes_intencionalidad.mp4) · [desgrabado](cursada/practico/2026-09-07/practico_turing_descartes_intencionalidad.txt) · [audio](cursada/practico/2026-09-07/practico_turing_descartes_intencionalidad.m4a) · [notas](cursada/practico/2026-09-07/notas.md) |
 | 5 | Lun 14/09/2026 | El conexionismo | Destéfano y Wajnerman Paz (Skidelsky cap. 4) |
 | 6 | Lun 21/09/2026 | Conciencia, autorreferencia y sistemas simbólicos | Hofstadter, GEB cap. XII |
 | 7 | Lun 28/09/2026 | Primer parcial | — |

@@ -2,6 +2,9 @@
 
 ## Items
 
+- [ ] Conseguir la traducción de *Banquete* de Claudia Mársico (Miluno), citada en el cronograma de teóricos. El Drive auditado el 08/09 ofrece Gredos, no esa edición. No sustituir traducciones sin aclaración.
+
+- [x] Incorporar Louise Antony, *Thinking* (trad. M. Zeller): [MD](bibliografia/practica/antony_thinking_traduccion.md) · [PDF](bibliografia/practica/antony_thinking_traduccion.pdf). Verificado en Parte 1 del Campus el 08/09/2026; lectura del práctico 07/09, no reemplazar por Blackburn.
 - [x] Ver [explicación simple de máquina de Turing](https://youtu.be/5N10zzmpGRc)
 - [x] Ver [Do Humans Operate Like Computers (Kant) - 8-Bit Philosophy](https://youtu.be/8tf6BS9B2pY)
 - [x] (Opcional) Ver [Documental infinito sobre la guerra fría de la CNN](https://www.youtube.com/watch?v=rxWajhoZWYg&list=PLYFM_XThUxGYDlQTIu8yZKxkWW3X_Fosw)
@@ -23,9 +26,9 @@
 - [x] Pack biblio U1–U2 en `bibliografia/teorico/unidad_{1,2,3}/` + refs · 2026-08-07 (layout 2026-08-11: `practica/` + `teorico/`)
 - [x] Derrida, “La farmacia de Platón” — PDF FineReader + OCR · 2026-08-23
   - [PDF](bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.pdf) · <a class="ocr-md" href="bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md"><img src="assets/ai-sparkle.svg" alt="" width="14" height="14"> MD</a>
-- [ ] Pack examen vs programa 2026 — copias / OCR faltantes
+- [x] Pack examen vs programa 2026 — copias / OCR faltantes
   - Deleuze, “¿Qué es un acto de creación?” — sin copia (sí está [*¿Qué es la filosofía?*](bibliografia/teorico/externos/gilles_deleuze/que_es_la_filosofia.md))
-  - Deleuze, “Posdata sobre las sociedades de control” — sin copia
+  - Deleuze, “Posdata sobre las sociedades de control” — [incorporada PDF + MD](bibliografia/teorico/unidad_1/deleuze_postdata_sobre_las_sociedades_de_control.md), 08/09/2026
   - Zuboff, *The Age of Surveillance Capitalism* (selección) — sin copia
   - Morozov, *To save everything, click here…* — sin copia
   - Rikap, *Teoría de la dependencia digital* — sin copia

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "items": {
+    "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md": {
+      "state": "Incorporado",
+      "priority": "★★★"
+    },
+    "bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.md": {
+      "state": "Incorporado",
+      "priority": "★★"
+    },
+    "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/practica/turing_test_stanford_encyclopedia_english.md": {
+      "state": "Incorporado",
+      "priority": "★★★"
+    },
+    "bibliografia/practica/dennett_can_machines_think.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/practica/antony_thinking_traduccion.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.md": {
+      "state": "Por leer",
+      "priority": "★★"
+    },
+    "bibliografia/practica/hofstadter_godel_escher_bach_cap_xii.md": {
+      "state": "Por leer",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/unidad_1/platon_ion.md": {
+      "state": "Iniciado",
+      "priority": "★"
+    },
+    "bibliografia/teorico/campus/colli_el_nacimiento_de_la_filosofia.md": {
+      "state": "Por leer",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/campus/stengers_an_ecology_of_practices.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/teorico/campus/la_palabra_y_la_ciudad_intro.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_1/lovink_tristes_por_diseno.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/teorico/campus/bataille_lascaux_o_el_nacimiento_del_arte.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/teorico/campus/stiegler_la_tecnica_y_el_tiempo_i.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.md": {
+      "state": "Por leer",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/unidad_1/platon_fedro.md": {
+      "state": "Leído",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_1/platon_republica_libro_vii.md": {
+      "state": "Por leer",
+      "priority": "Sin marcar"
+    },
+    "bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md": {
+      "state": "Leído",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_1/deleuze_guattari_que_es_la_filosofia.md": {
+      "state": "Por leer",
+      "priority": "★★★"
+    },
+    "bibliografia/teorico/unidad_1/foucault_tecnologias_del_yo_y_otros_textos_afines.md": {
+      "state": "Leído",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/unidad_1/deleuze_postdata_sobre_las_sociedades_de_control.md": {
+      "state": "Por leer",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/unidad_1/schwarzbock_los_monstruos_mas_frios.md": {
+      "state": "Por leer",
+      "priority": "★"
+    },
+    "bibliografia/teorico/unidad_2/platon_dialogos_iii_fedon_banquete_fedro_gredos.md": {
+      "state": "Por leer",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/unidad_2/hegel_fenomenologia_del_espiritu.md": {
+      "state": "Por leer",
+      "priority": "★"
+    }
+  }
+}

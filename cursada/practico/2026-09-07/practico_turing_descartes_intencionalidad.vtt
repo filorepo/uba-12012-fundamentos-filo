@@ -1,0 +1,1084 @@
+WEBVTT
+
+00:00.000 --> 00:07.260 position:50% size:90% align:center
+En esta clase de repaso vamos a reconstruir una pregunta clásica
+de la filosofía de la mente. ¿Qué es pensar? ¿Y en qué se
+
+00:07.260 --> 00:14.040 position:50% size:90% align:center
+distingue el pensamiento de un mero mecanismo capaz de producir
+respuestas complejas? El recorrido pasa por Descartes, por
+
+00:14.040 --> 00:21.280 position:50% size:90% align:center
+Turing, por Searle y por la lectura que propone Anthony. La idea
+no es decidir de una vez si las máquinas actuales piensan, sino
+
+00:21.280 --> 00:29.600 position:50% size:90% align:center
+precisar qué tendría que ocurrir para que esa atribución fuera
+filosóficamente seria. El punto de partida inmediato es la
+
+00:29.600 --> 00:36.620 position:50% size:90% align:center
+discusión sobre el test de Turing y sobre desarrollos recientes
+de inteligencia artificial. Pero la clase insiste en que el
+
+00:36.620 --> 00:44.480 position:50% size:90% align:center
+interés filosófico no consiste en repetir titulares técnicos ni
+en tomar el test como un criterio unívoco. Importa preguntar qué
+
+00:44.480 --> 00:51.980 position:50% size:90% align:center
+mostraría realmente que un sistema pasara alguna versión del
+test. ¿Mostraría comprensión, pensamiento, simple eficacia
+
+00:51.980 --> 01:00.160 position:50% size:90% align:center
+conversacional o apenas una capacidad de simulación bastante
+convincente? Para aclarar eso, la clase retrocede hasta
+
+01:00.160 --> 01:06.580 position:50% size:90% align:center
+Descartes. El docente propone leer una gran parte de la filosofía
+de la mente contemporánea como una respuesta prolongada a
+
+01:06.580 --> 01:13.680 position:50% size:90% align:center
+problemas cartesianos que siguen molestando. Aunque muchas
+posiciones quieran refutarlo, todavía heredan su marco. Persisten
+
+01:13.680 --> 01:19.980 position:50% size:90% align:center
+preguntas sobre conciencia, sobre solipsismo, y en este caso,
+sobre aquello que distingue al pensamiento de una mera
+
+01:19.980 --> 01:28.860 position:50% size:90% align:center
+disposición mecánica de respuestas. El texto trabajado, el de
+Anthony, entra justamente ahí. No se concentra en la pregunta
+
+01:28.860 --> 01:36.940 position:50% size:90% align:center
+general por el yo pensante, sino en una cuestión más operativa.
+¿Qué es el pensamiento? Y sobre todo, cómo distinguirlo de algo
+
+01:36.940 --> 01:44.120 position:50% size:90% align:center
+que podría parecer pensamiento desde afuera, pero que en
+realidad sería solamente un mecanismo formal o sintáctico. La
+
+01:44.120 --> 01:50.580 position:50% size:90% align:center
+apuesta del ensayo es muy precisa, conservar una intuición
+central de Descartes, pero sin aceptar su conclusión dualista.
+
+01:51.680 --> 02:00.420 position:50% size:90% align:center
+Antes de meterse con Anthony, la clase ubica el texto dentro de
+una secuencia ya trabajada. Primero apareció Turing con el juego
+
+02:00.420 --> 02:08.180 position:50% size:90% align:center
+de imitación. Ahí el foco se desplazaba de la esencia interna
+del pensar hacia una prueba conductual. Si una máquina se
+
+02:08.180 --> 02:15.540 position:50% size:90% align:center
+comporta lingüísticamente como un humano, ¿qué sentido tendría
+negar que piensa? Esa estrategia dejaba en segundo plano la
+
+02:15.540 --> 02:23.820 position:50% size:90% align:center
+pregunta metafísica por la naturaleza íntima de la mente.
+Después apareció Searle con la habitación china. Según esa
+
+02:23.820 --> 02:31.420 position:50% size:90% align:center
+objeción, nosotros no solo manipulamos signos. Tenemos
+semántica, o mejor, intencionalidad original. Nuestros estados
+
+02:31.420 --> 02:38.200 position:50% size:90% align:center
+mentales son acerca de algo y están conectados con el mundo. Una
+máquina, en cambio, respondería apenas a las formas de los
+
+02:38.200 --> 02:45.520 position:50% size:90% align:center
+signos. Haría sintaxis sin comprender semántica. Searle no
+discute si el programa es más o menos ingenioso, sino si
+
+02:45.520 --> 02:54.080 position:50% size:90% align:center
+ejecutar un programa basta, por sí mismo, para pensar. En la
+secuencia, también se había trabajado a Dennett, leído como una
+
+02:54.080 --> 03:01.220 position:50% size:90% align:center
+defensa más robusta de Turing frente a críticas habituales.
+Anthony retoma todo eso, pero lo reordena alrededor de
+
+03:01.220 --> 03:07.900 position:50% size:90% align:center
+Descartes. Su gesto filosófico es interesante, porque no
+presenta a Turing como alguien que simplemente ignora la
+
+03:07.900 --> 03:15.320 position:50% size:90% align:center
+tradición moderna. Más bien sugiere que Turing toma un criterio
+cartesiano, el de la flexibilidad racional, y lo vuelve contra
+
+03:15.320 --> 03:22.820 position:50% size:90% align:center
+la conclusión dualista de Descartes. La reconstrucción
+cartesiana empieza con la relación entre mente y materia.
+
+03:23.340 --> 03:30.180 position:50% size:90% align:center
+Descartes sostiene que la mente no puede reducirse a la materia
+porque puede hacer cosas que la materia, en cuanto tal, no
+
+03:30.180 --> 03:37.960 position:50% size:90% align:center
+podría. De ahí surge una definición negativa de lo mental
+respecto de lo físico. Caminar, escribir o respirar involucran
+
+03:37.960 --> 03:45.460 position:50% size:90% align:center
+órganos corporales. Pensar, en cambio, parece una actividad de
+otro orden, no visible del mismo modo y no inmediatamente
+
+03:45.460 --> 03:54.360 position:50% size:90% align:center
+asimilable a un movimiento corporal manifiesto. La clase aclara
+enseguida que, tomada literalmente, esa idea hoy no puede
+
+03:54.360 --> 04:01.360 position:50% size:90% align:center
+sostenerse sin matices, porque al pensar hay actividad neuronal.
+Pero el interés no está en la fisiología fina, sino en una
+
+04:01.360 --> 04:08.560 position:50% size:90% align:center
+intuición filosófica. Pensar no parece explicarse del mismo modo
+que un reflejo o que un simple movimiento. Anthony va a decir
+
+04:08.560 --> 04:14.860 position:50% size:90% align:center
+que Descartes se equivocó en la consecuencia ontológica, no
+necesariamente en haber detectado que el pensamiento tiene una
+
+04:14.860 --> 04:22.500 position:50% size:90% align:center
+forma causal y estructural peculiar. Además, Anthony trabaja
+sobre todo con el Discurso del método más que con las
+
+04:22.500 --> 04:30.160 position:50% size:90% align:center
+Meditaciones. Ese detalle importa porque el discurso formula el
+problema en términos de comportamiento de animales y máquinas, y
+
+04:30.160 --> 04:36.720 position:50% size:90% align:center
+entonces ofrece un acceso más directo a la cuestión que nos
+interesa. ¿Cómo distinguir una conducta racional de un mecanismo
+
+04:36.720 --> 04:44.260 position:50% size:90% align:center
+especializado? El foco, por lo tanto, no es el cógito como tal,
+sino el criterio cartesiano para separar razón y mera
+
+04:44.260 --> 04:52.420 position:50% size:90% align:center
+disposición orgánica. Descartes concede algo importante. Una
+máquina puede hacer muchas cosas complejas. Incluso puede
+
+04:52.420 --> 04:59.700 position:50% size:90% align:center
+imaginarse una máquina cuyo funcionamiento y cuya apariencia la
+hagan indistinguible de un animal. Entonces, su tesis no
+
+04:59.700 --> 05:07.160 position:50% size:90% align:center
+consiste en negar complejidad ni eficacia local. Lo decisivo es
+que, según él, habría pruebas seguras para detectar que no se
+
+05:07.160 --> 05:15.160 position:50% size:90% align:center
+trata de una verdadera mente humana. Anthony se concentra
+especialmente en la segunda de esas pruebas. La segunda prueba
+
+05:15.160 --> 05:21.960 position:50% size:90% align:center
+dice que, aunque las máquinas pudieran hacer varias cosas tan
+bien o mejor que nosotros, se descubriría que actúan no por
+
+05:21.960 --> 05:29.240 position:50% size:90% align:center
+conocimiento, sino por la disposición de sus órganos. Esa
+expresión es central. Una máquina responde causalmente desde una
+
+05:29.240 --> 05:36.400 position:50% size:90% align:center
+organización preparada para ciertos casos La razón humana, en
+cambio, sería un instrumento universal, capaz de servir en una
+
+05:36.400 --> 05:44.340 position:50% size:90% align:center
+variedad indefinida de encuentros y de ajustarse a
+circunstancias nuevas. Traducido a términos más contemporáneos,
+
+05:44.860 --> 05:52.480 position:50% size:90% align:center
+Descartes le atribuye al humano algo así como flexibilidad
+cognitiva. La máquina requeriría una disposición particular para
+
+05:52.480 --> 06:00.140 position:50% size:90% align:center
+cada acción concreta. El ser humano, asociado por Descartes al
+alma, tendría en cambio una apertura potencialmente indefinida.
+
+06:00.840 --> 06:08.460 position:50% size:90% align:center
+Acá aparece la oposición entre finitud y una suerte de infinitud
+práctica de la razón. Frente a repertorios cerrados, la mente
+
+06:08.460 --> 06:16.180 position:50% size:90% align:center
+humana podría seguir respondiendo más allá de cualquier lista
+prefijada. Para precisar qué quiere decir actuar por
+
+06:16.180 --> 06:23.900 position:50% size:90% align:center
+conocimiento y no solo por disposición corporal, la clase
+introduce un ejemplo muy pedagógico, el reflejo de la rodilla en
+
+06:23.900 --> 06:32.500 position:50% size:90% align:center
+la consulta médica. El médico golpea la rodilla y la pierna se
+levanta. Ahí tenemos una respuesta refleja. Lo relevante es que,
+
+06:32.620 --> 06:38.760 position:50% size:90% align:center
+en principio, ese circuito no pasa por una elaboración
+representacional del tipo que asociamos con el pensamiento
+
+06:38.760 --> 06:47.320 position:50% size:90% align:center
+consciente o con la deliberación racional. Ese movimiento se
+explica por la disposición fisiológica del sistema nervioso.
+
+06:47.780 --> 06:54.960 position:50% size:90% align:center
+Dado cierto estímulo, se produce cierta respuesta. No hace falta
+que el agente evalúe la situación ni que se represente un
+
+06:54.960 --> 07:03.660 position:50% size:90% align:center
+objetivo. Justamente por eso sirve como contraste. Se trata de
+una conducta causada de manera rígida por un patrón corporal. En
+
+07:03.660 --> 07:11.120 position:50% size:90% align:center
+este caso, hablar de representación, de creencia o de intención
+no aporta nada esencial para explicar por qué ocurre la patada
+
+07:11.120 --> 07:20.020 position:50% size:90% align:center
+refleja. Distinto sería que alguien me atacara y yo le diera una
+patada para defenderme. El movimiento físico puede parecer
+
+07:20.020 --> 07:27.680 position:50% size:90% align:center
+parecido, pero su estructura causal es completamente distinta.
+Ahora la conducta depende de que me represente la situación de
+
+07:27.680 --> 07:35.000 position:50% size:90% align:center
+cierto modo. Tengo que representar al otro como amenaza,
+representarme un objetivo, por ejemplo alejarlo, y además
+
+07:35.000 --> 07:44.460 position:50% size:90% align:center
+vincular esas representaciones con la creencia de que esa patada
+puede servir como medio para ese fin. Entonces, la diferencia no
+
+07:44.460 --> 07:50.200 position:50% size:90% align:center
+está en el resultado físico aislado, sino en que la acción
+racional está mediada por una red de representaciones
+
+07:50.200 --> 07:57.800 position:50% size:90% align:center
+entrelazadas. No hay solo una imagen suelta de la situación,
+sino un conjunto articulado de creencias, fines y expectativas
+
+07:57.800 --> 08:05.340 position:50% size:90% align:center
+sobre medios. Si esas representaciones son suficientemente
+correctas, la conducta será adecuada a la circunstancia. La
+
+08:05.340 --> 08:13.240 position:50% size:90% align:center
+clase usa este contraste para pasar de una descripción externa
+del movimiento a una explicación mental de la acción. De ahí
+
+08:13.240 --> 08:21.260 position:50% size:90% align:center
+sale una pregunta central para toda la discusión. Si un robot
+devuelve una patada cuando es atacado, ¿está haciendo lo mismo
+
+08:21.260 --> 08:28.240 position:50% size:90% align:center
+que el humano o solo algo exteriormente semejante? Turing
+tendería a decir que, si no podemos distinguirlos en el
+
+08:28.240 --> 08:35.300 position:50% size:90% align:center
+desempeño relevante, no hay razones fuertes para negar la
+atribución de mente. Descartes, en cambio, sostiene que debe
+
+08:35.300 --> 08:43.360 position:50% size:90% align:center
+haber una diferencia, y que esa diferencia está en si la
+conducta está mediada por representaciones o no. A partir de ese
+
+08:43.360 --> 08:52.320 position:50% size:90% align:center
+ejemplo, la clase extrae dos rasgos del pensamiento. El primero
+es la intencionalidad. En filosofía, intencionalidad no quiere
+
+08:52.320 --> 08:59.440 position:50% size:90% align:center
+decir buena voluntad, sino el carácter de un estado de ser
+acerca de algo. Si creo que llueve, mi creencia no es solo una
+
+08:59.440 --> 09:07.340 position:50% size:90% align:center
+forma verbal o una descarga física cualquiera. Está dirigida al
+mundo bajo cierto contenido. Pensar implica tener estados con
+
+09:07.340 --> 09:16.000 position:50% size:90% align:center
+referencia o contenido. El segundo rasgo es la estructura
+relacional del pensamiento. Los pensamientos no aparecen
+
+09:16.000 --> 09:24.740 position:50% size:90% align:center
+aislados como fichas independientes. Se conectan unos con otros.
+La representación de una amenaza se enlaza con la representación
+
+09:24.740 --> 09:33.240 position:50% size:90% align:center
+de un objetivo y con creencias sobre qué medios son eficaces. La
+mente aparece entonces como una trama de relaciones. no como un
+
+09:33.240 --> 09:42.580 position:50% size:90% align:center
+depósito de elementos sueltos. Esa articulación interna es clave
+para explicar la flexibilidad racional. Con esto, se diferencia
+
+09:42.580 --> 09:49.560 position:50% size:90% align:center
+mejor reflejo y acción. En el reflejo, la respuesta es
+arbitraria respecto de la situación, en el sentido de que no
+
+09:49.560 --> 09:56.800 position:50% size:90% align:center
+depende de cómo la situación es representada. El golpe en la
+rodilla no significa un ataque aunque produzca una patada. En la
+
+09:56.800 --> 10:03.860 position:50% size:90% align:center
+acción racional, en cambio, si el agente no hubiera representado
+la situación como un ataque, no habría actuado de ese modo. La
+
+10:03.860 --> 10:12.180 position:50% size:90% align:center
+conducta depende de la representación de las circunstancias. Y
+de aquí surge la idea decisiva de flexibilidad. Cuando la
+
+10:12.180 --> 10:19.000 position:50% size:90% align:center
+respuesta está mediada por representaciones, puede variar con
+las circunstancias. Un sistema así puede producir conductas
+
+10:19.000 --> 10:26.520 position:50% size:90% align:center
+adecuadas en contextos muy diversos. Esa capacidad de ajustar la
+respuesta según cómo se representa lo que ocurre es, para
+
+10:26.520 --> 10:34.120 position:50% size:90% align:center
+Descartes y para la reconstrucción de Anthony, una de las marcas
+iniciales de una mente. La discusión posterior buscará mostrar si esa
+
+10:34.120 --> 10:42.600 position:50% size:90% align:center
+flexibilidad puede mecanizarse. La clase aclara entonces que
+Descartes no niega que animales o máquinas puedan producir
+
+10:42.600 --> 10:51.260 position:50% size:90% align:center
+conductas muy adecuadas. Un pájaro hace nidos mejor que
+nosotros. Un reloj da la hora con más precisión. Una máquina o
+
+10:51.260 --> 10:58.320 position:50% size:90% align:center
+un animal bien diseñado pueden superar al humano en tareas
+particulares. El punto cartesiano no está en el rendimiento
+
+10:58.320 --> 11:04.640 position:50% size:90% align:center
+puntual, sino en lo que pasa cuando el sistema enfrenta una
+circunstancia novedosa que queda fuera de su repertorio
+
+11:04.640 --> 11:13.200 position:50% size:90% align:center
+especializado. Ahí aparece el ejemplo del castor en cautiverio
+que sigue intentando hacer represas dentro de una casa, aun
+
+11:13.200 --> 11:20.620 position:50% size:90% align:center
+cuando no hay agua. El comportamiento puede ser muy eficaz en su
+nicho habitual, y sin embargo, volverse rígido cuando el
+
+11:20.620 --> 11:28.760 position:50% size:90% align:center
+contexto cambia. El caso ilustra la diferencia entre adaptación
+local e inteligencia flexible. Hay una pauta muy buena para
+
+11:28.760 --> 11:34.900 position:50% size:90% align:center
+ciertos ambientes, pero no una comprensión general de la
+situación que permita revisar la acción al cambiar las
+
+11:34.900 --> 11:43.960 position:50% size:90% align:center
+condiciones. El docente introduce, sin embargo, un matiz
+importante La etología contemporánea volvió mucho más compleja
+
+11:43.960 --> 11:51.320 position:50% size:90% align:center
+la imagen cartesiana de los animales. Se mencionan intentos de
+enseñar sistemas simbólicos a primates y debates sobre si ciertos
+
+11:51.320 --> 11:58.040 position:50% size:90% align:center
+animales comprenden lo que otros saben o ignoran. Esto no
+abandona el criterio de flexibilidad, pero sí muestra que la
+
+11:58.040 --> 12:06.320 position:50% size:90% align:center
+frontera entre lo humano y lo animal es menos nítida de lo que
+suponía el cartesianismo clásico. Un ejemplo comentado es el de
+
+12:06.320 --> 12:13.180 position:50% size:90% align:center
+chimpancés que parecen comprender algo parecido a la ignorancia
+de otro. Un chimpancé subordinado sabe dónde está enterrada una
+
+12:13.180 --> 12:20.280 position:50% size:90% align:center
+banana, pero espera a que el dominante se aleje antes de ir a
+buscarla. Eso sugeriría cierta representación de qué sabe o no
+
+12:20.280 --> 12:28.040 position:50% size:90% align:center
+sabe el otro. Casos así ya no encajan fácilmente con la idea de
+animal como mero mecanismo ciego. Aunque tampoco equivalen sin
+
+12:28.040 --> 12:36.060 position:50% size:90% align:center
+más al pensamiento lingüístico humano. Incluso, admitiendo esa
+sofisticación, la clase subraya que no se ha visto en animales
+
+12:36.060 --> 12:42.540 position:50% size:90% align:center
+una capacidad lingüística composicional del tipo humano. Es
+decir, la de hacer preguntas nuevas o recombinar libremente
+
+12:42.540 --> 12:49.840 position:50% size:90% align:center
+contenidos. Por eso, Anthony detecta que, para que Descartes
+sostenga su conclusión, necesita justificar por qué cree que los
+
+12:49.840 --> 12:56.980 position:50% size:90% align:center
+humanos efectivamente poseen esa flexibilidad universal. Y ahí
+reaparece la primera prueba cartesiana, que será decisiva.
+
+12:58.740 --> 13:06.040 position:50% size:90% align:center
+Descartes sostiene que se puede imaginar una máquina que
+produzca palabras e incluso algunas expresiones pertinentes en
+
+13:06.040 --> 13:14.680 position:50% size:90% align:center
+ciertos contextos. Una máquina podría decir, por favor no me
+golpees, si la golpean. Lo que no puede imaginarse, según él, es
+
+13:14.680 --> 13:20.600 position:50% size:90% align:center
+una máquina que disponga las palabras de distintas maneras para
+responder al sentido de todo lo que se le dice en su presencia,
+
+13:20.920 --> 13:29.300 position:50% size:90% align:center
+como puede hacerlo incluso el ser humano más torpe. La tesis es
+fuerte porque el lenguaje aparece como manifestación
+
+13:29.300 --> 13:37.320 position:50% size:90% align:center
+privilegiada de una flexibilidad no reducible a un stock fijo de
+respuestas. Una máquina podría tener frases prefabricadas
+
+13:37.320 --> 13:45.360 position:50% size:90% align:center
+apropiadas para algunos contextos, pero no podría, según
+Descartes, recombinar partes de enunciados para producir nuevos
+
+13:45.360 --> 13:52.360 position:50% size:90% align:center
+enunciados significativos de manera indefinida. Esa observación
+prepara la entrada de una noción clave para toda la filosofía
+
+13:52.360 --> 13:59.980 position:50% size:90% align:center
+posterior de la mente y del lenguaje. La clase define
+composicionalidad diciendo que un sistema tiene partes
+
+13:59.980 --> 14:06.400 position:50% size:90% align:center
+combinables capaces de formar expresiones complejas cuyo
+significado depende de esas partes y de su modo de combinación.
+
+14:06.720 --> 14:13.860 position:50% size:90% align:center
+El ejemplo clásico es montaña de oro. Aunque nunca hayamos visto
+una, entendemos la expresión porque ya disponemos de los
+
+14:13.860 --> 14:21.240 position:50% size:90% align:center
+conceptos montaña y oro y sabemos cómo se combinan. No hace
+falta un aprendizaje caso por caso para cada contenido posible.
+
+14:22.280 --> 14:29.760 position:50% size:90% align:center
+La clase agrega que esto no vale solo para palabras sueltas,
+sino para la estructura de oraciones y pensamientos complejos.
+
+14:30.100 --> 14:38.580 position:50% size:90% align:center
+El ejemplo tomado es una oración como, ¿Los besos de Hershey son
+de chocolate o están hechos de chocolate? Lo importante no es la
+
+14:38.580 --> 14:45.760 position:50% size:90% align:center
+marca comercial, sino que la oración parece descomponerse en
+partes con funciones diferenciadas. Eso sugiere que tanto el
+
+14:45.760 --> 14:53.720 position:50% size:90% align:center
+lenguaje como el pensamiento tendrían una estructura interna
+articulada, no una simple masa indiferenciada. A partir de ahí,
+
+14:53.880 --> 15:01.100 position:50% size:90% align:center
+se introduce la sistematicidad. Un sistema es sistemático cuando
+si puede expresar cierto pensamiento, puede también expresar
+
+15:01.100 --> 15:08.080 position:50% size:90% align:center
+otros estructuralmente relacionados. Si alguien dispone de
+ciertos conceptos y de reglas de combinación, no entiende solo
+
+15:08.080 --> 15:15.460 position:50% size:90% align:center
+una oración aislada, sino muchas del mismo tipo. La competencia
+no está pegada a cada caso singular, sino distribuida en una
+
+15:15.460 --> 15:23.880 position:50% size:90% align:center
+estructura que permite pasar de unas combinaciones a otras de
+manera regular. El ejemplo de la clase contrapone esta idea con
+
+15:23.880 --> 15:31.760 position:50% size:90% align:center
+las llamadas de alarma del mono vervet. Puede haber señales
+distintas para distintos predadores, como águila o serpiente, y
+
+15:31.760 --> 15:39.720 position:50% size:90% align:center
+eso ya muestra cierta semántica. Pero no por eso hay lenguaje
+composicional. El mono no parece combinar libremente esos
+
+15:39.720 --> 15:47.920 position:50% size:90% align:center
+elementos para producir nuevos significados. Entonces, una cosa
+es tener señales conectadas con el entorno. Y otra muy distinta
+
+15:47.920 --> 15:56.740 position:50% size:90% align:center
+es tener una sintaxis sistemática y productiva. Luego aparece la
+recursividad. Aunque en la clase se la trabaja de forma más
+
+15:56.740 --> 16:04.420 position:50% size:90% align:center
+rápida, su función es precisa. Recursividad es la posibilidad de
+tomar el resultado de una operación y volver a aplicarle la
+
+16:04.420 --> 16:11.340 position:50% size:90% align:center
+misma operación. Gracias a eso, con recursos finitos se puede
+generar una variedad potencialmente muy grande de expresiones.
+
+16:11.340 --> 16:18.820 position:50% size:90% align:center
+La importancia filosófica es que ya no hace falta suponer una
+facultad misteriosa e inmaterial para explicar la apertura del
+
+16:18.820 --> 16:28.240 position:50% size:90% align:center
+pensamiento. La cuarta noción es productividad. Un lenguaje es
+productivo cuando a partir de medios finitos puede generar una
+
+16:28.240 --> 16:35.040 position:50% size:90% align:center
+cantidad no acotada de expresiones significativas. La clase
+vincula esto con la creatividad del lenguaje en una tradición
+
+16:35.040 --> 16:41.440 position:50% size:90% align:center
+cercana a Chomsky. Lo decisivo es que la apertura del
+pensamiento y del habla no se explica por una lista infinita
+
+16:41.440 --> 16:50.220 position:50% size:90% align:center
+memorizada, sino por una organización combinatoria capaz de
+producir y comprender novedades. La consecuencia es decisiva
+
+16:50.220 --> 16:57.260 position:50% size:90% align:center
+para Anthony. Si el pensamiento comparte esta estructura,
+entonces la flexibilidad racional ya no necesita entenderse como
+
+16:57.260 --> 17:05.620 position:50% size:90% align:center
+una facultad inmaterial. Podría entenderse como el resultado de
+una organización combinatoria. Ahí aparece la ironía central del
+
+17:05.620 --> 17:13.160 position:50% size:90% align:center
+texto. Descartes habría identificado correctamente el rasgo
+esencial del pensamiento. Pero se equivocó al inferir de ese
+
+17:13.160 --> 17:22.340 position:50% size:90% align:center
+rasgo la existencia de una sustancia distinta de la materia. Eso
+es lo que la clase llama la inversión de Anthony. Un argumento
+
+17:22.340 --> 17:28.140 position:50% size:90% align:center
+originalmente formulado para defender una tesis dualista puede
+reutilizarse a favor de una tesis materialista o
+
+17:28.140 --> 17:35.620 position:50% size:90% align:center
+computacionalista. La clave del pensamiento no sería una
+sustancia especial, sino cierta estructura, la capacidad de
+
+17:35.620 --> 17:42.740 position:50% size:90% align:center
+manipular representaciones composicionales de manera sistemática
+y productiva. Si un dispositivo material puede implementar esa
+
+17:42.740 --> 17:51.040 position:50% size:90% align:center
+estructura, el argumento cartesiano queda dado vuelta desde
+adentro. Anthony le atribuye a Turing el paso decisivo de esa
+
+17:51.040 --> 17:58.420 position:50% size:90% align:center
+inversión. Turing no elige como criterio central cuestiones como
+la conciencia subjetiva o la interioridad, donde el debate se
+
+17:58.420 --> 18:06.440 position:50% size:90% align:center
+vuelve casi insoluble. Se concentra más bien en la flexibilidad
+combinatoria que Descartes había tomado como marca de la razón. Y
+
+18:06.440 --> 18:13.860 position:50% size:90% align:center
+la tesis fuerte es que esa flexibilidad, en principio, es
+mecanizable. El problema ya no es si la materia puede pensar, sino
+
+18:13.860 --> 18:22.680 position:50% size:90% align:center
+qué organización material sería necesaria. La clase resume este
+programa en tres pasos. Primero, mostrar que el pensamiento
+
+18:22.680 --> 18:29.280 position:50% size:90% align:center
+efectivamente tiene estructura sistemática y composicional.
+Segundo, mostrar que un dispositivo material puede
+
+18:29.280 --> 18:36.160 position:50% size:90% align:center
+implementarla. Tercero, responder a la objeción de que la mera
+manipulación de símbolos no alcanza, porque carecería de
+
+18:36.160 --> 18:43.740 position:50% size:90% align:center
+comprensión o de intencionalidad original. Gran parte de la
+discusión entre Turing, Fodor, Searle y Anthony puede ordenarse
+
+18:43.740 --> 18:51.860 position:50% size:90% align:center
+alrededor de esas tres exigencias. En este marco, la máquina de
+Turing universal importa filosóficamente porque encarna la idea
+
+18:51.860 --> 18:58.840 position:50% size:90% align:center
+de una universalidad formal. Cualquier proceso algorítmico
+ejecutable por una máquina simple puede, en principio, ser
+
+18:58.840 --> 19:05.440 position:50% size:90% align:center
+simulado por una máquina universal. La universalidad deja
+entonces de remitir al alma y pasa a remitir a una arquitectura
+
+19:05.440 --> 19:13.820 position:50% size:90% align:center
+formal De todos modos, el docente introduce un matiz. La máquina
+de Turing es un objeto matemático ideal, no una máquina física
+
+19:13.820 --> 19:22.700 position:50% size:90% align:center
+concreta sin límites. Ese matiz es importante, porque no todo lo
+que vale para el modelo ideal se traslada sin más a máquinas
+
+19:22.700 --> 19:31.300 position:50% size:90% align:center
+reales, que son finitas. Aún así, el valor del modelo está en
+mostrar una posibilidad formal. La flexibilidad general no
+
+19:31.300 --> 19:37.880 position:50% size:90% align:center
+excede por principio las capacidades de una organización
+mecánica. Con esa idea, se prepara el terreno para el
+
+19:37.880 --> 19:45.160 position:50% size:90% align:center
+funcionalismo del siglo XX, según el cual lo mental se define
+por cierta organización abstracta de estados, entradas y
+
+19:45.160 --> 19:54.920 position:50% size:90% align:center
+salidas. El funcionalismo dice, en términos generales, que lo
+mental depende menos del material específico y más de las
+
+19:54.920 --> 20:02.980 position:50% size:90% align:center
+relaciones funcionales entre estados. Igual que un mismo
+programa puede ejecutarse en distintos hardwares, un mismo
+
+20:02.980 --> 20:11.100 position:50% size:90% align:center
+patrón funcional podría realizarse en distintos soportes. Esto
+no significa que cualquier cosa piense, sino que el criterio
+
+20:11.100 --> 20:20.540 position:50% size:90% align:center
+relevante no sería ser de carbono o de silicio, sino realizar
+cierta organización causal y representacional apropiada. Ahí
+
+20:20.540 --> 20:28.140 position:50% size:90% align:center
+entra Fodor con la hipótesis del lenguaje del pensamiento. Si
+pensar es computar, tiene que existir un medio interno sobre el
+
+20:28.140 --> 20:35.140 position:50% size:90% align:center
+que esa computación se realice. Los pensamientos serían
+estructuras en un lenguaje interno, más básico que los lenguajes
+
+20:35.140 --> 20:43.000 position:50% size:90% align:center
+naturales. La comparación que usa la clase es con el lenguaje de
+máquina en programación. El castellano o el inglés serían capas
+
+20:43.000 --> 20:51.700 position:50% size:90% align:center
+públicas de alto nivel. El procesamiento mental ocurriría en una
+codificación más elemental. Esta idea sirve para dos cosas.
+
+20:52.080 --> 20:57.980 position:50% size:90% align:center
+Primero, para reforzar que el pensamiento puede ser
+composicional, aunque no esté explicitado en palabras del
+
+20:57.980 --> 21:05.780 position:50% size:90% align:center
+lenguaje ordinario. Segundo, para relativizar la tesis de que
+sólo quien habla piensa. El uso del lenguaje articulado puede
+
+21:05.780 --> 21:12.840 position:50% size:90% align:center
+ser una condición suficiente para atribuir razón, pero no una
+condición necesaria. Podría haber pensamiento prelingüístico o
+
+21:12.840 --> 21:20.580 position:50% size:90% align:center
+animal si hay representaciones internas con el tipo de
+estructura adecuada. Esta distinción es importante porque
+
+21:20.580 --> 21:27.220 position:50% size:90% align:center
+permite separar el criterio cartesiano de la palabra hablada de
+una tesis más abstracta sobre la estructura del pensamiento. No
+
+21:27.220 --> 21:33.600 position:50% size:90% align:center
+se trata de decir que solo quien formula oraciones en voz alta
+posee mente. Se trata de decir que la flexibilidad racional
+
+21:33.600 --> 21:40.660 position:50% size:90% align:center
+parece depender de una arquitectura representacional
+composicional. En ese punto, el lenguaje humano visible sería un
+
+21:40.660 --> 21:49.160 position:50% size:90% align:center
+indicio privilegiado, no necesariamente el único lugar donde esa
+estructura podría aparecer. Con el computacionalismo simbólico
+
+21:49.160 --> 21:57.160 position:50% size:90% align:center
+ya planteado, la clase vuelve a Searle. La objeción básica es
+conocida. Un programa puede manipular símbolos solo por sus
+
+21:57.160 --> 22:03.440 position:50% size:90% align:center
+rasgos formales, sin entender nada de lo que esos símbolos
+significan. Nosotros, en cambio, no solo hacemos
+
+22:03.440 --> 22:10.740 position:50% size:90% align:center
+transformaciones sintácticas. Comprendemos. Entonces, aunque un
+sistema reproduzca ciertas regularidades externas, eso no
+
+22:10.740 --> 22:18.780 position:50% size:90% align:center
+mostraría todavía que haya pensamiento genuino. La cuestión
+vuelve a ser la relación entre sintaxis y semántica. La
+
+22:18.780 --> 22:28.760 position:50% size:90% align:center
+distinción decisiva para Searle es la que separa intencionalidad
+original e intencionalidad derivada. Las palabras escritas, las
+
+22:28.760 --> 22:36.480 position:50% size:90% align:center
+señales de tránsito o los símbolos de una computadora tienen
+significado derivado. Significan algo porque nosotros les damos
+
+22:36.480 --> 22:43.860 position:50% size:90% align:center
+ese significado dentro de ciertas prácticas. Nuestros
+pensamientos, en cambio, tendrían significado de manera no
+
+22:43.860 --> 22:54.660 position:50% size:90% align:center
+derivada. Serían originariamente acerca de algo. La pregunta es si
+un sistema computacional puede alcanzar ese tipo de contenido. La
+
+22:54.660 --> 23:01.480 position:50% size:90% align:center
+habitación china intenta mostrar el punto mediante un
+experimento mental. Una persona encerrada recibe símbolos chinos.
+
+23:01.480 --> 23:08.480 position:50% size:90% align:center
+Consulta reglas en un idioma que sí comprende y produce
+respuestas chinas perfectamente adecuadas, sin entender chino.
+
+23:08.480 --> 23:15.700 position:50% size:90% align:center
+Desde afuera, la conducta puede parecer inteligente. Desde
+adentro, no hay comprensión semántica, solo manipulación
+
+23:15.700 --> 23:22.920 position:50% size:90% align:center
+sintáctica. La conclusión buscada es que ejecutar un programa no
+alcanza por sí mismo, para pensar ni para comprender
+
+23:22.920 --> 23:32.160 position:50% size:90% align:center
+significados. La clase trabaja con cierto detalle la réplica
+computacionalista. Según Anthony y Fodor, la habitación china no
+
+23:32.160 --> 23:39.400 position:50% size:90% align:center
+prueba lo que pretende, porque confunde dos papeles diferentes
+de los símbolos, uso y mención. Esa distinción ya existe en
+
+23:39.400 --> 23:46.740 position:50% size:90% align:center
+filosofía del lenguaje y acá se vuelve estratégica. No es lo
+mismo manipular un signo como mero objeto gráfico que usarlo
+
+23:46.740 --> 23:54.260 position:50% size:90% align:center
+dentro de una economía conceptual donde cumple una función
+inferencial y causal en la producción de otros estados. El
+
+23:54.260 --> 24:01.540 position:50% size:90% align:center
+ejemplo presentado en clase imagina una instrucción en inglés
+del tipo si encontrás la palabra encuentra, hacé tal cosa. La
+
+24:01.540 --> 24:08.440 position:50% size:90% align:center
+misma forma gráfica puede aparecer ahí de dos modos. Una vez
+como parte de una instrucción que el operador comprende y usa, y
+
+24:08.440 --> 24:16.020 position:50% size:90% align:center
+otra vez como objeto mencionado entre comillas o señalado.
+Funcionalmente, no son lo mismo. El símbolo usado participa en
+
+24:16.020 --> 24:23.720 position:50% size:90% align:center
+transiciones del sistema. El símbolo meramente mencionado no
+cumple ese papel conceptual. Desde esa respuesta, en la
+
+24:23.720 --> 24:30.260 position:50% size:90% align:center
+habitación china, los caracteres chinos están solo mencionados
+para el operador. Él los manipula, pero no forman parte de su
+
+24:30.260 --> 24:37.640 position:50% size:90% align:center
+propia economía conceptual. Las instrucciones en el idioma que
+sí comprende, en cambio, están usadas. Por eso, el experimento
+
+24:37.640 --> 24:44.360 position:50% size:90% align:center
+demostraría apenas algo trivial, que símbolos meramente
+mencionados no son comprendidos. Pero no demostraría que un
+
+24:44.360 --> 24:53.020 position:50% size:90% align:center
+sistema cuyos símbolos sí estén integrados funcionalmente en una
+red de operaciones no pueda comprender. De todos modos, Anthony
+
+24:53.020 --> 25:00.520 position:50% size:90% align:center
+no concede al computacionalismo puramente formal todo lo que
+necesitaría. Acepta, en parte con Searle, que la sistematicidad
+
+25:00.520 --> 25:07.360 position:50% size:90% align:center
+no basta si los símbolos carecen por completo de contenido
+original. La diferencia es que no cree que ese contenido
+
+25:07.360 --> 25:14.460 position:50% size:90% align:center
+original deba explicarse apelando a un poder misterioso y
+exclusivamente biológico. La estrategia va a ser naturalizar la
+
+25:14.460 --> 25:23.480 position:50% size:90% align:center
+intencionalidad: explicar cómo ciertos estados internos pueden
+llegar a ser acerca de algo dentro del mundo físico. La idea
+
+25:23.480 --> 25:29.620 position:50% size:90% align:center
+básica es que los símbolos de un pensador tienen contenido
+original cuando están conectados de forma regular, legal y
+
+25:29.620 --> 25:37.120 position:50% size:90% align:center
+confiable con el mundo. La clase lo explica mediante la noción
+de covariación con el entorno. Si ciertos estados internos se
+
+25:37.120 --> 25:43.900 position:50% size:90% align:center
+activan sistemáticamente ante ciertas condiciones del mundo,
+entonces pueden portar información sobre ellas. El contenido ya
+
+25:43.900 --> 25:51.280 position:50% size:90% align:center
+no viene solo de una convención externa, sino de una historia de
+acoplamiento natural entre sistema y ambiente. El ejemplo del
+
+25:51.280 --> 25:58.760 position:50% size:90% align:center
+sapo y la mosca sirve para mostrar esa idea en una escala
+mínima. El estado perceptivo relevante del sapo no depende de un
+
+25:58.760 --> 26:06.000 position:50% size:90% align:center
+acuerdo humano acerca de qué significa tal señal. Está
+biológicamente acoplado a estímulos del entorno de un modo
+
+26:06.000 --> 26:14.200 position:50% size:90% align:center
+regular. Por eso puede decirse que ahí ya hay una forma
+elemental de intencionalidad. El estado interno no recibe su
+
+26:14.200 --> 26:23.140 position:50% size:90% align:center
+contenido solo porque otro intérprete se lo presta desde afuera.
+Con esta estrategia, Anthony intenta responder tanto a Descartes
+
+26:23.140 --> 26:30.280 position:50% size:90% align:center
+como a Searle. Contra Descartes sostiene que una organización
+física puede, en principio, tener la flexibilidad requerida.
+
+26:30.780 --> 26:37.580 position:50% size:90% align:center
+Contra Searle sostiene que esa organización no tiene por qué
+carecer de contenido original si está conectada adecuadamente
+
+26:37.580 --> 26:45.300 position:50% size:90% align:center
+con el entorno. Así, la discusión ya no enfrenta simplemente
+alma y máquina. Pasa a preguntar qué clase de organización
+
+26:45.300 --> 26:54.660 position:50% size:90% align:center
+física puede sostener representación, estructura y significado.
+La clase insiste además en que Anthony no vuelve simplemente a
+
+26:54.660 --> 27:02.300 position:50% size:90% align:center
+un Turing entendido de manera conductista. No alcanza con decir,
+desde afuera se parece, entonces piensa. El problema no es sólo
+
+27:02.300 --> 27:09.360 position:50% size:90% align:center
+si la conducta resulta indistinguible, sino por qué lo es. Una
+máquina podría pasar una prueba breve gracias a un repertorio
+
+27:09.360 --> 27:17.100 position:50% size:90% align:center
+enorme de respuestas prefabricadas o a estrategias evasivas, sin
+poseer por eso la sistematicidad propia del pensamiento. El
+
+27:17.100 --> 27:26.120 position:50% size:90% align:center
+éxito externo necesita una explicación estructural adecuada. En
+ese contexto, aparece el ejemplo de la tía Burbujas, una máquina
+
+27:26.120 --> 27:33.120 position:50% size:90% align:center
+ad hoc que sortea preguntas difíciles desviando la conversación
+o actuando como una personalidad extravagante. El ejemplo
+
+27:33.120 --> 27:40.160 position:50% size:90% align:center
+muestra que un sistema puede sostener un intercambio breve sin
+poseer pensamiento genuino. También se lo compara con sistemas
+
+27:40.160 --> 27:47.460 position:50% size:90% align:center
+telefónicos automatizados. Mientras uno se mantenga dentro del
+menú previsto, parecen inteligentes. Cuando el caso se sale del
+
+27:47.460 --> 27:56.580 position:50% size:90% align:center
+libreto, la insuficiencia aparece enseguida. Algo parecido
+ilustra el caso de ELIZA. Era un programa muy simple que simulaba
+
+27:56.580 --> 28:04.860 position:50% size:90% align:center
+a un terapeuta mediante reformulaciones estándar. Su importancia
+filosófica no está en la sofisticación, sino en mostrar nuestra
+
+28:04.860 --> 28:12.360 position:50% size:90% align:center
+facilidad para atribuir comprensión, intención o profundidad
+donde tal vez hay apenas un mecanismo elemental de respuesta.
+
+28:12.360 --> 28:21.740 position:50% size:90% align:center
+Este punto ya estaba en el trasfondo con Dennett: al evaluar si
+algo piensa, no solo importa la máquina. Importa también qué tan
+
+28:21.740 --> 28:30.420 position:50% size:90% align:center
+fácilmente proyectamos mente nosotros. Por eso, la calidad del
+juez o del evaluador del test no es un detalle menor. La
+
+28:30.420 --> 28:37.460 position:50% size:90% align:center
+atribución de pensamiento no puede descansar ingenuamente en la
+fascinación del usuario ni en su credulidad. Hay sistemas que
+
+28:37.460 --> 28:45.200 position:50% size:90% align:center
+parecen muy profundos porque nosotros completamos lo que falta.
+La clase usa esto como advertencia metodológica. El debate sobre
+
+28:45.200 --> 28:52.160 position:50% size:90% align:center
+máquinas pensantes no se resuelve ni con impresiones rápidas ni
+con casos espectaculares de conversación breve. Hace falta un
+
+28:52.160 --> 29:00.600 position:50% size:90% align:center
+criterio filosófico más fino. Llegados a este punto, la clase
+ofrece una definición provisoria de pensamiento dentro del marco
+
+29:00.600 --> 29:08.760 position:50% size:90% align:center
+discutido. Pensar sería la operación de procesos sensibles a la
+estructura, definidos sobre símbolos composicionales que poseen
+
+29:08.760 --> 29:15.920 position:50% size:90% align:center
+intencionalidad original. Esta fórmula reúne varios hilos del
+recorrido y sirve para ver qué exigiría una teoría materialista
+
+29:15.920 --> 29:23.700 position:50% size:90% align:center
+fuerte de la mente. No alcanza con conducta ni con señales. Hace
+falta estructura interna, sensibilidad a esa estructura y
+
+29:23.700 --> 29:32.140 position:50% size:90% align:center
+contenido no meramente derivado. La primera exigencia de esa
+definición es la sensibilidad a la estructura. No se trataría de
+
+29:32.140 --> 29:39.180 position:50% size:90% align:center
+una asociación ciega ni de una simple tabla de respuestas. El
+sistema debe distinguir y explotar la organización interna de
+
+29:39.180 --> 29:46.620 position:50% size:90% align:center
+las representaciones. Dicho de otro modo, no basta con que a tal
+input siga tal output. Importa que la transición dependa de
+
+29:46.620 --> 29:55.680 position:50% size:90% align:center
+cómo están compuestos los símbolos y de qué relaciones guardan
+entre sí dentro del proceso cognitivo. La segunda exigencia es
+
+29:55.680 --> 30:01.960 position:50% size:90% align:center
+que haya símbolos composicionales. Las unidades
+representacionales deben poder combinarse sistemáticamente para
+
+30:01.960 --> 30:08.320 position:50% size:90% align:center
+generar nuevos contenidos. Sin ese rasgo, no se explica la
+productividad del pensamiento ni su flexibilidad frente a lo
+
+30:08.320 --> 30:16.280 position:50% size:90% align:center
+nuevo. Un sistema puede reaccionar con enorme eficacia a muchos
+casos conocidos y aún así carecer de esta apertura combinatoria.
+
+30:16.460 --> 30:26.360 position:50% size:90% align:center
+Por eso, la clase insiste en distinguir entre repertorio amplio
+y verdadera capacidad generativa. La tercera exigencia es la
+
+30:26.360 --> 30:33.840 position:50% size:90% align:center
+intencionalidad original. Si todo significado fuera prestado por
+un intérprete externo, entonces seguiríamos sin explicar cómo
+
+30:33.840 --> 30:41.320 position:50% size:90% align:center
+aparece el contenido en un sistema pensante. Anthony intenta
+resolver esto mediante conexiones legales e históricas con el
+
+30:41.320 --> 30:48.980 position:50% size:90% align:center
+mundo. La tesis es exigente pero naturalista. El contenido no
+viene de una convención sola ni de una sustancia inmaterial,
+
+30:49.280 --> 30:57.960 position:50% size:90% align:center
+sino de una forma de inserción del sistema en su entorno y en su
+historia de funcionamiento. La pregunta afinada ya no es
+
+30:57.960 --> 31:04.960 position:50% size:90% align:center
+entonces puede una máquina comportarse como si pensara, sino
+puede un sistema físico implementar procesos estructuralmente
+
+31:04.960 --> 31:12.980 position:50% size:90% align:center
+sensibles sobre representaciones composicionales con contenido
+original. Formulada así, la discusión se vuelve conceptualmente
+
+31:12.980 --> 31:20.720 position:50% size:90% align:center
+más precisa. También se ve mejor por qué la clase no se conforma
+ni con el dualismo cartesiano ni con un conductismo simple. El
+
+31:20.720 --> 31:29.880 position:50% size:90% align:center
+centro del problema está en la relación entre estructura,
+representación y mundo. Sin embargo, la clase no cierra con una
+
+31:29.880 --> 31:37.360 position:50% size:90% align:center
+victoria completa del computacionalismo simbólico. Introduce una
+dificultad importante. Buena parte de nuestro pensamiento
+
+31:37.360 --> 31:44.700 position:50% size:90% align:center
+cotidiano no parece consistir en cadenas explícitas de
+inferencias estructuradas. Muchas veces pensamos por
+
+31:44.700 --> 31:52.700 position:50% size:90% align:center
+asociaciones, evocaciones, recuerdos y transiciones que se
+parecen menos a un cálculo lógico y más a una deriva guiada por
+
+31:52.700 --> 32:02.500 position:50% size:90% align:center
+semejanza o contiguidad. Ahí reaparece la tradición empirista
+como un polo filosófico distinto. El ejemplo es muy cotidiano.
+
+32:03.320 --> 32:11.300 position:50% size:90% align:center
+Alguien menciona a una persona o una escena, y eso nos lleva a
+otra película, a otro recuerdo, o a otra situación. Ese fluir no
+
+32:11.300 --> 32:18.820 position:50% size:90% align:center
+parece guiado principalmente por relaciones lógicas explícitas.
+Desde este punto de vista, el computacionalismo simbólico podría
+
+32:18.820 --> 32:25.640 position:50% size:90% align:center
+capturar bien la inferencia deliberada, pero no necesariamente
+toda la vida mental. La filosofía clásica del empirismo,
+
+32:25.960 --> 32:35.300 position:50% size:90% align:center
+representada aquí por Hume, vuelve entonces como problema para
+el modelo simbólico. En ese marco se introduce el conexionismo.
+
+32:35.520 --> 32:43.440 position:50% size:90% align:center
+La clase lo presenta como un modelo contemporáneo, capaz de
+realizar, en términos técnicos, intuiciones empiristas. En lugar
+
+32:43.440 --> 32:50.940 position:50% size:90% align:center
+de privilegiar símbolos discretos y reglas explícitas, el
+conexionismo modela redes sensibles a patrones, muy aptas para
+
+32:50.940 --> 32:58.780 position:50% size:90% align:center
+integrar información, reconocer regularidades, aprender a partir
+de ejemplos y producir respuestas sobre la base de una historia
+
+32:58.780 --> 33:07.960 position:50% size:90% align:center
+de entrenamiento. Por eso parece especialmente útil para pensar
+percepción, memoria y aprendizaje. La evaluación final es
+
+33:07.960 --> 33:15.420 position:50% size:90% align:center
+deliberadamente matizada. El conexionismo parece mucho mejor
+para modelar ciertos aspectos de la experiencia y del
+
+33:15.420 --> 33:22.520 position:50% size:90% align:center
+reconocimiento de patrones. Pero sigue abierta la pregunta de si
+puede explicar por sí solo la estructura composicional e
+
+33:22.520 --> 33:30.040 position:50% size:90% align:center
+inferencial del pensamiento. Es decir, puede que capte muy bien
+cómo asociamos y aprendemos, pero quizá no baste para explicar
+
+33:30.040 --> 33:39.040 position:50% size:90% align:center
+la productividad y sistematicidad que Anthony, Fodor y la
+tradición racionalista consideran centrales. Por eso, la
+
+33:39.040 --> 33:46.380 position:50% size:90% align:center
+impresión con la que cierra la clase es que los mejores modelos
+actuales probablemente necesiten ambas cosas, estructura
+
+33:46.380 --> 33:54.380 position:50% size:90% align:center
+simbólica y capacidad conexionista de aprendizaje y asociación.
+El debate contemporáneo no se deja reducir a una oposición
+
+33:54.380 --> 34:02.800 position:50% size:90% align:center
+simple, entre alma y máquina. Tampoco a una pelea cerrada, entre
+simbolismo y redes. Más bien obliga a preguntar cómo se
+
+34:02.800 --> 34:11.040 position:50% size:90% align:center
+articulan distintas dimensiones del pensamiento. Inferencia,
+representación, aprendizaje, memoria, flexibilidad y contenido.
+
+34:12.000 --> 34:20.380 position:50% size:90% align:center
+Si tuvieran que quedarse con una imagen general, sería esta.
+Descartes planteó con mucha fuerza la diferencia entre razón y
+
+34:20.380 --> 34:27.740 position:50% size:90% align:center
+mecanismo al destacar la flexibilidad del pensamiento y el lugar
+del lenguaje. Anthony sostiene que esa premisa era
+
+34:27.740 --> 34:35.680 position:50% size:90% align:center
+filosóficamente correcta, aunque no obligaba al dualismo. Turing
+muestra la posibilidad de mecanizar esa flexibilidad. Searle
+
+34:35.680 --> 34:43.980 position:50% size:90% align:center
+recuerda que la sintaxis sola no alcanza. Y el cierre reabre la
+discusión al preguntar si el simbolismo computacional basta o
+
+34:43.980 --> 34:47.560 position:50% size:90% align:center
+necesita complementarse con modelos asociativos y conexionistas

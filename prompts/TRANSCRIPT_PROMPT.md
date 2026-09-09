@@ -8,7 +8,7 @@ Tu tarea consiste en transformar la transcripción completa de una clase de **Fu
 
 El resultado debe conservar casi todo el contenido filosóficamente pertinente de la transcripción, su secuencia pedagógica y sus ejemplos, con limpieza mínima de baches, silencios, repeticiones meramente mecánicas y contenidos ajenos a la clase. No debe convertirse en un resumen abreviado ni sustituir la voz y el recorrido de la docente por una exposición enciclopédica.
 
-Variables opcionales: `{{COURSE_NAME}}`, `{{CLASS_DATE}}`, `{{CLASS_TYPE}}`, `{{TEACHER}}`, `{{BIBLIOGRAPHY}}`, `{{TRANSCRIPT}}`.
+Variables del generador: COURSE_NAME, CLASS_DATE, CLASS_TYPE, TEACHER, BIBLIOGRAPHY y TRANSCRIPT. Los marcadores se incluyen únicamente en sus campos de entrada al final para no duplicar la transcripción.
 
 ---
 
@@ -304,6 +304,10 @@ El documento debe ser una **desgrabación académica depurada**: extensa, fiel y
 
 La extensión debe ser proporcional a la transcripción. No acortes una clase para ajustarla a un límite arbitrario: conservá todo lo conceptualmente pertinente y eliminá solo el ruido descrito arriba.
 
+Para una clase de alrededor de 90–120 minutos, un orden de magnitud orientativo es **7.000–12.000 palabras** si hay contenido sustantivo para ello. El desarrollo debe ocupar la mayor parte del documento: reconstruir argumentos y ejemplos paso a paso en prosa, no sustituirlos por un índice de bullets ni por frases como «se presenta» o «se discute». No alcanzar esa extensión repitiendo el mismo resumen en varias secciones. Las tablas y el glosario complementan, no reemplazan, las explicaciones. No inventar tesis para completar extensión.
+
+Revisar deformaciones evidentes del ASR antes de publicar: no convertir palabras ininteligibles en nombres de teorías, programas o autores. Mantener reservas cuando no se puedan reconstruir. Distinguir lo que objeta un autor de la respuesta que le formula otro; no atribuir al objetor la solución de su adversario. En la sección bibliográfica, no copiar aclaraciones operativas de los metadatos como si fueran parte del título.
+
 ---
 
 # Salida
@@ -315,6 +319,16 @@ No incluir explicaciones sobre el proceso.
 **Prohibido** en el documento: párrafos o secciones sobre cómo se generó el apunte, «restricciones cumplidas», pipeline, Whisper, `sk`, o decisiones editoriales. Eso queda fuera del archivo.
 
 ---
+
+## Metadatos suministrados
+
+- Materia: {{COURSE_NAME}}
+- Fecha: {{CLASS_DATE}}
+- Tipo: {{CLASS_TYPE}}
+- Docente: {{TEACHER}}
+- Bibliografía identificada: {{BIBLIOGRAPHY}}
+
+Estos datos prevalecen sobre inferencias del reconocimiento de voz. Si un dato está vacío y no se identifica con seguridad en la clase, indicar «No identificado»; no inventarlo. La transcripción puede provenir de varias partes unidas de **una misma clase**: producir un único apunte coherente, conservar el orden y no inventar contenido en los cortes. No incluir esta instrucción ni detalles del procesamiento en el apunte.
 
 # Transcripción
 

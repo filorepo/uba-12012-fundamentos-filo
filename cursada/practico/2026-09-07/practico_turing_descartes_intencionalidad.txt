@@ -1,0 +1,1788 @@
+El Marnam sería el Marnam de Oxford
+Y bueno, es un ensayito que a mi me gusta bastante particular
+¿Sabes que alguna cosa que yo busque, que se acabó la duda de la clase anterior?
+Si efectivamente el test de Turing pasó el año pasado con OpenAI 4.5
+Claro, o sea, salió un paper, no sé si el año pasó o este año, pero bueno.
+No, el año pasó.
+Y claro, pasa que de nuevo, el test de Turing no es algo fijo, depende de los parámenes que lo explicamos.
+Decía el paper fix exactamente eso, que el 70% es como un número aleatorio, que se tomaron ciertas atribuciones y demás, pero...
+Es que en realidad si no pagaron, o sea, hay test de Turing, a ver qué pasa adelante,
+mayor
+posible
+no importa porque cuesta el tiempo
+bueno ayer salió el último modelo este
+pero bueno acá es un nuevo modelo, es lo mismo
+ahora hace mucho mas que antes
+hay mucho de marketing también
+ah y después les voy a traer
+les voy a dejar para la próxima
+otros test
+por así decir
+por que no se considera hoy un test
+como un base anistótico
+dado que ya sabemos que es trivial
+cosas realmente se piensan hoy que son más fuertes para el pensamiento mágico que el
+de este es.
+Tengo frío, si no me son muero de un perro.
+Si está bien.
+Yo me lo cruzado acá.
+Estoy salvo.
+Abajo, si no.
+Bueno, entonces.
+Descartes, sí. El texto como ven es hace bastante referencia a Descartes y eso está interesante.
+No me acuerdo si te lo había hecho acá o no, pero acá la sella de mi manera.
+Pero creo que se lo había hecho. Podemos ver casi toda la filosofía de la mente como una respuesta a Descartes, ¿no?
+A las mediaciones clases sociales. Que sigue ahí molestando, básicamente.
+y creo que sigue molestando
+porque bueno
+como seguimos siendo modernos
+seguimos tomando los mismos
+los mismos supuestos
+de la modernidad que funda Descartes
+pero siempre
+queriendo decir bueno no, estaba equivocado
+por esto, por esto, pero el problema persiste
+tanto el problema de esotipsismo, el problema de la conciencia
+el problema de todo lo que había tratado
+aparece con nuevas formas y bueno
+ahora
+si parece que
+en particular
+algo que decía Descartes, que no se iba a poder hacer, se estaba pudiendo hacer, que esto es por el texto.
+¿En qué manera? ¿Qué decía Descartes exactamente? Y bueno, ¿por qué decimos que ahora sí se podría estar?
+¿O podría haber si está equivocado Descartes o no?
+Esa puede ser una pregunta, Marcelo.
+¿Usted cree que Descartes se equivocó? ¿Qué decía y por qué?
+Una pequeña idea.
+entonces
+bueno, Descartes
+se preguntaba a las pensaciones
+¿qué es este yo que piensa?
+y acá en este texto, obviamente no se va a centrar en eso
+sino justamente en el título que tiene
+que es ¿qué es el pensamiento?
+¿qué es realmente el pensamiento?
+y separarlo de algo que no sería el pensamiento
+que ya estaba Descartes
+que sería el mero mecanismo sintáctico
+o que responde a la forma
+y no al contenido
+que ya estoy moviendo bastante acércica, vamos a ver que el titulo lo retoma.
+Yo lo vi como una elevación del texto del Platón actualizado.
+¿Seguimos en lo mismo? ¿Seguimos un gusto?
+Bueno, uno podría pensar que todos los problemas ya estaban en el Tratador en cierta forma,
+pero Platón parte de...
+No, pero ese tema sí, supuestamente, es un tema de los estudiantes de los alumnos en sí.
+Sí, sí, o sea, está mucho más genérico y el Platón es mucho más precisado, si quiere.
+Entonces, ¿dónde estamos? El texto que vimos principal es el texto de Turing, el juego de invitación desde Turing y las nueve opciones que tenía.
+Después vimos el principal problema, el problema más comentado de eso, era el texto de ser, que se acuerdan que decía, no, porque nosotros tenemos semántica,
+nosotros tenemos lo que va a decir acá el texto nuevo
+una intencionalidad
+original y no derivada
+a nuestro cerebro de alguna manera puede
+está conectando
+lo que es el contenido
+lo que es el significado de las palabras
+con el mundo
+y una máquina no porque solamente responde a las formas
+entonces uno sabe que significa
+la forma
+ahí podemos hablar de intencional
+con C
+si
+que habla de Auretano
+ahora vamos a ir por eso
+que el pensamiento se caracteriza
+justamente por tener intencionalidad con S
+que es ser acerca de algo
+yo creo que llueve
+si lo que llueve es porque estoy refiriendo a la lluvia
+no simplemente
+la reforma de la palabra
+pero bueno, vamos a llegar
+y bueno, este texto último que vimos del Ederet
+simplemente era una defensa
+mostrando que en realidad era mucho más robusto
+de lo que se suele pensar
+y lo que hace de Anthony es más bien
+organizar todas estas cuestiones alrededor justamente de Descartes y los argumentos
+cartesianos, o algunos argumentos cartesianos.
+Y lo original del sábito este es que muestra que Descartes quería llegar a los argumentos
+al dualismo, en realidad es una tesis materialística. Entonces lo da vuelta y dice,
+Entonces, empezando a empezar el aumento, podemos ver eso. Bueno, no lees, yo lo hace Turing.
+La regaza Antoni. Antoni muestra como Turing hace eso.
+Si cierro ahí, ¿es por ahí?
+Es la chistela.
+Si cierro ahí, ¿es por ahí?
+Si cierro ahí, ¿es por ahí?
+Si, claro.
+Entonces empieza con el clásico problema cartesiano de la mente y la banderia.
+porque bueno, vamos a ver que Descartes justamente dice que la mente no puede resistir a la materia
+porque la mente puede hacer cosas que la materia no podría
+mal y problema, ¿no?
+Entonces la mental se define en cuanto a lo físico
+y toda actividad física involucra el cuerpo de un modo visible, ¿no?
+como caminar, escribir todo el instrumento, todo eso sería de nuevo parte del cuerpo
+y hay procesos como la percepción o la respiración que depende de órganos
+y pensar parece distinto de las dos cosas
+porque se puede pensar sin mover ninguna parte del cuerpo
+lo cual estrictamente no
+porque las neuronas se están moviendo cuando uno piensa
+si las neuronas no se mueven, no aplicamos precisamente
+ahora dejar por ese cuerpo en principio podría haber
+pero de hecho no lo aplicamos
+dice, podemos pensar sin mover ninguna parte del cuerpo
+con los ojos cerrados y los oídos tapados
+el cerebro se mueve
+lo único que parece necesario
+es estar consciente
+podría ser que pensar no requiera acuerdo alguno
+Descartes llegó a esa conclusión
+y Juan Antonio va a mostrar
+que se equivocó pero se equivocó de una manera productiva
+o por lo menos
+creemos
+con las mejores
+evidencias que tenemos hoy en día
+que estaría de esa manera de que otra
+entonces en las meditaciones
+si recordamos
+debe ser el libro que más se lee en toda la carrera
+la pintación metafísica
+cuando yo acusé por unos tres materias
+tuve la edad
+es decir, el ambiente y cuerpos
+se pueden concentrar distintos
+uno puede transición al otro
+y algunos filósofos lo siguen considerando
+convincentes al momento
+no es de todo malo
+pero el problema
+es difícil conciliar
+con lo que sabemos ahora
+pero
+acá no es Antonio Novatos para los argumentos de meditaciones
+sino el discurso del método, que es, dicho mal pronto, el testículo, en su genesis.
+Y si a un menólogo establecer la inventeriedad del pensamiento, y si es un buen punto de partida.
+Descartes que concede que los cuerpos vivos pueden ser máquinas, no los animales,
+los famosos que piensan de nuevo, hoy en día tampoco los podemos así,
+pero en principio los animales podrían ser máquinas, y todo el resto del universo
+es más que un gran mecanismo de un reloj completo.
+Esto también es un meme famoso que muestra que históricamente a lo largo de la humanidad, cada vez que descubrimos un mecanismo complejo, atribuimos que todo se hace a través de ese mecanismo complejo.
+Entonces cuando descubrimos el libro, el mundo era como un libro. Cuando descubrimos los relojes, el mundo era como un reloj. Cuando descubrimos la computadora, el mundo era como una computadora.
+Hoy en día la realidad es una simulación de computadoras.
+Las teorías que más llaman la atención se necesitan.
+Y el cerebro particular no funciona como un reloj, sino como una computadora.
+Simplemente porque es lo más complejo que conocemos.
+Entonces, atribuimos eso...
+Bueno, un poco hay algo de eso, ¿no?
+Como que siempre tomamos el modelo de nuestro objeto más complejo
+y lo aplicamos a nosotros y lo negamos.
+En la época de Kant, obviamente, eran los relojes mecánicos.
+que por ahí parecen simples a quien no haya visto en un reloj bastante complejo, son muy complejos
+y los relojeros de hecho ya casi no existen, los buenos relojeros porque son muy difíciles en un buen relojero
+y bueno ya casi no hay ese tipo de reloj
+¿Sabes cómo?
+Yo y yo, los de esos que hacen los artesanos, son como 2500 piezas todas.
+Si, se la locura.
+La precisión que manejan de forma análoga o esa cosa.
+Eso y los cuchillos japoneses, no puedo creerlo.
+Están ellos piezas del monte, viste, una que está fuera 20 grados.
+El algoritmo de YouTube, yo, esa cosa.
+Bueno, entonces, de carche a la conclusión, que una máquina con un funcionamiento interno
+y la experiencia externa de un animal sería indistinguible de un animal.
+Hoy de hecho tenemos los parorobot y todas esas cosas y son bastante interesantes.
+Y dice, bueno, hay dos pruebas muy seguras para saber que tales máquinas no son realmente hombres
+o no tienen mente.
+Dice, la segunda prueba que es lo que le dice Anthony,
+aunque estas máquinas hagan varias cosas también,
+que nosotros descubrimos que estuvo al no por conocimiento sino por la disposición de los órganos.
+Es simplemente como, de nuevo me gusta la tecnología que usaba Hofstadter de esos juegos de tirar las fichas de dominó.
+Entonces, dadas las disposiciones de una ficha de dominó tal, bueno, puede ser cosas súper complejas con la ficha de dominó.
+Bueno, una máquina no es más que eso, ¿no? Tira la primera ficha de dominó y el resto se sigue solo.
+O sea, la palabra Kant sería solo por la disposición de los órganos.
+mientras que la razón es un instrumento universal
+que puede servir en toda clase de encuentros
+estos órganos necesitan
+alguna inclusión particular para cada
+acción concreta. Entonces esa sería la
+diferencia para licenciar
+de Descartes. Descartes dice, bueno, para que pueda
+responder a una situación, tiene que estar programado
+específicamente para eso. Mientras que
+el ser humano tendría una razón universal
+que pueda responder ante cualquier
+eventualidad sin estar programado
+necesariamente para eso. Tendríamos como
+una flexibilidad cognitiva
+que las máquinas en principio no podrían tener.
+hoy en día estamos viendo que están propias
+también lo que utilizan el argumento de la finitud y la infinitud de la tecnología
+y la infinitud del hombre por esta asociación con el agua con la comunidad
+claro, o sea, un hombre podría responder ante una variedad infinita en principio, potencialmente infinita de situaciones
+mientras que la máquina tendría que estar programada para cada situación particular
+y por lo tanto si o si tiene que ser finita
+Como vimos la maquina de túnel es infinita, entonces ahí ya lo acabamos.
+Pero bueno, es infinita, es el tramo, es infinita porque es un ente teórico.
+Yo tengo un pequeño conflicto de inteligencia, estaba pensando el fin de semana porque estaba teniendo la clase de Guadalupe.
+El Guadalupe es como que siempre va a tratar de sacar al ser humano al centro, una visión no antropocéntrica.
+Pero pareciera que algo que sale de acá, lo más inmanente es, tratamos de seguir diciendo que el ser humano tiene algo diferente con respecto a los mecanismos.
+Es como que hay un conflicto porque...
+No, claramente, bueno, porque estamos de nuevo en la modernidad de 1600,
+pero vemos como estos argumentos hoy en día siguen apareciendo, se sigue discutiendo.
+Después están sin importar a Guadalupe, y después de ver si salís del SuperBorite,
+ahí decís, digamos, no compras el problema, lo negaste.
+Bueno, no, esto no, no tenemos por qué encontrar algo que sea diferente a los animales,
+con el resto de los universos, y listo.
+y acá dice
+no, Descartes dice
+es moralmente posible
+que existan los órganos
+de una máquina
+variedad suficiente
+para actuar
+en todos los acontecimientos
+de nuestra vida
+y dice
+bueno, obviamente está
+acá podemos decir
+que lo que es
+causalidad bruta
+frente a la causalidad
+que sería racional
+esa sería la diferencia
+entre el que solamente
+tiene un ser humano
+ese es el punto
+no lo tendrían
+ni un animal
+ni una máquina
+ni nada
+que sea piramente lejano
+entonces la clave es simplificar
+qué significa esto de
+saber o responder por conocimiento
+y no por el desarrollo
+porque esto puede ponerlo como medio
+imperioso, cómo es ese conocimiento
+cómo es esa cuestión de conocimiento
+potencialmente infinita se inserta
+en el cuerpo infinito
+y acá Anthony da un ejemplo
+bastante claro, diciendo
+bueno, supongamos que vamos al médico
+me golpea la rodilla el médico, el famoso
+¿Diabasón?
+Sí, el reflejo
+Pero tiene un nombre
+¿Diabasón lo llamó?
+Sí, sí
+Pero tiene un
+Hay un nombre de médico que hizo eso
+Que descubrió el reflejo
+Ah, lo que pasa
+Bueno, el reflejo de no sé cuánto se llamaba
+El de la rodilla
+Entonces, no creo que lo que pasa así
+Que te dan ahí
+Y obviamente levantes el pie
+Sin ir a lo pensado
+En particular, si uno va a ver
+Más distanciado suficientemente
+Es fácil de ver que los nervios
+Que conectan eso
+No pasan por el cerebro
+están ahí, por eso están directos
+o sea, va y vuelve
+si pasas por el cerebro, en principio podría
+pasar pensamiento, pero no
+doy una patada, golpeo
+o sea, diferenciar eso de
+bueno, si el médico me ataca
+yo lo completamente puedo una patada
+pero ahí estoy pegando con la intención
+de querer pegar
+mientras que en el primero
+no hay nada que la patada
+que haga la patada, que sea apropiar la circunstancia
+es solo que lo que hace el pie
+tiene que golpear la rodilla, en el segundo sí hay algo que es apropiada a la circunstancia
+y que es, bueno, me acuerdo con esto.
+Si el primero es un reflejo, el segundo es una acción.
+Y en el segundo caso entonces uno de los antecedentes que conducta es una representación de la situación.
+Yo tengo que haberme representado al médico como una amenaza para poder responder de manera adecuada.
+Mientras que en el otro no.
+La pregunta es clara que la máquina que hace, la máquina de este pensamiento cartesiano
+no se puede representar la situación
+no es que se imagina la situación y responde a partir de la imagen
+de la situación, sino responde como un acto de reflejo
+le das algo y te respondes
+no podría haber respondido de otra manera
+dice, no solamente represento
+las circunstancias, sino el objetivo que quiero alcanzar
+y esas representaciones
+y esto es también un punto más
+muy relevante
+no es que son representaciones aisladas
+sino que están entrelazadas, tanto así
+conformando justamente lo que es lo mental
+la mente
+porque cuando yo le pego la patada
+quiero alejarlo al agresor
+creo que patearlo, puedo alejarlo
+concluyo que patearlo será de bueno
+y así podría describir muchas creencias
+asociadas a que yo pateo
+con el agresor
+y si todas estas creencias son exactas
+o son por lo menos
+suficientemente buenas
+la conducta va a ser adecuada
+ahora, si ponemos un robot
+que es atacado
+y el robot devuelve la patada
+está haciendo exactamente lo mismo o no está haciendo exactamente lo mismo.
+Y la pregunta más importante es, bueno, ¿cómo podemos diferenciarlo?
+Chubrini se defiende diciendo, no podemos diferenciarlo,
+por lo tanto, si era relevante esa pregunta,
+adjudicamos gente igual.
+Acá de Cárdenas diría, bueno, sí se puede diferenciar,
+o sea, sí debemos poder diferenciarlo.
+Y bueno, acá Antonio va a decir, va a estar más con Chubrini, ¿no?
+¿Cuáles son entonces dos otros otros otros?
+¿Cuáles son importantes?
+Entonces, llegamos ahora de pensamiento, como diferenciamos entonces pensamiento de altos
+los reflejos oscuros. El primero, que se lo mencionamos, la extensionalidad
+que puedo poner como representar algo o también se dice hacerse a la otra cosa
+B, tenemos entonces la estructura regional
+Es decir que los pensamientos no están aislados, sino que tienen relaciones teóricas en principio
+Entra el pensamiento, ¿no?
+Si
+Entra
+Entonces, si volvemos a
+Este reflejo
+Tenemos que
+La patada es más bien
+Arbitraria
+Obviamente cuando el vector
+Me martilla para hacer
+de activar el receptor reflejo, no está teniendo la intención de atacar. Entonces,
+la respuesta no es sensible a la representación de la situación. Ataca porque no me queda
+otra, no me informa. Mientras que en el caso racional, si no me hubiera representado algún
+ataque, no habría pateado. En el receptor reflejo, la disposición de los órganos es
+que hace que lo patee
+y esa dependencia
+contrafáctica
+es esa dependencia contrafáctica
+que aporta la flexibilidad
+cuando no tenemos esto
+bueno, no tenemos la flexibilidad de respuesta
+en la medida que mis pensamientos
+representen fielmente mi situación
+mi conducta dependa de ellos
+mi conducta tendrá que ser adecuada a las circunstancias
+sea cual sea
+y esa es la distinción que pone de cambio
+que sea
+Si la respuesta
+Es adecuada a las circunstancias
+Fíjense que
+Este es el robot que vemos ahora
+Que son super avanzados
+Eso es lo que corren
+Cuando hay un error
+Lo que no pueden hacer
+cuando explotan, no te agrega alguien, o cosas por el estilo.
+Entonces esa es la distinción categorial que se le cae entre seres que pueden y seres que no pueden
+condicionar su conducta a las condiciones.
+¿Y a qué atribuye que la respuesta, digamos, qué característica cualitativa hace que un determinado sistema o lo que fuera tiene la capacidad de construir respuestas adecuadas a las importancias? Que no la tenga una máquina.
+Bueno, en principio, para Descartes va a ser que tenemos ALMA. Esa es la respuesta. Por eso nadie lo va a comparar por hoy. Que sea ALMA y sea ALMA haya sido porque está ahí, por Dios, básicamente.
+ahora para nosotros y bueno en realidad
+eso termina
+o razonablemente
+entonces no hace falta
+de momento de la lista ni de alma ni de la polestilio, que es lo que estamos logrando,
+por lo que se está viendo. Entonces dice, ¿por qué? Para dejar las animales y las máquinas
+caen del lado que no la tienen, porque la conducta refleja, de hecho, se reconoce bastante,
+o sea, es muy loco porque en el principio no había máquinas tan complejas ni de la
+polestilio, pero él se imagina que puede haber, o sea, igual como Turing, imagina que va a haberlo,
+o sea, hay un paralelo importante, pero bueno, Turing es del siglo XX, Descartes tres siglos
+antes, dice, bueno, no es que la pregunta refleja tiene que ser siempre inadecuada.
+No.
+Puede.
+Podemos programar una máquina, podemos hacerse una máquina que parezca evitar la conducta
+inteligente.
+O sea, está diciendo lo mismo que tú, pero con el resultado contrario.
+Dice, el distinto animal o una máquina bien diseñada, una máquina de su mente compleja,
+pueden incluso ser más eficaces que el esfuerzo humano.
+Por ejemplo, dice, nadie construye un nido como un pájaro.
+o sea, quien construyó un nido
+es una respuesta adecuada para el pájaro
+dice, pero
+la teología real se delataría
+cuando pusieras al animal o a la máquina
+en una circunstancia novedosa
+cuando el pronuncio a un pájaro
+para, no sé, saber
+matemática, bueno
+ahí va fallando
+dice, como no sabe lo que ocurre porque carece
+de la capacidad de representación, no puede adaptarse a la pregunta
+o no vieron en el video de los
+como se llaman estos animales
+los arroquenios
+los que hacen presas
+los castores
+los castores
+que los tienen a veces en el cultiverio
+y ponen una casa
+con tan cuidado que ellos se ponen a hacer presas
+adentro de una casa que no haya agua
+y ponen a tapar las paredes, tapar las puertas
+cosas como el estilo, bueno, tienen un instinto
+a hacer represas aunque no haya agua
+o sea, es eso lo que está viendo
+el canal, o sea, en el canal tiene mucho distinto que se activan
+independientemente de que sean adecuados
+o no a las circunstancias
+y
+y porque
+sí
+podemos darles cuenta
+y podemos
+muy muy muy
+muy interesante la historia de cómo se intentó que los animales
+en particular con el chimpancé que se nos acercamos a nosotros y se intentó un montón
+y por el gorila coco y gorila así, hubo varios y...
+y tenia tanta gana que realmente pasara y que en un momento se digan no, sigan algo
+y no, nunca llegaron a ser lo que vamos a ver, no se llegamos hoy con el mañazo
+Había un free work system básicamente que le daban el dulce a la comida y...
+Claro, llegaron a ser más de 50 símbolos pero siempre eran símbolos independientes
+o a ver, supongo que combinan dos para crear un objeto, pero nunca pueden tener lo que
+el Chonky nos va a llamar la composicionalidad del lenguaje, que justamente está relacionada
+con esto, no nos pueden componer, no nos dicen, bueno, vamos a llegar ahora a eso, y algo
+súper sorprendente que vieron que nunca ningún animal pudo siquiera hacer una pregunta
+simple, no pueden preguntar, ¿por qué no pueden preguntar? Porque no pueden presentarse
+algo que no esté ahí, ahí inmediatamente en el mundo, por lo menos de esa manera, después
+hay muchas cosas pero no tienen la capacidad de eso llevarlo a una pregunta porque si se descubrió
+en tierra
+y los chimpancés tienen una jerarquía muy marcada entonces está con la jefe de la tribu
+entonces no puedes comer antes que el jefe, cuando viene una banana importante primero agarra el jefe y después toca hacer lo que aparte, si solo lo que se hace, si se hace el giro.
+Entonces le hacen a un chimpancé que está en la escala inferior, le muestran la banana, sintérsela y la entierran.
+Y después liberan al chimpancé jefe y el otro en vez de ir a directamente desenterrarla, espera que se vaya al otro, la desentierres al otro.
+entonces sí se puede enfrentar
+se sabe que el otro no sabe
+eso es el test de falsa creencia
+que también fue todo un lío barrio
+¿eso quedó probado? ¿es así?
+que sí
+bueno, me gustó mucho
+un autor que se falló hace poco, es Franz Debal
+es un biólogo etólogo
+odio a los filósofos mucho
+pero tiene un libro muy interesante
+sobre todo sus estudiosos
+el primer libro de hecho escribió
+se llama La política del chimpancé
+porque veía como ciertas alianzas entre chimpancés para derrocar a chimpancés que eran piratas.
+Muy loco de la historia.
+Y no tiene lenguaje.
+Entonces también vamos a ver que si bien parece ser el lenguaje una marca de lo mental,
+hoy en día porque lo dicen tecnólogos, a muchos de los etólogos,
+y la gente parece que no es tan necesario el lenguaje para el pensamiento.
+si bien el lenguaje puede decir
+si hay lenguaje
+con condición suficiente para ello pensamiento
+no sería casi necesario
+entonces si las mejores
+actuaciones se debieran al pensamiento
+y se dedican, esperaríamos que el disputante
+fuera siempre mejor que nosotros
+no en algunas circunstancias como para hacer un nido
+para grabar, para hacer respuestas particulares
+y dice un reloj
+que solo está compuesto de ruedas y muelles
+puede llevar la cuenta de las horas con mejor precisión
+que nosotros, pero eso es
+y son pruebas justamente que no tienen razón alguna
+porque no puede más que estar la hora
+y entonces el frontera del argumento cartesiano
+dice que falta algo
+porque dice que este argumento dualista
+dice que los seres sin razón solo producen conducta
+adecuadamente mediante órganos especializados
+necesitan por lo tanto un órgano distinto
+para cada tarea
+y sería moralmente imposible dotar un ser material
+de tantos órganos
+como circunstancias de suicidio
+porque son potencialmente infinitos
+y si sin embargo los humanos
+tenemos esa flexibilidad
+en un cuerpo finito
+entonces la razón tiene que existir
+algo inmaterial
+ese es el punto
+no es un mal argumento
+reconstruido de manera generosa
+pero lo que dice Antonio
+es que faltaría justificar una premisa clave
+porque Ricardo está tan seguro
+que tenemos ese grado de flexibilidad
+que es el punto de Turing
+bueno, no sabemos si somos tan flexibles
+como creemos
+somos muy flexibles
+sí
+pero para decir
+que somos infinitamente
+flexibles
+es otra cosa
+se quiere hacer pensar
+que la razón
+es realmente
+un instrumento universal
+y en realidad
+ahí
+responde con
+la primera prueba
+que todavía
+no
+que vamos a ver ahora
+que es justamente
+el lenguaje
+ese es el punto
+si las máquinas
+nunca podrán usar
+palabras o signos
+como hacemos nosotros
+para declarar
+nuestros pensamientos
+y esta es la premisa
+que estamos ya
+no es
+que está
+por nosotros
+excavando
+de alguna manera
+Pero también, ¿verdad?
+Estamos seguros de desocabándola
+Porque vamos a ver que tiene sus problemas
+Es decir, eso
+Se puede imaginar fácilmente una máquina
+Que exprese palabras
+Incluso algunas que sean relevantes para acciones físicas
+Que provoquen cambios en sus órganos
+Pero no se puede imaginar una máquina que disponga las palabras
+De varias maneras para responder al sentido
+De todo lo que se dice en su presencia
+Como los seres humanos más estúpidos
+Son capaces de hacerlo
+O sea, el ser humano más tonto
+Tiene razón que la máquina no la tiene
+y Descartes no duda que se puede construir
+una máquina que pueda producir enunciados
+que suelen consentidos, como una máquina de teoría
+y si incluso en circunstancias que parezcan
+apropiadas, una que diga incluso por favor
+no hagas eso si la golpeamos
+lo que diga es que pueda recombinar la parte
+de sus enunciados para componer otros juegos
+y acá está la clave que escuchamos que va a tomar
+cuatro siglos más tarde
+o tres siglos y medio más tarde
+que es la composicionalidad de los juegos
+que no, ya estaban de cara
+ya estaban de cara
+dice bueno vamos al
+más simple
+bueno
+bueno ahora vamos a ver
+la composición
+es que yo puedo agarrar dos términos
+distintos y componerlos en una oración
+que no se haya dicho antes
+y que tiene sentido y que todo el mundo entiende
+si yo
+bueno el ejemplo de Hume es con las impresiones
+yo puedo tener
+conocer lo que es una montaña
+conocer lo que es el oro
+y después hablar de montañas de oro
+aunque nunca haya visto una montaña de oro
+aunque nunca nadie haya anunciado montañas de oro
+cuando yo digo montañas de oro
+la gente me va a entender
+la gente tiene montañas y tiene montañas de oro
+ahora vamos a ver con el ejemplo del chocolate
+que es más interesante
+dice, todo sistema de símbolos
+tiene una semántica
+que es el conjunto de relaciones de los símbolos
+y las cosas que lo presentan
+porque tienen intencionalidad
+Bueno, vamos a ver que es una espaciosidad
+De la sensibilidad derivada
+Pero solamente algunos
+Tienen sintaxis
+O sea, cuando yo hablo de una montaña
+Yo refiero a una montaña
+Pero hay más sintaxis
+No hay conceptos, no hay palabra
+¿Qué es la sintaxis?
+Entonces las reglas es cómo los signos primitivos
+Se combinan para producir signos
+Concentes
+Ahora vamos a ver el ejemplo de
+El beso de chocolate de Gerard
+tenemos el beso por un lado
+está el beso por otro
+y el beso es igual
+no sé si ustedes lo probaron
+pero el problema es que el tránsito es horrible
+perfecto
+pero bueno, es mi antiguo
+dice, bueno
+es cierto que el cuerpo humano
+no es un sistema simbólico natural
+obviamente, ¿no?
+no es el único sistema simbólico natural
+porque creemos
+que los animales sí hacen
+ruidos, cosas
+cuando quiere indicar
+por ejemplo, el mito es la prensa de pertencia
+para hacer desesperadas
+es el monobuevo y cuando viene un águila a morir
+grita para recibir a los otros demás
+hasta ahí es el problema
+oye que se hace la cabeza también tiene
+un comportamiento bastante complejo
+para indicar cómo se encuentra el juego
+a la misma nivel
+pero dice, el monobuevo no puede chillar
+la guila, no puede chillar saliendo en la hierba
+pero no puede combinar a dos partes
+para pensar que hay un águila
+y
+es
+un
+parado
+no tiene forma
+un animal
+dos
+sí
+sí
+sí
+bueno
+Esa va a ser otro punto.
+O sea, todo lo que vemos, como si no lo podemos probar, resiste, si no lo podemos tardar, resiste.
+Es querer ver todo a las imágenes que están saliendo.
+Bueno, hoy por hoy...
+Si no deja nada de un lado a otra cosa.
+Hay cierta esperanza de que con el que gente especial justamente se pueda educar mejor al igual de los animales.
+Los animales complejos son los delfines, la ballena.
+Y no sé si es un cerebro delfín.
+O así no tengo un espectador.
+El cerebro delfín es una locura más grande o más arrugada que el ser humano.
+O sea, si vos vivís, te hubieras que apostar de que el delfín es más inteligente del ser humano.
+Es una cosa así gigante.
+Y sin embargo, no.
+Porque obviamente no es solamente cuestión de tamaño, sino de densidad neuronal en cierta parte del cerebro.
+Pero es muy loco.
+y
+como un superman
+con los pulpos también pasa
+bueno, los pulpos es mucho más complejo
+porque no tienen un cerebro
+sino que es un cerebro destruido
+cada tentáculo es un miniciado de los dos
+entonces es muy diferente
+totalmente con esta rama evolutiva
+muy diferente a la nuestra
+igual que también pueden hacer un montón de cosas que se creían
+pero no pueden hacer esto
+al principio
+pero bueno, que sea condición suficiente
+y
+cualquier ser humano si puede hacer
+si tiene un concepto de águila y de hierba
+que hay un águila y de hierba
+y esto entonces es lo que llamamos
+sistematicidad
+la sistematicidad del lenguaje
+y que tiene la característica
+esencial que también puede ser recursivo
+y por lo tanto puede ser productivo
+tenemos sistematicidad, recursividad y productividad
+qué es cada cosa bueno sistematicidad es el código sistemático si cuando puede expresar
+un pensamiento entonces automáticamente puede expresar un de nosotros puede ser un sistema
+recursividad este es por ahí el punto más clave para el chonky es que podemos tomar la reflexión
+y volver a
+así
+entonces
+y
+y la composición realidad
+más
+y tenemos recursos para generar un número ilimitado de signos distintos no significados
+esto llama creatividad
+el 25 propone eso
+ya en sus textos funcionales del 57 como la crítica contra el conductismo
+planeaba decir que toda la conducta humana podía hacerse sin apelar
+o sea, a las cuestiones
+simplemente viene a la pregunta
+y dice, bueno, yo quiero
+necesitamos que la otra cabeza
+haya el órgano cerebral
+pueda hacer eso
+y bueno, yo creo que hoy
+quedó muy desconcertado
+creo que vamos a hablar
+los números que llamamos hoy
+que voy a hablar con esto así
+que quedó medio nozal
+dice
+y esta entonces es la premisa
+que el carnes le daba
+si tenemos un número
+que estaba haciendo
+sistemáticamente relacionados
+tenemos entonces
+un repertorio
+sumamente láctico
+flexible de pensamientos distintos
+y acá entonces
+se miran entonces la ironía
+porque si cuando destaca Descartes
+la sistematicidad del pensamiento
+bueno
+corta
+sistematicidad
+Descartes entonces sienta
+integrativamente las bases de una teoría materialista.
+Y si tenemos una máquina que puede hacer esto,
+el punto es que de cargos,
+es decir, que es imposible con la máquina puede hacer esto,
+y hasta hace poco parecía la planta de identidad.
+Entonces, si el punto de reflexión para el materialismo
+es la sistematicidad,
+y no la conciencia, la libertad,
+las otras objeciones que vimos en la Turing,
+entonces, en el momento de que ningún aspecto
+puede retroalizarse
+y mostrar
+cómo se puede
+mecanizar
+la sistematicidad
+y eso
+según Anthony
+es lo que hizo
+de hecho
+de nuevo
+me dijo
+un poquito de tramo
+porque dice
+claro
+podés tener resultados infinitos
+porque tu máquina
+es infinita
+y las máquinas
+nunca
+no las máquinas reales
+pero bueno
+eso Anthony
+acá no lo trata
+igual dice
+trata muchas
+cuestiones
+que ha dado
+los partidos
+de Sancho
+pero bueno, se da cuenta de ese problema
+se podría haber elegido
+la conciencia, la subjetividad
+la cual y todo eso que es todo lo que sí
+es insoluble, y no, elige la
+flexibilidad combinatorial
+y justamente es el embargo que
+en principio, para la manera de la vida
+puede ser organizado
+¿qué dice?
+la sensibilidad hace falta
+tres cosas para apartar una de las cartas
+primero, mostrar que el pensamiento
+efectivamente tiene esto
+también hay que comprar eso
+después mostrar que un dispositivo material
+puede tener esa estructura
+y por lo tanto esa flexibilidad
+y después recordar entonces a la opción
+de que la misma manipulación de símbolos
+no va a estar, a la opción de ser
+bueno, está bien, puede ser cómodo
+pero todo esto, pero si aún así
+no lo alcanza
+no lo alcanza porque la máquina tiene sistematicidad
+no, dice porque la máquina simplemente
+no comprende, no tiene intencionalidad
+no tienen pensión original
+¿y por qué ser humano así?
+bueno, y ahí, claro
+ahí se dan, dicen, bueno, poner una propiedad
+en el cerebro, pero son el mismo
+¿ahí puedo pensar la palabra
+de sentimiento más que intencionalidad?
+no, no, porque
+intencionalidad es ser acerca del pensamiento
+o el concepto que tiene que
+referirse a algo de el mundo
+y no
+ser algo
+símbolo que solamente responda por su forma
+acá hay un
+y los segundos de los dos formas y tienen semánticas y tienen contenido.
+Entonces la versión de computacionalismo que va a presentar Antonín va a ser muy bien cartesiana o nacionalista.
+En el sentido que ya ha presentado que el pensamiento está o que se haya estructurado composicionalmente.
+Y acá va a ser otro problema, porque de hecho esta estrategia es la que es mayor.
+Este texto es de 2009, si me equivoco, cuando llegó de 2009.
+todavía no estaban las estrategias donde están en un modelo de recubaje
+y vamos a ver cuando te...
+la parte más interesante es el final de este efecto
+cuando plantea...
+quizás el pensamiento no sea sobre el texto
+sino que tenga que ver la parte empirista
+que es la que va a desarrollar los modelos neuronales
+las redes neuronales con los modelos generativos de recorrer
+Y la mejor estrategia soy para generar un tibio artificial y mezclar con las dos cosas
+Parece que esto no es conozco para generar el pensamiento humano
+Pero bueno, vamos a llegar a él
+Es decir que Antoni Tini no tiene razón
+Entonces, lo primero que voy a demostrar es que efectivamente si el pensamiento tiene partes
+Y el composicional como te decía Descartes y como muchos empezaron a creer en el siglo XX
+y dice, bueno, vamos al lenguaje
+el lenguaje efectivamente
+es composicional
+las partes primitivas son palabras que combinan
+frases y oraciones
+y está el ejemplo de los besos de Herche
+son de chocolate
+o están hechos de chocolate
+y tenemos el mismo mismo
+que los besos de Herche son de chocolate
+parece tener los componentes
+besos de Herche por un lado, chocolate por el otro
+y están hechos de o son por el otro
+y a cada uno de ellos
+cuántos conceptos tienen tres cosas separados
+dice bueno como podemos ver
+el tema de la intencionalidad
+tenemos
+cuando me subamos en el restaurante pido el menú y te manda la apuesta suele ser
+el plato más caro
+dice si yo pienso que la apuesta tiene algo contenido de colesterol es distinto
+de pensar que lo más caro del menú tiene alto contenido de los colísteres.
+Entonces se está refiriendo a lo mismo, pero con...
+No sé si alguien usó un super lenguaje,
+pero bueno, esto es básicamente lo que descubre o es venta de alguna manera
+a Frege, con sentido y referencia.
+Entonces tienen la misma referencia, pero tienen distintos sentidos.
+El ejemplo de Frege era la estrella de Ocumatotina y la estrella de Cardino,
+que es la misma
+pero durante mucho tiempo
+y bueno
+que es la misma referencia
+que es el de superman. No es lo mismo Lewis Lane pensando en superman que pensando en
+Clark Kent. Sin embargo tiene la misma diferencia, porque es la misma persona del mundo, pero
+está pensando en algo diferente porque ya no sabe que superman es Clark Kent.
+La aposta sería un sustantivo y lo otro es una atribución, es algo atributivo.
+Si, o sea, son dos. O es una aposta, el concepto de la aposta es distinto del concepto de los
+puede coincidir o no pero son dos conceptos diferentes
+entonces los pensamientos nos permiten elegir a la misma cosa
+bajo conceptos diferentes
+por la realidad de que sean intencionales
+dice
+Anthony señala
+que
+y por lo cual
+cree que tal vez no
+se le regimos
+si tiene dos conceptos distintos del mismo individuo
+sus pensamientos son sobre uno
+son pensamientos distintos de sus pensamientos sobre uno
+entonces se presentan a sostenían que la intencionalidad era el sello definitivo de la mental
+lo que hace en este reventado es que se realmente sea representacional
+pueda representar otra cosa
+bueno, y acá también hay mucha intención
+Es eso porque tenemos las sensaciones y las emociones son claramente mentales
+y sin embargo hay gente que es conturemia no son acerca de algo, son en sí, no sé, el dolor, lo que sea,
+no necesariamente tiene que ser acerca de algo. Pero bueno, es un modo de discusión que no va a abrir un texto.
+Entonces, dice, bueno, pero todos nosotros decimos que son iguales.
+Por lo tanto tenemos el concepto peso de jacquillo y chocolate.
+Y difieren posiblemente esos dos conceptos de un concepto estar hecho de.
+Obviamente estar hecho de, es un concepto relacional y pesar de chocolate y los normas relacionales.
+Entonces peso, dejar de chocolate refieren algo y el otro simplemente es una relación entre cosas.
+Por lo cual, eso de pleno que sí, parece que habrá cierta estructura en el pensamiento
+O por lo menos en el lenguaje que refleja el pensamiento
+O sea, que en la parte B, en la parte A, ya la podemos
+En la parte B, también
+Dice, cualquier concepto de tipo cosa, como chocolate
+Puede combinarse con cualquier concepto de tipo propiedad
+De tener algo
+Entonces en el lenguaje de distinción tenemos entre sujeto y pregada
+Que de nuevo
+esto está también muy en disputa
+si todo nuestro pensamiento es pensamiento
+más o menos de plenar
+se frega, dicho por primero, a reconocer que las partes
+del pensamiento diferencian entre sí por su carácter
+y comprecer la contribución
+a la confusionalidad
+lo que
+una vez que ya establecimos que más o menos
+es razonable acerca del pensamiento
+tenemos estos rasgos
+y se ve en la intuición que
+que tenemos que romper. La institución es básicamente pensar que lo creativo o la imaginación
+está en su puesto de lo mecánico, que necesariamente tiene que salir algo de la nada en la creatividad
+o la imaginación. Y se adecuaron, de hecho, basó en su institución que los procesos deterministas
+no pueden dar lugar a la humanidad. De nuevo, son unas objeciones que ya hemos de escribir
+la previene a la humanidad. Y muestra que si vamos a los trabajos clásicos de Turing,
+justamente de Schatz o de GEDER, o de los conceptos de los años 30, parece ser que desafía
+la institución de que para que haya creatividad no pueda haber la velocidad de la determinista
+humana. Dice, porque, bueno, cuando viene con una línea de Turing, una máquina determinista
+puede incorporar
+la idea principal que se compone la maquina de tu origen
+es que cualquier cosa que sea
+una maquina simple, como es una maquina simple
+la puedo meter dentro de una maquina infinita
+entonces la maquina de tu que voy a hacer es la maquina que pueda hacer
+todo lo que una maquina simple pueda hacer
+por lo cual pueda hacer cualquier cosa y no hay una
+posibilidad sobre eso
+El problema, que cada condición no lo lleva al fondo, la condición es que la máquina de
+storytelling es un objeto matemático, no es un dispositivo físico.
+En cuanto lo convertimos, eso, el nuevo objeto físico, ya deja el nuevo problema de pensar.
+No es un dispositivo, por lo que yo, tenemos una energía finita de máquinas simples adentro
+de esta máquina.
+Está bien, entonces, no importa, porque ahí simplemente ves el motor de capacidad de
+y listo. Pero el problema ahora que vamos a ver justamente es que ¿cuánta capacidad
+de cómputo se presentaría para lograr la complejidad del ser humano? Y si bien no
+necesariamente infinita, es absoluto lo que digamos. Es lo que decía Daniel también
+en el texto anterior, el problema de la gestación combinatoria. Pero ya vamos a llegar.
+Entonces la capacidad de circular a cualquier máquina simple le da la flexibilidad que hay que pedir al estar
+Más allá de la capacidad de la materia
+Entonces la flexibilidad para respuestas adecuadas con números limitados de problemas de estrictos
+está dado ya en la máquina de film universal
+Y de esa flexibilidad resulta la sistematicidad del sistema símbolo, por lo cual los 1 y 0,
+no se recuerdan solamente las respuestas de 1 y 0, se recombinan segundas reglas para presentar una infinidad potencial de significados.
+¿Cuántas cuentas puede ser una calculadora? Infinitas.
+Bueno, esto sería una calculadora por llevar el trabajo al extremo, porque de nuevo no hay cosas finitas.
+si ya no tenemos
+potencialmente
+técnicamente no, su circuito llega a 2 a la 32 y después de eso
+no se si a vos intentan hacer como se llaman factoriales
+la ejecutadora
+ahora no se que, yo soy unos años
+si pones un factorial
+no demasiado grande pero bastante grande
+se trabaja
+se tiene infinity o error
+si no, se puede directamente
+y
+y
+y es factorial, factorial es multiplicar el último número por anterior, por anterior
+y en principio es algo por simple, pero tantas veces lo tienen que hacer que se vuelven
+Entonces dice, bueno, efectivamente, cuando Turing pone esta máquina de Turing, empieza a aplicarlo a lo que se derivaría de eso a máquinas reales.
+Y se empezaron a crear los computadores digitales como tenemos hoy.
+Y si bien las computadoras que tenemos hoy no son literalmente máquinas de Turing, porque hay cosas que las hacemos más eficiente,
+hacer una máquina de tríbulas, hacer una máquina de tríbulas real como la de Lego es ridículamente impiciente
+pero lo interesante no es que sea más así de impiciente, sino que cualquier máquina, digital o no, o cualquier tipo de arquitectura
+puede ser reconstruida como un monedario, puede ser una máquina de máquinas
+mientras que todas otras máquinas no pueden ser interproducibles
+Entonces, ¿cuál es la cuestión de las máquinas que les interesa? Es que cumpla el rango esencial del poder
+Que la computación sea realizada sobre el símbolo que tiene la estructura
+Enseguida surge entonces el estúpidamente de los 70, el funcionalismo con RAD
+Diciendo, bueno, si entonces lo que define el sistema de lanzamiento es esto, esto no tiene caratado un hardware particular
+es el punto de estudio
+pero no estamos
+ni una máquina de estudio sinceramente
+ni un cerebro
+los estados mentales
+los podemos caracterizar entonces de forma abstracta
+del mismo modo
+que los estados de máquinas son estados caracterizados
+de forma abstracta como finalismo electrónico
+por lo cual lo que nos va a interesar
+son las relaciones entre los estados
+relaciones funcionales entre los estados
+las entradas, las salidas, los inputs y los outputs
+y es el que se llama funcional
+entonces, delante de eso, una función
+que ya está de su organización
+si tomamos entonces la analogía a pie de letra
+el pensamiento es computación
+y la computación es frecuencia
+un proceso de pensamiento
+consistiría en esta serie de transiciones
+de un estado cerebral a la otra
+de forma que refleja una inferencia
+o un cálculo explícito
+esto entonces llevó
+a otro gran autor
+Eso es tanto de la patada. Hay distintos estados...
+Hay distintos estados discretos que van uniendo, el médico se vuelve agresivo, esto es el
+uso para mí, tengo una manera de responder, hay un miembro que se mueve de una manera,
+puedo operar.
+Si, o sea, la patada perfecta no habría mejor posicionalidad.
+No, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no,
+Y lo que hace poco es inventar lo que sería lo que se llama el lenguaje de pensamiento.
+Entonces, si el pensamiento no es en computación, tiene que haber un medio para hacer computación
+y tiene que entonces haber un lenguaje simpónico.
+Los pensamientos serían entonces secuencias en frases de ese lenguaje interno.
+Puede tener ese lenguaje en español, en inglés, en la poeta de la teacher,
+algo más abstracto que después en todo caso usted traduca en los lenguajes particulares.
+Este lenguaje de pensamiento es análogo de lo que se llama el lenguaje de máquina.
+no sé si alguna vez escucharon por la programación
+el lenguaje cuando se programa se programa en un lenguaje en particular
+tenemos C, C++, A, B, A, etc.
+yo no te diría la producción más que un básico
+pero para el programa tenés que tomar por eso lenguajes
+no solo y le hice directamente la pregunta de la clase
+en el lenguaje se tiene que traducir en el otro lenguaje
+hasta llegar al lenguaje de máquina
+que es el lenguaje más básico que es como se programaba al principio del tiempo
+que es el que dice exactamente cómo es algo que tenemos.
+¿Eso es malo? ¿Entendí?
+Perfecto, perfecto. Increíble.
+Entonces, el lenguaje de pensamiento sería ese lenguaje de máquina del cerebro.
+Nuestro lenguaje natural sería nuestro C-Mama, nuestro P-Mama, nuestro P-Mama,
+nuestro P-Mama, nuestro P-Mama, nuestro P-Mama, nuestro P-Mama, nuestro P-Mama,
+nuestro P-Mama, nuestro P-Mama, nuestro P-Mama, nuestro P-Mama, nuestro P-Mama,
+nuestro P-Mama, nuestro P-Mama, nuestro P-Mama, nuestro P-Mama, nuestro P-Mama, nuestro P-Mama,
+es el que dice exactamente cómo tiene que moverse al cerebro.
+O sea, es como la primera gama entre el cerebro y la otra.
+Después hay más capas, porque nosotros no tenemos acceso a ese lenguaje de pensamiento.
+No sabemos ni siquiera cómo es el caso de Chica, porque es el lenguaje de la máquina.
+Si las computadoras las traducen en lenguaje de máquina al lenguaje de programación, como vemos, y viceversa,
+análogamente las adquisiciones de lenguaje naturales serían la construcción de un programa de traducción
+entre este lenguaje de pensamiento y el lenguaje de corrupción.
+Esto es de nuevo año 75, o sea, hace 50 años.
+Y bueno, este lenguaje de pensamiento va a ser la que dijo el trarregumento que va a mostrar
+a Antonio y vamos a ver después en hacer para que sea chino.
+Vamos a ver por qué.
+En particular dice, de cada presumida que la capacidad de usar el lenguaje,
+la capacidad de pensar.
+Es decir, todos y solo los usuarios del lenguaje tienen razón.
+de la emoción necesaria, suficiente y innecesaria, las dos cosas. Pedro dice, en realidad, si
+lo vemos bien, Antonio dice, el argumento solo requiere que el uso del lenguaje fuera
+suficiente para tener una razón no necesaria. Y si Fodor tenía razón con el lenguaje del
+pensamiento, poseer ese lenguaje interno del pensamiento es independiente de la emociedad.
+Y de hecho es lo que se ve también, no lo que demuestra. Saben los niños que nacen
+y no tienen tampoco lenguas de decenias, tienen capacidades cognitivas bastante limitadas.
+Pero tampoco son lunes, pero sí es mucho más limitada.
+Dice, pero, el chocón es lunes, ¿no?
+O los animales, directamente.
+Los animales, como me mora, sí, parece ser tener algo que es,
+tenemos que decir qué piensan, ¿no?
+O los niños pre-lingüísticos, antes de que abren, ya sabemos que hacen cosas con el pensamiento.
+entonces decir que piensan
+es decir que su conducta está mediada
+porque con un sistema composicional
+interno de la representación
+aunque no puede después traducirlo al ecuador
+y dice ahí está la postura
+de autólogos y psicólogos de desarrollo
+actuales de 1990
+hoy por hoy que todavía más
+porque cada día que pasa
+descubrimos nuevos videos de los animales
+es mucho más complejo de lo que pensabas antes
+a mi me gusta mucho un libro
+que se llama
+si tenemos la suficiente inteligencia
+para entender la experiencia de animales.
+Es muy lindo porque estamos en cuenta de la historia del siglo XX
+de cómo se hacían mal los experimentos con los animales
+y entonces no se entendía la verdadera complejidad de ellos
+y cómo se fue complejizando todo el tiempo
+y otras cosas muy comunes.
+Pero bueno, nunca se vio que hagan preguntas
+sobre el tema de lenguaje y composición al día del lenguaje.
+No sé, la noticia, este lenguaje base, de bajo nivel,
+es decir, la assembly, es algo que nosotros no tenemos acceso.
+nacemos con eso y luego construyendo un lenguaje por arriba de alto nivel que
+no es transparente
+una postura de Fodor que está comprobado
+yo voy a pastear los textos
+para
+¿Tuning quiere aliviar el compromiso de la física?
+¿Quiere encontrar el compromiso de la física?
+¿Para hacer una foto de la vida?
+Pero los autores que vamos viendo, el límite de la síntoma, la posibilidad de repotar la pregunta original,
+tiene que ver con que hay que hacer un salto metafísico, como lo está diciendo,
+como hay un lenguaje de base.
+Ahí no son en un punto donde hay un metafísico, si quieren responder un compromiso base de respeto.
+Lo que dice, eso es lo que dice literalmente, bueno, tú quería evitar que habías tenido metafísico,
+más que aceptar porque es imposible
+los ingenieros creen que la filosofía es algo irrelevante independiente del mundo y que podemos ignorarla y todo
+porque no se dan cuenta de sus propios precusios metafísicos y filosóficos
+entonces creen que todos podemos exigirlos de eso y simplemente aplicarlo al mundo práctico y listo
+cuando en realidad no son cosas que pueden salir
+cuando Aristóteles ya estaba, no sé, la famosa anécdota, no sé si era real o no,
+cuando le dicen, no, pero la filosofía no sirve para nada,
+y el tipo le dicen, bueno, ¿por qué? y empieza a argumentar,
+y dice, bueno, ya estás haciendo filosofía, o sea, es imposible salir de ese problema.
+Pero bueno, ese es mi criterio, mi conocimiento filosófico,
+pero bueno, algo que claramente interesa en la causa.
+Pero todo termina en el alma, creo que después termina todo ahí,
+si crees o no, que hay un alma y hay una cuestión...
+Sí, las cuestiones últimas metafísicas es que juegan mucho la institución.
+Y hay gente de instituciones muy diferentes a otras.
+Entonces, de nuevo, no hay un principio de una solución a eso.
+Pero es muy interesante.
+Es muy interesante si, de nuevo, si realmente ahora se pasa el Tudy
+y una máquina pasa todos los test razonables que podamos tener un pensamiento,
+parece ser que toda esta argumentación está en el nada.
+y
+y
+de lo más relevante del siglo XX, más importante, más inteligente,
+y están como metiendo una ropa de gás, diciendo que podemos tirar la metanés y volantán.
+No se puede, es algo que le viene al pensamiento, al mundo, al común, que a nuestra exposición.
+Pero bueno, es tentador, es cierto, es decir, vamos a solucionar todo lo que no era la presofía.
+Siempre te envío a hablar de la presofía.
+Yo creo que pensamos de la vez anterior que vamos a falsear la máquina esto,
+después vamos a hablar de adicciones. Si una posibilidad es que una guía se vuelva adicta a algo.
+Sí.
+Como una cierta función, como se la conoce a algo, lo explica.
+Sí, no, es... Bueno, por eso es que hay que evaluar todo este tipo de argumentos.
+Digamos, una adicción tiene que tener una interfaz física, con lo cual una guía no se va a volver adicta.
+Lo que puede hacer es, tiene todo el conocimiento humano, entiende qué significa ser adicto y imita eso.
+Claro.
+Pero bueno, vamos a ver ese problema, ¿no?
+Entonces, dice, una segunda ironía que marca el texto es justamente,
+Turing respalda a la propuesta de Descartes.
+Respalda el criterio, pero al revés.
+Es un buen criterio y lo puedo pasar.
+Descartes es un buen criterio y es imposible de pasarlo, ¿no?
+Dice, como Descartes pensaba que la capacidad
+De responder adecuadamente a varias circunstancias
+Es suficiente para que
+Atribuye el pensamiento
+Y consideraba que la interacción verbal
+Era una prueba decisiva
+Bueno, acá de momento me está mirandole más
+Pero pienso que Dénet decía
+No, no es una prueba decisiva
+Entonces es una buena prueba, suficientemente fuerte
+Y si a diferencia de Descartes
+Sí podía que eso podía ser una máquina
+Entonces
+Entonces, bueno, acá se explica el teletutivo, ya vimos, y la opción que no vimos bien todavía
+es la opción del blog, que parecía al ser, pero tiene un pequeño opción, ¿no?
+Porque dice, bueno, supongamos que hagamos un programa hecho ad hoc, con una lista lo
+suficientemente grande para responder a todas las preguntas que se le pueda hacer, ¿no?
+Entonces, la respuesta ya la tiene toda en la lista, no tiene más que simplemente unir
+el input de pregunta con el output
+con lo que tiene adentro y darle al punto de respuesta
+y se te ha dado un periodo
+supongamos una hora
+no, y se demora un punto
+porque esa va a ser la
+el control método de
+una hora, si tienes libre de preguntas
+es una cantidad
+enorme más que un universo
+la cantidad de preguntas posibles
+por lo cual el error es técnicamente posible
+pero vamos
+supongamos que si se puede hacer
+pues en principio sería posible
+Dice, tenemos eso
+Y bueno, vemos que la instrucción del programa es trivial
+Para dejar caer en comentarios con las respuestas de la lista
+Recibe el primer comentario
+Busca la conversación que empieza así
+Copia el segundo comentario como salida
+Y sigue
+Se luego dice, busca la conversación
+Hasta que se termine la mano
+Dice, para tenerlo claro
+Puedo pensar cuánto llamamos a 1-800
+No, el banco está hablando
+Que nunca te entiende una persona
+Siempre te entiende la máquina
+y la máquina tiene un menú ultra limitado
+y vos querés que te tenga una persona
+¿por qué querés que te tenga una persona?
+porque la persona sabe responder ante cualquier pregunta
+o sabe más o menos de prisa
+más o menos cómo actuar ante casi cualquier
+pregunta, desde que la máquina es el reportario
+ultra limitado
+dice, si todo va bien
+si el banco va a responder bien
+preguntas, no hay problema
+un médico, por ejemplo, quiere una receta
+por si encuentro, por si encuentro para la receta
+no hubo problema
+Dice, pero un usuario experimentado sabe que la mayoría de las veces no sale, el menú es muy limitado y no se ajusta la expectativa.
+Por lo cual, dice que hay la marca sensación de que la llamada podría ser respuesta en unos segundos, si me hubieran dado una razón.
+Obviamente, como quieran recordar todos los datos, no cuesta la misma razón.
+Dice, bueno, supongamos para que sea realmente posible hacer esto, él imagina a la tía Abus, que sea tía Burbujas.
+¿Cuál es la estrategia de la tía por burbujas?
+Bueno, hasta una pregunta que no puede responder, simplemente es hacer la tonta.
+Como las tías hacen la tonta, diciéndole...
+Dice a alguien que...
+Mi tía, es alguien que no ve buenos ojos de los ejercicios académicos,
+y hasta las preguntas raras, responde con un comentario de su chapa.
+El tipo, mi sobrino me dijo que podías intentar confundirlo.
+Entonces, esto hace dos cosas.
+Da la máquina de una supuesta personalidad, de sus tías.
+y le da un modo manejar preguntas que no puede manejar.
+Y bueno, esto de hecho se hizo en el famoso programa,
+el primer programa que engañaba a la humanidad para los humanos era el Elis,
+el año 70, que se hacía pasar por un psicoanalista, muy gracioso.
+La forma más similar de comportamiento de ser humano sea la de un psicoanalista.
+De un psicoanalista es el tipo de psicoanalisis donde no interviene el psicoanalista,
+prácticamente solamente preguntan cosas básicas,
+porque me diste a verme, es el que voy a venir.
+Puedes dar unos más detalles, todo lo que voy a estar dando.
+Puedes ser más específico, mi jefe está en contacto con mi trabajo.
+Cuéntenme más sobre los que.
+Bueno, es un programa súper simple, hacerse,
+y es muy loco, es el poder del ser humano de subir mente y cosas a las cosas,
+que incluso en este programa súper simple ya hay gente que se comprometía
+de manera de trabajar.
+O sea, todos estos delitos que hayamos con gente que se clasa con un GPT,
+bueno, con Melissa ya había gente que tenía una relación cercana,
+no es nada, está claramente en el ser humano y no en la complejidad de la máquina.
+Esto es lo bastante real.
+Igual a mí me gusta mucho otro que me gusta, que no es solamente gente oficial, sino como seres humanos reales.
+Había una empresa en Japón, en el 80, que estafaban a la gente haciéndose pasar por novias por carta.
+sentaciones sentimentales por carta, entonces era como decía, bueno yo vivo hasta el pueblo,
+no nos podemos ver, no nos conocen a distancia, los japonés eran totalmente locos, se vivieron
+ahí y no bajó el trabajo, no tenían tiempo, entonces mantenía esa relación, tenían
+una relación sentimental, se enamoraban de esa gente, que era una empresa, de nuevo
+que tenían escritores, cost writers, y obviamente le pedían después que le manden regalo,
+que le manden con gente que tengan algún tipo de sustituto económico, cuestión que
+en un momento de barata la empresa, en el 88 por ahí, se dan cuenta que todo es una estafa,
+Pero lo más sorprendente es que uno de los clientes dice,
+no, ¿cómo me vas a decir esto?
+Yo quiero seguir diriendo esto, no importa que sea mentira,
+seguime reescribiendo, porque necesitaban esa relación,
+aunque sea una frase adicional.
+Y de nuevo, vas a hablar mucho más del ser humano del lado que del otro.
+El otro puede ser una mentira, no importa.
+Y eso para mí no está del todo bien tratado en este tipo de problemas.
+Porque obviamente estamos en otra cosa, pero Neren lo dice en el antiguo anterior,
+que subestimó la ingenuidad del ser humano
+para triunvir mente y pensamiento
+a otros, con cosas muy simples
+entonces, por eso
+uno de los factores clave para mí
+es cuando estoy disponiendo un juez competente
+¿por qué sirve competente?
+no tiene que ser un japonés ingenuo, que se enamora de una carta
+no tiene que ser algo que
+la gente quiera descubrir en Italia
+no que quiera ser genial
+y la mayoría de la gente quiere ser genial
+como diría el gran homero Simpson
+Si fuéramos tan inteligentes, ¿por qué nos morimos?
+No, no, no, no.
+Es que te puse que te muriera.
+Entonces, mientras el interrogatorio sea más o menos sencillo y corto,
+la máquina podría usar este Turing acortado, ¿no?
+Pero, sabiendo cómo pasa este Turing,
+nadie diría que realmente está pensando,
+porque no está en el elemento.
+Ese es el punto, ¿no?
+estamos dispuestos a identificar el pensamiento con cualquier cosa que pase este D.T.U.R.I.E.
+No, tiene que pasar el D.T.U.R.I.E.
+pero de esta manera, no respondiendo a mi mecanica.
+Queremos que estén causadas determinadas respuestas.
+Y este es el punto de Descartes enfatizó en el discurso.
+La conducta puede conocer el punto del pensamiento sin que haya pensamiento detrás.
+Esta máquina era la de Bloch, la Thea Parvis.
+Es una versión del dispositivo que Descartes consideraba realmente imposible.
+es una reposición especial para cada
+antes y yo
+no sé
+y
+y
+entonces
+La pregunta que yo te he pensado es si los LLM tienen esto o no tienen esto.
+Y eso lo vamos a ir viendo en la clase que viene.
+Porque si no lo tienen, no es más que esta máquina de la tía Pablo es compleja,
+y para Descartes se guiría a no hacíamos lo que también.
+Para Turing sí, para Turing no le importa así.
+La Turing no importa la pregunta.
+Bueno, para Descartes sí.
+Entonces, aunque Descartes dices equivocar sobre la capacidad de la materia en general,
+Tenía toda la razón a pensar que ningún sal es físicamente posible, podría producir la cámara en la cantidad de conducta inteligente que producimos basándose en esta bolsa de grupos de propósito especial.
+Bueno, es cierto, pero con CLLM, de nuevo, no están haciendo este tipo de computación.
+Porque no están haciendo, no son muchísimas máquinas cientes de una máquina de teoría.
+entonces
+esta condición
+intuitiva
+de la inteligencia
+que le implica
+la espacial sistemática
+coincide
+con el argumento
+empírico
+según la cual
+la sistematicidad
+es la mejor
+explicación
+que observamos
+entonces
+bueno
+¿por qué
+se observamos
+con una pregunta
+compleja
+necesariamente
+el de todo
+la sistematicidad?
+porque si no
+una máquina
+sería física
+muy imposible
+¿no?
+no
+porque sería
+algo
+le cabe
+la misma función
+combinatoria
+y sería
+demasiado
+que no sea más grande en el cual ya no tenga ido el procesamiento para que realmente pueda
+y se dice no es que la tabla sea imposible en sí, sino que no es la mejor expresión
+bueno, físicamente sí sería imposible, porque no, requería más alto punto de lugar
+entonces, ¿qué pasa?
+entonces la objeción de volvemos a hacer, dice bueno, al canal ya no la necesidad
+bueno, para hacer uno
+Dice, las computadoras recuerdan la solución de forma sistemática y poca gente diría que piensan de verdad.
+¿Qué es lo que pasa?
+Y bueno, CER dice, en vez de tener una máquina como la de rock,
+dice, tenemos a un ser humano adentro de la máquina, como ya vimos,
+y que se limita a, se puede o no leer, y leer las preguntas y pasar por las preguntas.
+ser también por el argumento, la causa de la conducta, además de que estas respuestas las resultan insuficientes
+hay algo en la operación de la conciencia que no sabemos muy bien que es, que es aquello que hace pensar la conducta
+que hace pensar la conducta, es así
+entonces tenemos
+bueno, acabo por obtener la contraposición
+y no tiene ningún comentario chino y dice pero pero tiene inglés
+según la línea que vimos siguiendo el problema de la máquina que ejecutaba
+ejecutaba un tipo equivocado a programas, no ejecutaba un programa que tenía muchas características
+era un tipo de búsqueda que era estúpido, muy tonto
+en vez de uno que explotara la estructura composicional.
+Según CERT, el problema es que la máquina es un programa.
+O sea, el programa es un punto, no un programa que sea más difícil o más fácil.
+Y si un programa es entonces un conjunto de instrucciones para manipular círculos.
+Las instrucciones los tratan como ver esos objetos formales solamente por la forma.
+Por eso conocerseguidas por ahí que no tengan la menor idea que es el argumento de CERT.
+Si los pensamientos no son las únicas cosas que representan.
+Tenemos un semáforo rojo, representa esto, el pulgar arriba, la aprobación.
+Las palabras representan cosas.
+Pero dice, todo eso son representaciones derivadas de la intencionalidad original.
+Dice, por las convenciones que tenemos en nuestra cultura, en nuestros antepasados,
+algunos, por ejemplo, utilizamos la palabra caballo para la puerta caballo,
+otros llevar la palabra caballo a la sala.
+la fuente de intencionalidad es nuestro pensamiento si podemos poner
+intencionalidad derivada pero queremos cualquier cosa incluidos
+símbolos pensados
+y la misma
+y cuando
+cuando la máquina hace eso, no está haciendo eso
+simplemente está manipulando la cosa por la forma
+y nosotros la hemos identificado
+cuando decimos que la idea responde
+de cierta manera porque entiende
+o porque siente tal cosa
+o porque es todo lo que le gusta
+es meramente metafórico, ese es el punto de ser
+es solamente metafórico
+porque la idea no puede generar
+intencionalidad de una idea
+toda esa intencionalidad es derivada de nosotros
+y si es lo mismo que leer un libro
+y creer que el libro, esas palabras
+tiene
+dice bueno frente a la sistematicidad
+si sacamos la sistematicidad
+la falta de la necesidad bastó para descartar a la máquina
+bueno vamos a ver en china
+puede seguir el programa, tal como está puesto, porque de nuevo, sería inquilino, sería demasiado grande,
+no hay espacio en la cabeza ni tiempo en la vida.
+Entonces, dice, démosle al de la habitación china, un programa que se llama el de Chino realmente ejecuta,
+no un programa de acceso.
+Dice, bueno, sale, dice, bueno, está bien, no hay problema, denle cualquier conjunto de instrucciones que quieran,
+el resultado va a ser el mismo.
+Las instrucciones siempre tratarán las palabras chinas como alabatos sin sentido.
+Incluso puede organizar el programa, de modo que quede completamente interiorizado.
+realizado
+si los pensadores
+información a través de los ramos sensoriales afecta a los puntos de sus enfermedades y esa
+interacción causal es la que permite el tribu de significado. El ser decía, vamos a hablar
+de un robot, que tenga visión, que tenga todo, y se sigue ese terrorismo, afecta a la
+evolución. Entonces, ¿de dónde sale esa interaccionalidad? Si nada a lo que agreguemos
+hace que los símbolos piden buen significado, ser dice que la respuesta a esa pregunta es
+oscuro, pero sale de nuestro cerebro misteriosamente. Una cuestión biológica.
+Es que para orientar la intencionalidad, la conciencia era remanente a sí misma,
+a lo que no había referencia por el mundo.
+Sí, no hay manera de mostrar de ninguna manera.
+Pero incluso el cerebro dice no dejarme que pueda haber un cerebro artificial.
+Incluso el estróneo siempre que posee esos poderes causales que no sabe cómo hacerlo.
+Pero el cerebro sabemos que tiene muchas disposiciones causales.
+la pregunta es cuál de esos poderes son los que son esenciales para producir funcionalidad
+y cuáles poderías descuidar el diseñador
+y
+sí
+supongamos
+nada más puede pensar
+el cerebro
+lo que se cumple el corazón
+¿qué nos importa el corazón?
+la función que vos
+obviamente hoy
+tenemos marcapasos
+tenemos corazón artificial
+¿y por qué?
+bueno
+la función que deseamos
+que cumpla el corazón
+la pregunta es
+¿cuál es
+la función
+que queremos
+que se conserve el cerebro?
+porque tiene muchas funciones
+que se hacen todas
+las cosas importantes
+dice
+entonces lo importante
+son las propiedades
+del cerebro relevante
+para la función de la pensar
+y dice
+Pero si utilizamos criterios funcionales
+Para seleccionar los poderes causales del cerebro
+Que son cruciales para la intencionalidad
+Entonces no está claro
+En qué difiere la función de ser
+De funcionalidad
+Bueno, me alcanza a poder ser una función
+No importa cuál sea
+No importa por qué no seamos cuál sea
+Si hay una función, esa función la puede
+Dispuntar en otras cosas
+Entonces dice ahí ya está claro
+¿Por qué?
+¿Por qué no podría hablar?
+Porque dice ser, bueno, está bien
+pero
+la
+porque
+bueno
+en qué sentido
+e
+sí
+sí
+y bueno
+lo que le den es el uso de instrucciones.
+Por ejemplo, cuando la operadora entra de la relación china,
+si no entiende el ejemplo de chino,
+la película recién tiene algo,
+entiende las instrucciones.
+O sea que es algo que tiene que poder entender.
+Dice, la relación con las instrucciones
+es funcionalmente distinta
+de la relación con los principios chinos.
+Por lo cual, el paradigma puede no proporcionar
+la prueba justa de la hipótesis computacional.
+porque porque es
+para las operaciones estúpidas
+de la tabla debe estar ejecutando algún programa
+que le permita responder de forma adecuada
+a los símbolos que el programa está escrito
+es decir, ahí necesariamente
+dentro de eso tiene que haber algo que entienda
+aunque no sea entiendamente chino
+y que es eso?
+bueno, de nuevo
+para Anthony, que es el
+programa que se dice
+es entender inglés, es análogo
+al lenguaje de la máquina o al lenguaje de pensamiento de seres humanos.
+Dice, ¿cómo lo muestra esto?
+Si imaginamos que el lenguaje de la máquina de las vías de la Rapples es una forma significada en inglés
+y le damos una instrucción, le decimos,
+la instrucción, si encuentro la palabra en cuenta, digo que no.
+Entonces fíjense que está dos veces la palabra en cuenta,
+Pero en una es una que cumple una función y en otra es la mención.
+O sea, uno es uso y otro es mención.
+Siendo la misma palabra.
+Las dos definen los efectos que produce.
+La primera hace que la máquina inicie los secuencios de cambio de estado que constituyen la rutina de búsqueda.
+Y la segunda, como está entre comillas, no inicia nada.
+El programa la trata como un objeto, no como la expresión de una obra.
+¿Tiene lenguaje pensamiento? ¿No trata un verbo y no trata un objeto directo?
+Claro.
+Por lo cual, por las dos comillas, ellos delimitan el símbolo y lo representan como una forma vinente y sin sentido.
+Y dice, que la forma sea la misma es invisible para la computadora y relevante para su funcionamiento.
+O sea, no importa, por las tres comillas puede haberlo con el otro.
+El programa usa el símbolo en los casos y lo menciona en el otro.
+Funcionalmente, el símbolo en los tres comillados posee entonces un papel conceptual.
+es decir, posee un patrón que es distintivo
+de relaciones causales
+con sus estados internos, con otras entradas
+serias potenciales y en particular
+con otros símbolos de lenguaje de manera
+el símbolo entrecomillado no tiene
+que percausar, aunque las comillas mismas
+sí, sí, sí, no
+la máquina entonces puede usar símbolos que componen sus funciones
+pero no los que solo se mencionan en ellas
+es decir, los símbolos chinos
+son menciones
+y los símbolos en inglés son uso
+Entonces, si lo ponemos en la ventana china, los símbolos que componen las funciones deben
+estar integrados a la psicología general, el que está dentro de la sala de inglés,
+de modo que la palabra encuentra está integrada al funcionamiento interno de la máquina.
+El vero hecho de que los símbolos chinos sean mencionados y por tanto no tengan función
+conceptual alguna dentro de la psicología elaboradora, alcanza para explicar por qué
+no lo se entiende. Es decir, el experimento no muestra que el computador es incompatible
+que no se comprenda. Muestra que los símbolos
+que era mente mencionados
+no se comprenda.
+Ese es un buen contraposimiento.
+Por lo cual, decimos, bueno,
+¿alcanza
+con el
+papel conceptual
+en el pensamiento?
+¿O hace que no?
+¿Debemos decir que la máquina de este error
+no entiende las instrucciones
+simplemente porque es de concesionalidad?
+No. En la economía con el sector que vamos a contar a un disimple, como es en este programa o en la delisa,
+las relaciones internas son independientes de los acontecimientos del mundo exterior,
+o por lo menos a la suerte de la cultura de la salud.
+Las entradas de los efectos de la salud no se relacionan más que con las dimensiones e intereses de usuarios,
+porque es el que leemos en el input y es el que leemos.
+No está conectada con el sector, así como los sectores de la salud tampoco.
+Las entradas de los pensadores auténticos son portadores de información,
+porque varían y se de forma fiable por estados de cosas externas.
+Hay un ejemplo de el CAR, que piensa que ve una escoba, que eso se va acercando,
+que también se ve una persona, va poniendo en distintos estados de tesis lo que se va acercando,
+va operando sobre lo que está escribiendo...
+Tiene que haber un buggy para que lo ponga el mundo.
+La máquina esta, la máquina simple es porque no lo tiene.
+Dice, ¿por qué esos patrones existen de forma independiente de la voluntad del pensador?
+Que la cova es una cova, es una persona, no depende de la persona, sino depende de cómo es el mundo.
+Son cuestiones de ley natural.
+Dice, por eso la interpretación de los símbolos queda naturalmente limitada.
+Dice, puedo tratar el mismo estado de la computadora como una posición de ajedrez un día
+y como la oración distante del día siguiente.
+Pero, fíjense cómo es, cuando es biológica, los sistemas lógicos se pueden interpretar de manera diferente.
+los sistemas computadores son independientes de la interpretación por lo de ellos.
+Y si no tengo esa libertad con mis símbolos mentales,
+lo puedo interpretar lo que yo veo de cualquier manera.
+Entonces, el contrarumente que hace Fodor, el tercer,
+es decir que los símbolos de un pensador tienen intencionalidad original,
+no es decir que su contenido afecte a las operaciones del dispositivo computacional.
+¿Qué significa eso?
+Dice, el computacionalismo está comprometido con el solidicismo metodológico.
+Es decir, los mecanismos computacionales son sensibles solamente a las formas, ¿es cierto?
+Las formas de características intrínsecas y formales de los símbolos, que es lo que significa va a ser.
+Y a partir de hoy, no a las propiedades relacionales que termina sus significados.
+Es cierto, pero dice, el solidicismo metodológico no implica que los símbolos manipulados carejan de significado.
+El problema es que ser va a decir que ese identificador lo damos nosotros, y Fodor va a decir que ese identificador está en el punto natural.
+No lo damos nosotros. Esa es la postura de él.
+Creo que lo que dijiste, Reyes, es la psicología, que el que sabe que es, tiene psicológicamente no jurado, las palabras y es escrito por...
+Sí, pero ese uso de las palabras no es arbitrario, sino justamente está dado contra la formación de la vida.
+entendemos que eso lo que hace es como una categoría superior la semántica no
+existe si es un conocimiento sintáctico mucho más avanzado que nos hace hacer que
+el chino inglés
+porque tenemos
+las palabras
+es muy difícil
+pero
+de sostener
+cuando yo digo celular
+es decir que no me refiero solamente a
+Pero bueno, vamos a ver algo mejor de las que viene cuando hagamos un constante conexión.
+Entonces, la característica de FOAD va a ser justamente hacer esta diferencia errónea.
+Confundir operaciones formales sobre símbolos con operaciones sobre símbolos que son formales.
+No hay lo mismo.
+Los símbolos pueden ser formales, pero pueden hablarse prácticamente independientemente de las personas.
+Si es que las características causables de este relevante sean formales, no implica que los símbolos necesariamente estén desproditos y que no se aplican.
+Y bueno, eso es básicamente el desacuerdo principal entre la estrategia de la visión china y los computacionalistas.
+No es que ustedes decían, bueno, no, no, no, no.
+Hay un error de diferencia entre las dos cosas.
+O sea, no hay que escribir el problema, no hay que tener razón en esto, pero en este punto no hay razón.
+¿No es lo mismo que operaciones formales sobre símbolos formales?
+Si esas son en el segundo caso, las operaciones serían formales y ahí está esta inscripción de la realidad que trae la semifinalidad de la prueba de los abuso.
+el significado
+el
+para mí es bastante confuso pero por la historia natural de las cosas por la selección natural
+y se muero como el sapo cuando ve una mosca cuando la ataca ya tiene esa representación
+de la mosca tiene significado que la mosca y el sapo no tiene ningún tipo de presente
+complejo pero significado ya tiene semántica el sapo dice y tiene esa representación por
+tiempo que le haga un saco del mundo de la misma manera y se muero es cierto que las
+las máquinas tienen operaciones meramente formales, pero los símbolos no son solamente
+formales, no son necesariamente formales. Entonces, ¿cómo define Andrés el pensamiento?
+Si el pensamiento es la operación de procesos sensibles a la estructura, definidos sobre
+estructuras composicionales de símbolos que poseen una intencionalidad original. La
+Bueno, Sá va a decir que es el ser humano, no solamente es el ser humano, y los otros
+van a decir que no es el ser humano, en el punto.
+Entonces tiene tres condiciones.
+Uno es el proceso sensorial de la cultura, no basta la pena de asociación.
+Estructuras composicionales de símbolos, que es la herencia interpartecial, no?
+O sea, realmente tiene que haber composición.
+Y tiene que haber una institucionalidad original.
+Pero, como se trata, para ser, para ser humana, y para Antón y para los composicionalistas,
+va a ser una co-variación legal con el entorno.
+tiene que haber algo que son entornos que van a determinar esa intencionalidad que tiene
+entonces de ahí se sigue que pensar que es algo que puede hacer entonces una entidad
+puramente física pero no algo que solamente pueda ser un cerebro biológico
+y reconoce que obviamente esto va contra esta oficción de ser todo, no va a contra oficción
+de la conciencia, que es otro problema que no lo sacamos, pero quería mucho más.
+Y es para mí un menos solucionado.
+En las ideas de ahora que nosotros estamos sumando esa información y las veces estamos
+inscribiendo en nuestra referencia de un documento, si lo tenemos órganos sensibles para eso,
+ya las operaciones que ya se hacen, podrían un poco con este requisito.
+si el punto es que si la inteligencia de los humanos no está en el punto, bueno, si ya se tiene la inteligencia de los puntos
+entonces se cae toda la objeción
+pero bueno, vamos a ver que hay otro problema que no solucionan, que recién hablábamos de solucionar el conexionismo
+que es con que cierre el texto
+entonces, para tener claro cuál es la expresión, qué difiere con cada uno de los autores que vimos
+contra Descartes, compra la premisa, vimos que el examen tiene que ser sistemático productivo
+pero falla en diferencia, porque efectivamente podemos sintematizar, podemos diferenciar
+la sintematicidad. Y dice, contra el Turing, dice, bueno, el test leído de forma conductista
+es inadecuado, porque requiere algo más que simplemente la conducta, requiere que la
+conducta esté causada por la sintematicidad. Y bueno, así lo demuestra con respecto a
+que habrá un centro.
+Entonces, pero bueno,
+no toma
+el territorio como tal, sino que le agrega
+una posición más.
+O sea, cambia la pregunta. No pregunta cómo determinar
+el pensamiento desde afuera, sino en qué consiste
+el pensamiento. Son dos preguntas diferentes.
+Y ContraSAR tiene
+dos objeciones. Es decir, que si lo podríamos usar
+se seleccionando el criterio funcional,
+su posición no se distingue en funcionalismo.
+La primera pregunta.
+Y que la habitación china confunde uso-commención.
+por lo cual no se tapó una prueba justa.
+Y le concede que es cierto que la sintomaticidad no basta,
+que hacen falta símbolos que tengan la distinción original.
+Y eso exige entonces una conexión legal con el mundo.
+Una máquina que le da a destino no tendría que ser en principio.
+Lo que le concede es que esa conexión entonces requiere de psicología.
+Simplemente es una reflexión sobre la historia de los símbolos y no sobre el sustrato.
+¿Puedo decir símbolos que tienen una intencionalidad original?
+¿Eso es el punto de quiebre de una máquina versus el humano?
+Sí.
+El argumento de Anthony, ¿no?
+Que eso no lo tiene una máquina.
+No, o sea, no lo tiene una máquina que tú dices, ya, una máquina que está con el mundo, sí lo tiene.
+Claro, tiene que ser biológico.
+O sea, puede no ser biológico, mientras que para ser, no solamente tiene que poder aproximar el mundo,
+que luego tiene que ser con algún poder particular del ser humano, que no sabe cuál es.
+¿Y de dónde surgió esa primera originalidad? Porque imagina, no sé, capaz de irnos como
+vos te dejan. Bueno, la originalidad para Anthony y para los
+contrarianistas que están en el mundo. Tenemos cuando el sapo tira su lengua a alcanzar la
+mosca, que es una representación de la mosca ahí, que no depende del ser humano. El sapo
+tirando al ser humano y ya vive la intencionalidad. Ya esa figura del... El sapo tiene una muy
+solamente puede ver la boca cuando se mueve
+cuando ve que se mueve
+como en ese punto que vea su cabeza
+ya lo que estamos
+ya hay la intencionalidad
+ese es el punto de vista
+esa es la intencionalidad
+pero eso podría ser uno pensarlo algoritmicamente
+es el sapo que tiene un poco en la cabeza
+para tener que la máquina piensa
+cuando le preguntan la máquina puede pensar
+él responde
+si, tenemos el ejemplo más claro que es el ser humano
+ah, está el input tirado porque es el input
+y el sapo ejecuta algoritmo y tiene la boca.
+Por eso, por lo cual, no es cierto, porque yo era un de letiana que no haya nada especial
+como está el centro del cerebro. Bueno, esa ley tiene que haber con el cerebro.
+Y no se cuenta de todo.
+Entonces, para cerrar, me he hecho así moviendo.
+dice por lo cual el pensamiento no parece encajar en el modelo
+si buena parte de nuestro pensamiento
+si el país consiste en trenes de pensamiento
+y si por ejemplo escucho sobre las asambleas de agua y pienso en el de
+music man que transcurre en ayahuas y me lleva a la confinth man
+Viste nuestro pensamiento cuando decimos que estamos ahí, como se dice,
+bueno, que nos dejamos llevar por el pensamiento,
+y se nos están unidos por razones lógicas de bondadero, sino por la asociación.
+Y acá vuelve la otra gran escuela de pensamiento, que es el esperismo,
+que dice justamente esto.
+Los esperistas sostuvieron que el pensamiento tiene fundamentalmente este carácter,
+con los principios de semejanza, continuidad y causalidad.
+Entonces el esperismo sostenía que la asociación,
+lido los pensamientos
+en sus contenidos
+mirada de perro
+significa perro
+porque aparece
+cuando
+aparece un perro
+las percepciones del perro
+cuando hay que
+que yo escucho perros
+formo los conceptos del perro
+dice
+y si la memoria
+parece estar organizada
+en los principios
+en los estereotipos
+se construye
+a partir de la experiencia
+pero no explica la inferencia
+necesitamos las dos cosas
+dice
+de la oración
+Clinton acepta dinero
+a sus juradores
+y nadie que acepte dinero
+a una reforma sanitaria
+inferimos que no ganan, pero eso no puede ser por asociación, tiene que ser por anterior
+a su pensamiento lógico. Y si así como la máquina de von Neumann, es el modelo natural
+de la concepción racionalista, la radio-conexionista ofrece un modo de realizar la concepción espírita,
+que es lo que vamos a ver bien en el caso que viene. Bueno acá un poco, pero básicamente
+tenemos dos campas de nodos interconectados, con eso igual vamos a ver los detalles de
+y
+qué hacen bien
+son buenos integrantes preparando información y trayendo patrones
+básicamente no son buenos, son muy buenos
+y son las operaciones que los empiristas consideran
+constituidas de la vida mental
+si la vida mental solamente constituye
+traer patrones, preparar información, integrar
+listo, y es la peada
+la ecuación
+entonces, una razón que se escapa de atrás
+sensibles, cualidades sensoriales adquiere experiencias entre comillas, se vuelve sensible
+a patrones concurrentes y produce una salida distintiva ante cada uno. Esas salidas pueden
+funcionar en conceptos construidos por su situación y abstención, o para tendrías
+sensoriales y son valiosas como poderos de memoria, de algunos tipos procesos de método
+perceptivo y de algunos tipos de procesos de método perceptivo. Sin embargo, sigue
+el levantamiento, porque vamos a ver también la carta de John que le van a escribir y otros
+que siguen bataleando, si el coleccionismo puede dar una explicación realmente exhaustiva
+al pensamiento, o si es independientemente incapaz de modelarlo que depende de la estructura
+composicional. Hoy por hoy parece ser que los mejores modelos tienen las dos cosas,
+necesitan las dos. Pero lo que pasa y lo que nos revolucionó fue que esto de luego empezó
+a dar resultados sorprendentes. Pero bueno, corto acá con la lucha ya, y vemos la cosa
+que viene el texto de José y les mando ya a ver la historia de José.

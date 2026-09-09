@@ -75,6 +75,10 @@ TPs: [`tps/README.md`](tps/README.md). Notas: [`CALIFICACIONES.md`](CALIFICACION
 
 [`super_guia/README.md`](super_guia/README.md) organiza los 10 núcleos del programa oficial como banco exhaustivo de preguntas de examen y respuestas trazables a bibliografía, resúmenes y clases. Los exámenes de ejemplo calibran la forma de las consignas sin funcionar como fuente doctrinal. Cada consigna admite respuesta oral: se transcribe, se evalúa con la rúbrica estricta de [`prompts/study_questions.json`](prompts/study_questions.json) y se registra en PROGRESO como Nivel parcial. Los prompts independientes y versionados están en [`prompts/super_guia.json`](prompts/super_guia.json).
 
+## Lecturas por parcial
+
+Cada página de parcial permite abrir los materiales y elegir **Por leer → Iniciado → Leído → Aprendido → Incorporado**, además de criticidad **★★★ / ★★ / ★** (inicialmente sin marcar). Son estados personales, no evaluaciones automáticas. La tecla `'` abre los bookmarks de la materia; HOME y popup permiten quitarlos sin borrar el documento. [Persistencia y mantenimiento](../uba-filo-base/docs/agent-contratos/lecturas-parcial.md).
+
 ## Bibliografía
 
 Listado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
@@ -103,12 +107,18 @@ Raíz: [`resumenes/`](resumenes/). Perfil **filosofía**. Contrato: [`../uba-fil
 ## Apuntes de clase
 
 Índice: [`cursada/README.md`](cursada/README.md).  
-Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` desgrabado, `.md` apunte, `.mp4` lecture, opcional `notas.md` + `assets/`). Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md). Preferir `sk transcribe` / `sk lecture`.
+Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/`: audio, `.txt` desgrabado, `.md` apunte, `notas.md` corto y lecture `.mp4` con `.vtt` homónimo verificado cuando corresponda; `assets/` es opcional. Las partes de una misma grabación se unen antes de transcribir y se indexan como una única clase, conservando originales y procedencia. Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md). Preferir `sk transcribe` / `sk lecture`.
 
 Formato: `cursada/teorico|practico/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4}` · notas: `…/notas.md`.
+
+Para lectures de clase: [`prompts/LECTURE_PROMPT.md`](prompts/LECTURE_PROMPT.md), aplicado con `--prompt` sobre el apunte revisado. La duración real y los subtítulos se verifican antes de dar el video por terminado.
 
 | Fecha | Tipo | Tema | Archivo |
 | --- | --- | --- | --- |
 | 2026-08-05 | Teórico | Práctica filosófica, gesto, comunes; *Ion* (téchne / inspiración) | [cursada/teorico/2026-08-05/…](cursada/teorico/2026-08-05/teorico_practica_filosofica_gesto_ion.md) · [resumen *Ion*](resumenes/platon_i_gredos/platon_ion.md) |
 | 2026-08-10 | Práctico (Zeller) | ¿Pueden pensar las máquinas? (Turing / test de Turing) | [apunte](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.md) · [lecture mp4](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.mp4) · [txt](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.txt) |
 | 2026-08-24 | Práctico (Zeller) | Crítica de Searle al funcionalismo (habitación china) | [apunte](cursada/practico/2026-08-24/practico_searle_habitacion_china.md) · [txt](cursada/practico/2026-08-24/practico_searle_habitacion_china.txt) · [notas](cursada/practico/2026-08-24/notas.md) |
+
+## Bibliografía del Campus — actualización 08/09/2026
+
+Cotejadas las carpetas de teóricos y las dos partes del práctico de lunes. Todo el material bibliográfico inventariado se considera obligatorio por indicación del estudiante, conservando recortes e instancias de evaluación. Nuevas copias PDF + MD y diferencias de edición en [BIBLIOGRAFIA](BIBLIOGRAFIA.md); [informe de control](administracion/auditorias/2026-09-08-campus-bibliografia.md). Flujo repetible: [prompt de incorporación](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md). Los conceptos, audios y Super Guía existentes no se regeneran automáticamente al incorporar fuentes.

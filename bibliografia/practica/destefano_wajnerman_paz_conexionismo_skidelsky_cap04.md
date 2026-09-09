@@ -84,7 +84,7 @@ adquisición verbal que se ha observado en los niños, es decir que reprodujo el
 
 Sin embargo, Pinker y Prince (1988) han remarcado las limitaciones de este modelo conexionista. Han ofrecido críticas metodológicas, sosteniendo que en el periodo de entrenamiento la red fue expuesta mayormente a verbos regulares. También han ofrecido críticas conceptuales relativas a la dificultad que tienen las redes neuronales para extraer las reglas generales que rigen la adquisición de formas verbales pasadas. Frente a esto, Rumelhart y McClelland sostienen que la actividad de la red conexionista que proponen sigue las reglas generales de adquisición verbal aun cuando dichas reglas no se representen de manera explícita en ninguna parte del mecanismo.
 
-# *4.1.2. Cuestionesfilosóficas sobre las redes conexionistas*
+# *4.1.2. Cuestiones filosóficas sobre las redes conexionistas*
 
 ## 4.1.2.1. Representaciones y procesos en una red conexionista
 

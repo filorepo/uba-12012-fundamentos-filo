@@ -2,6 +2,8 @@
 
 Instrucciones mínimas para agentes que operan en este repositorio.
 
+**Listas de lectura por parcial:** seguir [contrato de lecturas](../uba-filo-base/docs/agent-contratos/lecturas-parcial.md) y el prompt compartido `uba-filo-base/prompts/READING_LIST_PROMPT.md`. Catálogo en `examenes/<instancia>/lecturas.json`; estados/criticidad personales en `.meta/reading_progress.json`. Preservar rangos, grupos, faltantes y progreso; no inferir aprendizaje ni alcance. Bookmarks: tecla `'`, quitar en HOME/popup sin borrar documentos.
+
 ## Qué es este repo
 
 Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, código 12012, cátedra Lucero). Espacio de trabajo del estudiante; no reemplaza el campus ni el programa oficial.
@@ -64,6 +66,8 @@ Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, códig
 - Naming: `<tipo>_<tema>.{txt,md,mp4,vtt}` (la fecha va en la carpeta).
 - Por clase: `cursada/<tipo>/<YYYY-MM-DD>/` (`.txt` crudo, `.md` apunte, `.mp4` lecture y `.vtt` homónimo).
 - Skill: `sk-transcribe` / `sk-lecture`.
+- Lecture desde el apunte final: `sk lecture <apunte.md> --target-minutes 35 --prompt prompts/LECTURE_PROMPT.md`. El override local acota la narración y preserva distinciones y cautelas; verificar duración real y subtítulos, no sólo el objetivo declarado.
+- **Grabaciones en partes:** si pertenecen a la misma fecha/tipo, son una única clase. Unir en orden antes de transcribir, conservar originales y verificar duración; generar un audio canónico y un único conjunto de artefactos. Registrar partes/duraciones en `notas.md` e indexar sólo el audio unido. Seguir el contrato compartido de apuntes, sección «Grabaciones cortadas».
 - **Política editorial por defecto:** el apunte debe ser una **desgrabación académica depurada**, no un resumen breve. Conservar el orden pedagógico, los razonamientos, ejemplos, preguntas y precisiones relevantes; limpiar solo muletillas, silencios, falsos comienzos, repeticiones mecánicas e información ajena a la clase. El detalle y la extensión son proporcionales a la transcripción.
 
 ## Convenciones
@@ -86,7 +90,7 @@ cursada/<tipo>/<YYYY-MM-DD>/
 - En apuntes y notas cortas: **tablas** para mapas/relaciones; **no Mermaid** (Cursor preview no lo renderiza). Ver `prompts/TRANSCRIPT_PROMPT.md`.
 - En resúmenes-bib: si aporta, embeber imagen pedagógica en `resumenes/<stem>/assets/` (o Commons estable) + caption; ver contrato `resumenes-bib.md`.
 - PDFs de bibliografía **solo** en `bibliografia/` con layout target: `practica/` · `teorico/unidad_N/` · `teorico/campus/` (esta materia no usa `teorico-practico/`). Actualizar [`bibliografia/README.md`](bibliografia/README.md) y [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md). No hay `cursada/teorico/material/`.
-- **`bibliografia/` = fuentes originales.** Excepción: `sk ocr` deja `libro.md` **al lado** de `libro.pdf`; imágenes en `.assets/<stem>/`. `sk summary` / `say` / `lecture` van en `resumenes/<stem>/`. Al citar una fuente con OCR: PDF + MD (`<a class="ocr-md">` + `assets/ai-sparkle.svg`).
+- **`bibliografia/` = fuentes originales.** Excepción: `sk ocr` deja `libro.md` **al lado** de `libro.pdf`; imágenes en `.assets/<stem>/`. `sk summary` / `say` / `lecture` van en `resumenes/<stem>/`. Al citar una fuente con OCR: enlaces normales a PDF + MD; el viewer deriva los iconos vectoriales por extensión. No insertar `ai-sparkle.svg`.
 - Al cambiar cronogramas PDF: actualizar [`CRONOGRAMA.md`](CRONOGRAMA.md).
 - En bibliografía, distinguir: **obligatoria**, **complementaria**, **materiales complementarios** (audiovisuales/literarios). Marcar con `*` los ítems de prácticos según el programa.
 - Links **(externo)**: `bibliografia/{practica,teorico}/externos/<autor>/` (MD + `.assets/<stem>/`). No usar paths absolutos `/Users/…`.
@@ -102,7 +106,14 @@ cursada/<tipo>/<YYYY-MM-DD>/
 - **Fichas de clase (viewer HOME):** si la cátedra entrega fichas, `bibliografia/` con stem `ficha_de_clase_<slug>` (PDF + OCR MD) y `- Ficha de clase: …` en [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md). El HOME las lista después de Exámenes solo si hay alguna.
 - **EJERCICIOS (viewer):** sección opt-in. Allowlist: `EJERCICIOS_REPOS` en `uba-filo-base/viewer/static/app.js` (hoy: Lógica 12005). Esta materia **no** está en la lista: no crear `ejercicios/` ni agregar el atajo salvo pedido.
 
-## Qué no hacer
+## Incorporaciones del Campus y Drive
+
+- Seguir [prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md). Alcance: teóricos (sección 6 y sus materiales enlazados) y práctico de lunes, Zeller (sección 4). Recorrer todas las partes/unidades y resolver shortcuts de Drive.
+- Por instrucción del estudiante del 08/09/2026, toda bibliografía del inventario de esas fuentes se considera obligatoria; respetar recortes y no inferir el parcial por el solo hecho de estar publicada. Clasificaciones antiguas «complementaria» no anulan esta indicación. No extender a materiales de otras comisiones.
+- Comparar hashes y revisar visualmente versiones distintas: el PDF recortado de Searle no sustituye al original Campus completo. Preservar MD anotados; preferir nuevas copias canónicas sin sobrescribirlos. Cada PDF incorporado requiere MD, QA y referencias. Usar links PDF/MD normales: el viewer deriva iconos vectoriales, no insertar ai-sparkle.svg.
+- Registrar auditoría y faltantes en administracion/auditorias y TODO. Base de comparación: [cotejo 08/09/2026](administracion/auditorias/2026-09-08-campus-bibliografia.md). No regenerar derivados incidentalmente.
+
+## Prohibiciones
 
 - No borrar PDFs de `bibliografia/` ni el programa sin pedido explícito.
 - No borrar `.meta/` (anotaciones del viewer) sin pedido explícito.

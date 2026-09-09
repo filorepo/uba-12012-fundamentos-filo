@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "title": "FUENTE: Los aparatos de computación y la inteligencia — Turing",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "group": "Prácticos de los lunes — primer parcial"
+    },
+    {
+      "title": "SECUNDARIA: Turing Test — Stanford Encyclopedia of Philosophy, primera parte traducida",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.md",
+      "group": "Prácticos de los lunes — primer parcial"
+    },
+    {
+      "title": "FUENTE: Mentes y cerebros sin programas — Searle, copia completa del Campus",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md",
+      "group": "Prácticos de los lunes — primer parcial"
+    },
+    {
+      "title": "SECUNDARIA: Turing Test — Stanford Encyclopedia of Philosophy, segunda parte trabajada en clase; enlace al texto completo en inglés",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_english.md",
+      "group": "Prácticos de los lunes — primer parcial"
+    },
+    {
+      "title": "FUENTE: Can Machines Think? — Dennett",
+      "path": "bibliografia/practica/dennett_can_machines_think.md",
+      "group": "Prácticos de los lunes — primer parcial"
+    },
+    {
+      "title": "FUENTE: Thinking — Louise Antony, traducción de M. Zeller",
+      "path": "bibliografia/practica/antony_thinking_traduccion.md",
+      "group": "Prácticos de los lunes — primer parcial"
+    },
+    {
+      "title": "SECUNDARIA: Conexionismo y sistemas dinámicos — Destéfano y Wajnerman Paz, capítulo 4 del volumen de Skidelsky",
+      "path": "bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.md",
+      "group": "Prácticos de los lunes — primer parcial"
+    },
+    {
+      "title": "FUENTE: Gödel, Escher, Bach — Hofstadter, capítulo XII",
+      "path": "bibliografia/practica/hofstadter_godel_escher_bach_cap_xii.md",
+      "group": "Prácticos de los lunes — primer parcial"
+    },
+    {
+      "title": "FUENTE: Ion — Platón",
+      "path": "bibliografia/teorico/unidad_1/platon_ion.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "SECUNDARIA: El nacimiento de la filosofía — Giorgio Colli, material de la clase del 05/08",
+      "path": "bibliografia/teorico/campus/colli_el_nacimiento_de_la_filosofia.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "SECUNDARIA: Introductory Notes on an Ecology of Practices — Isabelle Stengers, material de la clase del 05/08",
+      "path": "bibliografia/teorico/campus/stengers_an_ecology_of_practices.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "SECUNDARIA: La palabra y la ciudad — Spangenberg y Livov, introducción",
+      "path": "bibliografia/teorico/campus/la_palabra_y_la_ciudad_intro.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "FUENTE: Fedro — Platón, 244a–252a y 274c–279c",
+      "path": "bibliografia/teorico/unidad_1/platon_fedro.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "FUENTE: República — Platón, libro VII",
+      "path": "bibliografia/teorico/unidad_1/platon_republica_libro_vii.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "SECUNDARIA: La farmacia de Platón — Derrida, pp. 92–110 como recorte obligatorio del programa",
+      "path": "bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "FUENTE: ¿Qué es la filosofía? — Deleuze y Guattari, capítulo 1: «¿Qué es un concepto?»",
+      "path": "bibliografia/teorico/unidad_1/deleuze_guattari_que_es_la_filosofia.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "FUENTE: ¿Qué es un acto de creación? — Deleuze. Pendiente: no hay copia local disponible.",
+      "path": null,
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "FUENTE: Tecnologías del yo — Foucault, pp. 45–94",
+      "path": "bibliografia/teorico/unidad_1/foucault_tecnologias_del_yo_y_otros_textos_afines.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "FUENTE: Posdata sobre las sociedades de control — Deleuze",
+      "path": "bibliografia/teorico/unidad_1/deleuze_postdata_sobre_las_sociedades_de_control.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "FUENTE: Los monstruos más fríos — Schwarzböck, selección indicada por la cátedra; el archivo contiene el libro completo",
+      "path": "bibliografia/teorico/unidad_1/schwarzbock_los_monstruos_mas_frios.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "FUENTE: Banquete — Platón. Copia disponible en Diálogos III, Gredos; no es la traducción Mársico/Miluno indicada en el cronograma",
+      "path": "bibliografia/teorico/unidad_2/platon_dialogos_iii_fedon_banquete_fedro_gredos.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "FUENTE: Fenomenología del espíritu — Hegel, autoconciencia, señorío y servidumbre; pp. 117–121 de la edición FCE según el cronograma",
+      "path": "bibliografia/teorico/unidad_2/hegel_fenomenologia_del_espiritu.md",
+      "group": "Teóricos — lecturas del cronograma hasta septiembre"
+    },
+    {
+      "title": "APUNTE: Para leer a Platón — Forciniti",
+      "path": "bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.md",
+      "group": "Otros materiales de la primera unidad"
+    },
+    {
+      "title": "FUENTE: El hígado de Prometeo — Stiegler, en La técnica y el tiempo I, segunda parte, capítulo 1, pp. 271–300",
+      "path": "bibliografia/teorico/campus/stiegler_la_tecnica_y_el_tiempo_i.md",
+      "group": "Otros materiales de la primera unidad"
+    },
+    {
+      "title": "FUENTE: Lascaux o el nacimiento del arte — Bataille, pp. 17–54",
+      "path": "bibliografia/teorico/campus/bataille_lascaux_o_el_nacimiento_del_arte.md",
+      "group": "Otros materiales de la primera unidad"
+    },
+    {
+      "title": "FUENTE: Tristes por diseño: las redes sociales como ideología — Lovink, selección del Campus",
+      "path": "bibliografia/teorico/unidad_1/lovink_tristes_por_diseno.md",
+      "group": "Otros materiales de la primera unidad"
+    }
+  ],
+  "note": "El 28/09 corresponde a prácticos de los lunes. Teóricos y otros materiales se conservan separados: no implican inclusión automática en ese parcial. Respetar los recortes indicados; las páginas de edición no siempre coinciden con páginas OCR."
+}
+
