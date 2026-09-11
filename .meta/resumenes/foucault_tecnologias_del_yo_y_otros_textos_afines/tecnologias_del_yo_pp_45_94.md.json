@@ -10,6 +10,466 @@
       "suffix": " El texto propone desplazar la pregunta ",
       "created": "2026-08-27T02:46:37.479Z",
       "updated": "2026-08-27T02:46:37.479Z"
+    },
+    {
+      "id": "afc63746-a046-4201-b781-7673fd723bd2",
+      "type": "concept",
+      "quote": "Fuente: Fragmento completo (MD).Cursada: README FundamentosBibliografíaCronogramaprograma 2026.Siguiente: ../../CRONOGRAMA.md",
+      "source_quote": "Fuente: Fragmento completo (MD).\nCursada: README Fundamentos · Bibliografía · Cronograma · programa 2026.\nSiguiente: ../../CRONOGRAMA.md",
+      "prefix": "del yo y otros textos afines, fragmento\n",
+      "suffix": "\nObjetivo — pregunta que orienta el frag",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "El fragmento indica la fuente completa y su vinculación curricular con la cursada y el cronograma del programa 2026. Sirve como referencia documental para ubicar el texto dentro del material de estudio."
+    },
+    {
+      "id": "810e127c-f610-4bf4-9507-395b007a8e11",
+      "type": "concept",
+      "quote": "Objetivo — pregunta que orienta el fragmento¿Cómo se constituyen históricamente los modos de verdad sobre el sujeto y qué prácticas, saberes y relaciones de poder hacen posible que «el hombre» aparezca como objeto y como sujeto? El texto propone desplazar la pregunta desde la búsqueda de fundamentos trascendentales hacia una investigación histórica de prácticas —arqueológicas y genealógicas— que muestre cómo las tecnologías del yo, la pastoralidad y las racionalidades estatales producen formas de subjetividad y modos de gobierno.",
+      "source_quote": "Objetivo — pregunta que orienta el fragmento\n¿Cómo se constituyen históricamente los modos de verdad sobre el sujeto y qué prácticas, saberes y relaciones de poder hacen posible que «el hombre» aparezca como objeto y como sujeto? El texto propone desplazar la pregunta desde la búsqueda de fundamentos trascendentales hacia una investigación histórica de prácticas —arqueológicas y genealógicas— que muestre cómo las tecnologías del yo, la pastoralidad y las racionalidades estatales producen formas de subjetividad y modos de gobierno.",
+      "prefix": "ma 2026.\nSiguiente: ../../CRONOGRAMA.md\n",
+      "suffix": "\nFrase‑síntesis (examen)\nFoucault propon",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Pregunta cómo se constituyen históricamente los modos de verdad sobre el sujeto y qué prácticas, saberes y relaciones de poder permiten que «el hombre» aparezca como objeto y sujeto cognoscible. Plantea desplazar la búsqueda de fundamentos trascendentales hacia una investigación histórica (arqueológica y genealógica) de prácticas como las tecnologías del yo, la pastoralidad y las racionalidades estatales que producen formas de subjetividad y modos de gobierno."
+    },
+    {
+      "id": "923c117b-32bb-44cd-baa0-37f4c269f737",
+      "type": "concept",
+      "quote": "Frase‑síntesis (examen)Foucault propone una ontología histórica de nosotros mismos: la constitución del sujeto es el efecto de juegos de verdad, relaciones de poder y técnicas prácticas (las «tecnologías del yo»), cuyos arreglos históricos —pastoralidad, confesión, policía/razón de Estado— hacen posible la aparición del «hombre» como entidad cognoscible y gobernable.",
+      "source_quote": "Frase‑síntesis (examen)\nFoucault propone una ontología histórica de nosotros mismos: la constitución del sujeto es el efecto de juegos de verdad, relaciones de poder y técnicas prácticas (las «tecnologías del yo»), cuyos arreglos históricos —pastoralidad, confesión, policía/razón de Estado— hacen posible la aparición del «hombre» como entidad cognoscible y gobernable.",
+      "prefix": "as de subjetividad y modos de gobierno.\n",
+      "suffix": "\nPrioridad para aprobar — qué retener y ",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Foucault propone una ontología histórica de nosotros mismos según la cual el sujeto es efecto de juegos de verdad, relaciones de poder y técnicas prácticas (las «tecnologías del yo»). Añade que arreglos históricos como la pastoralidad, la confesión y la policía/razón de Estado hacen posible la aparición del «hombre» como entidad cognoscible y gobernable."
+    },
+    {
+      "id": "13c17d8a-08fd-40eb-b52b-8afd228a0b5f",
+      "type": "concept",
+      "quote": "Prioridad para aprobar — qué retener y por qué (tabla)",
+      "source_quote": "Prioridad para aprobar — qué retener y por qué (tabla)",
+      "prefix": " como entidad cognoscible y gobernable.\n",
+      "suffix": "\n\n\n\nConcepto / tramo\n¿Por qué es central",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "La indicación remite a una priorización de contenidos para aprobar, sintetizando qué retener del fragmento y por qué. La forma sugiere una presentación sistemática (tabla) de esos elementos esenciales."
+    },
+    {
+      "id": "965eb7c3-dbd1-46b3-aa7e-a53e906216fc",
+      "type": "concept",
+      "quote": "Recorrido — desarrollo organizado por movimientos conceptuales",
+      "source_quote": "Recorrido — desarrollo organizado por movimientos conceptuales",
+      "prefix": "a/exagoreusis, renuncia y dirección.\n\n\n\n",
+      "suffix": "\nDe la periodización a la unidad del pro",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "El desarrollo del fragmento está organizado por movimientos conceptuales que articulan periodización, métodos y temas centrales. Esa estructura guía la exposición desde la descripción de discursos hasta la explicación histórica de prácticas y efectos de poder."
+    },
+    {
+      "id": "20f46621-bbf8-4de4-b0ed-412a6639231e",
+      "type": "concept",
+      "quote": "El fragmento comienza problematizando la clasificación común de la obra de Foucault en etapas separadas (arqueología, genealogía, tecnologías del yo). Lejos de ser un progreso lineal, esas categorías son herramientas que se entrelazan: la arqueología define niveles de análisis (cómo funcionan los discursos y sus reglas), la genealogía introduce la explicación histórica de por qué ciertos regímenes aparecen y se estabilizan (incorporando la noción de poder), y el interés por las tecnologías de la subjetividad desplaza el foco hacia las prácticas por las que los sujetos se constituyen. Foucault reclama, por tanto, una lectura que reconozca continuidad problemática: los mismos objetos (por ejemplo, la locura o la sexualidad) reaparecen en distintos registros que exigen describir y explicar conjuntamente.",
+      "source_quote": "El fragmento comienza problematizando la clasificación común de la obra de Foucault en etapas separadas (arqueología, genealogía, tecnologías del yo). Lejos de ser un progreso lineal, esas categorías son herramientas que se entrelazan: la arqueología define niveles de análisis (cómo funcionan los discursos y sus reglas), la genealogía introduce la explicación histórica de por qué ciertos regímenes aparecen y se estabilizan (incorporando la noción de poder), y el interés por las tecnologías de la subjetividad desplaza el foco hacia las prácticas por las que los sujetos se constituyen. Foucault reclama, por tanto, una lectura que reconozca continuidad problemática: los mismos objetos (por ejemplo, la locura o la sexualidad) reaparecen en distintos registros que exigen describir y explicar conjuntamente.",
+      "prefix": "n a la unidad del proyecto foucaultiano\n",
+      "suffix": "\nArqueología y genealogía: descripción, ",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "El texto cuestiona la periodización lineal de la obra de Foucault y sostiene que arqueología, genealogía y el estudio de las tecnologías del yo son herramientas entrelazadas y complementarias. Explica que la arqueología fija niveles de análisis de los discursos, la genealogía aporta la explicación histórica y de poder, y el estudio de las tecnologías desplaza el foco a las prácticas que constituyen sujetos, de modo que los mismos objetos reaparecen en registros que deben describirse y explicarse conjuntamente."
+    },
+    {
+      "id": "d7c46d42-350d-4b39-b8dc-11bafe7e52ce",
+      "type": "concept",
+      "quote": "La arqueología se ocupa de los discursos como acontecimientos ligados por reglas de enunciación; su esfuerzo es dejar de lado explicaciones trascendentales o psicológicas y mapear las condiciones internas de aparición de los enunciados. La genealogía, retomando una inspiración nietzscheana, no sustituye esta descripción sino que la completa: pregunta por las contingencias, las luchas, los efectos de poder y las prácticas que hacen posible que ciertos enunciados sean aceptados como verdaderos. El texto insiste en que la genealogía no cancela la arqueología: más bien la toma como dominio —es decir, explica el estatuto de aquello que la arqueología ha mostrado como regla de juego discursiva.",
+      "source_quote": "La arqueología se ocupa de los discursos como acontecimientos ligados por reglas de enunciación; su esfuerzo es dejar de lado explicaciones trascendentales o psicológicas y mapear las condiciones internas de aparición de los enunciados. La genealogía, retomando una inspiración nietzscheana, no sustituye esta descripción sino que la completa: pregunta por las contingencias, las luchas, los efectos de poder y las prácticas que hacen posible que ciertos enunciados sean aceptados como verdaderos. El texto insiste en que la genealogía no cancela la arqueología: más bien la toma como dominio —es decir, explica el estatuto de aquello que la arqueología ha mostrado como regla de juego discursiva.",
+      "prefix": "cripción, explicación y su articulación\n",
+      "suffix": "\nOntología histórica de nosotros mismos:",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "La arqueología describe los discursos como acontecimientos vinculados por reglas de enunciación y evita explicaciones trascendentales o psicológicas para mapear sus condiciones internas. La genealogía (inspirada en Nietzsche) no sustituye esa descripción sino que la complementa al investigar contingencias, luchas y efectos de poder, y toma la arqueología como dominio cuya situación histórica debe explicarse."
+    },
+    {
+      "id": "d5236655-46f3-47d9-8c43-706b1a01673d",
+      "type": "concept",
+      "quote": "Tomando las herramientas anteriores, Foucault plantea una tarea: una ontología histórica del presente que pregunte «qué nos pasa» aquí y ahora. Esa indagación no es puramente descriptiva: tiene una finalidad normativo‑política —la creación de libertad— que pasa por cuestionar los modos en que la verdad y el poder producen sujetos. Importa reconstruir no sólo qué se afirma sobre el sujeto, sino mediante qué prácticas (instituciones, saberes, técnicas) se lo convierte en objeto de conocimiento y en objetivo de gobierno.",
+      "source_quote": "Tomando las herramientas anteriores, Foucault plantea una tarea: una ontología histórica del presente que pregunte «qué nos pasa» aquí y ahora. Esa indagación no es puramente descriptiva: tiene una finalidad normativo‑política —la creación de libertad— que pasa por cuestionar los modos en que la verdad y el poder producen sujetos. Importa reconstruir no sólo qué se afirma sobre el sujeto, sino mediante qué prácticas (instituciones, saberes, técnicas) se lo convierte en objeto de conocimiento y en objetivo de gobierno.",
+      "prefix": "sotros mismos: propósito político‑ético\n",
+      "suffix": "\nTecnologías del yo: definición y tipolo",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Con esas herramientas Foucault plantea una ontología histórica del presente que investiga «qué nos pasa» y que tiene una finalidad normativo‑política orientada a la creación de libertad. Señala que importa reconstruir no solo qué se afirma sobre el sujeto sino mediante qué prácticas, instituciones y saberes se lo convierte en objeto de conocimiento y en objetivo de gobierno."
+    },
+    {
+      "id": "2bde1058-5d85-4e40-b9e1-264eef3fdb87",
+      "type": "concept",
+      "quote": "Las tecnologías del yo son las operaciones por las cuales los individuos actúan sobre su cuerpo, su alma y su conducta para transformarse y alcanzar fines (pureza, sabiduría, felicidad, poder). Foucault inserta estas tecnologías en una matriz mayor de cuatro tipos: tecnologías de producción, de signos, de poder y del yo. Conceptualmente deben distinguirse, pero históricamente operan entrelazadas. Lo decisivo es atender a cómo entran en la historia: como prácticas dispersas, como institucionalizaciones (policía, confesión, escuelas) o como saberes científicos (psicología, medicina) que reformulan su sentido.",
+      "source_quote": "Las tecnologías del yo son las operaciones por las cuales los individuos actúan sobre su cuerpo, su alma y su conducta para transformarse y alcanzar fines (pureza, sabiduría, felicidad, poder). Foucault inserta estas tecnologías en una matriz mayor de cuatro tipos: tecnologías de producción, de signos, de poder y del yo. Conceptualmente deben distinguirse, pero históricamente operan entrelazadas. Lo decisivo es atender a cómo entran en la historia: como prácticas dispersas, como institucionalizaciones (policía, confesión, escuelas) o como saberes científicos (psicología, medicina) que reformulan su sentido.",
+      "prefix": "l yo: definición y tipología operatoria\n",
+      "suffix": "\nCuidado de sí y hermenéutica del yo en ",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Las tecnologías del yo son operaciones mediante las cuales los individuos actúan sobre su cuerpo, alma y conducta para transformarse y alcanzar fines como pureza, sabiduría o felicidad. Se insertan en una matriz de cuatro tipos (tecnologías de producción, de signos, de poder y del yo) que son conceptualmente distinguibles pero históricamente entrelazadas, y hay que atender a cómo ingresan en la historia ya sea como prácticas dispersas, institucionalizaciones o saberes científicos que reformulan su sentido."
+    },
+    {
+      "id": "cc9eb4f2-0526-4544-a648-d99c4c154280",
+      "type": "concept",
+      "quote": "Para rastrear la hermenéutica de sí, el texto examina la máxima délfica «gnothi sauton» y la noción de epimelēsthai (ocuparse de sí). En Platón el conocerse antecede y legitima el cuidado; más tarde, en el helenismo y la cultura grecorromana, el cuidado se universaliza y adquiere modalidades institucionales y ascéticas: prácticas de retiro, escritura personal, examen nocturno, disciplina corporal. Foucault enfatiza que «ocuparse de sí» no es mero auto‑interés sino un conjunto de técnicas (melete, gymnasia) orientadas a formar la vida y preparar al sujeto ante la fortuna y la muerte.",
+      "source_quote": "Para rastrear la hermenéutica de sí, el texto examina la máxima délfica «gnothi sauton» y la noción de epimelēsthai (ocuparse de sí). En Platón el conocerse antecede y legitima el cuidado; más tarde, en el helenismo y la cultura grecorromana, el cuidado se universaliza y adquiere modalidades institucionales y ascéticas: prácticas de retiro, escritura personal, examen nocturno, disciplina corporal. Foucault enfatiza que «ocuparse de sí» no es mero auto‑interés sino un conjunto de técnicas (melete, gymnasia) orientadas a formar la vida y preparar al sujeto ante la fortuna y la muerte.",
+      "prefix": " y hermenéutica del yo en la Antigüedad\n",
+      "suffix": "\nAskēsis estoica y examen: melete y gymn",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Para rastrear la hermenéutica del sí el texto examina la máxima délfica (gnothi sauton) y la noción de ocuparse de sí (epimelēsthai), mostrando que en Platón el conocimiento de uno precede y legitima el cuidado. En el helenismo y la cultura grecorromana ese cuidado se universaliza y se institucionaliza en prácticas ascéticas, escritura personal y examen nocturno, y Foucault enfatiza que «ocuparse de sí» implica técnicas (melete, gymnasia) orientadas a formar la vida y preparar al sujeto ante la fortuna y la muerte."
+    },
+    {
+      "id": "59e693bc-a5f7-4771-a483-465caccd930c",
+      "type": "concept",
+      "quote": "El tratamiento de la askēsis muestra la ambivalencia entre meditación (melete) y entrenamiento (gymnasia): la primera prepara internamente la asimilación de los logoi (enseñanzas normativas), la segunda pone a prueba esa asimilación en privaciones y ejercicios prácticos (praemeditatio malorum, ejercicios de resistencia). El examen consiste en comparar acciones con reglas memorizadas: no siempre es autoacusatorio; en Séneca, por ejemplo, tiene tono administrativo o de gestión de la vida, más que jurídico‑penal.",
+      "source_quote": "El tratamiento de la askēsis muestra la ambivalencia entre meditación (melete) y entrenamiento (gymnasia): la primera prepara internamente la asimilación de los logoi (enseñanzas normativas), la segunda pone a prueba esa asimilación en privaciones y ejercicios prácticos (praemeditatio malorum, ejercicios de resistencia). El examen consiste en comparar acciones con reglas memorizadas: no siempre es autoacusatorio; en Séneca, por ejemplo, tiene tono administrativo o de gestión de la vida, más que jurídico‑penal.",
+      "prefix": "sis estoica y examen: melete y gymnasia\n",
+      "suffix": "\nConfesión cristiana: exomologēsis, exag",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "El tratamiento de la askēsis presenta una ambivalencia entre la meditación (melete), que prepara internamente la asimilación de los logoi, y el entrenamiento (gymnasia), que la pone a prueba mediante privaciones y ejercicios como la praemeditatio malorum y prácticas de resistencia. El examen consiste en comparar las acciones con reglas memorizadas y no siempre es autoacusatorio; en Séneca adopta un tono administrativo o de gestión de la vida más que jurídico‑penal."
+    },
+    {
+      "id": "dea9d268-6614-4f16-b91e-b061947fa994",
+      "type": "concept",
+      "quote": "Con la cristianización, el examen del yo se desplaza hacia la verbalización pública y la obediencia a un director espiritual. La exomologēsis (confesión pública penitencial) y la exagoreusis (verbalización continua en obediencia) articulan una hermenéutica del yo que exige renuncia: la verdad del alma debe revelarse mediante la humillación y la apertura a otro. Foucault destaca la teatralidad y la eficacia ritual de estas prácticas, y cómo su lógica se introduce en instituciones y rituales que hacen del conocimiento íntimo un objeto público y controlable.",
+      "source_quote": "Con la cristianización, el examen del yo se desplaza hacia la verbalización pública y la obediencia a un director espiritual. La exomologēsis (confesión pública penitencial) y la exagoreusis (verbalización continua en obediencia) articulan una hermenéutica del yo que exige renuncia: la verdad del alma debe revelarse mediante la humillación y la apertura a otro. Foucault destaca la teatralidad y la eficacia ritual de estas prácticas, y cómo su lógica se introduce en instituciones y rituales que hacen del conocimiento íntimo un objeto público y controlable.",
+      "prefix": ", exagoreusis y dirección de conciencia\n",
+      "suffix": "\nPoder pastoral: funcionalidad y efectos",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Con la cristianización el examen del yo se desplaza hacia la verbalización pública y la obediencia al director espiritual, de modo que la exomologēsis (confesión pública) y la exagoreusis (verbalización continua) articulan una hermenéutica del yo que exige renuncia y la revelación de la verdad del alma mediante humillación y apertura al otro. Foucault señala la teatralidad y la eficacia ritual de estas prácticas y muestra cómo su lógica se introduce en instituciones y rituales que convierten el conocimiento íntimo en un objeto público y controlable."
+    },
+    {
+      "id": "1a419bce-495d-416a-bf41-de8a6a2dae2c",
+      "type": "concept",
+      "quote": "El motivo del pastor, retomado y transformado por el cristianismo, funda una tecnología de gobierno peculiar: el pastor no solo gobierna masas sino que se responsabiliza por cada oveja, conoce su alma y exige obediencia individualizada. Esa práctica genera una relación de poder continua y penetrante: la dirección de conciencia y el examen son instrumentos para producir sujetos sometidos a un saber‑verdad que vincula obediencia y salvación. Foucault traza cómo ese modelo pastoral se desplaza y deja huellas en la configuración moderna del gobierno.",
+      "source_quote": "El motivo del pastor, retomado y transformado por el cristianismo, funda una tecnología de gobierno peculiar: el pastor no solo gobierna masas sino que se responsabiliza por cada oveja, conoce su alma y exige obediencia individualizada. Esa práctica genera una relación de poder continua y penetrante: la dirección de conciencia y el examen son instrumentos para producir sujetos sometidos a un saber‑verdad que vincula obediencia y salvación. Foucault traza cómo ese modelo pastoral se desplaza y deja huellas en la configuración moderna del gobierno.",
+      "prefix": "oral: funcionalidad y efectos políticos\n",
+      "suffix": "\nPolicía, razón de Estado y gestión de l",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "El motivo del pastor, retomado por el cristianismo, funda una tecnología de gobierno en la que el pastor se responsabiliza por cada oveja, conoce su alma y exige obediencia individualizada. Esa práctica genera una relación de poder continua que, mediante la dirección de conciencia y el examen, produce sujetos sometidos a un saber‑verdad que vincula obediencia y salvación, y Foucault traza cómo ese modelo deja huellas en la configuración moderna del gobierno."
+    },
+    {
+      "id": "5a07d8b5-a738-4f72-8248-9f7f192b83c6",
+      "type": "concept",
+      "quote": "El pasaje dedicado a la «policía» y a la razón de Estado traslada la cuestión al plano de la administración de lo vivo: la Polizei no es solo orden público, sino un conjunto de técnicas para regular salud, morals, abastecimiento, nacimientos, trabajo —objetivos que incrementan la potencia del Estado. En el siglo XVIII la noción de población y el desarrollo de saberes cuantitativos (estadística, aritmética política) consolidan un modo de racionalidad gubernamental que articula individualización (cuidado de vidas) y totalización (potencia estatal).",
+      "source_quote": "El pasaje dedicado a la «policía» y a la razón de Estado traslada la cuestión al plano de la administración de lo vivo: la Polizei no es solo orden público, sino un conjunto de técnicas para regular salud, morals, abastecimiento, nacimientos, trabajo —objetivos que incrementan la potencia del Estado. En el siglo XVIII la noción de población y el desarrollo de saberes cuantitativos (estadística, aritmética política) consolidan un modo de racionalidad gubernamental que articula individualización (cuidado de vidas) y totalización (potencia estatal).",
+      "prefix": "zón de Estado y gestión de la población\n",
+      "suffix": "\nNormalización y la aparición histórica ",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "El tratamiento de la «policía» y de la razón de Estado traslada la cuestión al plano de la administración de lo vivo, entendiendo la Polizei como un conjunto de técnicas para regular la salud, la moral, el abastecimiento, los nacimientos y el trabajo con el fin de incrementar la potencia del Estado. En el siglo XVIII la noción de población y el desarrollo de saberes cuantitativos (estadística, aritmética política) consolidan una racionalidad gubernamental que articula la individualización —cuidado de vidas— con la totalización propia de la potencia estatal."
+    },
+    {
+      "id": "d0290434-2eca-4d65-ab97-ad2ea5907d67",
+      "type": "concept",
+      "quote": "Foucault concluye que el «hombre» como centro del saber moderno es una construcción histórica: disciplinas como la psiquiatría, la medicina, la pedagogía y la criminología contribuyeron a producir un tipo de ser humano normado. La tarea crítica es desnaturalizar esa pretendida universalidad mostrando las prácticas y racionalidades que la sostienen, de modo que sea posible pensar otras formas de libertad fuera de las restricciones institucionales y epistemológicas heredadas.",
+      "source_quote": "Foucault concluye que el «hombre» como centro del saber moderno es una construcción histórica: disciplinas como la psiquiatría, la medicina, la pedagogía y la criminología contribuyeron a producir un tipo de ser humano normado. La tarea crítica es desnaturalizar esa pretendida universalidad mostrando las prácticas y racionalidades que la sostienen, de modo que sea posible pensar otras formas de libertad fuera de las restricciones institucionales y epistemológicas heredadas.",
+      "prefix": "n y la aparición histórica del «hombre»\n",
+      "suffix": "\nMapa conceptual (momento → operación → ",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Foucault concluye que el «hombre» como centro del saber moderno es una construcción histórica producida por disciplinas como la psiquiatría, la medicina, la pedagogía y la criminología que contribuyeron a producir un tipo de ser humano normado. La tarea crítica consiste en desnaturalizar esa pretendida universalidad mostrando las prácticas y racionalidades que la sostienen, para poder pensar otras formas de libertad fuera de las restricciones institucionales y epistemológicas heredadas."
+    },
+    {
+      "id": "f3cff622-9f05-464d-ac29-70d5dacbae19",
+      "type": "concept",
+      "quote": "Mapa conceptual (momento → operación → consecuencia)",
+      "source_quote": "Mapa conceptual (momento → operación → consecuencia)",
+      "prefix": "tucionales y epistemológicas heredadas.\n",
+      "suffix": "\n\n\n\nMomento histórico\nOperación / tecnol",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Se propone un mapa conceptual que ordena momentos, operaciones y consecuencias para mostrar cómo ciertas prácticas producen efectos sobre los sujetos a lo largo del tiempo. El esquema vincula cada etapa del análisis con la operación correspondiente y su consecuencia, facilitando la lectura genealogía de la normalización."
+    },
+    {
+      "id": "ac5afe1e-46b3-4429-a159-500499625a4c",
+      "type": "concept",
+      "quote": "No confundir — distinciones que suelen llevar a errores (tabla)",
+      "source_quote": "No confundir — distinciones que suelen llevar a errores (tabla)",
+      "prefix": "lización y técnicas de subjetivación\n\n\n\n",
+      "suffix": "\n\n\n\nPar a distinguir\nQué son / por qué s",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Se advierte contra las confusiones que suelen surgir entre conceptos afines y se introducen distinciones precisas destinadas a evitar errores interpretativos. La tabla asociada clarifica estas diferencias para prevenir malentendidos metodológicos en el análisis histórico de las prácticas normativas."
+    },
+    {
+      "id": "46286406-236b-463a-9dd5-6e374e869df7",
+      "type": "concept",
+      "quote": "Esquemas argumentales (accesorio)",
+      "source_quote": "Esquemas argumentales (accesorio)",
+      "prefix": "d, puede operar sin coacción directa\n\n\n\n",
+      "suffix": "\n1) Esquema condensado (premisas → concl",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Se incluyen esquemas argumentales de carácter accesorio que organizan las premisas y conclusiones secundarias del análisis principal. Estos diagramas actúan como apoyos heurísticos que permiten seguir el desarrollo argumentativo sin añadir una nueva tesis central."
+    },
+    {
+      "id": "2a3a65c3-5e8e-4ea5-9668-efe821db7da4",
+      "type": "concept",
+      "quote": "Esquema condensado (premisas → conclusión)\n\n\nP1: Las verdades sobre el sujeto no aparecen de forma atemporal; dependen de prácticas discursivas e institucionales.  \nP2: Existen técnicas concretas (askēsis, confesión, policía) que producen conocimientos y disposiciones sobre los individuos.  \nP3: Esas técnicas están organizadas en racionalidades gubernamentales (pastoral, razón de Estado).  \nC: Por tanto, el sujeto moderno («hombre») es una producción histórica y normativa; para liberarse hay que desentrañar esas prácticas y racionalidades.",
+      "source_quote": "1) Esquema condensado (premisas → conclusión)\n- P1: Las verdades sobre el sujeto no aparecen de forma atemporal; dependen de prácticas discursivas e institucionales.\n- P2: Existen técnicas concretas (askēsis, confesión, policía) que producen conocimientos y disposiciones sobre los individuos.\n- P3: Esas técnicas están organizadas en racionalidades gubernamentales (pastoral, razón de Estado).\n- C: Por tanto, el sujeto moderno («hombre») es una producción histórica y normativa; para liberarse hay que desentrañar esas prácticas y racionalidades.",
+      "prefix": "ta\n\n\n\nEsquemas argumentales (accesorio)\n",
+      "suffix": "\n2) Tabla de polaridades (para retener c",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "P1: Las verdades sobre el sujeto no aparecen de forma atemporal, sino que dependen de prácticas discursivas e institucionales. P2 y P3: Existen técnicas concretas (askēsis, confesión, policía) que producen conocimientos y disposiciones sobre los individuos y estas técnicas se organizan en racionalidades gubernamentales (pastoral, razón de Estado); por tanto, el sujeto moderno («hombre») es una producción histórica y normativa cuya liberación exige desentrañar dichas prácticas y racionalidades."
+    },
+    {
+      "id": "e3f4a96f-413d-4084-87de-c4b407c7f3f7",
+      "type": "concept",
+      "quote": "Tabla de polaridades (para retener contrastes)",
+      "source_quote": "2) Tabla de polaridades (para retener contrastes)",
+      "prefix": "trañar esas prácticas y racionalidades.\n",
+      "suffix": "\n\n\n\nPolo A\nPolo B\n\n\n\n\nConócete a ti mism",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Se ofrece una tabla de polaridades diseñada para retener y confrontar los contrastes conceptuales clave del análisis. Este recurso facilita la memorización de oposiciones fundamentales y aclara las relaciones binarias empleadas en la exposición."
+    },
+    {
+      "id": "37eb9580-ecff-4b51-b06d-a9ba9e82a73c",
+      "type": "concept",
+      "quote": "Puente a lo que sigueEl fragmento abre dos direcciones de estudio: (a) la historiografía detallada de prácticas concretas (ej.: diarios espirituales, manuales monásticos, compendios de policía) que permiten reconstruir cómo funcionaban esas tecnologías del yo; (b) una reflexión crítica sobre cómo las racionalidades estudiadas (pastoralidad, policía, razón de Estado) siguen operando en formas contemporáneas —por eso el siguiente paso en la cursada es aplicar estos instrumentos al análisis de instituciones actuales (salud mental, educación, políticas públicas).",
+      "source_quote": "Puente a lo que sigue\nEl fragmento abre dos direcciones de estudio: (a) la historiografía detallada de prácticas concretas (ej.: diarios espirituales, manuales monásticos, compendios de policía) que permiten reconstruir cómo funcionaban esas tecnologías del yo; (b) una reflexión crítica sobre cómo las racionalidades estudiadas (pastoralidad, policía, razón de Estado) siguen operando en formas contemporáneas —por eso el siguiente paso en la cursada es aplicar estos instrumentos al análisis de instituciones actuales (salud mental, educación, políticas públicas).",
+      "prefix": "o individualizante con control moral\n\n\n\n",
+      "suffix": "\nAutotest — preguntas para comprobar com",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "El fragmento abre dos líneas de investigación: una historiográfica detallada de prácticas concretas (diarios espirituales, manuales monásticos, compendios de policía) que permite reconstruir cómo funcionaban esas tecnologías del yo. También plantea una reflexión crítica sobre cómo las racionalidades analizadas (pastoralidad, Polizei, razón de Estado) persisten en formas contemporáneas, de modo que corresponde aplicar esos instrumentos al análisis de instituciones actuales como salud mental, educación y políticas públicas."
+    },
+    {
+      "id": "a04f8c45-411c-47e4-a1f2-c1a266662e0f",
+      "type": "concept",
+      "quote": "Autotest — preguntas para comprobar comprensión (con respuesta orientativa)",
+      "source_quote": "Autotest — preguntas para comprobar comprensión (con respuesta orientativa)",
+      "prefix": "mental, educación, políticas públicas).\n",
+      "suffix": "\n\n\n¿En qué consiste la diferencia metodo",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Se propone un autotest compuesto por preguntas destinadas a comprobar la comprensión del texto. Las respuestas ofrecidas son orientativas y sirven para orientar la lectura de los conceptos centrales."
+    },
+    {
+      "id": "e3319373-c243-4a97-be15-a75edac8bd44",
+      "type": "concept",
+      "quote": "¿En qué consiste la diferencia metodológica entre arqueología y genealogía?  \n\nRespuesta: La arqueología describe reglas de formación de discursos; la genealogía investiga orígenes, luchas y efectos de poder que explican por qué esos discursos emergen.",
+      "source_quote": "¿En qué consiste la diferencia metodológica entre arqueología y genealogía?\n   - Respuesta: La arqueología describe reglas de formación de discursos; la genealogía investiga orígenes, luchas y efectos de poder que explican por qué esos discursos emergen.",
+      "prefix": "mprensión (con respuesta orientativa)\n\n\n",
+      "suffix": "\n\n\n¿Qué son las tecnologías del yo?\n   -",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "La arqueología se encarga de describir las reglas y condiciones que gobiernan la formación de discursos. La genealogía, por su parte, investiga los orígenes concretos, las luchas y los efectos de poder que explican por qué esos discursos emergen."
+    },
+    {
+      "id": "909ac061-27bd-41de-a632-c7311d67a862",
+      "type": "concept",
+      "quote": "¿Qué son las tecnologías del yo?  \n\nRespuesta: Prácticas por las que los sujetos actúan sobre sí mismos (ej.: examen, confesión, escritura) para producir transformaciones y verdades sobre su identidad.",
+      "source_quote": "¿Qué son las tecnologías del yo?\n   - Respuesta: Prácticas por las que los sujetos actúan sobre sí mismos (ej.: examen, confesión, escritura) para producir transformaciones y verdades sobre su identidad.",
+      "prefix": "lican por qué esos discursos emergen.\n\n\n",
+      "suffix": "\n\n\n¿Por qué Foucault presta atención al ",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Las tecnologías del yo son prácticas mediante las cuales los sujetos actúan sobre sí mismos —por ejemplo el examen, la confesión o la escritura— para producir transformaciones y verdades sobre su identidad. Esas prácticas configuran al sujeto y generan formas específicas de autoconocimiento y normatividad."
+    },
+    {
+      "id": "959010d0-cb85-4371-9308-7fb53377332c",
+      "type": "concept",
+      "quote": "¿Por qué Foucault presta atención al pastorado?  \n\nRespuesta: Porque el pastorado articula una forma de gobierno que individualiza y produce sujetos mediante conocimiento y obediencia, antecedente de formas modernas de gobierno de las vidas.",
+      "source_quote": "¿Por qué Foucault presta atención al pastorado?\n   - Respuesta: Porque el pastorado articula una forma de gobierno que individualiza y produce sujetos mediante conocimiento y obediencia, antecedente de formas modernas de gobierno de las vidas.",
+      "prefix": "ciones y verdades sobre su identidad.\n\n\n",
+      "suffix": "\n\n\n¿Cómo cambia la función del examen en",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Foucault focaliza en el pastorado porque articula una forma de gobierno que individualiza y produce sujetos mediante la combinación de saber y exigencia de obediencia. Esa modalidad pastoral funciona como antecedente de técnicas modernas de gobierno de las vidas."
+    },
+    {
+      "id": "31a3162e-7d9c-49f2-8787-c01afdbed562",
+      "type": "concept",
+      "quote": "¿Cómo cambia la función del examen entre estoicismo y cristianismo?  \n\nRespuesta: En el estoicismo funciona como memorización y gestión ética; en el cristianismo se vuelve verbalización pública, sometimiento y técnica de confesión dirigida.",
+      "source_quote": "¿Cómo cambia la función del examen entre estoicismo y cristianismo?\n   - Respuesta: En el estoicismo funciona como memorización y gestión ética; en el cristianismo se vuelve verbalización pública, sometimiento y técnica de confesión dirigida.",
+      "prefix": "as modernas de gobierno de las vidas.\n\n\n",
+      "suffix": "\n\n\n¿Qué es la Polizei según Foucault?\n  ",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "En el estoicismo el examen se practica como ejercicio de memoria y gestión ética personal. En el cristianismo, sin embargo, el examen se convierte en verbalización pública y técnica de confesión orientada al sometimiento."
+    },
+    {
+      "id": "36df1c02-efcf-4f60-874e-9e3c7cf61499",
+      "type": "concept",
+      "quote": "¿Qué es la Polizei según Foucault?  \n\nRespuesta: Una técnica administrativa amplia para regular la vida social (salud, moral, economía) con el fin de aumentar la potencia del Estado.",
+      "source_quote": "¿Qué es la Polizei según Foucault?\n   - Respuesta: Una técnica administrativa amplia para regular la vida social (salud, moral, economía) con el fin de aumentar la potencia del Estado.",
+      "prefix": "ento y técnica de confesión dirigida.\n\n\n",
+      "suffix": "\n\n\n¿Qué significa decir que el «hombre» ",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "La Polizei, según Foucault, es una técnica administrativa amplia destinada a regular aspectos de la vida social como la salud, la moral y la economía. Su propósito es aumentar la potencia del Estado mediante la regulación y el ordenamiento de la población."
+    },
+    {
+      "id": "9f956870-7953-4e25-af78-e1f8533e6ced",
+      "type": "concept",
+      "quote": "¿Qué significa decir que el «hombre» es una construcción histórica?  \n\nRespuesta: Que la categoría de «hombre» surge por prácticas institucionales y discursivas que lo producen como objeto de saber y normatividad, no como dato natural.",
+      "source_quote": "¿Qué significa decir que el «hombre» es una construcción histórica?\n   - Respuesta: Que la categoría de «hombre» surge por prácticas institucionales y discursivas que lo producen como objeto de saber y normatividad, no como dato natural.",
+      "prefix": "n de aumentar la potencia del Estado.\n\n\n",
+      "suffix": "\n\n\nDa un ejemplo de tecnología del yo qu",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Afirmar que el «hombre» es una construcción histórica significa que esa categoría no es un dato natural sino el producto de prácticas institucionales y discursivas que lo constituyen como objeto de saber y de normatividad. En consecuencia, la categoría emerge de procedimientos que la producen, regulan y hacen inteligible."
+    },
+    {
+      "id": "64d0f701-901e-4763-9e13-3e693e619fa8",
+      "type": "concept",
+      "quote": "Da un ejemplo de tecnología del yo que no sea confesión.  \n\nRespuesta: El examen nocturno estoico; la escritura de cartas y diarios; ejercicios de premeditación de males.",
+      "source_quote": "Da un ejemplo de tecnología del yo que no sea confesión.\n   - Respuesta: El examen nocturno estoico; la escritura de cartas y diarios; ejercicios de premeditación de males.",
+      "prefix": "y normatividad, no como dato natural.\n\n\n",
+      "suffix": "\n\n\n¿Qué riesgo interpretativo implica ac",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Ejemplos de tecnologías del yo distintos de la confesión son el examen nocturno estoico, la escritura de cartas y diarios y los ejercicios de premeditación de males. Esos procedimientos permiten a los sujetos practicar la autoobservación y moldear su conducta y autoconocimiento."
+    },
+    {
+      "id": "ef9bc4d5-a398-446b-a2d9-8d5506c8c253",
+      "type": "concept",
+      "quote": "¿Qué riesgo interpretativo implica aceptar la periodización estricta (arqueología → genealogía → tecnologías del yo)?  \n\nRespuesta: Ignorar continuidades y recubrimientos conceptuales entre textos y procedimientos, y privarse de una lectura integrada del proyecto foucaultiano.",
+      "source_quote": "¿Qué riesgo interpretativo implica aceptar la periodización estricta (arqueología → genealogía → tecnologías del yo)?\n   - Respuesta: Ignorar continuidades y recubrimientos conceptuales entre textos y procedimientos, y privarse de una lectura integrada del proyecto foucaultiano.",
+      "prefix": "ejercicios de premeditación de males.\n\n\n",
+      "suffix": "\n\n\nUna página para el examen — síntesis ",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Aceptar una periodización estricta (arqueología → genealogía → tecnologías del yo) conlleva el riesgo de ignorar continuidades y solapamientos conceptuales entre textos y procedimientos. Esa fragmentación puede impedir una lectura integrada y más fiel del proyecto foucaultiano."
+    },
+    {
+      "id": "0b3586ba-21bb-4013-ac7f-a80c6dc589db",
+      "type": "concept",
+      "quote": "Una página para el examen — síntesis rápida (puntos imprescindibles)",
+      "source_quote": "Una página para el examen — síntesis rápida (puntos imprescindibles)",
+      "prefix": " integrada del proyecto foucaultiano.\n\n\n",
+      "suffix": "\n\nMantener la distinción: describir (arq",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Esta página ofrece una síntesis rápida de los puntos imprescindibles sobre «Normalización y la aparición histórica del «hombre»», pensada para el repaso de examen. Resume de forma concentrada las nociones y argumentos clave que conviene dominar sin entrar en desarrollos accesorios."
+    },
+    {
+      "id": "afb3fe91-38de-4273-b1e5-c7f8e8d237d2",
+      "type": "concept",
+      "quote": "Comentario / dudas y vínculo con la cursadaSi querés profundizar un punto concreto (por ejemplo, la comparación detallada entre praxis estoica y práctica monástica, o fuentes primarias sobre Polizeiwissenschaft), consultá las lecturas recomendadas en la bibliografía de la unidad y planteá en el foro de la cursada una consulta puntual. Para orientación de trabajos: preferir análisis de un corpus corto (un diálogo platónico, un pasaje de Séneca, un texto monástico o un manual de policía) y aplicarle la pauta arqueología/genealogía/tecnologías del yo.",
+      "source_quote": "Comentario / dudas y vínculo con la cursada\nSi querés profundizar un punto concreto (por ejemplo, la comparación detallada entre praxis estoica y práctica monástica, o fuentes primarias sobre Polizeiwissenschaft), consultá las lecturas recomendadas en la bibliografía de la unidad y planteá en el foro de la cursada una consulta puntual. Para orientación de trabajos: preferir análisis de un corpus corto (un diálogo platónico, un pasaje de Séneca, un texto monástico o un manual de policía) y aplicarle la pauta arqueología/genealogía/tecnologías del yo.",
+      "prefix": "; manuales de policía del siglo XVIII.\n\n",
+      "suffix": "",
+      "created": "2026-09-09T11:17:15.409Z",
+      "updated": "2026-09-09T11:17:15.409Z",
+      "concept": "Para dudas o profundización sobre puntos concretos (por ejemplo, la comparación detallada entre praxis estoica y práctica monástica o fuentes primarias sobre Polizeiwissenschaft), se recomienda consultar las lecturas indicadas en la bibliografía de la unidad y plantear consultas puntuales en el foro de la cursada. Para la orientación de trabajos conviene elegir un corpus breve (un diálogo platónico, un pasaje de Séneca, un texto monástico o un manual de policía) y analizarlo con la pauta (arqueología/genealogía/tecnologías del yo)."
+    },
+    {
+      "id": "foucault-lecture-highlight-1",
+      "type": "highlight",
+      "quote": "la constitución del sujeto es el efecto de juegos de verdad, relaciones de poder y técnicas prácticas",
+      "prefix": "ontología histórica de nosotros mismos: ",
+      "suffix": " (las «tecnologías del yo»), cuyos arreg",
+      "created": "2026-09-09T11:17:28.341Z",
+      "updated": "2026-09-09T11:17:28.351Z"
+    },
+    {
+      "id": "foucault-lecture-highlight-2",
+      "type": "highlight",
+      "quote": "la genealogía no cancela la arqueología",
+      "prefix": "omo verdaderos. El texto insiste en que ",
+      "suffix": ": más bien la toma como dominio —es deci",
+      "created": "2026-09-09T11:17:28.351Z",
+      "updated": "2026-09-09T11:17:28.351Z"
+    },
+    {
+      "id": "foucault-lecture-highlight-3",
+      "type": "highlight",
+      "quote": "Las tecnologías del yo son las operaciones por las cuales los individuos actúan sobre su cuerpo, su alma y su conducta para transformarse y alcanzar fines",
+      "prefix": "yo: definición y tipología operatoria  \n",
+      "suffix": " (pureza, sabiduría, felicidad, poder). ",
+      "created": "2026-09-09T11:17:28.351Z",
+      "updated": "2026-09-09T11:17:28.351Z"
+    },
+    {
+      "id": "foucault-lecture-highlight-4",
+      "type": "highlight",
+      "quote": "tecnologías de producción, de signos, de poder y del yo",
+      "prefix": "as en una matriz mayor de cuatro tipos: ",
+      "suffix": ". Conceptualmente deben distinguirse, pe",
+      "created": "2026-09-09T11:17:28.351Z",
+      "updated": "2026-09-09T11:17:28.351Z"
+    },
+    {
+      "id": "foucault-lecture-highlight-5",
+      "type": "highlight",
+      "quote": "Conceptualmente deben distinguirse, pero históricamente operan entrelazadas.",
+      "prefix": "oducción, de signos, de poder y del yo. ",
+      "suffix": " Lo decisivo es atender a cómo entran en",
+      "created": "2026-09-09T11:17:28.351Z",
+      "updated": "2026-09-09T11:17:28.351Z"
+    },
+    {
+      "id": "foucault-lecture-highlight-6",
+      "type": "highlight",
+      "quote": "«ocuparse de sí» no es mero auto‑interés",
+      "prefix": "ciplina corporal. Foucault enfatiza que ",
+      "suffix": " sino un conjunto de técnicas (melete, g",
+      "created": "2026-09-09T11:17:28.351Z",
+      "updated": "2026-09-09T11:17:28.351Z"
+    },
+    {
+      "id": "foucault-lecture-highlight-7",
+      "type": "highlight",
+      "quote": "El examen consiste en comparar acciones con reglas memorizadas",
+      "prefix": "io malorum, ejercicios de resistencia). ",
+      "suffix": ": no siempre es autoacusatorio; en Sénec",
+      "created": "2026-09-09T11:17:28.351Z",
+      "updated": "2026-09-09T11:17:28.351Z"
+    },
+    {
+      "id": "foucault-lecture-highlight-8",
+      "type": "highlight",
+      "quote": "no siempre es autoacusatorio",
+      "prefix": "mparar acciones con reglas memorizadas: ",
+      "suffix": "; en Séneca, por ejemplo, tiene tono adm",
+      "created": "2026-09-09T11:17:28.351Z",
+      "updated": "2026-09-09T11:17:28.351Z"
+    },
+    {
+      "id": "foucault-lecture-highlight-9",
+      "type": "highlight",
+      "quote": "La exomologēsis (confesión pública penitencial) y la exagoreusis (verbalización continua en obediencia)",
+      "prefix": "la obediencia a un director espiritual. ",
+      "suffix": " articulan una hermenéutica del yo que e",
+      "created": "2026-09-09T11:17:28.351Z",
+      "updated": "2026-09-09T11:17:28.351Z"
+    },
+    {
+      "id": "foucault-lecture-highlight-10",
+      "type": "highlight",
+      "quote": "vincula obediencia y salvación",
+      "prefix": "sujetos sometidos a un saber‑verdad que ",
+      "suffix": ". Foucault traza cómo ese modelo pastora",
+      "created": "2026-09-09T11:17:28.351Z",
+      "updated": "2026-09-09T11:17:28.351Z"
+    },
+    {
+      "id": "foucault-lecture-highlight-11",
+      "type": "highlight",
+      "quote": "individualización (cuidado de vidas) y totalización (potencia estatal)",
+      "prefix": "racionalidad gubernamental que articula ",
+      "suffix": ".\n\n#### Normalización y la aparición his",
+      "created": "2026-09-09T11:17:28.351Z",
+      "updated": "2026-09-09T11:17:28.351Z"
+    },
+    {
+      "id": "foucault-lecture-highlight-12",
+      "type": "highlight",
+      "quote": "La tarea crítica es desnaturalizar esa pretendida universalidad",
+      "prefix": "producir un tipo de ser humano normado. ",
+      "suffix": " mostrando las prácticas y racionalidade",
+      "created": "2026-09-09T11:17:28.351Z",
+      "updated": "2026-09-09T11:17:28.351Z"
     }
   ]
 }

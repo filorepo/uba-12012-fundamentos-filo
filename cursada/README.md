@@ -4,6 +4,7 @@
 
 | Fecha | Tipo | Contenido | Notas |
 | --- | --- | --- | --- |
+| 2026-09-09 | teorico | [apunte](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.md) · [lecture](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.mp4) · [desgrabado](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.txt) · [audio](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.m4a) | [notas.md](teorico/2026-09-09/notas.md) |
 | 2026-09-07 | practico | [apunte](practico/2026-09-07/practico_turing_descartes_intencionalidad.md) · [lecture](practico/2026-09-07/practico_turing_descartes_intencionalidad.mp4) · [desgrabado](practico/2026-09-07/practico_turing_descartes_intencionalidad.txt) · [audio](practico/2026-09-07/practico_turing_descartes_intencionalidad.m4a) | [notas.md](practico/2026-09-07/notas.md) |
 | 2026-08-05 | teorico | [teorico_practica_filosofica_gesto_ion.md](teorico/2026-08-05/teorico_practica_filosofica_gesto_ion.md) | [notas.md](teorico/2026-08-05/notas.md) |
 | 2026-08-10 | practico | [practico_pueden_pensar_las_maquinas.md](practico/2026-08-10/practico_pueden_pensar_las_maquinas.md) · [practico_pueden_pensar_las_maquinas.mp4](practico/2026-08-10/practico_pueden_pensar_las_maquinas.mp4) · [practico_pueden_pensar_las_maquinas.txt](practico/2026-08-10/practico_pueden_pensar_las_maquinas.txt) | [notas.md](practico/2026-08-10/notas.md) |
@@ -18,6 +19,7 @@
 
 | Fecha | Contenido | Notas |
 | --- | --- | --- |
+| 2026-09-09 | [apunte](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.md) · [lecture](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.mp4) · [desgrabado](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.txt) · [audio](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.m4a) | [notas.md](teorico/2026-09-09/notas.md) |
 | 2026-08-05 | [teorico_practica_filosofica_gesto_ion.md](teorico/2026-08-05/teorico_practica_filosofica_gesto_ion.md) | [notas.md](teorico/2026-08-05/notas.md) |
 | 2026-08-19 | [teorico_educacion_tecnica_lenguaje_e_imagen.md](teorico/2026-08-19/teorico_educacion_tecnica_lenguaje_e_imagen.md) · [teorico_educacion_tecnica_lenguaje_e_imagen_parte_2.txt](teorico/2026-08-19/teorico_educacion_tecnica_lenguaje_e_imagen_parte_2.txt) | [notas.md](teorico/2026-08-19/notas.md) |
 | 2026-08-26 | [teorico_ideologia_tecnica_redes_sociales_y_subjetividad.md](teorico/2026-08-26/teorico_ideologia_tecnica_redes_sociales_y_subjetividad.md) · [lecture](teorico/2026-08-26/teorico_ideologia_tecnica_redes_sociales_y_subjetividad.mp4) · [crudo](teorico/2026-08-26/teorico_ideologia_tecnica_redes_sociales_y_subjetividad.txt) | [notas.md](teorico/2026-08-26/notas.md) |

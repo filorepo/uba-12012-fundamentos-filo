@@ -107,7 +107,7 @@ Raíz: [`resumenes/`](resumenes/). Perfil **filosofía**. Contrato: [`../uba-fil
 ## Apuntes de clase
 
 Índice: [`cursada/README.md`](cursada/README.md).  
-Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/`: audio, `.txt` desgrabado, `.md` apunte, `notas.md` corto y lecture `.mp4` con `.vtt` homónimo verificado cuando corresponda; `assets/` es opcional. Las partes de una misma grabación se unen antes de transcribir y se indexan como una única clase, conservando originales y procedencia. Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md). Preferir `sk transcribe` / `sk lecture`.
+Los artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/`: audio, `.txt` desgrabado, `.md` apunte, `notas.md` corto y lecture `.mp4` con `.vtt` homónimo verificado cuando corresponda; `assets/` es opcional. Las partes de una misma grabación se unen antes de transcribir y se indexan como una única clase, conservando originales y procedencia. El resultado publicado es **un único TXT con el desgrabado completo y un único MD**, nunca uno por corte del audio; los segmentos de procesamiento quedan como intermedios. Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md). Preferir `sk transcribe` / `sk lecture`.
 
 Formato: `cursada/teorico|practico/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4}` · notas: `…/notas.md`.
 
@@ -115,6 +115,7 @@ Para lectures de clase: [`prompts/LECTURE_PROMPT.md`](prompts/LECTURE_PROMPT.md)
 
 | Fecha | Tipo | Tema | Archivo |
 | --- | --- | --- | --- |
+| 2026-09-09 | Teórico (Lucero) | Cierre de unidad 1: técnica, tecnologías del yo y sociedades de control | [apunte](cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.md) · [lecture](cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.mp4) · [desgrabado completo](cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.txt) · [audio único](cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.m4a) · [notas y recursos](cursada/teorico/2026-09-09/notas.md) |
 | 2026-08-05 | Teórico | Práctica filosófica, gesto, comunes; *Ion* (téchne / inspiración) | [cursada/teorico/2026-08-05/…](cursada/teorico/2026-08-05/teorico_practica_filosofica_gesto_ion.md) · [resumen *Ion*](resumenes/platon_i_gredos/platon_ion.md) |
 | 2026-08-10 | Práctico (Zeller) | ¿Pueden pensar las máquinas? (Turing / test de Turing) | [apunte](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.md) · [lecture mp4](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.mp4) · [txt](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.txt) |
 | 2026-08-24 | Práctico (Zeller) | Crítica de Searle al funcionalismo (habitación china) | [apunte](cursada/practico/2026-08-24/practico_searle_habitacion_china.md) · [txt](cursada/practico/2026-08-24/practico_searle_habitacion_china.txt) · [notas](cursada/practico/2026-08-24/notas.md) |
