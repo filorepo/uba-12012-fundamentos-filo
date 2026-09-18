@@ -62,6 +62,8 @@ Fuente: calendario de teóricos (cátedra) · PDF: [administracion/cronograma_te
 | 15 | Mié 11/11/2026 | Continuación: categorías marcadas / canon. | Lonzi, *Escupamos sobre Hegel* |
 | 16 | Mié 18/11/2026 | Jornadas de la materia | — |
 
+**Grabación incorporada con fecha informada por el estudiante: 17/09/2026 (teórico).** Se trabaja *Banquete* —deseo, discursos y comunidad— y se anuncia Hegel para la próxima clase. [apunte](cursada/teorico/2026-09-17/teorico_banquete_deseo_y_comunidad.md) · [desgrabado](cursada/teorico/2026-09-17/teorico_banquete_deseo_y_comunidad.txt) · [audio](cursada/teorico/2026-09-17/teorico_banquete_deseo_y_comunidad.m4a) · [lecture](cursada/teorico/2026-09-17/teorico_banquete_deseo_y_comunidad.mp4) · [subtítulos](cursada/teorico/2026-09-17/teorico_banquete_deseo_y_comunidad.vtt) · [notas](cursada/teorico/2026-09-17/notas.md). Se conserva el cronograma previsto arriba: esta grabación no permite reasignar por inferencia las fechas del 16/09 o del 23/09.
+
 ## Práctico com. 1 (Zeller) — clases
 
 Fuente: [administracion/cronograma_practica.pdf](administracion/cronograma_practica.pdf). Textos en [`bibliografia/practica/`](bibliografia/practica/) (índice: [`bibliografia/README.md`](bibliografia/README.md)).
