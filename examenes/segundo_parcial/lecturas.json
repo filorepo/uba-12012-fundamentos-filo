@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "title": "Fenomenología del Espíritu - Hegel",
+      "path": "bibliografia/teorico/unidad_2/hegel_fenomenologia_del_espiritu.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Modest_Witness@Second_Millennium.FemaleMan©_Meets_OncoMouse - Haraway",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Seguir con el problema - Haraway",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Adicción, salud y autonomía - Puga Gonzalez",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Drogas y ritual (prefacio, prólogo e introducción) - Szasz",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "La adicción y el yo - Pickard",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "La importancia de llamar a las drogas por su nombre - Zeller",
+      "path": "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Carta a la madre de un toxicómano - Escohotado",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "La era farmacopornográfica - Preciado",
+      "path": "bibliografia/practica/preciado_la_era_farmacopornografica.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Soy consumidor de heroína. No tengo un problema de drogas - MacNamara",
+      "path": "bibliografia/practica/macnamara_soy_consumidor_de_heroina.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Droga, cultura y farmacolonialidad (introducción) - Herrera y Ramos",
+      "path": "bibliografia/practica/herrera_ramos_droga_cultura_y_farmacolonialidad.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "La fabricación del vicio - Carneiro",
+      "path": "bibliografia/practica/carneiro_la_fabricacion_del_vicio.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Epidemias de la voluntad - Sedgwick",
+      "path": "bibliografia/practica/sedgwick_epidemias_de_la_voluntad.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Del yo al nosotros, capítulo IV: La dialéctica del señor y el siervo - Valls Plana",
+      "path": "bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap04.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Del yo al nosotros, capítulo III: La aparición del concepto de espíritu - Valls Plana",
+      "path": "bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap03.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "La comunidad inconfesable - Blanchot",
+      "path": "bibliografia/teorico/campus/blanchot_la_comunidad_inconfesable.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "La felicidad, el erotismo y la literatura - Bataille",
+      "path": "bibliografia/teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Hegel y Haití - Buck-Morss",
+      "path": "bibliografia/teorico/externos/susan_buck_morss/hegel_y_haiti_la_dialectica_amo_esclavo_una_interpretacion_revolucionaria.md",
+      "group": "Lecturas del segundo parcial"
+    },
+    {
+      "title": "Memorias de la plantación - Kilomba",
+      "path": "bibliografia/teorico/externos/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.md",
+      "group": "Lecturas del segundo parcial"
+    }
+  ],
+  "note": "Títulos normalizados para la lista del segundo parcial. Se mantienen las rutas y el alcance previamente etiquetados; el estado de lectura de cada documento es personal."
+}

@@ -1,0 +1,484 @@
+{
+  "version": 1,
+  "source": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+  "annotations": [
+    {
+      "id": "8f7b729e-2978-4dcd-bb2b-e4603eb2d351",
+      "type": "concept",
+      "quote": "Me propongo considerar la pregunta siguiente: \"¿Saben pensar las máquinas?\" Correspondería comenzar por definiciones de los términos \"máquina\" y \"pensar\". Las definiciones podrían formularse de manera tal que reflejen en la mayor medida posible el uso normal de las palabras, pero tal actitud es peligrosa. Si el significado de las palabras \"máquina\" y \"pensar\" ha de determinarse mediante el análisis de la forma en que se usan comúnmente, resulta difícil escapar a la conclusión de que el significado y la respuesta a la pregunta \"¿Saben pensar, las máquinas?\" debe buscarse en una encuesta estadística como las que hace Gallup. Esto es absurdo. En lugar de intentar tal definición reemplazaré la pregunta por otra, estrechamente relacionada con la primera y expresada en términos de relativa ambigüedad.",
+      "prefix": "36 (1950).\n\n\n1\nEl juego de la imitación\n",
+      "suffix": "\nLa nueva forma del problema puede descr",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "Turing sustituye la pregunta indefinida sobre si las máquinas piensan por una comparación de desempeños en un juego con reglas observables.",
+      "source_quote": "Me propongo considerar la pregunta siguiente: \"¿Saben pensar las máquinas?\" Correspondería comenzar por definiciones de los términos \"máquina\" y \"pensar\". Las definiciones podrían formularse de manera tal que reflejen en la mayor medida posible el uso normal de las palabras, pero tal actitud es peligrosa. Si el significado de las palabras \"máquina\" y \"pensar\" ha de determinarse mediante el análisis de la forma en que se usan comúnmente, resulta difícil escapar a la conclusión de que el significado y la respuesta a la pregunta \"¿Saben pensar, las máquinas?\" debe buscarse en una encuesta estadística como las que hace Gallup. Esto es absurdo. En lugar de intentar tal definición reemplazaré la pregunta por otra, estrechamente relacionada con la primera y expresada en términos de relativa ambigüedad."
+    },
+    {
+      "id": "cbc3136b-9933-49df-80cb-7ebc05149b96",
+      "type": "concept",
+      "quote": "Ahora formulamos la pregunta siguiente: \"¿Qué sucederá cuando una máquina tome la parte de A en el juego? ¿Decidirá equivocadamente el interrogador con la misma frecuencia cuando se juega así el juego como ocurre cuando en él participan un hombre y una mujer?\". Con estas preguntas reemplazamos la nuestra original: \"¿Saben pensar las máquinas?\"",
+      "prefix": "mbre puede hacer idénticos comentarios.\n",
+      "suffix": "\nCrítica del nuevo problema\nAdemás de pr",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "En la prueba propuesta, la cuestión decisiva es si el interrogador se equivoca con la máquina tanto como en el juego entre personas.",
+      "source_quote": "Ahora formulamos la pregunta siguiente: \"¿Qué sucederá cuando una máquina tome la parte de A en el juego? ¿Decidirá equivocadamente el interrogador con la misma frecuencia cuando se juega así el juego como ocurre cuando en él participan un hombre y una mujer?\". Con estas preguntas reemplazamos la nuestra original: \"¿Saben pensar las máquinas?\""
+    },
+    {
+      "id": "91eee527-52c5-4397-a485-293623fc2e62",
+      "type": "concept",
+      "quote": "El nuevo problema ofrece la ventaja de trazar una línea bastante firme entre las aptitudes físicas e intelectuales del hombre. Ningún ingeniero ni químico afirma ser capaz de producir un material que no se distinga de la piel humana. Es posible que en algún punto se logre tal cosa, pero aun suponiendo que esta invención sea posible, deberíamos adoptar la posición de que no tiene mucho sentido tratar de crear una \"máquina de pensar\" que sea más humana cubriéndola con una piel artificial como la mencionada. La forma en que se ha planteado el problema refleja el hecho en el requisito que impide al interrogador ver o tocar a los otros competidores, como tampoco oír sus voces. Algunas ventajas adicionales del criterio propuesto aparecen ilustradas por los siguientes ejemplos de preguntas y respuestas:",
+      "prefix": "amos por lo sano un infinito retroceso.\n",
+      "suffix": "\nP. Por favor, escríbeme un soneto sobre",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "El intercambio escrito aísla el rendimiento intelectual de rasgos físicos como el aspecto y la voz.",
+      "source_quote": "El nuevo problema ofrece la ventaja de trazar una línea bastante firme entre las aptitudes físicas e intelectuales del hombre. Ningún ingeniero ni químico afirma ser capaz de producir un material que no se distinga de la piel humana. Es posible que en algún punto se logre tal cosa, pero aun suponiendo que esta invención sea posible, deberíamos adoptar la posición de que no tiene mucho sentido tratar de crear una \"máquina de pensar\" que sea más humana cubriéndola con una piel artificial como la mencionada. La forma en que se ha planteado el problema refleja el hecho en el requisito que impide al interrogador ver o tocar a los otros competidores, como tampoco oír sus voces. Algunas ventajas adicionales del criterio propuesto aparecen ilustradas por los siguientes ejemplos de preguntas y respuestas:"
+    },
+    {
+      "id": "553dab6b-bbb1-47c7-9e54-d449ea6cb93f",
+      "type": "concept",
+      "quote": "Podría argumentarse que cuando se juega al \"juego de la imitación\", la mejor estrategia para la máquina puede ser, posiblemente, otra cosa que la imitación de la conducta de un hombre. Puede ser, pero por mi parte considero poco probable que exista ningún efecto importante de este tipo. De cualquier manera, no se intenta investigar aquí la teoría del juego y la premisa será que la mejor estrategia es la de intentar el logro de respuestas como las que naturalmente daría un hombre.",
+      "prefix": " qué preocuparnos la objeción señalada.\n",
+      "suffix": "\nLas máquinas involucradas en el juego\nL",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "El éxito de la máquina debe evaluarse por su estrategia efectiva en el juego, no por la obligación de imitar cada conducta humana.",
+      "source_quote": "Podría argumentarse que cuando se juega al \"juego de la imitación\", la mejor estrategia para la máquina puede ser, posiblemente, otra cosa que la imitación de la conducta de un hombre. Puede ser, pero por mi parte considero poco probable que exista ningún efecto importante de este tipo. De cualquier manera, no se intenta investigar aquí la teoría del juego y la premisa será que la mejor estrategia es la de intentar el logro de respuestas como las que naturalmente daría un hombre."
+    },
+    {
+      "id": "3cfe0aac-d919-469a-be33-16df760f945b",
+      "type": "concept",
+      "quote": "La pregunta formulada con anterioridad no tendrá alcances concretos hasta que hayamos especificado qué queremos significar con el término \"máquina\". Es natural que deseemos permitir el uso de toda clase de técnicas de ingeniería en nuestras máquinas. Deseamos además crear la posibilidad de que un ingeniero, o bien un grupo de ingenieros pueda construir una máquina que funcione, pero cuya forma de operar no pueda ser descrita en términos satisfactorios por quienes la construyeron por haber aplicado ellos un método en gran medida experimental. Finalmente, queremos excluir de las máquinas a los hombres nacidos en la forma convencional. Es difícil establecer las definiciones de tal modo que llenen estas tres condiciones. Podría insistir alguien, por ejemplo, en que todos los miembros del equipo de ingenieros sean del mismo sexo, pero en realidad esto no sería satisfactorio, ya que probablemente es posible crear un individuo completo de una célula única de, digamos, la piel de",
+      "prefix": ".\nLas máquinas involucradas en el juego\n",
+      "suffix": "\n\n3\nun hombre. Conseguirlo sería una haz",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "El alcance de la pregunta depende de especificar qué clase de máquina puede ocupar el lugar del participante.",
+      "source_quote": "La pregunta formulada con anterioridad no tendrá alcances concretos hasta que hayamos especificado qué queremos significar con el término \"máquina\". Es natural que deseemos permitir el uso de toda clase de técnicas de ingeniería en nuestras máquinas. Deseamos además crear la posibilidad de que un ingeniero, o bien un grupo de ingenieros pueda construir una máquina que funcione, pero cuya forma de operar no pueda ser descrita en términos satisfactorios por quienes la construyeron por haber aplicado ellos un método en gran medida experimental. Finalmente, queremos excluir de las máquinas a los hombres nacidos en la forma convencional. Es difícil establecer las definiciones de tal modo que llenen estas tres condiciones. Podría insistir alguien, por ejemplo, en que todos los miembros del equipo de ingenieros sean del mismo sexo, pero en realidad esto no sería satisfactorio, ya que probablemente es posible crear un individuo completo de una célula única de, digamos, la piel de"
+    },
+    {
+      "id": "ee639ed3-16c6-400c-b276-386fc44beb36",
+      "type": "concept",
+      "quote": "Esta propiedad especial de las computadoras digitales, la de poder remedar a cualquier máquina analógica, recibe el calificativo de universal. La existencia de máquinas con esta propiedad tiene la importante consecuencia de que, aparte de las consideraciones de velocidad, no es necesario diseñar diversas máquinas nuevas para llevar a cabo los diversos procesos de computación. Es posible hacerlo todo con una sola computadora digital, adecuadamente programada para cada caso. Se verá que como consecuencia de esto todas las computadoras digitales son en cierto sentido equivalentes.",
+      "prefix": " juego de las computadoras digitales...\n",
+      "suffix": "\nPuntos de vista conflictivos sobre la c",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "Una computadora digital programable puede realizar diversos procesos de cómputo sin diseñar una máquina distinta para cada uno.",
+      "source_quote": "Esta propiedad especial de las computadoras digitales, la de poder remedar a cualquier máquina analógica, recibe el calificativo de universal. La existencia de máquinas con esta propiedad tiene la importante consecuencia de que, aparte de las consideraciones de velocidad, no es necesario diseñar diversas máquinas nuevas para llevar a cabo los diversos procesos de computación. Es posible hacerlo todo con una sola computadora digital, adecuadamente programada para cada caso. Se verá que como consecuencia de esto todas las computadoras digitales son en cierto sentido equivalentes."
+    },
+    {
+      "id": "25a99398-8026-434a-96e9-952d1bf0ba7b",
+      "type": "concept",
+      "quote": "Las cosas se simplificarán para el lector, si comenzamos por explicar nuestra propia posición en esta cuestión. Consideremos primero la forma más concreta de la pregunta. Creemos que dentro de un plazo de unos cincuenta años será posible programar computadoras con capacidad de conservación de datos de 10^9 para que jueguen tan bien al juego de la imitación que el interrogador común no tendrá más del 70 por ciento de probabilidad",
+      "prefix": "char lo que cabe decir en este aspecto.\n",
+      "suffix": "\n\nde efectuar la identificación correcta",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "Turing formula una predicción cuantitativa y acotada sobre el desempeño futuro de las computadoras en el juego.",
+      "source_quote": "Las cosas se simplificarán para el lector, si comenzamos por explicar nuestra propia posición en esta cuestión. Consideremos primero la forma más concreta de la pregunta. Creemos que dentro de un plazo de unos cincuenta años será posible programar computadoras con capacidad de conservación de datos de 10^9 para que jueguen tan bien al juego de la imitación que el interrogador común no tendrá más del 70 por ciento de probabilidad"
+    },
+    {
+      "id": "50b03f0a-1239-45f3-9353-3690e8cfa4f4",
+      "type": "concept",
+      "quote": "(1.) La objeción teológica. El pensamiento es una función del alma inmortal del hombre. Dios ha dado un alma inmortal a todos los hombres y mujeres, pero no a los otros animales ni a las máquinas. Por lo tanto, ningún animal ni ninguna máquina pueden pensar.1",
+      "prefix": " las opiniones contrarias a la nuestra.\n",
+      "suffix": "\nPor mi parte, no puedo aceptar esta afi",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "La objeción teológica reserva el pensamiento al alma inmortal humana y por ello excluye a la máquina de antemano.",
+      "source_quote": "(1.) La objeción teológica. El pensamiento es una función del alma inmortal del hombre. Dios ha dado un alma inmortal a todos los hombres y mujeres, pero no a los otros animales ni a las máquinas. Por lo tanto, ningún animal ni ninguna máquina pueden pensar.1"
+    },
+    {
+      "id": "192b1ef7-eb4b-4c48-9423-1696247b9600",
+      "type": "concept",
+      "quote": "(3.) La objeción matemática. Hay una serie de resultados de la lógica matemática que podemos invocar en la demostración de que existen limitaciones a los poderes de la máquina en estado de serie abierta. El más conocido de estos resultados es el llamado teorema de Gödel, y muestra que en cualquier sistema lógico de poder suficiente se pueden formular afirmaciones imposibles de probar o refutar dentro de dicho sistema, a menos que surja la posibilidad de que el sistema mismo no sea consistente. Existen otros resultados, semejantes en algunos aspectos, provenientes de Church, Kleene, Rosser y Turing. El citado en último término es muy indicado para nuestro análisis, por cuanto se refiere directamente a las máquinas, mientras que los otros se pueden usar sólo en un argumento relativamente indirecto: por ejemplo, el teorema de Gödel, de ser utilizado, requiere además algún medio para describir sistemas lógicos en términos de máquinas, y máquinas en términos de sistemas lógicos. El resultado en cuestión se refiere a un tipo de máquina que es en esencia una computadora digital con capacidad infinita. Establece que hay ciertas cosas que esa máquina no puede hacer. Si está programada para dar respuestas a preguntas, como en el juego de la imitación, habrá preguntas a las cuales dará una respuesta equivocada, o bien a las cuales no responderá, por mucho tiempo que se le conceda, para responder. Puede haber, sin duda, muchas de estas preguntas, y otras a las que si bien no puede responder esta máquina, otra podría hacerlo en forma satisfactoria. Desde luego suponemos por ahora que las preguntas son del tipo para las cuales corresponde una respuesta de sí o de no y no otras, como por ejemplo: \"¿Qué opina de Picasso?\" Las preguntas a las cuales sabemos que no responderá la máquina son las del segun",
+      "prefix": "oría de la transmigración de las almas.\n",
+      "suffix": "\n\n5\ndo tipo. Consideremos a la máquina e",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "La objeción matemática usa límites formales de ciertos sistemas para cuestionar la capacidad de respuesta de las máquinas.",
+      "source_quote": "(3.) La objeción matemática. Hay una serie de resultados de la lógica matemática que podemos invocar en la demostración de que existen limitaciones a los poderes de la máquina en estado de serie abierta. El más conocido de estos resultados es el llamado teorema de Gödel, y muestra que en cualquier sistema lógico de poder suficiente se pueden formular afirmaciones imposibles de probar o refutar dentro de dicho sistema, a menos que surja la posibilidad de que el sistema mismo no sea consistente. Existen otros resultados, semejantes en algunos aspectos, provenientes de Church, Kleene, Rosser y Turing. El citado en último término es muy indicado para nuestro análisis, por cuanto se refiere directamente a las máquinas, mientras que los otros se pueden usar sólo en un argumento relativamente indirecto: por ejemplo, el teorema de Gödel, de ser utilizado, requiere además algún medio para describir sistemas lógicos en términos de máquinas, y máquinas en términos de sistemas lógicos. El resultado en cuestión se refiere a un tipo de máquina que es en esencia una computadora digital con capacidad infinita. Establece que hay ciertas cosas que esa máquina no puede hacer. Si está programada para dar respuestas a preguntas, como en el juego de la imitación, habrá preguntas a las cuales dará una respuesta equivocada, o bien a las cuales no responderá, por mucho tiempo que se le conceda, para responder. Puede haber, sin duda, muchas de estas preguntas, y otras a las que si bien no puede responder esta máquina, otra podría hacerlo en forma satisfactoria. Desde luego suponemos por ahora que las preguntas son del tipo para las cuales corresponde una respuesta de sí o de no y no otras, como por ejemplo: \"¿Qué opina de Picasso?\" Las preguntas a las cuales sabemos que no responderá la máquina son las del segun"
+    },
+    {
+      "id": "8b1622fd-954b-43c3-b5f2-a3b3dd09f77c",
+      "type": "concept",
+      "quote": "La réplica categórica a tal argumento es que si bien está establecido que existen límites a los poderes de una máquina determinada, se ha afirmado, sin presentar la menor prueba, que no se aplican limitaciones semejantes al intelecto humano. Yo no creo que sea posible dejar pasar por alto tal afirmación sin detenerse a analizarla. Cada vez que cualquiera de estas máquinas recibe una pregunta crítica y apropiada y da una respuesta definida, sabemos que la respuesta tiene que estar equivocada y el hecho nos proporciona cierto sentido de superioridad. ¿Es ilusorio tal sentimiento? Sin duda es bien genuino, pero no creo que debamos darle excesiva importancia. Con suma frecuencia damos respuestas equivocadas a nosotros mismos para hallar justificación en el hecho de sentirnos tan complacidos ante tal prueba de falibilidad de las máquinas. Además, nuestra superioridad se percibe sólo en las ocasiones mencionadas y en relación con la máquina en particular responsable de nuestro mezquino triunfo. Sería inimaginable un triunfo simultáneo sobre todas las máquinas. En resumen, entonces, podrían existir quizá hombres más inteligentes que una máquina determinada, pero por otra parte, también podrían existir otras máquinas mucho más intigentes, y así sucesivamente.",
+      "prefix": "as que no sufre la inteligencia humana.\n",
+      "suffix": "\nQuienes apoyan el argumento matemático ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "Un límite demostrado para una máquina particular no demuestra una superioridad humana general frente a todas las máquinas.",
+      "source_quote": "La réplica categórica a tal argumento es que si bien está establecido que existen límites a los poderes de una máquina determinada, se ha afirmado, sin presentar la menor prueba, que no se aplican limitaciones semejantes al intelecto humano. Yo no creo que sea posible dejar pasar por alto tal afirmación sin detenerse a analizarla. Cada vez que cualquiera de estas máquinas recibe una pregunta crítica y apropiada y da una respuesta definida, sabemos que la respuesta tiene que estar equivocada y el hecho nos proporciona cierto sentido de superioridad. ¿Es ilusorio tal sentimiento? Sin duda es bien genuino, pero no creo que debamos darle excesiva importancia. Con suma frecuencia damos respuestas equivocadas a nosotros mismos para hallar justificación en el hecho de sentirnos tan complacidos ante tal prueba de falibilidad de las máquinas. Además, nuestra superioridad se percibe sólo en las ocasiones mencionadas y en relación con la máquina en particular responsable de nuestro mezquino triunfo. Sería inimaginable un triunfo simultáneo sobre todas las máquinas. En resumen, entonces, podrían existir quizá hombres más inteligentes que una máquina determinada, pero por otra parte, también podrían existir otras máquinas mucho más intigentes, y así sucesivamente."
+    },
+    {
+      "id": "8d1f1dd2-489e-460a-87d9-0cafd0352c6d",
+      "type": "concept",
+      "quote": "El argumento niega en apariencia la validez de nuestra prueba. Según la expresión más extrema de este punto de vista, la única forma en que podríamos tener la certeza de que la máquina piensa es siendo la máquina nosotros mismos y sintiendo que estamos pensando. Sería posible, entonces, describir al mundo estos sentimentes, pero sin duda nadie hallaría justificación en reparar en ello. Del mismo modo, según este punto de vista la única forma de saber que un hombre piensa sería ser ese hombre en particular. Este es, de hecho, el punto de vista solipsístico. Es posible que sea el más lógico, pero hace muy difícil la comunicación de ideas. A tiende a creer que \"A piensa, pero B, no\", mientras que B cree que \"B piensa, pero A, no\". En lugar de continuar discutiendo interminablemente, lo habitual es adoptar la convención cortés de que todos pensamos.",
+      "prefix": "ración cuando no obtiene lo que desea.»\n",
+      "suffix": "\nEstoy seguro de que el profesor Jeffers",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "La objeción de la conciencia sostiene que la producción de respuestas no basta si falta experiencia subjetiva de lo producido.",
+      "source_quote": "El argumento niega en apariencia la validez de nuestra prueba. Según la expresión más extrema de este punto de vista, la única forma en que podríamos tener la certeza de que la máquina piensa es siendo la máquina nosotros mismos y sintiendo que estamos pensando. Sería posible, entonces, describir al mundo estos sentimentes, pero sin duda nadie hallaría justificación en reparar en ello. Del mismo modo, según este punto de vista la única forma de saber que un hombre piensa sería ser ese hombre en particular. Este es, de hecho, el punto de vista solipsístico. Es posible que sea el más lógico, pero hace muy difícil la comunicación de ideas. A tiende a creer que \"A piensa, pero B, no\", mientras que B cree que \"B piensa, pero A, no\". En lugar de continuar discutiendo interminablemente, lo habitual es adoptar la convención cortés de que todos pensamos."
+    },
+    {
+      "id": "c17ceb19-640d-4d2c-b642-a346ebde6e34",
+      "type": "concept",
+      "quote": "Y así continúa la prueba. ¿Qué diría el profesor Jefferson si la máquina de escribir sonetos pudiese contestar de esta manera en la prueba de viva voce? No sé si consideraría que la máquina se limita a \"dar señales artificiales\", a estas respuestas, pero si las respuestas fuesen tan satisfactorias y sostenidas como las que figuran en el pasaje citado, no creo que el profesor pudiera describir la máquina como \"un aparato sencillo\". La intención de la expresión usada es, a mi juicio, cubrir procedimientos como la inclusión en la máquina del disco registrado por alguien que recita un soneto, con los resortes apropiados para hacerlo girar de vez en cuando.",
+      "prefix": "en que uno especial como el de Navidad.\n",
+      "suffix": "\nEn resumen, entonces, creo que la mayor",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "El diálogo sobre el soneto muestra cómo la prueba examina comprensión contextual mediante respuestas sostenidas, no una salida aislada.",
+      "source_quote": "Y así continúa la prueba. ¿Qué diría el profesor Jefferson si la máquina de escribir sonetos pudiese contestar de esta manera en la prueba de viva voce? No sé si consideraría que la máquina se limita a \"dar señales artificiales\", a estas respuestas, pero si las respuestas fuesen tan satisfactorias y sostenidas como las que figuran en el pasaje citado, no creo que el profesor pudiera describir la máquina como \"un aparato sencillo\". La intención de la expresión usada es, a mi juicio, cubrir procedimientos como la inclusión en la máquina del disco registrado por alguien que recita un soneto, con los resortes apropiados para hacerlo girar de vez en cuando."
+    },
+    {
+      "id": "f93b232c-568e-453e-b0df-a287e216bf0b",
+      "type": "concept",
+      "quote": "En general no hay bases que sustenten estos argumentos. Creo que en su mayoría se basan en el principio de la inducción científica. En toda su vida un hombre ha visto millares de máquinas. Partiendo de lo que ve de ellas, llega a una serie de conclusiones generales. Son feas, cada una de ellas fue diseñada con fines muy limitados, cuando se las necesita para un fin minucioso resultan inútiles, la variedad en la conducta de cualquiera de ellas es muy reducida, etc., etc. Como es natural, llega a la conclusión de que éstas son condiciones necesarias en las máquinas en general. Muchas de las limitaciones están relacionadas con la capacidad de conservación de datos tan reducidas de la mayoría de las máquinas. (Estoy suponiendo aquí que la idea de capacidad de conservación de datos se extiende de algún modo hasta incluir máquinas que no sean las analógicas. La definición exacta no tiene importancia, ya que en estas consideraciones no planteamos la precisión mecánica.) Hace pocos años, cuando aún no se había oído hablar mucho de las computadoras digitales, era posible provocar una gran incredulidad al referirse a ellas cuando se mencionaban sus propiedades sin describir su construcción. Esto se debía, presumiblemente, a esa misma aplicación del principio de la inducción científica. Desde luego, tales aplicaciones del principio son en gran parte inconscientes. Cuando un niño que se ha quemado teme el fuego y muestra que lo teme evitándolo, diría yo que está aplicando la inducción científica. (Sin duda podría describir también su conducta de muchas otras maneras.) Las obras y los hábitos de la humanidad no parecen ser material muy adecuado para aplicar la inducción científica. Para obtener resultados confiables es necesario investigar una parte considerable de espacio-tiempo. De otro modo podemos decidir (como lo hace la mayoría de los niños ingleses) que todo el mundo hable el inglés, y que es una tontería aprender francés.",
+      "prefix": "o indican los números de las páginas.)\n\n",
+      "suffix": "\nHay ciertos comentarios, no obstante, q",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "Las listas de capacidades supuestamente imposibles suelen generalizar indebidamente desde máquinas conocidas hasta todas las máquinas posibles.",
+      "source_quote": "En general no hay bases que sustenten estos argumentos. Creo que en su mayoría se basan en el principio de la inducción científica. En toda su vida un hombre ha visto millares de máquinas. Partiendo de lo que ve de ellas, llega a una serie de conclusiones generales. Son feas, cada una de ellas fue diseñada con fines muy limitados, cuando se las necesita para un fin minucioso resultan inútiles, la variedad en la conducta de cualquiera de ellas es muy reducida, etc., etc. Como es natural, llega a la conclusión de que éstas son condiciones necesarias en las máquinas en general. Muchas de las limitaciones están relacionadas con la capacidad de conservación de datos tan reducidas de la mayoría de las máquinas. (Estoy suponiendo aquí que la idea de capacidad de conservación de datos se extiende de algún modo hasta incluir máquinas que no sean las analógicas. La definición exacta no tiene importancia, ya que en estas consideraciones no planteamos la precisión mecánica.) Hace pocos años, cuando aún no se había oído hablar mucho de las computadoras digitales, era posible provocar una gran incredulidad al referirse a ellas cuando se mencionaban sus propiedades sin describir su construcción. Esto se debía, presumiblemente, a esa misma aplicación del principio de la inducción científica. Desde luego, tales aplicaciones del principio son en gran parte inconscientes. Cuando un niño que se ha quemado teme el fuego y muestra que lo teme evitándolo, diría yo que está aplicando la inducción científica. (Sin duda podría describir también su conducta de muchas otras maneras.) Las obras y los hábitos de la humanidad no parecen ser material muy adecuado para aplicar la inducción científica. Para obtener resultados confiables es necesario investigar una parte considerable de espacio-tiempo. De otro modo podemos decidir (como lo hace la mayoría de los niños ingleses) que todo el mundo hable el inglés, y que es una tontería aprender francés."
+    },
+    {
+      "id": "294a8577-c223-43dd-93b0-e67f07b99c3f",
+      "type": "concept",
+      "quote": "La afirmación de que las máquinas “no pueden equivocarse” resulta algo curiosa. La tentación es replicar: “¿Están, acaso, en peores condiciones por ello?” Adoptemos, más bien, una actitud más comprensiva y tratemos de ver qué se quiere significar en realidad. Creo que es posible explicar esta crítica según el juego de la imitación. Se afirma que el interrogador podría distinguir la máquina del hombre simplemente mediante la presentación a cada uno de una serie de problemas de aritmética. Se podría desenmascarar a la máquina por su absoluta precisión. La respuesta a esto es sencilla. La máquina (programada para jugar al juego) no intentaría dar las respuestas correctas a los problemas aritméticos. Deliberadamente introduciría errores intencionales calculados para confundir al interrogador. Una falta mecánica se revelaría probablemente por medio de una decisión inadecuada en cuanto al tipo de error que puede efectuarse en aritmética. Aun esta interpretación de la crítica no revela mucha comprensión del problema. Pero no podemos permitirnos dedicar demasiado espacio a detenernos más en estas consideraciones. A mi juicio la crítica se basa en una confusión entre dos clases de errores. Podemos llamarlos “errores de ‘funcionamiento’ ” y “errores de inferencia”. Los errores de funcionamiento se deben 'a alguna falla mecánica o eléctrica que hace que la máquina se comporte en forma distinta de la que le fue asignada para la tarea a cumplir. En los debates filosóficos tendemos a pasar por alto la posibilidad de que surjan tales errores. Estamos, por lo tanto, hablando de “máquinas abstractas”. Estas máquinas abstractas son ficciones matemáticas más bien que objetos físicos. Por definición, no son susceptibles a errores de funcionamiento. En este sentido podemos afirmar con la mayor verdad que “las máquinas pueden cometer errores”. Los errores de inferencia pueden surgir sólo cuando se atribuye algún significado a las senales de salida de la máquina. La máquina podría, por ejemplo, registrar por escrito ecuaciones matemáticas, u oraciones en inglés. Cuando registra una inferencia falsa, decimos que la máquina cometió un error de inferencia. Es obvio que no hay base alguna para afirmar que la máquina no puede cometer este tipo de error. Podría no hacer otra cosa que escribir repetidamente",
+      "prefix": " hombres blancos, o dos hombres negros.\n",
+      "suffix": "\n\n\"0-1\". Para tomar un ejemplo menos mal",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "Turing distingue entre equivocarse en un resultado y estar diseñado para emitir respuestas falsas, dos sentidos distintos de «error».",
+      "source_quote": "La afirmación de que las máquinas “no pueden equivocarse” resulta algo curiosa. La tentación es replicar: “¿Están, acaso, en peores condiciones por ello?” Adoptemos, más bien, una actitud más comprensiva y tratemos de ver qué se quiere significar en realidad. Creo que es posible explicar esta crítica según el juego de la imitación. Se afirma que el interrogador podría distinguir la máquina del hombre simplemente mediante la presentación a cada uno de una serie de problemas de aritmética. Se podría desenmascarar a la máquina por su absoluta precisión. La respuesta a esto es sencilla. La máquina (programada para jugar al juego) no intentaría dar las respuestas correctas a los problemas aritméticos. Deliberadamente introduciría errores intencionales calculados para confundir al interrogador. Una falta mecánica se revelaría probablemente por medio de una decisión inadecuada en cuanto al tipo de error que puede efectuarse en aritmética. Aun esta interpretación de la crítica no revela mucha comprensión del problema. Pero no podemos permitirnos dedicar demasiado espacio a detenernos más en estas consideraciones. A mi juicio la crítica se basa en una confusión entre dos clases de errores. Podemos llamarlos “errores de ‘funcionamiento’ ” y “errores de inferencia”. Los errores de funcionamiento se deben 'a alguna falla mecánica o eléctrica que hace que la máquina se comporte en forma distinta de la que le fue asignada para la tarea a cumplir. En los debates filosóficos tendemos a pasar por alto la posibilidad de que surjan tales errores. Estamos, por lo tanto, hablando de “máquinas abstractas”. Estas máquinas abstractas son ficciones matemáticas más bien que objetos físicos. Por definición, no son susceptibles a errores de funcionamiento. En este sentido podemos afirmar con la mayor verdad que “las máquinas pueden cometer errores”. Los errores de inferencia pueden surgir sólo cuando se atribuye algún significado a las senales de salida de la máquina. La máquina podría, por ejemplo, registrar por escrito ecuaciones matemáticas, u oraciones en inglés. Cuando registra una inferencia falsa, decimos que la máquina cometió un error de inferencia. Es obvio que no hay base alguna para afirmar que la máquina no puede cometer este tipo de error. Podría no hacer otra cosa que escribir repetidamente"
+    },
+    {
+      "id": "e4cc0c44-9571-4360-9cd4-91ed73250407",
+      "type": "concept",
+      "quote": "\"6. La objeción de lady Lovelace. Nuestra información más detallada de la máquina analítica de Babbage proviene de un informe de lady Lovelace. En él dice: \"La máquina analógica no tiene",
+      "prefix": "ita de Jefferson mencionado más arriba.\n",
+      "suffix": "\n\n8\nla pretensión de originar nada. Es c",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "La objeción de Lovelace afirma que la máquina solo ejecuta órdenes y no puede originar algo nuevo.",
+      "source_quote": "\"6. La objeción de lady Lovelace. Nuestra información más detallada de la máquina analítica de Babbage proviene de un informe de lady Lovelace. En él dice: \"La máquina analógica no tiene"
+    },
+    {
+      "id": "c65ca2cd-8b17-45f5-90ac-064cd86487fb",
+      "type": "concept",
+      "quote": "El concepto de que las máquinas no pueden dar lugar a sorpresas se debe, a mi juicio, a la falacia a la que los filósofos y matemáticos son en especial susceptibles. Se trata de la suposición de que tan pronto como se presenta un hecho ante la mente todas las consecuencias de dicho hecho brotan dentro de la mente en forma simultánea. Resulta muy útil en muchas circunstancias, pero tendemos a olvidar con demasiada frecuencia que es falsa. Una consecuencia natural de este olvido es la de inferir que no hay mérito alguno en la simple resolución de las consecuencias partiendo de datos y principios generales.",
+      "prefix": "bro, una máquina o cualquier otra cosa.\n",
+      "suffix": "\n(7.) Argumento de la continuidad en el ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "Una sorpresa producida por una máquina puede revelar límites del conocimiento del observador sin exigir que la máquina viole su programación.",
+      "source_quote": "El concepto de que las máquinas no pueden dar lugar a sorpresas se debe, a mi juicio, a la falacia a la que los filósofos y matemáticos son en especial susceptibles. Se trata de la suposición de que tan pronto como se presenta un hecho ante la mente todas las consecuencias de dicho hecho brotan dentro de la mente en forma simultánea. Resulta muy útil en muchas circunstancias, pero tendemos a olvidar con demasiada frecuencia que es falsa. Una consecuencia natural de este olvido es la de inferir que no hay mérito alguno en la simple resolución de las consecuencias partiendo de datos y principios generales."
+    },
+    {
+      "id": "9b0cb4d0-af48-4d61-8f6c-33c01db8e6bb",
+      "type": "concept",
+      "quote": "(7.) Argumento de la continuidad en el sistema nervioso. Sin duda alguna el sistema nervioso no es una máquina analógica. El más leve error en la información relativa a la intensidad de un impulso que actúa sobre una neurona puede dar lugar a una gran diferencia en la intensidad del impulso centrífugo. Puede argumentarse que al ser éste el caso no es posible pretender imitar la conducta del sistema nervioso en un sistema de serie abiertaciones",
+      "prefix": "tiendo de datos y principios generales.\n",
+      "suffix": "\n\n9\ndel juego de la imitación, el interr",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "La continuidad del sistema nervioso no impide, por sí sola, que una máquina discreta resulte indistinguible en el juego.",
+      "source_quote": "(7.) Argumento de la continuidad en el sistema nervioso. Sin duda alguna el sistema nervioso no es una máquina analógica. El más leve error en la información relativa a la intensidad de un impulso que actúa sobre una neurona puede dar lugar a una gran diferencia en la intensidad del impulso centrífugo. Puede argumentarse que al ser éste el caso no es posible pretender imitar la conducta del sistema nervioso en un sistema de serie abiertaciones"
+    },
+    {
+      "id": "55e3855c-56d0-40c1-aaa6-e94bc8aa9f76",
+      "type": "concept",
+      "quote": "ta\" y: \"leyes de conducta\" que oscurezcan el problema. Por \"reglas de conducta\", entiendo preceptos tales como \"detenerse delante de una luz roja\", según los cuales podemos actuar y de los cuales tenemos conciencia. Por \"leyes de conducta\" entiendo leyes de la naturaleza en cuanto se aplican al cuerpo humano, tales como \"si lo pellizcas, chillará\". Si reemplazamos \"leyes de conducta por las que regula su vida\" por \"leyes de conducta que regulan su vida\" en el argumento citado, ese medio sin distribución deja de ser algo insuperable. Creemos, en efecto, que no sólo es verdad que estar regulado por reglas de conducta implica ser una especie de máquina (aunque no necesariamente una máquina analógica), sino además que, inversamente, ser una máquina de esta clase implica ser regido por tales leyes. En cambio, no podemos convencernos con tanta facilidad de que no existan leyes completas de conducta y reglas completas de comportamiento. La única forma que conocemos, de descubrir estas leyes es la observación científica y decididamente no sabemos de circunstancia alguna que nos permita decir: \"Hemos buscado lo suficiente. No existen tales leyes.\">",
+      "prefix": " hombre tuviese una serie diferente de\n\n",
+      "suffix": "\nPodemos demostrar con mayor fuerza que ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "Las reglas explícitas de conducta no agotan las leyes que describen el comportamiento, por lo que su ausencia no prueba que una máquina sea imposible.",
+      "source_quote": "ta\" y: \"leyes de conducta\" que oscurezcan el problema. Por \"reglas de conducta\", entiendo preceptos tales como \"detenerse delante de una luz roja\", según los cuales podemos actuar y de los cuales tenemos conciencia. Por \"leyes de conducta\" entiendo leyes de la naturaleza en cuanto se aplican al cuerpo humano, tales como \"si lo pellizcas, chillará\". Si reemplazamos \"leyes de conducta por las que regula su vida\" por \"leyes de conducta que regulan su vida\" en el argumento citado, ese medio sin distribución deja de ser algo insuperable. Creemos, en efecto, que no sólo es verdad que estar regulado por reglas de conducta implica ser una especie de máquina (aunque no necesariamente una máquina analógica), sino además que, inversamente, ser una máquina de esta clase implica ser regido por tales leyes. En cambio, no podemos convencernos con tanta facilidad de que no existan leyes completas de conducta y reglas completas de comportamiento. La única forma que conocemos, de descubrir estas leyes es la observación científica y decididamente no sabemos de circunstancia alguna que nos permita decir: \"Hemos buscado lo suficiente. No existen tales leyes.\">"
+    },
+    {
+      "id": "3b399737-c7e9-486e-967e-38c414890edd",
+      "type": "concept",
+      "quote": "Un argumento más específico basado en la P.E.S. podría desarrollarse como sigue: Juguemos al juego de la imitación, utilizando como testigos a un hombre con cualidades de receptor telepático, y una computadora digital. El interrogador puede formular preguntas como \"¿a qué palo pertenece el naipe que tengo en la mano derecha?\" Mediante la telepatía, o la clarividencia, el hombre da la respuesta correcta en 130 de los 400 naipes que le presentan. La máquina solo puede adivinar al azar y obtener, quizá, 104 respuestas correctas de modo que el interrogador hace la identificación correcta. En este punto surge una posibilidad interesante. Supongamos que la computadora digital contiene un generador al azar de números. Será en este caso natural hacer uso de él para decidir qué respuesta dar. Pero ahora el generador estará sujeto a las aptitudes psicocinéticas del interrogador. Tal vez la psicocinesis podría hacer que la máquina adivinase correctamente con mayor frecuencia de la que cabe esperar en un cálculo de probabilidades, de tal manera que el interrogador seguiría sin poder efectuar la identificación acertada. Por otra parte, podría llegar a adivinar correctamente sin ninguna pregunta previa, por clarividencia. En la P.E.S. puede suceder cualquier cosa.",
+      "prefix": "trasensorial tiene especial relevancia.\n",
+      "suffix": "\nSi se admite la telepatía será necesari",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00",
+      "concept": "Si se admite telepatía, la prueba debe controlar ese posible canal de información para preservar la comparación.",
+      "source_quote": "Un argumento más específico basado en la P.E.S. podría desarrollarse como sigue: Juguemos al juego de la imitación, utilizando como testigos a un hombre con cualidades de receptor telepático, y una computadora digital. El interrogador puede formular preguntas como \"¿a qué palo pertenece el naipe que tengo en la mano derecha?\" Mediante la telepatía, o la clarividencia, el hombre da la respuesta correcta en 130 de los 400 naipes que le presentan. La máquina solo puede adivinar al azar y obtener, quizá, 104 respuestas correctas de modo que el interrogador hace la identificación correcta. En este punto surge una posibilidad interesante. Supongamos que la computadora digital contiene un generador al azar de números. Será en este caso natural hacer uso de él para decidir qué respuesta dar. Pero ahora el generador estará sujeto a las aptitudes psicocinéticas del interrogador. Tal vez la psicocinesis podría hacer que la máquina adivinase correctamente con mayor frecuencia de la que cabe esperar en un cálculo de probabilidades, de tal manera que el interrogador seguiría sin poder efectuar la identificación acertada. Por otra parte, podría llegar a adivinar correctamente sin ninguna pregunta previa, por clarividencia. En la P.E.S. puede suceder cualquier cosa."
+    },
+    {
+      "id": "b3d0d7a0-6243-4400-a0f2-7aa67a64e798",
+      "type": "highlight",
+      "quote": "En lugar de intentar tal definición reemplazaré la pregunta por otra, estrechamente relacionada con la primera y expresada en términos de relativa ambigüedad.",
+      "prefix": "o las que hace Gallup. Esto es absurdo. ",
+      "suffix": "\nLa nueva forma del problema puede descr",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "081eec4d-261c-4319-8d9c-27f2edad271a",
+      "type": "highlight",
+      "quote": "Con estas preguntas reemplazamos la nuestra original: \"¿Saben pensar las máquinas?\"",
+      "prefix": " él participan un hombre y una mujer?\". ",
+      "suffix": "\nCrítica del nuevo problema\nAdemás de pr",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "296f14b3-0d15-4366-9ae6-37995de77dda",
+      "type": "highlight",
+      "quote": "El nuevo problema ofrece la ventaja de trazar una línea bastante firme entre las aptitudes físicas e intelectuales del hombre.",
+      "prefix": "amos por lo sano un infinito retroceso.\n",
+      "suffix": " Ningún ingeniero ni químico afirma ser ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "59248f51-24a2-41dd-ac37-a8ad4271fbbb",
+      "type": "highlight",
+      "quote": "la mejor estrategia para la máquina puede ser, posiblemente, otra cosa que la imitación de la conducta de un hombre.",
+      "prefix": "do se juega al \"juego de la imitación\", ",
+      "suffix": " Puede ser, pero por mi parte considero ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "28acb9d8-fed7-47e0-99c9-a5fdf6f03b7f",
+      "type": "highlight",
+      "quote": "no tendrá alcances concretos hasta que hayamos especificado qué queremos significar con el término \"máquina\".",
+      "prefix": "\nLa pregunta formulada con anterioridad ",
+      "suffix": " Es natural que deseemos permitir el uso",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "c52abeb9-7cdc-47b8-acb6-d7306567addc",
+      "type": "highlight",
+      "quote": "Esta propiedad especial de las computadoras digitales, la de poder remedar a cualquier máquina analógica, recibe el calificativo de universal.",
+      "prefix": " juego de las computadoras digitales...\n",
+      "suffix": " La existencia de máquinas con esta prop",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "da4890d4-cc94-4459-9ac6-bbde8c544bef",
+      "type": "highlight",
+      "quote": "Creemos que dentro de un plazo de unos cincuenta años será posible programar computadoras con capacidad de conservación de datos de 10^9 para que jueguen tan bien al juego de la imi",
+      "prefix": "o la forma más concreta de la pregunta. ",
+      "suffix": "tación que el interrogador común no tend",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "c1180ad6-a002-465c-985c-d3b3f9bd2c95",
+      "type": "highlight",
+      "quote": "Hay una serie de resultados de la lógica matemática que podemos invocar en la demostración de que existen limitaciones a los poderes de la máquina en estado de serie abierta.",
+      "prefix": "las almas.\n(3.) La objeción matemática. ",
+      "suffix": " El más conocido de estos resultados es ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "0cddb15f-a53e-4b1b-955b-b59ca0d8518a",
+      "type": "highlight",
+      "quote": "si bien está establecido que existen límites a los poderes de una máquina determinada, se ha afirmado, sin presentar la menor prueba, que no se aplican limitaciones semejantes al intelecto humano.",
+      "prefix": "plica categórica a tal argumento es que ",
+      "suffix": " Yo no creo que sea posible dejar pasar ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "84f68666-b1ec-43f2-a490-45f750a92a4a",
+      "type": "highlight",
+      "quote": "El argumento niega en apariencia la validez de nuestra prueba.",
+      "prefix": "ración cuando no obtiene lo que desea.»\n",
+      "suffix": " Según la expresión más extrema de este ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "6ba7ecd0-8380-4c63-80cb-90461d407e72",
+      "type": "highlight",
+      "quote": "si las respuestas fuesen tan satisfactorias y sostenidas como las que figuran en el pasaje citado, no creo que el profesor pudiera describir la máquina como \"un aparato sencillo\".",
+      "prefix": "artificiales\", a estas respuestas, pero ",
+      "suffix": " La intención de la expresión usada es, ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "57a8adf5-911f-4d6d-bf2f-bf11250e8ea0",
+      "type": "highlight",
+      "quote": "En general no hay bases que sustenten estos argumentos.",
+      "prefix": "o indican los números de las páginas.)\n\n",
+      "suffix": " Creo que en su mayoría se basan en el p",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "dcecb836-9271-4c7d-97a4-11ce2f7ff6cb",
+      "type": "highlight",
+      "quote": "La objeción de lady Lovelace.",
+      "prefix": "de Jefferson mencionado más arriba.\n\"6. ",
+      "suffix": " Nuestra información más detallada de la",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "1a8d2459-94be-419e-bdae-8c51411fd07d",
+      "type": "highlight",
+      "quote": "las máquinas no pueden dar lugar a sorpresas se debe, a mi juicio, a la falacia a la que los filósofos y matemáticos son en especial susceptibles.",
+      "prefix": "cualquier otra cosa.\nEl concepto de que ",
+      "suffix": " Se trata de la suposición de que tan pr",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "6e755bc4-ed45-46d1-9f3e-9a3da2486eed",
+      "type": "highlight",
+      "quote": "el sistema nervioso no es una máquina analógica.",
+      "prefix": "en el sistema nervioso. Sin duda alguna ",
+      "suffix": " El más leve error en la información rel",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "11c68140-1d5a-4f94-a876-360f2fd31b10",
+      "type": "highlight",
+      "quote": "Juguemos al juego de la imitación, utilizando como testigos a un hombre con cualidades de receptor telepático, y una computadora digital.",
+      "prefix": "P.E.S. podría desarrollarse como sigue: ",
+      "suffix": " El interrogador puede formular pregunta",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T15:13:15.705584+00:00"
+    },
+    {
+      "id": "1774dca1-b2b1-4c4d-b30b-6811255d02ad",
+      "type": "comment",
+      "quote": "Los aparatos de computación y la inteligencia",
+      "prefix": "",
+      "suffix": "\nA. M. Turing\nTranscripción revisada de ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T19:19:48.688918+00:00",
+      "comment": "## Idea central\n\nTuring sustituye «¿pueden pensar las máquinas?» por una pregunta que permita investigar: **¿puede una computadora participar en una conversación escrita de modo que un interrogador no la distinga con seguridad de una persona?** El juego de la imitación no ofrece una definición definitiva de pensamiento; propone un criterio público para examinar ciertas capacidades intelectuales.\n\n## Recorrido del artículo\n\n| Movimiento | Qué aporta |\n|---|---|\n| Juego de la imitación | Aísla las respuestas de pistas corporales como la voz o la apariencia. |\n| Máquinas digitales | Delimita qué tipo de dispositivo considera y por qué la programación importa. |\n| Predicción y objeciones | Formula un rendimiento posible y revisa dificultades teológicas, matemáticas, relativas a la conciencia y técnicas. |\n\nLa objeción matemática muestra límites de máquinas particulares, pero no prueba que los humanos carezcan de límites semejantes. La objeción de la conciencia exige experiencia subjetiva, algo a lo que tampoco accedemos directamente en otras personas. Las críticas de Lovelace y de las supuestas incapacidades confunden, según Turing, lo que hacen las máquinas conocidas con lo que todas las máquinas podrían llegar a hacer.\n\n## Para recordar\n\n**Buen desempeño en el juego no demuestra por sí solo experiencia consciente.** Turing defiende la utilidad de investigar capacidades observables sin resolver primero toda la filosofía de la mente. La sección final «Reflexiones» es de los **editores**, no una continuación de su argumento."
+    },
+    {
+      "id": "e8bf44d9-0c31-4174-ad4f-ea909cac8a18",
+      "type": "comment",
+      "quote": "de un juego que llamaremos \"juego de la imitación\". En él participan tres personas, un hombre (A), una mujer (B), y un interrogador (C) que puede ser hombre o mujer. El i",
+      "prefix": "problema puede describirse en términos\n\n",
+      "suffix": "nterrogador permanece en un cuarto, sepa",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T19:17:48.701324+00:00",
+      "comment": "## Idea central\n\nEl juego convierte una pregunta difícil de definir —«¿piensan las máquinas?»— en una **comparación de respuestas observables**. Un interrogador separado de los participantes conversa por escrito y debe identificarlos. Al colocar una máquina en el lugar de A, Turing pregunta si el interrogador se equivocaría con una frecuencia comparable a la del juego entre personas.\n\n## Cómo leer el pasaje\n\n| Elemento | Función |\n|---|---|\n| Interrogador | Formula preguntas e intenta identificar. |\n| A y B | Responden desde otro cuarto; sus estrategias difieren. |\n| Canal escrito | Impide usar voz o apariencia como pistas. |\n| Sustitución | Permite comparar el desempeño de la máquina. |\n\n![Esquema moderno de una prueba conversacional con interrogador, humano y computadora](https://upload.wikimedia.org/wikipedia/commons/6/62/Turing_test_diagram.svg)\n\n*Esquema contemporáneo simplificado: no reproduce todos los papeles de la versión inicial de Turing. [Schoeneh, Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Turing_test_diagram.svg).*\n\n## Para recordar\n\nEl criterio evalúa **qué logra la conversación**, sin demostrar por sí solo que los mecanismos internos o la experiencia subjetiva sean iguales."
+    },
+    {
+      "id": "1f1c7d14-99a9-4d4f-9561-468f425048b4",
+      "type": "comment",
+      "quote": "Ahora formulamos la pregunta siguiente: \"¿Qué sucederá cuando una máquina tome la parte de A en el juego? ¿Decidirá equivocadamente el interrogador con la misma frecuenci",
+      "prefix": "mbre puede hacer idénticos comentarios.\n",
+      "suffix": "a cuando se juega así el juego como ocur",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T19:17:48.701324+00:00",
+      "comment": "## Idea central\n\nTuring no pregunta si la máquina *es* un ser humano. Pregunta qué sucede con la capacidad de identificación del interrogador **cuando una máquina reemplaza a A**. El cambio importa porque fija un resultado observable: la frecuencia de aciertos o errores después de intercambiar preguntas y respuestas.\n\n## Cómo funciona\n\nLa comparación conserva el formato escrito y la separación entre participantes. Así, el interrogador no puede decidir por la voz, el aspecto o el material del cuerpo. Puede preguntar sobre cálculo, lenguaje, poesía o ajedrez, y observar la calidad y continuidad de las respuestas. La máquina podría usar una estrategia distinta de la humana; el resultado del juego no exige copiar cada mecanismo biológico.\n\n## Para recordar\n\n**Indistinguibilidad en esta situación ≠ identidad de naturaleza.** La prueba ofrece una vía de investigación sobre capacidades intelectuales; no resuelve por definición qué es pensar."
+    },
+    {
+      "id": "37e160e3-6ff2-4199-990a-6cb84b8918fa",
+      "type": "comment",
+      "quote": "Las cosas se simplificarán para el lector, si comenzamos por explicar nuestra propia posición en esta cuestión. Consideremos primero la forma más concreta de la pregunta.",
+      "prefix": "char lo que cabe decir en este aspecto.\n",
+      "suffix": " Creemos que dentro de un plazo de unos ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T19:17:48.701324+00:00",
+      "comment": "## Idea central\n\nLa predicción de Turing es **cuantitativa y condicional**. Anticipa que computadoras programadas con cierta capacidad de almacenamiento podrán jugar tan bien que un interrogador común no superará un porcentaje determinado de identificaciones correctas tras cinco minutos.\n\n## Cómo leerla\n\n| Condición | Papel en la predicción |\n|---|---|\n| Horizonte temporal | Plazo estimado para construir y programar las máquinas. |\n| Memoria disponible | Recurso técnico supuesto, no definición de inteligencia. |\n| Cinco minutos | Duración acotada de la conversación. |\n| Porcentaje de aciertos | Medida del rendimiento del interrogador. |\n\nTuring separa esta hipótesis de un hecho ya demostrado. La usa para orientar un programa de investigación y para discutir objeciones, mientras reconoce que el significado ordinario de «pensar» podría cambiar.\n\n## Para recordar\n\nUn buen o mal resultado bajo estas condiciones **no equivale automáticamente** a una demostración sobre toda forma posible de pensamiento."
+    },
+    {
+      "id": "31166ec0-7cb0-4c68-955a-8e32e7f65816",
+      "type": "comment",
+      "quote": "La réplica categórica a tal argumento es que si bien está establecido que existen límites a los poderes de una máquina determinada, se ha afirmado, sin presentar la menor",
+      "prefix": "as que no sufre la inteligencia humana.\n",
+      "suffix": " prueba, que no se aplican limitaciones ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T19:17:48.701324+00:00",
+      "comment": "## Idea central\n\nLa objeción matemática invoca límites demostrados para ciertos sistemas o máquinas. Turing no niega esos resultados: cuestiona el paso adicional según el cual **el intelecto humano estaría libre de límites comparables**.\n\n## Cómo funciona la respuesta\n\n| Se ha mostrado | No se sigue sin otra prueba |\n|---|---|\n| Una máquina determinada falla ante cierta pregunta. | Toda máquina posible fallará igual. |\n| Hay restricciones formales precisas. | El ser humano no tiene ninguna restricción análoga. |\n\nLa réplica se apoya en una asimetría de prueba: conocemos errores de máquinas, pero también nos equivocamos al razonar. Sentirse superior después de hallar una respuesta errónea no establece una capacidad humana ilimitada.\n\n## Para recordar\n\nLa discusión no es si los teoremas son válidos, sino **qué conclusión filosófica autorizan** sobre humanos y máquinas."
+    },
+    {
+      "id": "168aaa14-6515-419e-945f-76c0c59cf9d0",
+      "type": "comment",
+      "quote": "El argumento niega en apariencia la validez de nuestra prueba. Según la expresión más extrema de este punto de vista, la única forma en que podríamos tener la certeza de ",
+      "prefix": "ración cuando no obtiene lo que desea.»\n",
+      "suffix": "que la máquina piensa es siendo la máqui",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T19:17:48.701324+00:00",
+      "comment": "## Idea central\n\nLa objeción de la conciencia afirma que una máquina no pensaría realmente aunque escribiese un poema o respondiese bien: faltaría **sentir, comprender desde dentro y saber que produjo la obra**. Es una exigencia diferente del desempeño conversacional que examina el juego.\n\n## Cómo responde Turing\n\nSi la experiencia interior solo pudiera comprobarse viviéndola en primera persona, tampoco tendríamos acceso directo a la conciencia de otras personas. Un criterio tan fuerte amenaza con dejar segura únicamente la propia mente. Turing desplaza entonces la atención a un examen oral sostenido: preguntas sucesivas pueden distinguir una respuesta pertinente y flexible de la repetición mecánica de una frase aislada.\n\n## Para recordar\n\nEl argumento **no prueba que una máquina tenga vivencias subjetivas**. Señala por qué exigir esa prueba antes de investigar capacidades intelectuales vuelve problemática también nuestra atribución cotidiana de mente a otros humanos."
+    },
+    {
+      "id": "b13eb435-1d51-42e1-b115-9ba37b7bd938",
+      "type": "comment",
+      "quote": "\"6. La objeción de lady Lovelace. Nuestra información más detallada de la máquina analítica de Babbage proviene de un informe de lady Lovelace. En él dice: \"La máquina an",
+      "prefix": "ita de Jefferson mencionado más arriba.\n",
+      "suffix": "alógica no tiene\n\n8\nla pretensión de ori",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T19:17:48.701324+00:00",
+      "comment": "## Idea central\n\nLa objeción de lady Lovelace sostiene que la máquina solo ejecuta aquello que sabemos ordenarle y, por lo tanto, **no originaría algo nuevo**. Turing acepta que un programa opera según reglas, pero cuestiona que conocerlas implique prever todas sus consecuencias.\n\n## Distinciones útiles\n\n| Afirmación | Pregunta que deja abierta |\n|---|---|\n| El diseñador conoce instrucciones. | ¿Puede anticipar cada resultado concreto? |\n| La máquina produce una salida inesperada. | ¿La sorpresa revela límites del observador? |\n| La salida sigue reglas. | ¿Eso elimina su valor o novedad para quien la descubre? |\n\nTuring propone que una máquina puede sorprender a quien la construyó sin actuar «mágicamente» fuera de su programación. La originalidad, en este argumento, no se resuelve solo inspeccionando el origen de las instrucciones.\n\n## Para recordar\n\n**Seguir reglas** y **resultar previsible para un humano** son tesis distintas."
+    },
+    {
+      "id": "4c5dc774-fdb8-4416-866e-b3ac096e3085",
+      "type": "comment",
+      "quote": "Un argumento más específico basado en la P.E.S. podría desarrollarse como sigue: Juguemos al juego de la imitación, utilizando como testigos a un hombre con cualidades de",
+      "prefix": "trasensorial tiene especial relevancia.\n",
+      "suffix": " receptor telepático, y una computadora ",
+      "created": "2026-09-26T15:13:15.705584+00:00",
+      "updated": "2026-09-26T19:17:48.701324+00:00",
+      "comment": "## Idea central\n\nTuring trata la percepción extrasensorial como una posible **interferencia en la prueba**. En su ejemplo, una persona podría acertar respuestas mediante telepatía o clarividencia, mientras la máquina solo dispone de sus procedimientos ordinarios. Si existiera ese canal, el interrogador recibiría información por una vía que el diseño inicial no controla.\n\n## Cómo leer el ejemplo\n\nEl razonamiento es condicional: *si* admitimos esas capacidades, habría que aislar a los participantes para que la comparación siga siendo justa. No es una parte necesaria de la definición del juego ni una prueba de que la telepatía exista. La sección final titulada «Reflexiones» pertenece a los **editores**, quienes cuestionan explícitamente la evidencia que Turing consideraba persuasiva.\n\n## Para recordar\n\nSeparar **el control metodológico que Turing propone** de **la evaluación empírica de la percepción extrasensorial** evita atribuir a los editores la postura del autor, o viceversa."
+    },
+    {
+      "id": "846adcb5-b466-4497-b7b6-aff624a60321",
+      "type": "highlight",
+      "quote": "A pesar de ello, creo que al finalizar el siglo actual el uso de las palabras y el punto de vista del sector educado habrán cambiado tanto que será posible hablar de máquinas que piensan sin prever que se nos contradiga.",
+      "prefix": "para que nos detengamos a considerarla. ",
+      "suffix": " Creo, además, que no hay ningún objeto ",
+      "created": "2026-09-26T16:16:09.750Z",
+      "updated": "2026-09-26T16:16:09.750Z"
+    },
+    {
+      "id": "5fe8ffbc-4bd3-4c9f-994f-55eb72f0c6cc",
+      "type": "highlight",
+      "quote": "En cualquiera de los dos casos somos, más bien, instrumentos de Su voluntad y proveemos las mansiones para las almas que Él crea.\nPero esto es exclusi",
+      "prefix": "lo hacemos con la procreación de hijos. ",
+      "suffix": "vamente especulación. No me impresionan ",
+      "created": "2026-09-26T16:19:51.966Z",
+      "updated": "2026-09-26T16:19:51.966Z"
+    },
+    {
+      "id": "6905dfe9-6318-4545-8a15-6d181d172e67",
+      "type": "highlight",
+      "quote": "Pero esto es exclusi",
+      "prefix": "s mansiones para las almas que Él crea.\n",
+      "suffix": "vamente especulación. No me impresionan ",
+      "created": "2026-09-26T16:19:56.012Z",
+      "updated": "2026-09-26T16:19:56.012Z"
+    },
+    {
+      "id": "d040ed22-98c0-411c-b716-e574a527189c",
+      "type": "highlight",
+      "quote": "En resumen, entonces, creo que la mayoría de quienes apoyan el argumento de la conciencia refleja podrían llegar, mediante la persuasión, a renunciar a ella para no verse obligados a caer en la solipsística.",
+      "prefix": "os para hacerlo girar de vez en cuando.\n",
+      "suffix": " En tal caso se mostrarán más que dispue",
+      "created": "2026-09-26T16:30:00.262Z",
+      "updated": "2026-09-26T16:30:00.262Z"
+    },
+    {
+      "id": "9044bf9a-83ae-4405-a21e-60039276f86a",
+      "type": "highlight",
+      "quote": "La afirmación de que la máquina no puede ser sujeto de su propio pensamiento no puede tener, desde luego, otra respuesta que la de demostrar que la máquina tiene algún pensamiento con determinado material como sujeto.",
+      "prefix": "de vez en cuando a resultados erróneos.\n",
+      "suffix": " A pesar de ello, el \"sujeto tema de las",
+      "created": "2026-09-26T16:51:31.595Z",
+      "updated": "2026-09-26T16:51:31.595Z"
+    }
+  ]
+}

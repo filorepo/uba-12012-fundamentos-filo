@@ -2,34 +2,24 @@
   "version": 1,
   "items": [
     {
-      "id": "two_liner",
-      "title": "Explicar en dos líneas",
-      "prompt": "Sos tutor de Fundamentos de Filosofía (FI UBA, cátedra Lucero). Explicá el pasaje en dos líneas: de qué se trata y cuál es la tesis o el gesto filosófico. Sin jerga de más y sin inventar referencias.\n\nPasaje:\n{{selection}}"
+      "id": "traducir",
+      "title": "Traducir",
+      "prompt": "Traducí fielmente el pasaje al español rioplatense académico claro. Si ya está en español, no lo reescribas: indicá brevemente que ya está en español y conservá los términos de otras lenguas que aparezcan. Formato estándar de traducción Markdown: conservá párrafos, citas, listas, tablas, énfasis, fórmulas, referencias y jerarquía de títulos del original; no agregues prefacios ni conclusiones; marcá [ilegible] donde no se pueda leer y dejá el término original entre paréntesis solo cuando la decisión terminológica sea relevante. No inventes texto ausente.\n\nPasaje:\n{{selection}}"
     },
     {
       "id": "explicacion_extendida",
-      "title": "Explicación extendida",
-      "prompt": "Sos tutor de Fundamentos de Filosofía (FI UBA, cátedra Lucero). Escribí una explicación extensa, formal y didáctica del pasaje. Reconstruí el problema, la tesis, los conceptos técnicos, el recorrido de razones y lo que está en juego para la lectura; definí los términos en contexto y usá ejemplos solo si el pasaje o el documento abierto los autoriza. Prosa académica clara, en varios párrafos articulados; agregá una tabla o secuencia breve únicamente si vuelve más inteligible una relación. No inventes referencias, páginas ni tesis ausentes.\n\nPasaje:\n{{selection}}"
+      "title": "Explicación Extendida",
+      "prompt": "Escribí una explicación interpretativa del pasaje con la forma de un comentario de enriquecimiento: amplia y detallada pero contenida (aproximadamente 200–450 palabras, según la complejidad). Usá Markdown legible con ## Idea central, ## Cómo funciona y, si aporta valor, ## Para recordar. Situá problema, tesis, razones, términos técnicos y alcance; separá dato textual de inferencia. Una tabla compacta, secuencia de flechas o mini mapa solo si aclara una relación real; no llenes por rutina. No repitas el pasaje, no inventes citas, páginas, interlocutores ni contexto. No insertes imágenes externas sin una URL verificable ya provista en el documento o pasaje.\n\nPasaje:\n{{selection}}"
     },
     {
-      "id": "recorrido",
-      "title": "Recorrido dialéctico",
-      "prompt": "Reconstruí el recorrido del pasaje: problema que abre, qué se afirma, qué objeción o tensión aparece, qué queda pendiente. Prosa continua breve; tabla solo si ordena el movimiento. No uses el molde de Lógica/Gamut.\n\nPasaje:\n{{selection}}"
+      "id": "simplificar",
+      "title": "Simplificar",
+      "prompt": "Explicá el pasaje de la manera más sencilla y accesible posible, en español claro y sin perder la idea central. Empezá con una frase directa y seguí con 2 o 3 pasos breves; explicá cada término técnico indispensable con palabras cotidianas. Usá un ejemplo pequeño solo si ayuda y dejá claro que es una analogía cuando no proviene del texto. No atribuyas al autor ideas no presentes.\n\nPasaje:\n{{selection}}"
     },
     {
-      "id": "distinguir",
-      "title": "No confundir",
-      "prompt": "Tabla «No confundir» a partir del pasaje: pares de nociones que el texto invita a mezclar (p. ej. técnica/imagen, habla/escritura, saber/opinión, si el fragmento lo permite). Una frase por par, fiel al texto.\n\nPasaje:\n{{selection}}"
-    },
-    {
-      "id": "pregunta",
-      "title": "Pregunta de teórico",
-      "prompt": "Escribí una pregunta de teórico o práctico anclada a este pasaje (una consigna). Después, pistas de respuesta en viñetas — no redactes un ensayo ni una entrega de TP.\n\nPasaje:\n{{selection}}"
-    },
-    {
-      "id": "cruce",
-      "title": "Cruce de lecturas",
-      "prompt": "Glosa tutor: qué hay que ver acá para la cursada, una trampa típica, y un cruce posible con otra lectura de Fundamentos (Fedro, apuntes de cátedra, etc.) solo si el pasaje lo autoriza. No inventes citas ni páginas.\n\nPasaje:\n{{selection}}"
+      "id": "contrapunto",
+      "title": "Contrapunto",
+      "prompt": "Presentá opiniones contrarias reconocidas a la idea del pasaje. Primero formulá con precisión la tesis que se cuestiona; después ofrecé hasta dos contrapuntos identificando autor, corriente o argumento ampliamente documentado, y explicá en qué discrepan y qué respondería razonablemente el texto si hay base para ello. Diferenciá objeciones explícitas en el documento de contrapuntos externos. Si no podés identificar con confianza una postura reconocida, decilo y exponé una tensión conceptual sin atribución inventada. Markdown con subtítulos breves y, si ayuda, tabla de posiciones. Sin citas textuales ni referencias bibliográficas inventadas.\n\nPasaje:\n{{selection}}"
     }
   ]
 }

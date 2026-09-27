@@ -1,5 +1,9 @@
 # Incorporación de clase — Fundamentos · Teórico · 17/09/2026
 
+## Corrección de fecha — 22/09/2026
+
+El estudiante identificó estos mismos audios como teórica del **16/09/2026**. Se verificó identidad SHA-256 del audio unido (`d39d2d879be56ead40ca40cebb558ece56025655e3be734b6950af24411e23b1`). Los artefactos se trasladaron a `cursada/teorico/2026-09-16/` y se actualizaron índices, cronograma y metadatos. Se conservan apunte, TXT, audio, MP4 y VTT existentes; no se generó una nueva lecture. Fuentes actuales: `/Users/jcancela/Downloads/16-09/parte1.m4a` y `parte2.m4a`. El registro que sigue documenta la incorporación histórica con la fecha anterior.
+
 ## Fuente y fecha
 
 Materia, tipo y fecha indicados expresamente por el estudiante: **Fundamentos de Filosofía, teórico del 17/09/2026**. Se conserva esa fecha aunque el cronograma habitual sitúe los teóricos los miércoles; no se reasigna al 16/09 por inferencia.

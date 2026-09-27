@@ -10,7 +10,7 @@
       "priority": "★★"
     },
     "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md": {
-      "state": "Leído",
+      "state": "Aprendido",
       "priority": "★★★"
     },
     "bibliografia/practica/turing_test_stanford_encyclopedia_english.md": {
@@ -18,7 +18,7 @@
       "priority": "★★★"
     },
     "bibliografia/practica/dennett_can_machines_think.md": {
-      "state": "Por leer",
+      "state": "Incorporado",
       "priority": "★★★"
     },
     "bibliografia/practica/antony_thinking_traduccion.md": {
@@ -30,15 +30,15 @@
       "priority": "★★"
     },
     "bibliografia/practica/hofstadter_godel_escher_bach_cap_xii.md": {
-      "state": "Por leer",
+      "state": "Iniciado",
       "priority": "★★"
     },
     "bibliografia/teorico/unidad_1/platon_ion.md": {
-      "state": "Iniciado",
+      "state": "Incorporado",
       "priority": "★"
     },
     "bibliografia/teorico/campus/colli_el_nacimiento_de_la_filosofia.md": {
-      "state": "Por leer",
+      "state": "Iniciado",
       "priority": "★★"
     },
     "bibliografia/teorico/campus/stengers_an_ecology_of_practices.md": {
@@ -98,8 +98,12 @@
       "priority": "★★"
     },
     "bibliografia/teorico/unidad_2/hegel_fenomenologia_del_espiritu.md": {
-      "state": "Por leer",
+      "state": "Incorporado",
       "priority": "★"
+    },
+    "bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md": {
+      "state": "Incorporado",
+      "priority": "Sin marcar"
     }
   }
 }

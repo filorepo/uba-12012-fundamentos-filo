@@ -1,0 +1,3124 @@
+Pero yo tengo que poder convencerte de que lo que hay que decir y lo único que se puede decir a partir de esto
+es eso que yo quiero decir.
+Y eso lo tengo que poder decir, lo tengo que poder transmitir conceptualmente.
+Por eso es que insisto yo en la categoría de la mediación.
+Sobre todo cuando trabajamos con materiales extrafilosóficos, pero también cuando trabajamos con materiales filosóficos.
+donde también de repente podemos saltar de un lado a otro, que para mí no está mal hacerlo,
+pero siempre que uno pueda dar cuenta de los pasos que dio.
+Haraway, que es una filósofa que vamos a trabajar luego de Hegel,
+dice algo así como que no es que todo se relaciona con todo, sino que todo se relaciona con algo.
+Entonces hay que poder dar cuenta de la singularidad de esa relación.
+No es que podía ser cualquier relación.
+sino que necesariamente era esa la relación. Insisto, aun cuando pueda haber otras, pero que uno al menos en el momento en que escribe
+esté convencido de que esa es la relación relevante que hay que explicar.
+Bueno, vamos a comenzar a trabajar. ¿Queron alguna pregunta, alguna cuestión de banquete que haya llevado pendiente de la clase pasada y que quieran comentar?
+¿No? Bueno, vamos a comenzar entonces a trabajar Hegel, que es nuestra segunda, diríamos,
+bolilla de esta unidad. El texto que ustedes tienen que trabajar de Hegel son las primeras
+14 páginas de la segunda parte de la filosofía del espíritu. Este libro, para que se queden
+tranquiles también, este libro es solamente un análisis de esas 14 páginas. Es difícil
+eso, son parece 14 páginas, pero en realidad son difíciles. Nosotros de hecho no vamos
+a leerlas todas, todas, todas, cotillosamente, sobre todo nos vamos a detener en la parte
+de la dialéctica del señor del siervo, pero lo que vamos a intentar hacer es armar una
+especie de andamiento de propiedad tica para que ustedes puedan entrar a la vida de G.
+Nosotros lo estamos utilizando en aquel contexto de nuestro programa para avanzar el problema
+de la construcción de lo común, la construcción de nosotros, es decir que por eso también
+nos vamos a centrar en esta parte de la fenomenología y vamos a dejar de lado todos los otros problemas
+que se abren a partir de la fenomenología y que se abren en general en la filosofía
+de Hegel y que ustedes pueden trabajar en otras materias, no sé, en cuanto a la filosofía
+filosófica o en cuanto a la filosofía política, pero simplemente nos vamos a quedar acá en
+esa pequeña construcción del nosotros, ¿no? O sea, el texto de Balzplan es un texto muy
+viejo, muy clásico, toda mi biografía es muy desactualizada sobre Hegel, pero digo,
+el texto de Balzplan justamente se llama, hasta el yo, el nosotros, para mí, la hipótesis
+de Balzplan es muy buena porque justamente lo que él dice es que el núcleo de la terminología
+del espíritu, básicamente es ese, es pasar del yo al nosotros, ¿no? Y en un punto pasar
+del yo al nosotros es también lo que queremos hacer nosotros con este texto, ¿no? O sea,
+cómo pensamos ese pasar. Obviamente para eso tenemos que hacer una pequeña introducción
+general de la filosofía de Hegel, como para que sobre todo el vocabulario que aparece
+que el texto no sea tan intengible, y también para entender algo de cómo funciona desde
+mi punto de vista mecánico este texto, o sea, este texto es también como una especie
+de pequeña máquina, como el texto de filosofía, y está construido de determinada manera,
+es un texto de esos que están construidos, diríamos, a la manera de la ética espinosa,
+quiere decir, no es que es un texto que está pensado, que no está escrito con guía,
+digamos, no está escrito de una manera en la cual trata de explicarlo todo lo que está
+pasando y que lo entendamos, sino que está pensando prácticamente cada frase bajo la
+lógica del método dialéctico o de la perspectiva dialéctica y entonces es como que está construido
+de una forma que a la vez es también la misma forma filosófica que lo está tratando de
+promover en el texto, entonces eso hace que muchas veces sea difícil de seguir porque
+es como que uno no puede subrayarlo prácticamente porque en parte lo que está haciendo Jerell
+es que cada oración se siga del anterior y se vaya formando una especie de bola de nieve
+y el tempo les son muy difícil de leer.
+Todo esto para que no se asusten.
+¿Quieren empezar a leerlo?
+¿Sí? ¿O no?
+Bueno, mejor igual.
+Vamos a tratar de armar hoy una especie de mapa de lectura
+y la próxima que también vamos a trabajar con el texto
+vamos a ir un poco más a la letra del texto
+como para que lo podamos leer y todo así.
+Pero sí me gustaría que ya para la próxima hagan la experiencia de la lectura, porque bueno, es como...
+Bueno, vamos a comenzar pensando un poco qué quiere decir la propia fenomenología.
+La fenomenología es un texto temprano, es un texto de 1807, que nace en la década del 70, muere en el 30,
+de color, era muy joven y trabaja mucho, hace mucho, esos 60 años en los que vive,
+como un filósofo, diríamos, estrella del momento, que se lo sepan.
+Y la verdad es que para nosotros también hoy sigue siendo, creo yo, una figura,
+es una figura que es muy importante
+de comprender
+porque empapa todas las discusiones
+en realidad del siglo XX
+todas las discusiones del siglo XX
+de alguna manera se refieren a Hegel
+o bien para basarse en Hegel
+o bien para pelearse con Hegel
+pero es muy importante entender en realidad
+por qué esta especie de carácter dominante
+de la filosofía hegeliana, sobre todo para nuestra tradición, durante todo el siglo XX,
+a partir de lo que pasa justamente en el siglo XIX, y del giro que hace Hegel justamente
+en función de la filosofía kantiana. Ahí ustedes tienen un texto, ah no, no lo tienen
+desde año, el año pasado lo tenían, ya no tienen más. Hay un texto de Rabosi, que
+es muy interesante, que se nos puede subir al campus, que es sobre justamente la construcción
+del canon de filosofía, o sea, cómo se construye el canon de textos filosóficos con el cual
+nosotros trabajamos y explica un poco esa construcción del canon a partir de cómo
+se construye ese corpus de textos dentro de la Universidad Alemana y entonces por eso
+es tan interesante también entender ahí el rol de Hegel, es como también un gran articulador
+de la filosofía de su tiempo y él intenta ser una especie de continuador de la filosofía
+de su tiempo y de alguien que lleva más adelante aquello que hicieron sus antepatas, sus ancestros
+filósofos. Entonces hay algo en ese gesto, hay un gesto que es un poco, es lo que se
+se critica muchas veces desde el punto de vista de la crítica del siglo XX a Hegel,
+que es, lo diría, megalómano, soberbio, que es de ponerse a sí mismo en el lugar del
+saber, o sea, es como si Hegel mismo encarnara el saber y estuviera ocupando un lugar histórico
+en el desarrollo del saber y sus propios textos están haciendo avanzar ese saber.
+Entonces al mismo tiempo que hacen diagnóstico, él mismo se posiciona, y vamos a encontrar
+unas marcas en el texto respecto de eso, cuando decimos, nosotros ahora estamos en el saber
+absoluto, bueno, él mismo se está posicionando como la voz, como el interlocutor de eso
+que va a llamar el saber absoluto y por lo tanto es como si su propia filosofía fuera
+el momento más acabado del saber de su tiempo.
+esa
+diríamos
+gestualidad
+yo digo megalómana un poco
+de Hegel es la que se le va a explicar luego
+pero que en parte tiene que ver con
+aspirar a hacer algo
+que en la filosofía de Kant
+había quedado trunco
+y es justamente llegar
+a algo así, o sea postular como objeto
+de la filosofía el saber asunto
+si ustedes
+vieron Kant, ¿tienen algo eso moderno ya?
+Sí, o sea, Kant ya viene, ¿verdad?
+Mi porno en cuenta, pero no...
+No, todavía no.
+No, bueno.
+Entonces, voy a hacer un pequeño paso atrás para decir unas cositas de Kant y luego seguimos a Hegel.
+No porque sea importante que ustedes sepan Kant, pero sí para entender hacia dónde viene la inquietud hegeliana, digamos, ¿no?
+O sea, para poder entender aquello que lo fuerza a pensar a Hegel, un poco para pensar un poco con Deleuze,
+entender por qué en realidad para Hegel esto es un problema y hay que resolverlo.
+Si ustedes analizan la crítica al juicio, no, no, no, no, no, no, no, no, no, no, no,
+la razón pura de Kant, lo que hace Kant allí es pensar cuáles son las condiciones de posibilidad del saber,
+del conocimiento, sobre todo del conocimiento científico, pero en parte del conocimiento en general.
+Y básicamente lo que Kant postula allí es que hay cosas que podemos conocer y hay cosas que no.
+aquellas cosas que podemos conocer
+son aquellas que
+por ejemplo tienen que ver con
+el mundo de la naturaleza
+con aquello que podemos articular
+en la relación entre
+las formas sensibles
+de la conciencia
+y el entendimiento
+es decir, los conceptos
+esa articulación entre sensibilidad
+y conceptos
+es lo que nos permite, para Kant
+conocer, pero hay cosas que no nos podemos conocer
+¿Por qué? Porque no tienen un correlato sensible. Por ejemplo, la idea de Dios, por ejemplo, el alma, son para Kant ideas, pero que no son en realidad, no son el encuentro entre un concepto y un contenido sensible.
+entonces no puede ser
+conocida
+en un sentido objetivo
+es como si Kant
+en la crítica de la razón pura
+hiciera un límite
+al saber
+podemos saber esto pero
+hasta acá para acá ya no podemos saber
+es la diferencia
+en Kant entre
+entendimiento y razón
+estas son palabras que van a aparecer
+también
+¿qué dice el amor?
+¿de la muerte? ¿entro ahí también?
+¿de qué cosa? ¿de la muerte?
+de la inmortalidad del alma
+no, de la muerte, físicamente
+no, no sé si habla mucho, pero está rápido pensándolo
+no sé si es de la muerte, habla de la muerte
+no, no recuerdo
+¿alguien lo escuchó?
+no, de la muerte no, pero si de la inmortalidad del alma
+digamos, el problema, digamos, de la inmortalidad del alma
+aparece para Kant
+acá
+que es lo que decimos
+que son diferentes de entendimiento
+que es aquello que no podemos conocer
+no lo podemos conocer en un sentido objetivo
+eso no quiere decir que no lo podamos pensar
+no lo podemos pensar, dice Carlos
+podemos pensar en Dios
+es una idea que incluso nos sirve
+nos sirve para cosas
+o el alma del mundo
+No, no.
+No, no.
+No, no.
+No, no.
+No, no.
+No, no.
+No, no.
+No, no.
+No, no.
+No, no.
+No, no.
+Claro.
+Por eso digo.
+Ahí hay algo de respecto a que uno podría postular, ¿no?
+La inmortalidad del alma, por ejemplo, ¿no?
+O sea, las ideas en el Neatralítica de la razón dura son Dios alma-mundo.
+Después aparecen otros, pero bueno.
+Por ejemplo, la idea de la historia en sentido cosmopolita parece la idea de la historia.
+Pero estas ideas, justamente, permiten pensar, nos permiten de repente incluso avanzar en el conocimiento
+en un sentido de postular un horizonte de conocimiento, pero no las podemos conocer en un sentido científico.
+Lo que podemos conocer en un sentido científico es aquello que articula sensibilidad, estas son las intuiciones sensibles y concepto.
+Acá es donde se produce el conocimiento.
+Y este es el mundo, diríamos, de la ciencia o de la objetividad para acá.
+Y acá tenemos como un límite.
+Acá lo que tenemos es lo que Kant va a llamar filosofía práctica.
+Y en todo caso aparecen los problemas que sí, efectivamente están ligados con la ética,
+con el deber, etcétera, que tienen que ver con esta especie de lógica de un condicionado.
+Pero no es algo que podamos saber en un sentido de conocimiento objetivo.
+Este es nuestro límite para Kant.
+Hasta acá llega el conocimiento y acá empieza otra cosa que es la filosofía práctica.
+Esta diferencia entre filosofía, digamos, teórica y filosofía práctica es importante
+porque en parte vamos a ver cómo la retoma Hegel.
+Pero lo interesante acá en Kant, solamente porque lo vamos a dedicar,
+o sea, acá lo vamos a leer en un texto de Kant,
+lo único que nos interesa de todo esto es que acá hay un límite.
+O sea, lo que está postulando Kant es un límite para el conocimiento.
+De hecho, justamente, las condiciones de posibilidad de conocimiento
+dan cuenta de cuáles son justamente esas condiciones.
+Fuera de esas condiciones no podemos conocerlo. Es lo incondicionado. Por eso está de este lado.
+Por eso divide algo que hasta la modernidad no estaba dividido, que es esta categoría de entendimiento y la categoría de razón.
+Entonces, hasta acá tenemos esta división. Puede ser que aparezca terminológicamente, pero no desde el punto de vista de que están refiriendo a cosas diferentes.
+En cambio, en cambio, sí, técnicamente están refiriendo a cosas diferentes, tienen objetos diferentes.
+El entendimiento tiene como objeto las materias de los conceptos y la razón tiene como objeto las ideas.
+Y esto, insisto en esto, no lo podemos conocer.
+Sirve para, es útil para, pero no es objeto de conocimiento científico.
+en el mundo. Bien, entonces el punto de partida de Hegel tiene que ver con decir, bueno,
+no podemos admitir para la filosofía que el mundo de las ideas, diríamos el mundo
+de lo absoluto, porque de cierta manera lo que aparece acá es lo absoluto, o también,
+por ejemplo, en la crítica del juicio, lo infinito, ¿no? Son dos categorías que quedan
+de este lado, no quejan del lado del conocimiento, quedan de este lado. Entonces Hegel dice,
+bueno, no podemos admitir que el objeto de la filosofía esté limitado a esto, sino
+que el objeto de la filosofía tiene que ser el conocimiento científico de lo absoluto,
+el conocimiento científico de lo absoluto, algo que para Kant sería básicamente imposible,
+exactamente lo que Kant dice, no, no tenemos que hacer eso, eso no hay que hacerlo,
+pero lo que va a decir es que sí, tenemos que poder avanzar de alguna manera hacia esa dimensión de lo absoluto,
+y ese es el objeto de la filosofía, el conocimiento de lo absoluto.
+Ahora bien, lo absoluto justamente no es algo que se ve de manera inmediata y acá aparece una palabra.
+Perdón, ¿cómo define Hegel a la ciencia?
+Bueno, claro, es una muy buena pregunta, digamos, porque justamente para Hegel la ciencia,
+la ciencia empírica, diríamos, no es el momento más elevado del conocimiento, sino que la ciencia es aquello que nos ocupa del saber.
+Es el saber. Y el saber, para Hegel, implica todo. Siempre el Hegel, lo que vamos a ver, por eso yo decía de la real humana,
+Es esta especie de intento de postular una filosofía que pueda pensarlo todo.
+Y esto en un punto es fabuloso para nosotros filósofes,
+más allá de que estemos en contra o que ya nos parezca que no debería ni siquiera postularse algo como eso.
+Es maravilloso en términos de sistema filosófico, un sistema que intenta pensar todo.
+Y se lo pone como objetivo y hasta yo diría que le logra.
+¿no? Es que cuando uno se queda dentro del sistema, si uno sale del sistema, bueno,
+entonces uno se queda dentro del sistema hegeliano y a mí me encantaría que ustedes
+salgan esa experiencia, por eso también quiero que trabajemos este texto con cierta lentitud.
+Entrar en el sistema hegeliano es entrar como en una, ¿no? Entrar en una en la cual uno
+de repente empieza a observar que efectivamente quizás, quizás, ¿qué es lo cierto, digamos,
+Hay algo de que el mundo efectivamente tal vez funciona, como dice Kegel, y en general
+uno empieza a darse cuenta que el sistema funciona, funciona. Después uno puede políticamente,
+éticamente decir, no, no me voy a quedar acá. Pero desde el punto de vista lógico, hay algo
+que pasa, uno empieza a leer a Kegel, que es que el sistema piensa el todo y está tan
+bien construido que funciona, que funciona para pensar el todo. Entonces, el objeto del
+conocimiento científico, es el saber absoluto. Lo que voy a decir es, de ninguna manera que
+vamos a quedar acá, como Kant, que decía, bueno, yo quiero pensar para la física de
+Newton cuál sería la filosofía adecuada, que no es la metafísica anterior a mí, sino
+esto que voy a hacer yo, más acotado, más ordenado, más objetivo, y capaz de pensar
+en espejo con esa ciencia
+que de alguna manera
+era la ciencia, era el modelo
+de saber de la época
+que el versículo de alguna manera
+o sea, el modelo de saber no es la ciencia ética
+sino que es el saber absoluto
+es la filosofía como aquella
+disciplina o aquella manera
+ni siquiera hace una disciplina
+para que justamente la filosofía
+va a tener un instrumento
+a través del cual
+el saber absoluto en su propio desarrollo
+se manifiesta, digamos
+pero bueno, es como una especie de ambición radical
+entonces cuando él es el científico
+está diciendo
+aquello que atañe al saber
+al saber absoluto
+de hecho por ejemplo en el caso de la estética
+cuando él en las lecciones sobre estética
+dice, bueno, ¿cuál es
+el objeto de la estética?
+¿cómo podemos pensar
+el problema de la estética?
+dice, el conocimiento científico
+de lo bello
+el conocimiento científico de lo bello
+Es decir, que científico en Hegel es siempre equivalente a saber, al saber en términos generales.
+Entonces, dice, bueno, no podemos renunciar al conocimiento de lo absoluto, ese va a ser el objeto de la filosofía,
+que es la verdadera ciencia, digamos, para Hegel, y el conocimiento de lo absoluto,
+Lo importante acá es que no se da, decía recién yo, de manera inmediata.
+Y acá, esto puede parecer algo simple, pero no lo es.
+Y es que la verdad, digamos, que está buscando Gélez, ¿no?
+Como verdad ese conocimiento absoluto, es una verdad que no se puede conocer
+como algo que ya está dado.
+Y acá hay como una vuelta de tuerca también respecto de lo que significa lo verdadero,
+porque lo verdadero deja de ser algo que o bien es una adecuación entre lenguaje y mundo,
+o bien es algo que está en algún lugar, que es en el platón, por ejemplo,
+las ideas están en algún lugar y en realidad uno puede acceder a esa verdad
+a través de todo un trabajo, etcétera, etcétera, pero lo verdadero, o incluso desde el punto de vista de la religión, digamos,
+lo verdadero, su permanencia en Dios, es algo que ya está ahí, que ya está ahí, y que por lo tanto,
+conocer la verdad implicaría que esta supertradición es algo del orden de la inmediatez o de la intuición,
+O sea, poder acceder a eso que ya está ahí.
+Bueno, acá Hegel creo que es donde se introduce para mí lo más relevante desde el punto de vista filosófico
+y que también es importante para nosotros todavía hoy, que es decir, bueno, la verdad no está allí.
+La verdad nunca está allí, sino que la verdad hay que pensarla en su devenir.
+O sea, la verdad llega, es lo que llega a ser, no es lo que es, es lo que llega a ser.
+Y este paso chiquitito entre lo que es y lo que llega a ser, acá es donde se juega de alguna manera el cambio fundamental de la lógica femenial.
+Lo que va a tratar de pensar Hegel es cómo las cosas llegan a ser.
+Y ese llegar, explicar la lógica de ese llegar a ser, es de alguna manera dar cuenta de la verdad de las cosas.
+Por eso es que hay un paso de esta idea de lo inmediato hacia la idea de lo mediato.
+mediática, o sea, la mediación en lo que Hegel introduce como elemento fundamental
+en la filosofía. Entonces, hay como una especie de cambio para Hegel en el punto de vista,
+o sea, el punto de vista no es conocer lo que las cosas son, conocer el mundo tal cual
+es, o conocer algún tipo de ser trascendente que explicaría el mundo en el que vivimos,
+sino que lo que tenemos que explicar son cómo las cosas han llegado a ser lo que son
+y por lo tanto lo que aparece acá es que las cosas han llegado a ser lo que son
+a través de un conjunto de relaciones.
+Entonces, la cuestión para Hegel no es la cosa sino las relaciones.
+Es como un, insisto, acá hay un cambio, nuevamente, de punto de vista, porque el punto de vista no es el de la sustancia, no es el de los objetos, sino que es el de la red que hace posible que esos objetos sean, que esos objetos aparezcan como tales, de alguna manera, en el mundo.
+Es uno de los primeros pensadores que produce una metafísica relacional.
+De hecho, hoy en día, después vamos a leer Caraguay, que Caraguay no es que ni acá.
+Y sin embargo, sí también plantea una metafísica relacional.
+Entonces, una metafísica relacional lo que nos dice es que no tenemos cosas,
+no tenemos individuos, no tenemos sustancias, en el fondo, digamos,
+sino que lo que importa es cómo la sustancia llega a ser sustancia.
+Cómo de repente un objeto llega a ser objeto, pero no es el punto de partida,
+es el punto de llegada del objeto, la sustancia o el individuo.
+Sí, yo hace muchos años había visto un curso de Hegel, aburrido en un verano,
+de un profesor de filosofía de la Universidad de México,
+y el ejemplo que usó me encantó, creo que para esto, que era el taco de carnitas.
+Y bueno, para llegar al taco de garnitas hubo que domesticar al cerdo, domesticar al trigo, tener la técnica y llegamos a todo el proceso.
+Exactamente, ¿no?
+[Tramo no recuperado con fiabilidad: 00:26:28–00:26:58. La retranscripción repite una palabra y no permite reconstruir el contenido.]
+de la filosofía
+quiero leer
+una
+pequeña cita
+del prólogo
+ustedes tienen
+la Fenomenología del espíritu está dividida en tres grandes partes
+la primera parte
+se llama la conciencia
+luego la autoconciencia
+y luego la razón
+luego vamos a hablar sobre
+que se ha terminado aquí
+esa es la verdad
+porque hay un futuro de este lado
+que es de aquel lado que no se conecta, pero es lo que le toca a cada uno.
+Algunos van a ver la parte de la conciencia, la autoconciencia, y una razón y otro van
+a ver cántico.
+Bueno, decía, la fenomenología del espíritu está dividida en estas tres grandes partes
+y tiene además una introducción y un prólogo, ¿no?
+la introducción está escrita antes del texto y el prólogo está escrito después del texto
+ahí hay los diferentes comentadores que hacen toda una serie de disquisiciones respecto de esto
+no nos vamos a detener ahí para nada
+porque por otra parte el prólogo está escrito después pero está escrito purálogo después
+no es que está escrito cuando ya era viejo y escribió el prólogo, no, está escrito ahí lo paso
+Pero es tan como trabada desde el punto de vista lógico la filosofía de Hegel que hay diferencias entre la introducción y el prólogo, porque la introducción efectivamente la escribió antes de empezar a escribir el texto, como que hizo el plan y lo siguió y después el prólogo lo escribió después.
+les leo una cita que está en la que el prólogo
+que es muy famosa
+dice
+el capullo desaparece al abrirse la flor
+y podría decirse que aquel es refutado por esta
+del mismo modo que el fruto hace aparecer la flor
+como un falso ser allí de la planta
+mostrándose como la verdad de esta en vez de aquella
+estas formas no solo se distinguen entre sí
+sino que se eliminan unas a las otras como incompatibles.
+Pero en su fluir constituyen al mismo tiempo otros tantos momentos de una unidad orgánica
+en la que, lejos de contradecirse, son todos igualmente necesarios
+y esta igual necesidad es cabalmente la que constituye la unidad del todo.
+Fíjense, en esta figura de la flor, es una figura muy citada de Hegel,
+lo que aparece es esta idea de que en realidad, ¿cuál es la verdad de la planta?
+sería la pregunta al fondo en esta especie de pequeño relato.
+¿Es la semilla? ¿Es el capullo? ¿Es la flor? ¿Es el fruto?
+Bueno, ¿qué les diría? Ninguna de esas, digamos, la verdad de la planta es todo eso, diríamos, ¿no?
+Todo ese movimiento que se despliega en un montón de figuras que son diferentes, ¿no?
+Y es importante esta idea de las figuras, porque de alguna manera la filosofía de Hegel avanza,
+o avanza o se despliega, digamos, a través de siempre una serie de figuras que intentan dar cuenta, digamos,
+de esta especie de movimiento, de crecimiento histórico en el cual todo se va incorporando en una nueva, digamos, figura.
+Hay un textito de Carlos Astrada, que fue profesor de esta facultad,
+y está en esta compilación que es muy linda, está en la biblioteca, de hecho yo no soy biblioteca,
+donde justamente lo que hace es tratar de pensar las figuras en la fenomenología del libro.
+O sea, él piensa cuáles son las figuras fundamentales que hacen avanzar el argumento del texto.
+Y entonces Jerez va a pensar siempre a partir de figuras.
+y este pensamiento, digamos, casi de fantasía, digamos, ¿no?
+Figuras, porque es como una especie de novela de personajes que se van desplegando,
+lo que permite pensar es cómo hacer para, en cada momento, incorporar lo que ya pasó, ¿no?
+O sea, que cada momento conserve, de alguna manera, la figura anterior, ¿no?
+Las figuras tienen esa plasticidad que a Hegel le permite mantener aquello que ya está ligado
+en la figura siguiente, digamos. Es como si fuera avanzando, por eso es interesante la de la planta,
+es como si cada figura de la planta, cuando dice, se da como una miriada de figuras,
+en realidad cada figura contiene la figura anterior, digamos.
+O sea, la flor contiene de alguna manera la semilla, el fruto contiene ya la flor,
+y así sucesivamente.
+y entonces dice, bueno, se trata de ver
+bajo la figura de lo polémico y de lo aparentemente contradictorio
+momentos que son mutuamente necesarios
+y entonces acá ya empieza a aparecer
+el centro, diríamos, de la filosofía hegeliana
+que es aquello que llamamos la dialéctica
+o sea, dialéctica
+¿Qué es la dialéctica?
+Bueno, la dialéctica no es exactamente un método, es que aún cuando por momentos puede aparecer un método
+y de hecho muchas veces en las ciencias sociales se lo utiliza como si fuera un método, la dialéctica,
+sino que para G, la dialéctica es el modo de ser de lo que hay, es el modo en el cual lo real existe,
+lo real existe de una forma dialéctica, ¿no?
+Y que básicamente la forma dialéctica tiene que ver con esto que acaba de decir,
+ver bajo la figura de lo polémico y de lo aparentemente contradictorio momentos mutuamente
+necesarios, tiene que ver con esa idea, con la idea de la contradicción, pero también
+tiene que ver con que en realidad siempre estamos en el medio de un proceso, ¿no?
+Sí.
+Siempre estamos en el medio de un proceso, ¿no? Y por lo tanto hay que ver en qué momento
+del proceso estamos para entender qué es lo que podemos decir de ese proceso, ¿no?
+Vieron que hay una frase muy famosa que dice que el jugo de Minerva alza vuelo al atardecer.
+¿Qué quiere decir eso? ¿Saben?
+Están las filosofías del derecho.
+El jugo de Minerva es el de conocimiento, sabiduría.
+Sí, exacto.
+Y al atardecer es cuando ya pasaba el etapa de la vida.
+Más o menos. Puede ser también una etapa de la vida.
+pero que quiere decir alza vuelo al atardecer
+puede ser la filosofía como la imagen del lugo para hacer el reconocimiento de la filosofía
+y la imagen de la atardecer como la salida de la luz cuando empieza la oscuridad
+alza vuelo a la filosofía porque no hay claridad donde debe ser esa forma
+la hipótesis, pero no es exactamente así, pero está muy bien, digamos, yo me podría
+decir, bueno, en realidad cuando se oscurece todo, la filosofía nos ilumina, pero es
+lo que está diciendo, Javier Ciro.
+O por lo menos activa, no sé si no se ilumina, pero es donde...
+No, no, no, es como una lectura iluminista, diría vos, la tuya, respecto de la... está
+bien, ¿no?
+Sobre todo por la asociación tradicional de la idea de bien, la luz solada.
+Exacto.
+Claro, por eso digo, una lectura iluminista en el sentido de que el saber tendría que ser esa luz suplementaria.
+No, pero yo creo que llega tarde, como que pasa el tiempo y llega tarde.
+Exactamente, eso es lo que quiere decir.
+La Lucía Bates y el Marx vendría contra el CIE, sobre el Fuego y el Marx.
+¿Por qué?
+Cuando dicen que la filosofía se ha dedicado a explicar el mundo y no se está enganchando.
+Exactamente.
+¿Por qué?
+Porque justamente lo que está diciendo Hegel, y acá también te lo decía el compañero,
+es que, ¿por qué esto del alta recerzo? Porque es cuando ya ha terminado todo, ¿no?
+O sea, finalmente podemos entender lo que pasó cuando ya es demasiado tarde, ¿no?
+Como que nunca estamos en el momento de, por eso la tesis de Marx, digamos, nunca la filosofía
+está en el lugar de hablar de lo que va a suceder, sino solamente de lo que ya sucedió,
+¿no? Solamente puede dar cuenta de lo que tiene hacia atrás, no de lo que tiene hacia
+adelante, pero eso tiene un sentido, tiene una explicación desde el punto de vista de
+la dialéctica, y es que siempre estamos parados en el medio del proceso, y entonces de lo
+que podemos hablar en realidad es de lo que tenemos atrás, pero no sabemos exactamente
+qué rol está cumpliendo nuestra figura actual en el proceso.
+A menos que se mojemos, porque él sí considera que él sabe cuál es el rol que está cumpliendo,
+pero bueno, esta es la parte.
+pero lo interesante ahí es que siempre
+la filosofía
+el saber, se encuentra en un lugar tal
+que no puede saber
+qué es lo que va a pasar
+no sabe siquiera cuál es su rol
+cuál es la figura que está cumpliendo
+pero sí puede mirar hacia atrás
+lo que ya aconteció
+diríamos, ¿no?
+es como, la figura trágica
+de esta es la de
+de la tesis 9 de Benjamin
+de la tesis
+sobre filosofía de la historia
+donde dice, bueno, el ángel de la historia es aquel que está como atrapado en un remolino
+llamado Progreso, que sería un poco esta idea también de la dialéctica hegeliana,
+que vamos hacia algún lugar, tiene todo un sentido, es teleológico, etc.
+Ese torbellino llamado Progreso se ha remolinado en sus alas, que se ve,
+y por lo tanto el ángel es arrastrado hacia el futuro, pero él está arrastrado de espaldas
+que lo que mira es toda la ruina sobre ruina de lo que va dejando atrás su paso como ángel de la historia.
+Bueno, como una lectura, diríamos, crítica de Hegel.
+Pero en parte es una lectura crítica de Hegel muy hegeliana, muy hegeliana,
+porque justamente lo que está pendiente es eso.
+Bueno, hay algo, hay una fuerza que nos está impulsando hacia el futuro,
+pero nosotros estamos como de espaldas
+como el cubo
+es como el cubo de Minora que va mirando
+pero está siendo arrastrado
+pero ve hacia atrás en realidad
+no ve hacia adelante
+entonces
+hay algo que
+tiene que ver con esta cuestión de la dialéctica
+les leo una cita más de aquí del prólogo
+dice
+la cosa no se reduce a su fin
+sino que se halla en su desarrollo
+ni el resultado es el todo real
+sino que lo es en unión con su devenir, ¿no?
+O sea, esta idea de que en realidad la cosa tiene que poder pensarse como parte de ser esa especie de devenir, ¿no?
+De estar en el medio de ese proceso dialéctico, ¿no?
+Entonces.
+Perdón.
+Sí.
+Entonces él un poco piensa a lo que ves en el tiempo.
+exactamente, o sea, ahí es lo que hace
+uno podría decir, bueno, Kant ya ha introducido
+el tiempo en todo este problema
+cuando
+refuta el poquito cartesiano
+a través de la introducción de la
+categoría del tiempo y decir, bueno, en realidad
+el tiempo es lo que le da unidad
+a todos los contenidos
+de la inconsciencia
+pero Hegel lo va a pensar
+va a introducir justamente
+la categoría del tiempo en la categoría
+de verdad y lo va a pensar
+un poco más allá de la dimensión subjetiva, se lo va a pensar desde el punto de vista objetivo.
+Hay algo en la filosofía de Hegel también, a diferencia de la filosofía de Kant, que
+es una filosofía que si bien es una filosofía del sujeto, o sea, que pone al sujeto como
+el centro de la metafísica, ese sujeto no es exactamente el ser humano, el sujeto no
+del ser humano, sino que el sujeto es más bien una categoría casi metafísica o...
+Ahora vamos a tratar de entender qué significa ese sujeto, pero sujeto en realidad es el
+todo, el sujeto es el que se da, el que se despliega en la historia, que tiene obviamente
+en la humanidad su expresión más acabada, pero que no es el ser humano, diríamos.
+En todo caso, la categoría nueva que aparece en Hegel, y que también es muy, con la cual también lo puedo criticar un montón, es la humanidad.
+O sea, para Hegel, lo más importante, la categoría más importante para pensar la metafísica es la humanidad.
+Porque la humanidad es lo que encarna, en realidad, el despliegue del espíritu absoluto, que sería esta especie de saber absoluto.
+Entonces, vuelvo a la cuestión del tiempo.
+el tiempo aparece como una categoría de la verdad
+en el sentido de que
+la verdad solamente se da en su despliegue
+y de hecho
+el absoluto
+es lo que tendremos al final
+del proceso de la historia
+nosotros estamos en el medio siempre
+excepto que en un momento dado
+en las lecciones sobre el proceso de la historia
+dice algo así como que hemos llegado al final de la historia
+y hay toda una discusión
+respecto de eso
+de si Hegel está diciendo que su época
+es efectivamente
+el final de la historia
+o de si simplemente está diciendo
+en una clase, bueno, está llegando
+en una clase
+pueden ser las dos cosas
+hay mucha
+identidad respecto a esto
+pero la idea del fin de la historia
+como una categoría hegeliana
+si tiene un montón de productividad
+teórica, de hecho
+vieron que en la década del 90 cuando se cae
+el muro de Berlín
+hay un filósofo que se llama
+Uyama, que dice que
+es el fin de la historia
+y él retoma esta categoría hegeliana
+del fin de la historia
+en el sentido hegeliano, de que es el fin de las contradicciones
+y sería ahí en la que
+es el número de Arlín
+hay quienes interpretan que Hegel
+está interpretando su propia historia también
+como un momento de fin de la historia
+él postula
+que es un momento
+muy particular
+de la historia
+les leo página 12 del prólogo
+dice no es difícil darse cuenta por lo demás
+de que vivimos en tiempos de festación y de transición
+hacia una nueva época
+el espíritu ha roto con el mundo anterior
+de su ser allí y de su representación
+y se dispone a hundir eso en el pasado
+entregándose a la tarea de su propia transformación
+el espíritu ciertamente no permanece nunca quieto
+sino que se halla siempre un movimiento incesante progresivo
+Pero, así como en el niño, tras un largo periodo de silenciosa nutrición,
+el primer aliento rompe bruscamente la gradualidad del proceso puramente acumulativo en un santo cualitativo,
+el niño nace, así también el espíritu que se forma va madurando lenta y silenciosamente
+hacia la nueva figura, va desprendiéndose de una partícula tras otra de la estructura de su mundo anterior
+y los estremecimientos de este mundo se anuncian solamente por medio de síntomas aislados.
+la frivolidad y el tedio que se apoderan
+del existente y el bajo presentimiento
+de los desconocidos son signos premonitorios
+de que algo otro se avecina
+bueno, esto mismo dice Hay
+todo el mundo dice siempre lo mismo, siempre estamos en este lugar
+el tedio actual
+que algo viene, algo está por venir
+y a lo que pasó, algo está por pasar
+algo está por venir
+Hegel ya también lo decía
+por eso también es que se puede
+leer esa idea del fin de la historia
+en ese momento
+Eso lo decían en el contexto de Napoleón invadiendo a Alemania y cambiando todo, imagino.
+Exactamente, exactamente.
+Y de hecho ellos vieron que hay Hegel y Hegel, son como amigos,
+tres amigos, y hay como unos testimonios respecto de cómo ellos leen la revolución francesa
+y la figura de Napoleón como el augurio de efectivamente una nueva época.
+Por eso Hegel va a decir el teatro de la Sassu, el casismo, que es el amor de Hegel.
+¿Por qué?
+Porque Hegel veía en Napoleón la figura del espíritu,
+de concretarse lo que él creía en el desarrollo del espíritu.
+Y cuando Alemania, digamos, el fascismo toma el poder Alemania
+y de alguna forma contradice lo que él tenía.
+Por eso Eber se va a decir, es hoy eludín Hegel a muerte,
+porque él creía que el espíritu alemán contradicía todo lo que tenía Hegel de alguna manera.
+Claro.
+Bueno, está muy bien la lectura porque justamente hay algo de la idea del desarrollo del progreso de la historia
+que justamente quienes siguen siendo optimistas desde el punto de vista de la demostración
+todavía en el siglo XX, leen el evento nacional socialista como una interrupción en el proceso de la historia
+porque fue una especie de impas en ese progreso que había sido inaugurado en la Ilustración
+y que tendría un desarrollo, con sus tensiones, con todo, pero un desarrollo más o menos progresivo siempre.
+También es como lo lee Marx.
+Entonces, digo, la cuestión del tiempo, volviendo a la cuestión anterior,
+tiene que ver con pensar la verdad desde un punto de vista justamente histórico,
+que no es exactamente la misma idea de la introducción del tiempo en la conciencia, que sería el gesto kantiano,
+sino pensar la historia de la humanidad como proceso de despliegue de la verdad del espíritu.
+Y acá cuando Hegel usa la palabra espíritu, que es como una palabra que nos puede generar algún tipo de problema,
+en realidad está pensando
+desde el punto de vista de la idea
+o sea el espíritu
+el espíritu absoluto
+vamos a parar
+un poco perdida pero luego la vamos a ver
+el espíritu absoluto
+es en realidad
+el despliegue
+de la idea
+entonces en realidad
+lo que tenemos que pensar
+más que un espíritu como un fantasma, como... digo, le digo a los fantasmas porque también
+es interpretado de esa manera, cuando después Max diva un fantasma recorre Europa, quiere
+decir, es toda una tradición de pensar en el problema del espíritu, pero es que él
+no está pensando de esa forma, está pensando algo así como el espíritu de los tiempos,
+Si uno pensara qué es lo que mueve la historia, el espíritu de la historia, lo que motoriza de alguna manera la historia.
+El espíritu tampoco es una figura para Dios, a menos que pensemos una figura para Dios equivalente a la historia,
+que podría ser, digamos, y de hecho cuando uno piensa la historia como, cuando se dice la historia con mayúscula,
+cuando dice la historia con Mayus, pero la está pensando un poco en sentido hegeliano,
+es decir, la historia como algo que tendría una lógica y que va hacia algún lugar y se despliega.
+Entonces, bueno, esa idea es la idea de un pinto y que Hegel la piensa como despliegue de una idea,
+de ahí que sea un pensador idealista.
+O sea, para Hegel es mucho más, ontológicamente, preeminente la idea que la materia.
+y en última instancia la materia es una manifestación de la idea, de la idea se lo explica absoluto.
+Ahora vamos a hablar como...
+Profesor, ¿es teleológico o es tipo neoplatónico?
+Piensa que hay algo que es discusivo de sí.
+Es absolutamente teleológico, es absolutamente teleológico porque hay una lógica interna de desarrollo,
+justamente la dialéctica, que despiega esa idea progresivamente.
+No es que esa idea emana al mundo, sino que se desarrolla, podríamos decir también,
+en el mundo. Hay como una figura muy fuerte vinculada con esta especie de progresiva apertura
+de la idea, complejización de la idea. Uno podría pensarlo desde un punto de vista más óptico
+óptico y decir, bueno, es como una especie de puesta en foco progresiva, ¿no? Es como
+si la idea se fuera determinando progresivamente y empezada de una manera muy abstracta, dice
+Hegel, ¿no? Contraintuitivamente, la idea, cuanto más desarrollada, más desarrollada,
+menos abstracta es, ¿no? Lo que es abstracto para Hegel sería las cosas. Eso es abstracto
+para Hegel. Para Hegel, algo, la silla es abstractísima. ¿Por qué es abstracta? Porque
+está separada de las relaciones que le hace posible, como lo decía del taco de carnitas.
+O sea, esa idea de pensar la cosa separada de sus relaciones, eso es la abstracción,
+para qué, ¿no? Abstraer es eso, lo que está indeterminado.
+También la idea es lo más determinado, de vuelta, es como medio contraintuitivo.
+Pero lo interesante en el movimiento dialéctico es que justamente esa idea,
+en su desarrollo último
+lo que nos da es la identidad
+de todas las diferencias
+pero la identidad de todas las diferencias
+manteniendo las diferencias
+que también eso
+es una especie de
+de novedad
+o sea la dialéctica
+está contra
+la dialéctica diríamos que está contra
+de dos cosas, de la identidad
+sin diferencias y de la diferencia
+sin identidad
+o sea, la dialéctica lo que trata de pensar es la identidad de la identidad y la diferencia
+sosteniendo la diferencia y la identidad, que es como una contradicción, diríamos nosotros
+pero bueno, justamente para ver, la contradicción es el motor de la dialéctica
+y la dialéctica es el modo de ser del mundo, no es un método, es el modo de ser del mundo
+en todo caso, cuando nosotros aplicamos entre comillas el método dialéctico
+simplemente estamos explicando cómo el mundo es
+no es que estamos aplicando un método para leer la realidad
+que podríamos aplicar otro método, no
+para Hegel no hay perspectivismo
+no es que esta es una perspectiva posible
+esta es la perspectiva del espíritu absoluto
+y insisto en esto, en parte porque bueno
+capaz que desde la filosofía contemporánea nos da chiste
+pero a la vez es una
+una hipótesis filosófica absolutamente maravillosa, diríamos.
+Entonces, desde el punto de vista dialéctico, si yo pienso, decía la silla, la cosa tomada en sí,
+la cosa tomada del mundo, es algo que es completamente abstracto.
+Abstracto quiere decir que le falta determinación.
+Es como si...
+O sea, es algo que se me aparece, pero que en realidad, inmediatamente me doy cuenta de que no puedo decir nada de eso que se me aparece, en tanto cosa que se me aparece, si yo no lo vuelco, digamos, si no lo tramo en un conjunto de relaciones, ¿no?
+Es un punto lo que decía el compañero respecto de la capilla.
+Porque en un punto es decir, bueno, la silla tiene sentido como algo que se me aparece
+siempre y cuando yo entienda para qué está ahí la silla, de dónde viene la silla,
+qué es lo que hace posible que en un aula haya sillas, para qué nos sirve a nosotros la silla, etc.
+Cómo se diferencia de la mesa, por qué una silla y no un banquito ahí,
+¿Por qué uno un almohadón? Ahí es igual una silla.
+Quiero decir, en el momento en el que yo escribo la cosa en un conjunto de relaciones,
+es que la cosa comienza a estar más determinada para Hegel.
+Pero a la vez, cuando yo escribo la cosa en una serie de relaciones,
+lo que estoy haciendo también es escribir la cosa en una serie de diferencias, dice Hegel.
+O sea, yo para poder decir que esa silla está inscrita en un conjunto de relaciones, tengo que decir, bueno, esa silla no es una mesa, esa silla no es un panquito, no es un almohador, no es en realidad un objeto para pararse encima, porque vamos a empezar a avanzar de otra manera, no es un objeto que sirva para arrojar contra la pared.
+Es decir, empiezo a introducir para definir la silla un montón de negaciones, dice Hegel.
+O sea, cuantas más negaciones introduzco, más determino a la cosa.
+Fíjense que lejos de generar un problema, digamos, de contradicciones,
+lo que me habilita esa decisión lógica de la contradicción es la determinación de la cosa.
+Cuanto más la defino en realidad, más la diferencio y más la determino.
+Se hace más determinada.
+Y es importante esta idea de la negación porque en parte la negación va a ser el motor de la dialéctica.
+O sea, la dialéctica avanza por negación.
+Yo necesito recortar un mundo que está como indiferenciado
+y para recortar ese mundo indiferenciado
+lo que tengo que introducir son
+negaciones
+de acuerdo con G
+es como si tuviera que recortar
+una figura del mundo
+como si el mundo fuera
+absolutamente
+una trama de
+totalmente indeterminada y yo para poder recortar
+la silla, bueno, tengo que
+armar una línea, poner un límite
+separarla de otra cosa
+lo que dice G.L. es, todo eso son
+de alguna manera
+negaciones
+entonces yo puedo postular a la cosa
+pero la cosa postulada en sí misma
+como algo existente
+en realidad dice que
+se me pierde
+en un conjunto de relaciones
+que suponen otro punto de cosas
+y entonces acá es donde
+volvemos a la cuestión relacional
+la cosa en sí no puede ser mi punto de partida
+dice que
+porque la cosa en sí es abstracta
+entonces la cosa en sí en realidad
+es lo que llega a ser
+en ese conjunto de relaciones, ¿no?
+O sea, es lo que ya está puesto en relación con un otro que la cosa no es.
+Por ejemplo, la mesa, por ejemplo, el piso, por ejemplo, el almohadón, el banquito,
+en el contexto de la manera, la explicación que di recién de la silla, digamos, ¿no?
+Entonces es como si, al postular algo que es en sí, yo necesariamente tuviera que vincularlo
+con lo que esa cosa no es para poder definir lo que la cosa es, ¿no?
+vamos a dar
+vamos a anotar esto en algún lugar
+esto lo vamos a dejar acá simplemente glaseado
+luego lo vemos
+no tiene que ver con lo que tenemos
+o sea, lo que es en sí
+y acá vamos a empezar a usar estos niveles
+que usa él
+pero bueno, tiene que ver
+cómo se traduce todo el alemán
+en el texto que nosotros tenemos
+que es el de Roces
+así
+lo que es la cosa en sí
+si yo la defino así
+decíamos recién, es abstracta
+es como
+como que bueno, no digo nada
+de la cosa así, para que la cosa en sí se
+defina
+yo tengo que ponerla en relación
+con otra cosa
+por lo tanto, acá lo que hago es
+determinar
+esa abstracción, recortar
+o sea, determinar en el sentido de
+empezar a recortar esa figura
+y cuantas más otras cosas
+aparezcan acá, más voy a
+determinar en realidad
+esta cosa que tenía yo
+acá en primer lugar
+determinar para ustedes
+siempre implica negar o diferenciar.
+Por ahora vamos a usar esto casi como si fueran equivalentes.
+¿Negar por qué?
+Porque justamente lo que yo digo es que, claro,
+la silla no es una mesa, o es una no mesa,
+o es un no vaquito.
+y entonces
+esto es lo que Hegel
+va a llamar
+diferencia o negación
+o sea yo para poder explicar
+que una cosa es positivamente
+tengo que relacionarlo
+con aquella que no es
+y por lo tanto solamente
+en el momento en el que entiendo que la cosa es
+en función de lo que no es
+es que me doy cuenta que era
+lo que efectivamente era la cosa
+entonces si esto lo pasamos
+a una especie de lenguaje lógico
+como que yo tengo un primer momento
+donde postulo A
+pero en realidad
+yo si postulo A
+me quedo acá A igual a A
+no estoy diciendo nada
+es como que me queda indeterminado
+para yo entender que es A
+tengo que vincularlo
+con aquello que
+no es A
+que sería por ejemplo
+B, C, D
+¿y qué relación tiene A
+con B, C, D, I
+que no es B
+no es C
+no es D
+es como si A
+para determinarse
+esto lo decíamos en sí
+tuviera que salir
+fuera de sí
+¿no?
+para en realidad
+darme cuenta de lo que efectivamente
+era A
+claro, A es A
+más
+no B, no C, no D
+¿no?
+es como si la idea
+de A incluyera
+todo esto
+y también incluye un saber
+que es B para poder decir que A
+no es B
+Porque, bueno, justamente estamos en una trama de relaciones.
+Cuando voy a B, yo tengo el mismo problema.
+A B lo tengo que definir en función de otro montón de no es,
+que lo van recortando del mundo, efectivamente.
+Entonces, eso es muy importante, porque en realidad nunca tengo las cosas.
+Nunca estoy con las cosas, sino es que las tengo ya en una trama
+donde hay un montón de otras cosas, diríamos.
+es un poco el movimiento de la ideología negativa
+¿por qué?
+porque es como que nunca puedo definir a Dios
+y solo me puedo acercar
+a un conocimiento de Dios
+en base a lo que no es Dios
+cada vez que quiero hablar de Dios
+estoy diciendo algo de Dios que no es
+claro, está muy bien eso
+De hecho, toda esta parte, está acá, lo que sería el fuera de sí, ¿no?
+Tiene que ver con esa idea, donde decir, bueno, necesito recortar, negar todo lo que no es, ¿no?
+O sea, decir, bueno, todo esto no es, ¿no? Para poder definir A.
+Pero, para que este primer momento de A igual a A, también es importante.
+O sea, yo empiezo acá, A igual a A, ¿no?
+Acá este es mi primer momento. Después me doy cuenta que no era suficiente este primer momento. Necesito salir.
+Pero la verdad no estaba afuera en toda la mirada de negaciones, sino que estaba acá en el regreso.
+Es decir, cuando yo junto esa identidad del A igual a A con todas las negaciones que están incluidas en ese A igual a A.
+entonces
+solo si podemos decir
+yo no lo sé, en la teología de la tierra yo creo que no
+pero si solo si pudiéramos decir que
+existe algo así como
+un Dios igual a Dios
+y eso
+se despiega en todas
+las negaciones y en ese
+conjunto en donde aparece la igualdad
+entonces en ese sentido sí
+¿sabría que
+los hombres de los que la gente
+tiene algo de esto?
+porque el mar tiene todo
+el sistema. No es que solo se queda con, por ejemplo, solo Dios es verdadero, pero no
+es Dios, es una cosa separada, mantiene todo, concluye todo. Yo creo que es muy similar.
+Yo donde siento que hay, pero no sé mucho yo de que le digo, pero lo que sí siento
+Pero hay una diferencia, es que ¿qué pasa?
+La pieza, más allá de la telegenerativa, la pieza en términos de el concepto de Dios en general
+porque esto no funciona con el concepto de Dios en general y porque yo decía recién en el escrito que no es Dios.
+No, no es Dios en el sentido de que el concepto de Dios no lo aceptaría, digamos, ¿no?
+Además es justamente el chismán, quiere salirse de la naturaleza.
+Sí, pero no es que quiera salirse por agua,
+aquí quiere como continuar la filosofía, ¿no?
+Entonces, ¿qué es lo que pasa?
+Que lo que no hay acá es cuando yo, bueno,
+el A es igual a A, y va para allá, y vuelve para acá.
+Cuando vuelve para acá, no es que, ah, esto ya era esto,
+sino que esto fue enriquecido por esto, diríamos, ¿no?
+Y por lo tanto, ahora yo tengo como otra cosa acá,
+que no es lo mismo que A igual a A, sino que es A y ese otro fuera de sí de A, diríamos.
+Me doy cuenta que la identidad de A en realidad tiene que salir de A,
+volver a A, habiendo incorporado todas esas negaciones.
+Y entonces lo que yo tengo acá ya es otra cosa.
+Pero esta otra cosa yo podría postularla nuevamente en términos de A.
+Y debería poder hacer este movimiento otra vez.
+Y en un punto lo que Friar está tratando de decir es que la historia funciona de esta manera.
+Entonces, no es que siempre esté en el mismo lugar, pero eso es lo que no funciona con la idea de Dios.
+Porque nunca la identidad absoluta de la idea, diríamos, solo es posible en un desfile temporal.
+Y eso es contradictorio con la idea de Dios.
+Porque la idea de Dios no es que se explique temporalmente.
+En todo caso, por ahí una idea de Dios más era cristiana.
+de la naturaleza como dios, que es un dios que se pueda separar del mundo. Justamente
+no se puede separar del mundo. Para Hegel la idea no está separada del mundo, que por
+eso también es diferente de Platón. No hay nada, es que la idea está en otro lugar
+que no sea el mundo. La idea es el mundo. Lo que pasa es que es el mundo realizado.
+O sea, la idea realizada es el mundo. Y no existe la idea por fuera. Uno dirá, ¿por
+¿Por qué es idealista ahí? Porque en realidad el motor del espíritu del mundo es la idea.
+Pero la idea existe afuera del mundo, es la manifestación en el mundo.
+Por eso es esa idea de fenomenología.
+La fenomenología del espíritu es el modo como se manifiesta el espíritu puntualmente en la conciencia.
+Este sería el caso de este libro.
+Después en nuestro libro de Hegel se va a manifestar en otros lugares.
+Se va a manifestar todo el tiempo.
+esta idea de que se manifiesta
+es que el espíritu
+solamente se
+materializa en el mundo, o sea, no existe
+por fuera del mundo, sería absolutamente
+abstracto también fuera del mundo
+en realidad es su realización
+tiene que pensarse como su realización
+la idea es lo que
+absorbe, diríamos
+todas las contradicciones de la historia
+y en todo caso, uno podría pensar
+bueno, es el momento final
+la idea absoluta
+totalmente realizada
+ese momento final, pero ese movimiento, voy a contar un poquito más prolijo para que se entienda,
+no es un proceso como de iluminación, digamos, no sé cómo explicarlo,
+como si no fuera el de sí, el fuera de sí, que decíamos recién,
+y yo decía, bueno, pero en realidad
+lo verdadero
+es que es esto y esto
+o sea, es como
+A
+y no A
+porque no son palabras
+pero en realidad esto es lo verdadero
+la igualdad, la identidad
+entre A y no A
+diríamos, ¿no?
+esta identidad entre A y no A
+para Hegel
+podría postular una nueva cosa
+por ejemplo, C
+que es la identidad de A y no A
+y ahora C también se tiene que
+poner como fuera de sí
+y así sucesivamente
+y entonces tenemos D
+pero todo esto es como una especie de
+movimiento que va incorporando
+todo lo anterior y al mismo tiempo va
+determinando cada vez más
+lo que hay
+por ejemplo en la historia del arte de Hegel
+que tal vez es más fácil de entender
+él dice que
+él dice algo que no corresponde con la historia del arte
+pero no importa
+dice que el arte se despliega en tres formas
+del ideal, que es el arte simbólico
+el arte clásico y el arte romántico
+dice que en el arte simbólico
+él lo asocia con un momento dado
+Egipto, India o no sé
+dice que en el arte simbólico
+la idea todavía es demasiado abstracta
+y se manifiesta en lo sensible
+y lo sensible es concreto
+lo sensible, qué sé yo, depende
+es la imagen, no sé, la figura de un león.
+Entonces, bueno, la fuerza
+es la idea, pero es demasiado...
+La idea es abstracta.
+La idea no está interpretada. La idea es como que está
+todavía en germen y por eso no
+encuentra una configuración
+sensible adecuada.
+Fíjense que el déficit está en la idea.
+La idea es la que es mala, es la que es difusa.
+Bueno, no encuentran.
+En el arte clásico, en el arte griego,
+dice la idea
+está en un momento de su desarrollo
+un poco más desarrollada que en el arte egipcio
+de Girsio, que es el, ¿no?
+Dice, bueno, entonces en el arte clásico, ¿qué pasa?
+Lo divino, el espíritu, aparece configurado como humano, ¿no?
+Por eso dice, los dioses griegos son humanos,
+porque para el estado del espíritu griego,
+el dios es equivalente a el hombre, ¿no?
+Entonces ahí encuentra el arte una figura adecuada en la escultura.
+Dice, bueno, la escultura griega es la perfecta adecuación entre idea y configuración sensible.
+Ahora, ¿qué pasa después?
+En el arte romántico, que no vendría después en el cristianismo, etc.,
+la idea es como que avanza un poco más y ya no encuentra en la configuración sensible
+una configuración adecuada.
+Pero es porque la idea ya está sobredeterminada y excede, diríamos, todo material sensible.
+Entonces, hay como un proceso de determinación, ¿no?
+Lo que va haciendo es que cada vez la idea se encuentre más determinada.
+Y esa más determinada significa que es más compleja, que ya incorporó todo lo anterior y avanzó.
+En ese movimiento es que, yo digo, bueno, la metafísica Hegeliana es profundamente histórica.
+Lo que está pensando Hegel es la historia como motor, diríamos, de la ontología.
+O sea, solamente desde el punto de vista histórico se entiende qué es lo que las cosas son.
+Y desde el punto de vista histórico, claro, nuestra época incluye de alguna manera todas las anteriores.
+De alguna manera incluye todas las anteriores.
+Aun cuando estemos en una época en la cual eso esté borroso para nosotros.
+Porque siempre va a estar borroso para nosotros en nuestra época.
+¿Por qué?
+Y porque todavía no sabemos en qué momento, sabemos dónde estamos.
+no sabemos si estamos acá, acá
+no sabemos en qué momento estamos
+solo sabemos de dónde venimos
+pero no hacia dónde vamos
+como en Daniel
+entonces, bueno, ¿qué le intento va a decir que sí sabemos
+hacia dónde vamos? pero en principio
+¿no? en principio
+uno diría, bueno, no sabemos hacia dónde
+vamos
+este movimiento
+yo decía, bueno
+de regreso
+si miramos un regreso acá
+pero que no es exactamente lo mismo
+en el mismo lugar
+es lo que va a hacer para Gere
+el parasito
+es el momento donde
+es un momento reflexivo
+donde la cosa vuelve a sí misma
+una vez que ya incorporó
+digamos
+la negación
+lo no ella
+¿se entiende esto más o menos?
+ahora voy a volver al esquema
+de la Fenomenología del espíritu
+o sea, lo que va a hacer que
+la Fenomenología del espíritu
+es seguir el orden dialéctico
+y va a decir, bueno, la primera parte
+la de la conciencia
+va a tratar de
+lo que es el sí
+la segunda parte
+del fuera de sí
+y la tercera parte
+del parasito
+lo que es en sí
+va a ser el conocimiento sensible
+el fuera de sí
+va a ser justamente
+el autoconocimiento
+el momento en el que el hombre
+se da cuenta de que en realidad
+para conocer eso
+es conocerse a sí mismo
+y acá salimos ya
+de esa especie de lucha
+digamos individual
+hacia un elemento colectivo
+no vamos a llegar acá
+así que no nos interesa
+solamente nos vamos a llegar acá
+pero
+vamos a ver incluso en el interior
+de esta parte, lo que hay es de vuelta
+toda esta misma tríada permanentemente
+yo les decía, bueno, casi que esto
+se repite al nivel del texto
+¿no? al nivel del texto se repite
+si ustedes
+hay momentos, no todo el tiempo, ¿no?
+pero hay momentos en los cuales el texto
+dice dos oraciones
+y las siguientes otras son lo contrario
+de lo que acaba de decir, por eso es muy difícil de seguir
+digamos, no dice lo contrario
+porque después en la tercera va a incluir las dos
+y va a decir, ah, cómo se relacionaban las dos
+y así va avanzando
+por eso es como
+como tan difícil
+bien, entonces
+vamos a pasar hasta aquí
+bien, está muy bien
+vamos a empezar con la primera parte
+digamos que sea, bueno, la primera parte
+de la geomagia del espíritu tiene que ver con
+este conocimiento industrial
+que es lo inmediato
+ah, una cosa antes de empezar
+hay una lectura
+de la fenomenología del espíritu
+que siempre ha sido muy criticada
+y que
+a mi me parece maravillosa
+que es la lectura de
+Alexander Kojève
+nosotros vamos a trabajar
+usted no tiene por qué leer todo esto
+pero yo trabajo para armar este texto
+con una serie de lecturas
+que voy a mostrar
+por un lado están las lecturas de Ecoli
+que hay dos textos de Ecoli
+que son importantes
+uno es este
+que es Introducción a la Filosofía de Hegel
+y el otro es
+de Génesis y estructura de la Fenomenología del Espíritu
+Bueno, son dos textos de... este es un texto un poquito más introductorio y el otro es un texto que son también como
+mientas páginas solamente sobre la fenomenología del espíritu, por si a alguien le interesa.
+El otro texto que es muy interesante es el de Kojève y el otro el de Valls Plana, como decía...
+El texto de Kojève, de Alexander Kojève, que se llama también Introducción a la lectura de la Universidad del Espíritu,
+es el texto, la interpretación que fue dominante en la francia de la década del 60.
+O sea, Kojève es el que introduce a Gé en la francia de la década del 60
+y por lo tanto, un poquito antes en realidad, en la década del 50,
+y son los filósofos del 60 que toman la lectura de Kojève,
+Entonces, bueno, fue como muy importante su interpretación para la manera en la que ingresa Hegel a, por ejemplo, la filosofía de Sartre, Bataille, etc.
+Ustedes probablemente trabajen algo de Bataille en los prácticos de Eduardo, y ellos están como empapados de la lectura de Kojève de Hegel.
+¿Cuál es la característica de la lectura de Kojève de Hegel en relación con la fenomenología?
+que Kojève dice, esto es una antropología filosófica, ¿no? Esto es una antropología filosófica, por lo tanto la pregunta central de este texto es que es el hombre, ¿no?
+Y a partir de esa idea, Kojève lee toda la fenomenología, ¿no?
+Y obviamente los hegelianos más duros dirían que esto es un delirio, o sea, eso se lo hace G, que no dice ningún caso de eso,
+y de hecho lo diría, no es eso
+porque en parte
+si bien el espíritu se distancia
+en la conciencia y esa conciencia siempre es humana
+en ningún momento Hegel está diciendo
+bueno, esto es el problema del hombre
+la idea sería el hombre
+claro, porque en un punto
+es como decir, bueno, en realidad
+la idea en realidad trasciende lo humano
+hoy en día iría trasciende lo humano pero no la humanidad
+bueno, tiene razón en un punto
+porque para Hegel
+es en la humanidad
+es en la vida humana
+en términos de especie
+donde efectivamente
+el espíritu absoluto
+es una estación más acabada
+es una muy hegeliano
+o sea, a lo mejor es Heidegger
+muy hegeliano, ahora que lo escucho por primera vez
+Heidegger, Heidegger, Heidegger, no
+que todos dicen lo mismo, yo no estoy hablando del hombre
+no vas a probar, yo no estoy hablando del hombre
+pero el ser se ve
+esta operación
+tratar de buscarlo especialmente
+en aquel ser que
+abre la puerta
+y en el plexo de las visiones
+como las cosas se definen
+por su condición
+no le diremos hombre, le diremos nada
+pero bueno
+efectivamente, es el mismo problema
+para mí, esto mismo que vos estás señalando
+un cajero decía, no, no es el hombre
+no es el hombre por un montón de motivos
+porque no es el ser humano
+porque no es el individuo
+ahora, ¿qué es?
+o sea, y uno podría
+hacer esa contra pregunta
+que no es la que está haciendo Coyev
+cuando uno lee la terminología
+no es el hombre el problema acá
+el problema es el espíritu absoluto
+y es otra cosa, el hombre es una instancia
+del espíritu absoluto y es un caso importante
+pero
+lo que dice Coyev es
+no, es eso, en realidad es eso
+es el hombre y es la humanidad
+en última instancia y es la historia humana
+la que
+la distancia
+en realidad del espíritu a su hijo
+y hay elementos para decir eso también
+pero bueno, me gusta
+Salvedad porque la lectura de Kojève
+siempre es la lectura que
+si ustedes estudian Hegel seriamente en algún momento
+me van a decir que está mal
+esta es la lectura que está mal
+a mi me parece buenísima
+pero por ahí me vieron que me gustan las lecturas que están mal
+me parece genial
+y hay algo de verdad
+que tiene, creo yo
+que es que efectivamente para Hegel la vida, cuando él habla del concepto de vida en general,
+que lo van a ver ustedes en la primera parte del capítulo 4, finalmente de lo que está hablando es de la vida humana.
+La vida más determinada, en los términos que estamos hablando, la más determinada es la vida humana.
+¿Por qué? Porque es la que es consciente de sí.
+o sea, la vida animal
+no es consciente de sí
+y por lo tanto, si bien
+hace este proceso de salida
+de fuera de sí y tal, no tiene como el momento
+de reflexivo de la autoconciencia
+considera que la carne
+por lo tanto es en la vida humana
+donde eso efectivamente se produce
+para que el sujeto
+no es el sujeto individual, eso sí es clarísimo
+y entonces uno ahí también
+podría decir, bueno, a ver la pregunta
+cuando Coyev dice la pregunta es ¿qué es el hombre?
+no, ahí me diría, no, la pregunta no es ¿qué es el hombre?
+sino en todo caso que es la humanidad
+que es diferente
+porque el sujeto de la historia
+para Hegel no es el hombre
+sino que son los pueblos
+son las comunidades
+no los seres individuales
+y esto es muy importante porque cambia completamente
+toda la filosofía política moderna
+la filosofía de Hegel no es una filosofía del contrato
+no es una filosofía de los seres individuales
+es una filosofía de las comunidades
+entonces uno puede decir
+el sujeto de la historia no es el individuo
+sino el pueblo
+ahora, el pueblo humano
+no los pueblos del mundo
+como diría Misericordatum
+o otra filosofía más contemporánea
+tenemos que analizar
+todo tipo de pueblos
+compuestos de humanos y no humanos
+eso no existe
+los pueblos son humanos
+y la naturaleza es no humana
+claramente
+y la relación entre el hombre
+y la naturaleza
+es una relación de dominio
+porque lo exige en realidad
+el despliegue de la idea, en parte porque el hombre justamente es autoconsciente y la
+humanidad no. Hay una frase muy linda que está en la estética que dice algo así como,
+hace toda una crítica que es de la belleza natural, dice algo así como, cualquier estupidez
+que se le ocurre a alguien por la cabeza, lo dicen estos términos, es más interesante
+que el sol. ¿Por qué? Porque el sol es indiferente respecto a su propia existencia.
+En cambio, el ser humano, por más que te hiciste estupideces. Entonces, ahí, vuelvo
+a coger, hay algo, diríamos, de verdad, en decir, esto es un problema de antropología
+filosófica. Ahí acá hay un problema de antropología filosófica. Dejo eso aparte.
+Entonces, decía, en la fenomenología lo que hay es efectivamente un despliegue de cómo el espíritu opera en el interior de la conciencia.
+O sea, ¿qué pasa cuando el espíritu es conciencia?
+Creo que el espíritu se manifiesta en una pluralidad de existencias, una de ellas es la conciencia.
+entonces, ¿qué pasa cuando el espíritu
+se manifiesta en una conciencia?
+y lo que pasa
+para Hegel
+es que el espíritu
+se piensa como conciencia en relación con un objeto
+y entonces
+ya, fíjense que
+acá hay como una especie de operación
+típicamente Hegelian
+se puede hablar de la conciencia, pero bueno, cuando hablo de la conciencia
+quiero decir
+conciencia en relación con un objeto
+siempre ya está en relación con otra cosa
+nunca puede empezar por una cosa concreta
+siempre empieza por una relación
+eso es como un gran derecho
+entonces vamos a pensar
+cómo se despliega la conciencia en la relación con su otro
+con su objeto
+entonces el primer momento de la fenomenología del espíritu
+decíamos es la conciencia
+luego va a venir la autoconciencia
+y ese momento de la conciencia
+es el momento donde Hegel va a analizar la forma del conocimiento, como si fuera una
+especie de forma de conocimiento casi como de crítica a Kant, ¿no? Ese es un poco el
+horizonte de que se trata de pensar, ¿no? Entonces lo que va a decir es la conciencia
+en el conocimiento parece empezar por algo así como la certeza sensible, ¿no? Empieza
+como por el mundo, por su relación con el mundo, pero sin embargo lo que tenemos que conquistar en realidad
+no es el en sí del mundo, sino la relación que establece la conciencia con el mundo, diríamos.
+O sea, lo que interesa para Hegel es ese movimiento en el cual la conciencia se vincula con el mundo
+y por eso también el objeto de alguna manera de la ciencia para Hegel va a ser no tanto la naturaleza,
+sino otra cosa que él va a decir que es el concepto.
+Y no está, y va a hablar de esta parte.
+Porque claro,
+cuando usa la palabra concepto,
+Uno diría, bueno, es como el concepto de cambio.
+No, no es como el concepto de cambio.
+¿Por qué?
+Porque primero que usted usa la palabra concepto en singular.
+No es que hay muchos conceptos, como diría Deleuze, o como diría Kant.
+No, tenemos varios, muchos, no sé.
+No, no, hay un concepto de una común.
+Uno es el movimiento, en realidad, de la conciencia en relación con el mundo.
+De hecho, la ciencia misma es el despliegue del concepto para Hegel, ¿no? Y el concepto,
+en realidad, tiene que ver con esto que decíamos antes respecto de el sí, el para sí, el
+fuera de sí, que es aquella figura que incorpora esas mediaciones, ¿no? Es la figura de la
+mediación, es aquello que es el el sí, el fuera de sí y el para sí, ¿no? Es como
+la unidad sintética y por eso es verdadera, por eso el concepto es la figura de la verdad
+para Hegel, porque es ese movimiento de mediación que permite pensar esas relaciones. Y al mismo
+tiempo, por momentos, no todo el tiempo, todo el texto, pero por momentos, el concepto aparece
+incluso como algo similar al sujeto. Y esto ya es más paradójico. El concepto, decíamos
+esta figura de la verdad. Y digo que es igual al sujeto, pero es igual al sujeto porque,
+¿no? Bueno, en parte porque el sujeto va a ser el punto de partida y no la sustancia,
+o sea, el sujeto y no la sustancia. El sujeto y no la sustancia quiere decir que el sujeto
+requiere ya la relación con un otro, ¿no? O sea, el sujeto acá está pensado de dos
+maneras, por un lado gramaticalmente y por otro lado ontológicamente como un sujeto
+pensante. Pero lo de lo gramatical es importante porque justamente el sujeto, en tanto que
+entidad gramatical lo que exige es el predicado, ¿no? O sea, el sujeto exige el predicado
+y por lo tanto, en ese sentido, es un movimiento, ¿no?
+Es como el sujeto siempre es el principio de esa mediación, ¿no?
+Les veo una pequeña cita en la página 15, que dice,
+según mi modo de ver, que deberá justificarse solamente mediante la exposición del sistema mismo,
+todo depende de que lo verdadero
+no se aprenda y se exprese
+como sustancia
+sino también y en la misma medida
+como sujeto
+o sea, ¿y por qué
+no sustancia y sí sujeto?
+por esto que estábamos diciendo
+antes respecto de el encierro y el encierro
+el sujeto, la sustancia
+se presenta como la entidad
+que está allí presente
+en sí, etcétera
+que ingenuamente
+aparece como autónoma, mientras que el sujeto siempre está tensado hacia su predicado,
+dice Gélez, ¿no? Tensado hacia la acción, tensado hacia la relación con otra cosa.
+Y al mismo tiempo el sujeto, tenemos que utilizar el sujeto humano, es también aquel que puede
+hacer el movimiento de reflexión, ¿no? El movimiento de reflexión. Por eso, por momentos,
+como el concepto y la figura de la verdad
+todos estos conceptos, el sujeto
+aparecen como si fueran casi equivalentes
+insisto, porque concepto
+no es
+no tiene el sentido
+que nosotros le damos normalmente a concepto
+no es un universal
+que sirve para
+agrupar una serie de particulares
+sino que el concepto
+es aquello que
+anuda la identidad
+del en sí, el fuera de sí y el para sí, lo que es y lo que no es al mismo tiempo.
+Bien, entonces, el primer momento del saber que es la conciencia y que es el en sí,
+es el de la certeza sensible. Es como el momento, dice Hegel, bueno, cuando queremos empezar
+a pensar en conocimiento en general, los filósofos empiezan por la certeza sensible, como si fuera
+lo más evidente, lo más fácil de pensar, lo que está allí disponible.
+Y sobre todo como aquello que se puede captar de una manera inmediata.
+Esa palabra que para Hegel es prácticamente, la red flag de Hegel es cuando algo es inmediato.
+Si algo es inmediato para Hegel obviamente es abstracto.
+El abstracto es indeterminado, le falta determinación, le falta salir fuera de sí, le falta mediación.
+Entonces, algo inmediato, ¿no? Es como, bueno, decir yo y esa cosa. Esa sería la certeza sensible, ¿no?
+Ni siquiera lo enuncio con palabras, es lo siento, yo y eso, ¿no?
+Y de hecho, G juega a lo largo del texto con esta manera de decirlo. ¿Por qué?
+Porque justamente dice, bueno, en realidad, si yo no lo paso, yo lo paso al lenguaje,
+ya estoy pasando a una distancia que no es inmediata, es mediante, ¿no?
+Si yo me quiero quedar en la inmediatez de la certeza sensible, lo único que puedo hacer es, como el cráter y lo de Plató,
+señalar el mundo, ¿no? Y decir, eso, eso, yo, eso, yo, eso.
+Lo dice de esta forma, graciosa. Dice, yo, aquí, eso, yo, aquí, eso.
+Es lo único que puedo decir respecto de la certeza sensible, porque si yo ya le pongo palabras, en realidad,
+ya lo estoy mediando a través del lenguaje, ¿no?
+Entonces lo que dice Hegel es, bueno, esa verdad aparentemente inmediata de la certeza sensible
+se diluye rápidamente porque, primero que cambia permanentemente respecto de los puntos de vista, ¿no?
+Para mí, yo, esto, aquello, aquí, cambia porque justamente los deíticos tienen,
+y él lo hace a propósito con esas partículas del lenguaje para destruir la idea, digamos,
+se deshacen en realidad
+en la multiplicidad de perspectivas
+y cambian permanentemente
+en función de qué es ese esto
+qué es este aquí
+qué soy yo, si soy yo
+o si es el otro, o si es mi compañero, o lo que sea
+y entonces dice que
+bueno, esta certeza sensible que aparece
+en realidad como pura inmediatez
+se revela rápidamente
+como algo que es insuficiente
+o sea, en realidad cuando finalmente
+estoy diciendo las cosas que quiero decir
+necesito de lenguaje, necesito de un montón de cosas
+porque si no, no puedo avanzar en el conocimiento.
+Por lo tanto, la certeza sensible no puede ser el punto de partida del conocimiento
+porque es absolutamente abstracta en este sentido que estamos diciendo.
+¿Qué es lo que dice Hegel?
+Entonces, ¿cómo salgo de esa certeza sensible?
+¿Cómo salgo de ese primer momento?
+Bueno, a través de una apelación, tenía un cuadrito más rápido,
+¿Cómo salgo, digamos, de ese primer momento de la conciencia que sería el de la certeza sensible?
+Es el primer movimiento, el primer capítulo, de hecho, de la fenomenología del espíritu.
+Bueno, a través de lo que Gede va a llamar la dinámica de la percepción.
+¿Qué es la dinámica de la percepción?
+Es el momento en el cual el objeto ya no es simplemente eso que está ahí, adelante mío y que lo siento,
+sino que lo despliego ya mediado a través del lenguaje como un sustrato que tiene un montón de propiedades.
+Entonces, es como si el objeto se me apareciera como el objeto clásico, el sujeto, el objeto de la sustancia,
+como portadora de cualidades.
+Esas cualidades son un montón en general.
+o sea, podemos multiplicar esas cualidades casi al infinito
+y que lo que me introduce esta lógica de las propiedades
+es que en realidad esa sustancia que se presentaba como inmediata
+en realidad está como inscrita en una red de negaciones
+es un poco lo que ya decíamos antes, una red de diferencias
+en el momento en el que empiezo a determinar la cosa
+y a decir las propiedades de la cosa
+en realidad lo que hago es inscribir la cosa en una red de diferencias
+y que por lo tanto incluyen ya una red de negaciones
+porque lo que tiene presupone aquello que no tiene, diríamos
+entonces ese segundo momento de la conciencia
+que es la percepción, dice Hegel
+que supera de alguna manera la certeza sensible
+fíjense que en la percepción ya tengo una especie de pie respecto de la certeza sensible
+porque lo que aparece es esta red de propiedades que son también discursivas
+¿Se acuerdan?
+Es muy abstracto
+Me paga, ¿eh?
+Todo esto no es lo mismo que tengo que llegar a este texto, pero es importante
+Entonces, el segundo momento
+el primer momento es la percepción
+y el segundo momento la percepción
+y sin embargo, en el momento de la percepción
+hay como un requerimiento
+de alguna cosa que haga
+que las cosas sean en realidad como son
+o sea, ¿por qué
+esas cosas tienen esas propiedades
+y no otras?
+lo que había descubierto, la cosa tiene estas propiedades
+y no otras
+y dice, bueno, ¿por qué?
+¿por qué pasa eso?
+y ahí aparece una tercera figura
+de la conciencia
+que todo tiene que ver con el proceso de construcción de conocimiento
+¿qué es el entendimiento?
+que es ahí a donde aparece la necesidad de remitir a leyes o a fuerzas
+la existencia de las cosas
+la existencia de las cosas en realidad responde a una serie de leyes
+o una serie de fuerzas que hacen que las cosas sean como son
+hasta aquí la primera parte
+la conciencia diríamos
+¿a dónde llega Hegel acá?
+perdón, puedo hacer una pregunta
+una de la de cómo llegas a la certeza sensible
+y después el entendimiento
+leyes, leyes, convenciones humanas
+leyes naturales
+bien, perfecto
+certeza sensible
+no es que llegamos a la certeza sensible
+sino que Hegel dice
+bueno, en general se postula
+como inicio del conocimiento
+la certeza sensible
+como si fuera, como si Gilles
+empezamos por el empirismo
+para hacerlo con unas palabras que no usas Hegel
+pero como si uno dijera, bueno
+una primera figura
+de la teoría del conocimiento
+es el empirismo, ¿qué dice el empirismo?
+que la base de nuestro conocimiento
+es la certeza sensible
+¿qué es la certeza sensible? y las instrucciones sensibles
+y ahí ya empezó a tener un problema
+un botón de problema, pero bueno
+¿qué son las instrucciones sensibles? Gilles diría
+Claro, no podemos decir nada respecto a las emociones.
+Claro, porque tal que ve ella, o siento yo, o escucho él, o le contaron a él, es radicalmente distinto.
+Es todo radicalmente distinto y por otra parte es todo siempre en presente.
+O sea, es como que no puedo armar nada con eso para que...
+¿no?
+Esto no lo diría Hume, quiero decir, por eso digo el menú.
+No quiero poner nombres propios.
+O sea, esa certeza es individual.
+Claro.
+La certeza es individual porque siempre es la asociación.
+de un yo que siente con lo sentido.
+Ahora, Hegel dice, ¿qué puedo decir de eso, del yo y de lo sentido?
+Y solamente que está el yo y lo sentido, dice Hegel.
+Entonces, Hegel, casi que se está burlando de la situación,
+pero ¿por qué está burlando de la situación?
+Está diciendo, bueno, si yo no tengo una mediación, diríamos espiritual,
+el lenguaje, el concepto, algo, no tengo nada.
+No tengo nada, ¿por qué?
+Porque lo único que tengo cuando yo pienso o trato de tomar los puntos de partida de la certeza sensible
+es una afirmación vacía.
+Es la afirmación vacía de yo y la cosa.
+Yo y lo que siento.
+Pero eso que siento no se puede decir más que como algo que existe en un aquí y ahora.
+Y no mucho más, diría.
+En el momento en que yo empiezo a explicar qué es lo que siento,
+bueno, lo que hago es introducir el lenguaje, el CGE,
+y por lo tanto ya estoy introduciendo otra cosa
+la relación de esto
+las propiedades de la cosa
+incluso ya cuando me empezaron a poner uno de acuerdo
+me decían, bueno, sí, lo que siento es tal cosa
+que este objeto tiene tal propiedad
+tal otra
+empezamos a escribirlo en una red
+pero nos salimos ahí
+de la certeza sensible
+lo que quiere decir Hegel con eso es
+a veces nos parece
+que lo más evidente
+que lo más verdadero
+es en realidad eso que asociamos
+a la certeza sensible, lo que a mí me pasa
+es lo más verdadero
+y Hegel dice, eso es lo menos verdadero
+es lo menos verdadero
+¿por qué es lo menos verdadero?
+no porque no me esté pasando
+sino porque todavía no le di la vuelta
+reflexiva suficiente para que eso tenga sentido
+y para Hegel
+las cosas solo tienen sentido
+si están pasadas por una
+por una vuelta reflexiva
+si no, no es nada para Hegel
+insisto en este paraje de pagar porque hay toda una línea que me sorprende
+y diría, no, no es así, efectivamente existe la certeza sensible, existe manera de comunicarla
+en fin, no me voy a meter la decisión, pero paraje de pagar el problema es ese
+¿y cuál es el problema de fondo desde el punto de vista metafísico paraje?
+es la inmediatez, la inmediatez
+O sea, no hay para qué. O sea, ¿para qué? Cualquier cosa inmediata, esa falta. Le falta inscribirse en la red del sentido, digamos, ¿no?
+Solo cuando se inscribe en la red del sentido es que empieza a ser más verdadera. Es como antiintuitivo desde un punto de vista constructivista, ¿no?
+Uno piensa que en realidad, perdón, objetivista, uno piensa que cuanto más construye arriba de la cosa, más se aleja de la cosa.
+Cuanto más discurso arriba de la cosa, más nos alejamos.
+Cuando empezamos la clase, le había menos gente, yo decía, bueno, corregí un poco los trabajos
+y alguna de las preguntas que les hacía era, bueno, ¿cuál es la mediación?
+¿Cómo pasamos de acá a acá? ¿Cómo nos movimos de acá a acá?
+Bueno, uno podría decir, en realidad, yo ya llegué acá, estoy en el lugar discursivo, todo lo anterior ni me interesa.
+ya pasé acá, no bueno, yo creo que lo describan
+todo ese menú
+en realidad es mucho más verdadero
+llegar a la pregunta fundamental
+que todo el camino
+de la certeza sensible
+yo no estoy viendo nada del camino de la certeza sensible
+en un punto, ¿no?
+Hegel dice, bueno, cuando algo es inmediato
+en realidad, es como si fuera
+hasta ahora
+hay que pasar por la mediación
+hay que pasar por
+la mediación
+en Hegel siempre implica
+algún grado de espiritualización
+¿no? o sea por eso
+la idea es lo más
+verdadero, porque es también
+lo más espiritual
+es como si la materia
+fuera un momento del espíritu pero
+un momento previo
+del espíritu, un momento abstracto del espíritu
+en realidad el espíritu se vuelve más
+verdadero cuando abandona
+su relación con la materia
+¿no?
+entonces por eso necesito
+pasar al segundo momento
+que es el momento de la percepción
+acá ya sí más
+acá sí sería más empirista
+por alguna manera
+es la idea del objeto y sus propiedades
+un objeto y sus propiedades
+pero como ustedes saben
+en el estudio de la fenomenología
+cuando yo digo el objeto y sus propiedades
+estoy suponiendo
+que hay algo
+que carga por propiedades
+¿qué es ese algo si no son las propiedades?
+bueno, esa pregunta
+respecto de qué es lo que está detrás de las propiedades,
+es lo que impulsa al siguiente momento, que es el momento del entendimiento.
+Y por eso decía, bueno, lo de las leyes, son las leyes de la naturaleza en este momento,
+o las leyes de la naturaleza en el sentido de lo que hace que las cosas sean,
+o la esencia, podríamos decir también, de las cosas, para usar una palabra hegeliana.
+¿Qué es lo que hace que las cosas sean?
+Esa pregunta yo me la empiezo a hacer en ese tercer momento,
+que es el del entendimiento
+en este momento
+en la conciencia
+yo tengo tres partes
+por un lado la certeza sensible
+luego la percepción
+y luego
+el entendimiento
+digo un poco kantiano
+porque hace como Kant que deja el entendimiento en este primer momento, lo deja ahí, no es la razón, es el entendimiento.
+Esa es la facultad que usamos para conocer algunas cosas y que todavía no requiere su relación con el absoluto, esa es la cuestión de fondo.
+Pero el problema para Hegel es que llegados a ese punto, en realidad hay algo que todavía no pudimos pensar
+Y es que estamos pensando permanentemente, aun cuando damos este caminito, seguimos pensando
+la relación sujeto-obreto como una relación que está separada.
+Incluso acá, cuando ya empiezo a dudar, digo, bueno, pero ¿qué es lo que está detrás
+de todo esto?
+¿Hay algo?
+¿Hay leyes?
+¿Qué son esas leyes?
+Y el compañero dice, ¿de dónde salen esas leyes?
+¿Son de la naturaleza?
+¿Qué dicen que haya leyes de la naturaleza?
+¿Son de la naturaleza o las estoy poniendo yo, esas leyes?
+Entonces, es como si él dijera, bueno, acá llegamos al límite.
+¿Cómo si llegamos acá?
+Acá, hasta acá llega acá.
+Llega esta ley y dice, hasta acá llegamos.
+No vamos a pasar.
+Llegamos a un límite.
+¿Esas leyes de fondo las estoy poniendo yo o son leyes de la naturaleza?
+y si las estoy poniendo yo
+¿no será que soy yo
+el que está construyendo ese objeto?
+¿existe realmente
+ese objeto ahí afuera
+fuera de mí
+como una cosa que subsiste
+etcétera, etcétera
+y yo también como una cosa que estoy aparte
+es como si el sujeto y el objeto
+fueran dos cosas separadas
+en toda esta parte
+o sea sujeto y objeto
+son dos polos,
+dice Hegel,
+en toda la primera parte de la conciencia,
+son dos polos
+que se están pensando como si fueran
+separados.
+Perdón, una cosa que me perdí.
+¿Cuál es la diferencia entre la certeza sensible y percepción?
+Claro, la certeza sensible
+es como si fuera una especie de
+percepción, pero donde todavía
+no puedo pasar al lenguaje
+lo que percibo.
+Entonces, la certeza sensible
+es la inmediatez de lo que yo percibo. Ahora, en el momento en el que yo digo, percibo una
+mesa, bueno, ahí dice Hegel, ahí ya no es certeza sensible. Ahí ya estoy mediando la
+certeza sensible con el lenguaje. Si yo me quiero quedar en la certeza sensible, lo que
+dice Hegel es que no puedo hacer nada. En parte es porque, no solamente porque no lo
+puedo decir, sino porque me quedo en una especie de repetición de aquí y ahora siento esto,
+aquí y ahora siento esto, aquí y ahora siento esto. Yo más aquí y ahora siento esto.
+No puedo armar nada con eso. Es como una pluralidad de perspectivas y de aquí y ahora.
+O sea, no hay forma de que eso se articule en una red. Para eso se articule, tengo que
+pasar ese segundo momento en el que por lo menos
+lo pongo en palabras. Cuando lo pongo en palabras
+es como que ya estoy
+espiritualizándonos un poco, pero sobre todo
+porque ya está empezando a hacer relaciones
+entre sustancias y propiedades.
+El sufrimiento y propiedades, digamos, también.
+Es como una abstracción, digamos, de las...
+En términos generales sería una determinación, pero bueno, sí.
+O sea, en términos más
+cotidianos
+del uso de la palabra abstracción
+para Hegel sería al revés
+abstracto es lo otro
+abstracta es la certeza sensible
+esto es menos abstracto
+porque está más determinado
+es como intuitivo
+desde el punto de vista del objetivismo
+cuanto más determinado
+por el lenguaje, por la conciencia
+por la historia
+por lo humano
+esté todo menos abstracto
+es más determinado
+más verdadero, por otra parte. Y esto también es muy importante, porque también es muy antiguo para nosotros.
+O sea, y acá es donde está el núcleo de por qué él necesita pasar de acá hasta acá.
+Porque en realidad, si yo me quedo acá, es como que me quedo en una especie de relación con la naturaleza
+donde sigo creyendo que el mundo existe, más allá de mí. Pero no de mí como sujeto individual,
+sino de la mediación espiritual humana.
+Por eso...
+Más allá de todos.
+Sí, claro, vas a creer que es el sujeto individual el que necesita postular el mundo para que exista.
+Pero el mundo existe para Hegel, me adelanto un poquitito, para el hombre.
+O sea, el mundo existe para el hombre.
+Y esto no es simplemente porque uno le guía desde las lecturas más contemporáneas respecto de la modernidad,
+bueno, justamente esa es la construcción de la modamidad, hacer el mundo como un mundo para el hombre.
+Claro, eso es lo que hace la modamidad, es lo que hace es que Hegel dice, el mundo,
+tomás a Hegel y se lo dice así, todo lo demás lo dice una mujer, menos así.
+Hegel lo dice literalmente así, el mundo existe para el hombre.
+Y eso lo explica en realidad que el desarrollo del espíritu absoluto no es que sea un capricho humano,
+no es que es el patriarcado el viajero, no.
+Entonces el patriarcado es un requerimiento del desarrollo del espíritu absoluto,
+o sea, el espíritu absoluto necesita de ese momento para desplegarse.
+¿Qué es ese momento? El momento en el cual el hombre, como humanidad,
+porque acá insisto en este carácter colectivo de problema no individual,
+la humanidad es como si se diera cuenta, por eso de alguna forma,
+Que la naturaleza, que el mundo, es para ella, es para ella, está ahí para la humanidad, para uso y deseo de la humanidad.
+Ese va a ser como este segundo momento, pero yo llego hasta acá, dice J.
+Lo único que tengo es como una especie de separación, tengo el sujeto por un lado, el objeto por el otro,
+y empiezo a darme cuenta de que el sujeto está poniendo un montón de cosas para que ese objeto exista.
+Como si necesitara en realidad el objeto al sujeto para existir.
+Ahora vamos a ver hasta qué punto esto puede ser así o no.
+O sea, que él no es de carne, que él no es un atomista, no es alguien que esté interesado en perder el mundo.
+todo lo contrario
+pero
+esa existencia del mundo
+va a estar en realidad
+va a ser más verdadera
+en tanto que entra en relación
+con el sujeto
+el sujeto necesita salir al mundo
+y al mismo tiempo el mundo
+necesita ser parte
+de ese sujeto que
+lo vive, lo conoce
+etc.
+es como ese proceso
+ese movimiento
+digamos que tiene que salir al segundo momento. Decíamos al principio de toda la clase que
+hay como una necesidad de llevar la teoría kantiana más allá de sí misma y decíamos
+bueno, en Kant lo incondicionado, o sea lo que estaba después de ese lugar, de esa barrera,
+No era posible, era pensable, pero no era posible.
+Les leo una cita de Poli, del texto del otro, de la fenomenología del espíritu,
+que dice lo siguiente, respecto de Kant, dice
+Cuando el entendimiento empírico conoce su objeto, es decir, la naturaleza,
+y descubre por medio de la experiencia la multiplicidad de las leyes particulares de esta naturaleza,
+se imagina que está conociendo algo distinto de él mismo.
+O sea, el sujeto dice, bueno, tengo uno haciendo otra cosa, que no soy yo.
+Es eso otro que está frente a mí.
+O sea, está pasando a Hegelía de la Cuba.
+Se imagina que está conociendo algo distinto de él mismo,
+pero la reflexión que constituye precisamente la crítica de la razón pura
+muestra que el conocimiento de un otro solo es posible a partir de una unidad
+originariamente sintética, de tal manera que las condiciones
+del objeto de la naturaleza
+precisamente son las condiciones mismas
+del saber de esa naturaleza
+¿qué quiere decir esto?
+dice, lo que está diciendo Impoli es
+Kant, en realidad
+en la crítica de la razón pura, en la dialéctica
+se da cuenta de que
+para poder postular
+las condiciones de posibilidad de conocimiento
+en realidad lo que está hablando
+es de cómo
+la conciencia humana en realidad está postulando
+el conocimiento
+y entonces es como si
+en el momento en el que se da cuenta
+de que eso otro en realidad depende
+de alguna manera de ese yo que lo postula
+lo que va a decir Polines
+es que esa conciencia necesita ir
+más allá de eso
+postulado
+es como decir que Leo Positino Pancen
+el sujeto finito no está limitado
+como puede estar con un objeto de la naturaleza
+es un objeto que no conoce
+por sí mismo sin límite
+que es exterior a él
+Y entonces trata de transgredir continuamente dicho límite.
+Entonces, ¿por qué decía, bueno, ahí es donde empieza Hegel?
+Porque Hegel dice, bueno, justamente, nosotros tenemos que pensar,
+es ese pasaje al otro lado, digamos, del límite.
+¿Cuál es el otro lado del límite?
+Y decir, bueno, para conocer el objeto, tengo esta posición de posibilidad
+y no me voy a salir de esto que armé, de esta jaula que armé.
+Yo tengo que salir, dice Hegel.
+como si fueran, ¿vieron eso que dicen de la CIA?
+que las metieron en un arenero
+es rarísima esa metáfora, ¿no?
+¿Escucharon esto que estoy diciendo?
+No.
+Dicen que metieron unos agentes
+en un arenero
+hermoso, como si fuera de un chico, ¿no?
+en un lugar cerrado, sabía
+que no tenía acceso a internet
+Ah, un sandbox
+¿un qué?
+Un sandbox, ah, ok
+Es un arenero
+Sí, sí, sí
+Yo lo tradujo en el arte como un arenero
+Pero bueno, los meten ahí, ¿qué quiere decir eso? Están encerrados en unos límites establecidos desde afuera, ¿no?
+Sin acceso a internet. Y los agentes logran salirse de esa jaula, diríamos, ¿no? De ese arenero.
+Se hacen mayores de edad, diría yo, en su cuenta que el mundo. Salen del arenero y se hacen mayores de edad.
+Lo mismo pasa con la conciencia para gente, ¿no? O sea, en un momento está con sus límites y dice, no, bueno, yo necesito salir de acá. ¿Y qué quiere decir salir de acá? Bueno, de alguna manera, ese límite, esa diferencia entre sujeto y objeto tiene que ser superada.
+tengo que poder superar la diferencia entre sujeto y objeto
+y eso se puede superar de dos maneras
+por un lado puedo volver como un solipsismo
+y decir bueno, en realidad ese objeto lo puse yo
+y no existe, es un invento mío
+y otra, más radical, más interesante que la que hace Hegel
+es decir sí, sí, el objeto existe
+pero tiene sentido en tanto que es para mí
+tiene sentido en tanto que yo lo estoy pensando
+No es que no exista, existe, pero su sentido, su verdad depende de mí, en realidad.
+Y esto es como, bueno, para mí es como el movimiento radical de este, ¿no?
+La articulación es pasar de la conciencia, que sería la que conoce, por ejemplo,
+y todavía cree que hay una diferencia entre el mundo y el sujeto,
+Hacia la autoconciencia, que es darse cuenta de que en realidad el mundo
+es también un momento de ese despliegue, pero de un despliegue,
+un espíritu en el cual yo, yo, humanidad, quiero decir,
+ocupa un lugar privilegiado, ¿no?
+Porque es en el espíritu humano, en la conciencia humana,
+donde esa idea absoluta, ese espíritu absoluto, se manifiesta más propiamente.
+¿Por qué? Porque es reflexiva, ¿no?
+¿Y por qué que sea reflexiva implica que es más verdadera?
+Bueno, porque la verdad es dialéctica, como había muchos antes.
+Entonces, cuanto más reflexivo, más verdadero.
+Más reflexivo en ese sentido de que incorpora todo el tiempo lo anterior, digamos, ¿no?
+Ah, qué tal.
+Bueno, vamos a hacer un pequeño recorrido.
+Me parece que volvemos... ¿Qué volvemos?
+¿Ven?
+Bien, que está bien.
+¿5?
+¿5?
+¿5?
+El objeto, el objeto que está observando fuera de sí, en realidad,
+no es exactamente algo completamente distinto de ella misma.
+O sea, esa primera idea de que en realidad el objeto está por fuera del sujeto,
+en este momento es como si la conciencia llegara a un límite en el cual dijera,
+bueno, quizás eso no es algo diferente de mí, ¿no?
+O sea, quizás es algo que parte de mí de alguna manera, ¿no?
+Entonces, la verdad de la certeza del sí mismo, ¿no?
+O sea, empieza con ese sustitulo raro, el capítulo, ¿no?
+La verdad de la certeza del sí mismo, ¿no?
+Hay que pensar ahí, ¿qué quiere decir esa especie de ya certeza del sí mismo, ¿no?
+Ese saber del sí mismo ya es un bien,
+de alguna manera
+el capítulo va a tratar de decir
+cuál es la verdad de ese pie
+dice
+en los modos de la certeza
+que preceden
+o sea, de la conciencia que queríamos decir
+hasta acá, en el texto
+en los capítulos 1, 2 y 3
+en los modos de la certeza
+que preceden
+lo verdadero, es decir, el objeto de saber
+lo que estábamos observando
+como objeto de saber
+es para la conciencia
+algo distinto a ella mismo. Bien, acá están bien. Esta frase la entendemos perfectamente.
+Es un montón. Le falta una coma a esa frase, si quieren se la agrego a mi esposa. Se lee
+de esta manera. En los modos de la certeza que preceden, coma, lo verdadero es para la
+conciencia algo distinto a ella mismo. Pero el concepto de este algo verdadero desaparece
+en la experiencia de él. Es esto que habíamos observado hacia el final, había algo que
+se empieza como a desmantelar hacia el final. Dice, el objeto no se muestra a ser en verdad
+como era de un modo inmediato en sí. Ya entendemos esto que quiere decir, ¿no? O sea, al final
+el objeto no era como si me aparecía el cinismo autónomo, autosuficiente, afuera, etc. Como
+lo que es la certeza sensible. Bien, vamos bien. La cosa concreta de la percepción,
+avanzamos ahí, tampoco es eso. La fuerza del entendimiento, hasta ahí habíamos llegado
+al límite, sino que este en sí resulta ser un modo en que es solamente para otro. Y acá
+es donde arranca el tema.
+él en sí
+él en sí se revela
+como un ser para otro
+o ese para
+quizás demasiado fuerte
+un ser en relación con
+un otro
+¿no es que se van acá?
+el concepto del objeto
+se supera en el objeto real
+o la primera representación inmediata en la experiencia
+y la certeza se pierde en la verdad.
+O sea, fíjense, hay que salir de la certeza sensible, ¿no?
+Porque en el momento en el que yo hago el recorrido que había hecho antes
+me doy cuenta de que esto es insuficiente para comenzar
+y que yo necesito ponerlo en relación con otra cosa, ¿no?
+Lo verdadero implica en realidad salir de ese sí.
+Lo verdadero no es revelar lo que el en sí es en sí, sino revelar que el en sí no es en sí, sino que es en relación con otra cosa.
+Ahora, hay que ver qué significa eso.
+Dice, pero ahora ha nacido lo que no se producía en estos comportamientos anteriores.
+Una certeza que es igual a su verdad, pues la certeza es ella misma su objeto y la conciencia es ella misma lo verdadero.
+Este movimiento que está haciendo Hegel, que es decir, bueno, el problema entonces no es estudiar el objeto como lo que está fuera de la conciencia,
+sino que lo que tenemos que tomar como objeto del saber es la conciencia misma, es volver hacia la conciencia para estudiarla como el objeto de ese saber.
+Por eso es la conciencia que se toma a sí misma como objeto, por eso es que coinciden de alguna manera el sujeto y el objeto, la conciencia y el objeto de saber, porque necesita volver a estudiarse a sí misma como objeto de lo verdadero.
+si llamamos concepto
+esto tiene mucho artes
+si llamamos concepto
+al movimiento del saber
+esto es súper interesante
+de vuelta
+concepto, ¿qué es concepto para qué?
+el movimiento del saber
+no es universal
+por eso no son muchos
+por eso que no son muchos conceptos
+concepto es el movimiento del saber
+es la dialéctica
+podríamos decir también
+que es el concepto
+dice, y objeto, si llamamos concepto al movimiento del saber,
+y objeto al saber, pero como unidad quieta o como yo,
+vemos que no solamente para nosotros, sino para el saber mismo,
+el objeto corresponde a un concepto.
+Y acá se empieza como a comunicar, porque justamente,
+¿qué está queriendo decir en realidad?
+Cuando dice, bueno, si llamamos concepto al movimiento y objeto al saber,
+pero como unidad quieta o como yo
+o sea, en ese momento en el cual
+la conciencia se está tomando a sí misma como objeto
+pero todavía de una manera quieta
+o sea, fíjense
+ya pasamos
+acá, o sea
+la conciencia
+que se toma por objeto
+o sea, tenemos un proceso, un movimiento
+diríamos, ya de
+autoconciencia
+la conciencia ya no es conciencia
+sino que es autoconciencia
+es como si hubiéramos pasado a la figura siguiente
+cuando decíamos
+A
+en realidad es
+no B
+pero cuando justamente yo me doy cuenta
+que A es esto
+A y
+no A
+donde me expluyo todo esto
+y acá tengo que pasar a otra cosa
+a C
+¿no?
+bueno
+acá esto es esto
+paso a C
+paso a C
+no se entiende nada
+lo estoy diciendo
+paso a C quiere decir
+paso a otra figura
+¿no?
+paso a otro momento
+llegué al límite dialéctico
+incorporé el otro
+y entonces tengo que empezar
+otra vez
+sería
+el punto de vista
+hegeliano
+pero ya había incorporado
+lo anterior
+ya incorporado
+las diferencias anteriores
+pero en el momento
+en el que me vuelvo
+a acostumbrar acá
+es como si empezara de cero
+es como si todavía no hubiera hecho las mediaciones
+que van a venir después
+por eso es que es como si fuera
+tierra, acá
+en este primer momento, la autoconciencia
+¿se atienden?
+¿no?
+más o menos
+claro, el tema es el siguiente
+hay que poder pensar que el movimiento de la conciencia
+a la autoconciencia es como un cambio de figura
+¿no? un cambio de figura, ¿por qué cambio de figura?
+porque tiene que ver con esto que decíamos que
+en realidad las figuras
+agotan sus posibilidades en el sentido de que incorporan toda la diferencia que pueden
+incorporar en todas estas relaciones dialécticas, pero es un punto en el cual es como si empezara
+otra figura, es un cambio de figura. Ese cambio de figura implica cambiar de perspectiva,
+pero no es un cambio de perspectiva porque es un perspectivismo, sino porque en realidad
+ya no me puedo sostener en la perspectiva anterior porque me di cuenta de su insuficiencia,
+entonces tuve que pasar a otra perspectiva más compleja
+entonces yo estaba en la conciencia
+tuve que pasar a la autoconciencia
+ahora, cuando arranco
+estoy como en cero de vuelta
+aun cuando la autoconciencia incluya todo lo anterior
+pero de todas maneras
+respecto de lo que va a venir
+es ingenuo la autoconciencia
+es abstracto todavía
+respecto de lo que va a venir
+por eso dice, bueno
+en realidad
+si yo la tomo desde el punto de vista de la quietud
+de la quietud de la autoconciencia
+estos problemas
+pero luego lo que va a pasar
+es que tengo que poder
+a la vez dinamizar esa autoconciencia
+y alertizarla
+incorporar la diferencia y entonces seguir abusando
+pero hay un momento
+que de hecho se te va a venir luego
+que es el de la autoconciencia en sí
+donde esa autoconciencia tiene como el peligro
+de devenir solucista
+como lo que decíamos antes
+es perder el mundo. Si uno piensa simplemente que entonces si la conciencia se toma sin
+un objeto, bueno, podría perder al mundo como su objeto, ¿no? Porque podría creer
+que ella es autosuficiente y que el mundo es un acostumbrado de ella, ¿no? Sin embargo
+no vamos a tener que decir que no, pero es una posibilidad, pero si uno lo piensa ingenuamente
+podría creer que puede llegar acá a la autoconciencia simplemente afirmar la autoconciencia. Ah, entonces
+la autoconciencia es igual a la autoconciencia
+estamos en
+digamos yo igual a yo
+pero por lo menos
+estamos en el yo
+ahora, no estamos en sujeto-objeto
+ya estamos en el yo
+¿se entiende esto?
+en algún momento se entiende
+Fíjese, párrafo siguiente
+La autoconciencia en sí
+Dice, con la autoconciencia entramos
+Pues en el reino propio de la verdad
+Esta frase es una frase fundamental del texto
+¿Qué quiere decir?
+Que en realidad
+El problema de la verdad
+Tal como él la está pensando en el espíritu absoluto
+En la fenomenología del espíritu absoluto
+Tiene como base
+Tiene como fundamento
+La autoconciencia
+¿Por qué? Diríamos, bueno, porque es el elemento reflexivo
+O sea, la autoconciencia luego va a ser más compleja, pero siempre va a tener este elemento reflexivo.
+La conciencia todavía piensa que está separada del mundo.
+Piensa que hay una separación entre el yo y el mundo, sujeto y objeto.
+En realidad, la autoconciencia es el camino para entender por qué el mundo es en realidad una manifestación del espíritu que se da a través de la conciencia.
+pero insisto en esto
+el mundo de Hegel
+no es un mundo
+es un mundo real
+que no es que se pierde el mundo real
+no es que es menos real
+por estar mediado
+sino que al revés
+cuanto más mediado es más real
+aquí tengo una fórmula
+que se les voy a comprar
+tengo tanto lío como se les voy a encontrar
+pero que es muy linda
+Es como una fórmula matemática, ¿no?
+O sea, la absoluta.
+En Hegel, ¿no?
+El conjunto de.
+El sujeto es igual al objeto y su igualdad con el sujeto que es diferente del objeto, ¿no?
+es la identidad
+del sujeto igual al objeto
+y el sujeto diferente del objeto
+¿no?
+la identidad de esas dos cosas que son contradictorias
+¿verdad?
+eso es, en realidad
+para Hegel
+lo absoluto
+pero fíjense que ahí yo no estoy
+perdiendo el mundo
+simplemente estoy diciendo que
+el momento de diferenciación entre el sujeto
+y el mundo
+y el objeto, diríamos
+es un momento
+esa diferencia
+es un momento que luego es superado
+pero cuando se supera una diferencia
+que es él, no se anula la diferencia
+no es que se supera porque era
+falsa
+se supera porque era menos verdadera
+que es lo mismo que es ser falso
+para que
+la verdad se va desplegando
+progresivamente, cada momento
+es un momento de la verdad
+hay momentos más verdaderos y momentos menos verdaderos
+pero simplemente por un problema histórico
+No porque haya una falsedad en aquello que aparece.
+No es que es falso que el sujeto sea diferente del objeto.
+Es menos verdadero que decir que es igual, diríamos.
+Está en un grado más abstracto.
+Cuando yo avanzo...
+Es un momento anterior.
+Platón siempre dice eso.
+Él lo nombra mucho, Platón.
+Y cada vez que lo nombra, siempre recuerda como...
+pero bueno, Platón no hubiera podido llegar a ver tal cosa en su momento,
+por el momento histórico en que estaba, pero sin embargo hay como un...
+Exacto. Sí, y de hecho ¿por qué le interesa a Platón? Bueno, porque es un idealista.
+Igual que Hegel diríamos, ¿no? ¿Qué quiere decir que es un idealista?
+Que el peso ontológico es sobre lo que contan la idea.
+Eso no quiere decir para Hegel que lo real no sea verdadero.
+Lo real es verdadero.
+En su momento de despliegue, es como si todo...
+Decimos que lo hablamos con un compañero, Hegel tiene una frase muy famosa que es
+todo lo real es racional, todo lo racional es real.
+¿Qué quiere decir eso?
+Todo lo real es racional, todo lo real es racional es real.
+que en realidad todo lo que hay
+forma parte
+todo lo real y racional
+es verdadero diría
+forma parte del despliegue histórico
+del espíritu absoluto
+y a la vez
+todo lo racional es real
+es decir, todo lo racional en algún momento
+se va a mostrar en lo real
+porque si no
+la idea no está afuera, no está en otro lugar
+la idea es lo real
+despliegada en este primer momento
+solo en el punto final de la historia
+yo tendría todo
+todo desplegado
+todas las facetas del espíritu
+en el espíritu alemán
+en el espíritu alemán
+si es en el espíritu alemán mejor
+como diría Rabot
+porque el texto de Rabot y Leandro
+es muy bueno
+en la conclusión del canon
+tiene que ver con el lugar de la filosofía alemana
+en el caso del canon de la filosofía
+cuando uno va a Alemania
+si van a Alemania en un momento
+no van a decir filosofía alemana
+van a decir filosofía
+van a decir filosofía argentina
+si hablan de Estrada
+entonces bueno, ese lugar
+de la filosofía alemana
+incluso más que la francesa
+más que la norteamericana
+tiene que ver en parte con
+la construcción del canon
+y tiene que ver también con la posición
+de filosofar
+pensando un poco también en las prácticas
+y de qué tipo de artefacto filosófico construyen estos filosofos también
+es una posición de pensar
+pensar desde el punto de vista del absoluto
+que soy yo
+porque ahora después de todo esto
+también dice eso, ¿no?
+si el absoluto soy yo
+no yo, pero bueno, sí
+es verdad que se está manifestando
+que lo venido donde alguno
+que tiene el espíritu absoluto
+de acá
+de acá
+está acá, en este momento histórico, en este lugar, en esta facultad, en mí, diría que es.
+Bien, vuelvo a nuestro tema, pero digamos, me interesa como que se vaya entupiendo mínimamente
+el esquema general, porque si no es como que se lo voy a hacer, me pierdo todo mis apuntes también.
+Se nos va todo la mierda. Entonces, estamos en el problema de la autoconciencia,
+o sea, estamos en este segundo momento
+yo les había dicho al principio de la clase
+que hay como un intento
+en Hegel de saldar
+el problema kantiano
+también de la fisura entre
+el conocimiento teórico y el conocimiento práctico
+o sea, necesitamos pasar
+del conocimiento teórico al práctico
+pero que a pasar del conocimiento teórico al práctico
+no puede ser saltar de un territorio
+a otro, que es lo que diría Kant
+o sea, Kant diría, bueno, es un territorio con unas leyes
+que es de la práctica
+y hay otro que es el de
+el conocimiento
+que él dice no
+en realidad tenemos que pasar al conocimiento práctico
+porque justamente
+esa autoconciencia
+que se da cuenta que se tiene que pensar
+a sí misma para entender
+su relación con el mundo
+que es un mundo de lo que venía antes
+esa conciencia
+es ahora sí
+el ser humano, el individuo
+el ser humano como humanidad
+pero
+Pero básicamente lo que viene después del texto, que es el apartado respecto de la vida
+y luego el apartado respecto del deseo, de lo que nos van a hablar ya no es del ser humano
+tratando de relacionarse con el mundo en términos de conocimiento.
+Y aparte tiene sentido. ¿Por qué tiene sentido?
+Porque justamente relacionarse en términos de conocimiento implica relacionarse en términos de separación.
+En términos de decir, bueno, ahí está el objeto y acá estoy yo el sujeto
+y mantengo mi distancia respecto de aquello que quiero conocer.
+La práctica misma del conocer se presenta en un reto de la conciencia como esta separación, diríamos.
+Ahora, si yo me tengo que conocer a mí mismo y tengo que pensar mi relación,
+mi dimensión relacional con ese mundo, ya no voy a pensar ese mundo
+como algo que está separado de mí y que yo contemplo, en el que no intervengo, diríamos.
+sino por el contrario
+ese mundo se me presenta
+como un horizonte
+en el cual yo actúo
+no simplemente contemplo
+sino que también actúo
+y también lo deseo
+y también otro montón de cosas
+entonces fíjense que lo que hace Hegel
+es que hace un pase de mano mágico
+tal vez faltaría una mediación
+si me hubiera hecho un trabajo práctico
+faltaría una mediación
+pero no falta la mediación del mundo etálico
+de lo que usted tal vez no está bien
+que es pasar justamente
+de ese estado contemplativo
+respecto de lo real
+a un estado de deseo respecto de lo real
+cuando pasamos de la conciencia
+a la autoconciencia
+necesariamente lo que hacemos es pasar
+del momento en el cual estamos separados
+del mundo al momento en el cual
+nuestra relación con el mundo es lo que tenemos que pensar
+y nuestra relación con el mundo
+está mediada para que
+por una relación de deseo
+con el mundo
+y no estamos, diríamos, sin ningún tipo de interés con el mundo.
+Tenemos un montón de intereses respecto del mundo
+y por lo tanto nuestra relación con el mundo no es desinteresada.
+¿Es tipo pragmática?
+Es práctica, claro, es práctica, digamos, desde el punto de vista práctico.
+Pasamos a la filosofía práctica porque pasamos a la filosofía de la acción.
+Es como si pasáramos de la filosofía de la teoría a la práctica.
+pero la teoría de la práctica significa del conocimiento a la acción.
+Ya no vamos a pensar tanto el problema del conocimiento, sino el problema del hacer, de la ética.
+Y esto es consistente también con el sistema.
+También para Hegel, el conocimiento científico, el conocimiento de las ciencias,
+es inferior respecto al problema de la ética.
+El problema de la ética es mucho más verdadero que el problema de las ciencias naturales, por ejemplo.
+Podría ser que por ejemplo yo conozco el colectivo porque me lo tomo, porque estoy en acción, pero desconozco cómo funciona el motor, desconozco esa mirada un poco más distanciada de cuáles son los procesos que fundamentan el ser colectivo, pero lo conozco porque lo habito, lo acciono, tengo una relación con él.
+Sí, y a la vez vas a conocer el motor si necesitas utilizar el motor.
+Por lo tanto también vas a tener una relación práctica con el motor.
+Es decir, es muy...
+La acartición no está...
+Eso no está sin vida.
+Exacto, si uno lo piensa bien, tiene razón que la ciencia no avanza por placer puramente.
+Sino que hay en el medio un montón de intereses que están en juego
+y que tienen que ver con cómo eso se relaciona con el mundo.
+O sea, ¿cómo eso se va a usar en el mundo?
+Diríamos, ¿no?
+O sea, él es un punto como...
+Es más realista, digamos, que cualquier concepción sociológica
+que postule el desinterés respecto al conocimiento, ¿no?
+También por eso es diferente de Kant.
+O sea, no hay un desinterés en el conocimiento.
+El conocimiento tiene un interés.
+¿Y por qué?
+Porque cuando nos damos cuenta de la verdad del conocimiento,
+de ser lo que estaba detrás de la concepción,
+está detrás, no está delante, ¿no?, de la conciencia, es la autoconciencia, que es el conocimiento de sí,
+yo conozco al mundo, ¿para qué? Y lo conozco para mí, porque hay algo que a mí me afecta,
+o me interesa respecto de ese mundo, ¿no? O sea, me hace que hay que moverse, decir, bueno,
+si yo voy a estudiar la autoconciencia, lo que tengo que pensar es qué pasa cuando la conciencia
+se pone a sí misma como objeto, ¿no? Que se ponga a sí misma como objeto implica lo anterior,
+que es esa relación, diríamos, con la cosa en sí.
+Pero lo que me doy cuenta es que mi relación con la cosa en sí no es desinteresada,
+es desinteresada, diríamos.
+En el momento en que yo me empiezo a pensar a mí misma,
+me doy cuenta de que yo no es que tengo una relación desinteresada con el saber,
+sino que tengo un interés en el saber.
+Ese interés puede ser de mil tipos.
+y no es que Hegel sea tampoco un filósofo especialmente capitalista,
+pero sí es interesante que aparezca esa dimensión del interés
+porque nos permite entender cómo hace para pasar del problema del conocimiento
+al problema de la acción, al problema de la práctica, diríamos.
+Y cómo eso tiene, diríamos, una...
+es parte de una secuencia lógica, no es que si me ves un capricho,
+Y ahora voy a pasar a la parte práctica.
+No, se deduce de lo anterior, me diré.
+Llegué al límite en el cual me tuve que preguntar por mí mismo
+y al preguntarme por mí mismo, me tengo que preguntar por mí.
+Y acá esto sí muy legeleano.
+Preguntarme por mí mismo no es ahora me aíslo del mundo y me pregunto por mí.
+Como si fuera de campo.
+Bueno, ahora voy a poner todo en duda y solo me voy a poner a reflexionar
+sobre mi propia conciencia porque me tomo por objeto.
+Para Hegel no es eso, para Hegel es por qué la conciencia necesitó salir al objeto para pensar, para conocer, y ahora necesita volver.
+O sea, hay que poder explicar todo ese proceso y no borrar el proceso anterior y ahora me voy a quedar con este otro momento.
+Yo hay una buena cosa que recuerdo en ese curso que hizo una vez, que cuando él, creo que lo habías comentado un poquito antes,
+la diferencia entre el humano y los animales, es que los animales van a la naturaleza como a consumir,
+pero los humanos no, los humanos van a la naturaleza, la usan y transforman después a la naturaleza.
+Exactamente, exactamente.
+Como es el proceso.
+Exacto, esa va a ser como la diferencia fundamental.
+Ahora vamos a pasar a la cuestión del deseo, pero antes de eso vamos a ir a otra parte,
+pero la cuestión del deseo tiene que ver con eso, o sea, el deseo, la apetencia, la adopción se apetencia.
+Pero el texto de Kojève dice deseo, y eso es muy importante,
+porque toda la tradición que les decía que lea a partir de Kojève
+leen deseo
+con toda la carga que tiene la palabra deseo en otro montón de sentidos
+igual alípticos, etc.
+entonces, está bien deseo
+no, estaría bien traducir deseo
+acá dice apetencia
+lo dice porque justamente
+el nivel básico de la apetencia es lo mismo los animales que los humanos
+en el sentido de
+el primer nivel de la apetencia es
+consumir lo que yo necesito
+¿no?
+de vuelta
+ahí la cuestión de los animales
+que aparece en relación a la aparición del concepto de vida
+el concepto de vida aparece
+¿por qué?
+uno diría, uno dice
+bueno, ¿cómo llegamos de la autoconciencia a la vida?
+que sería el punto 2
+todo el texto
+¿qué? ¿habló de la vida?
+sí, habló antes de la vida
+habló al final de la parte del entendimiento
+porque justamente cuando piensa
+es la cuestión de las leyes de la naturaleza, en última instancia postula, un poco como Kant,
+una idea, digamos, teleológica de la vida, ¿no? De la vida en un sentido, como un concepto sintético, diría Foucault, ¿no?
+O sea, la vida no de los individuos particulares, no de las especies, sino la vida como si fuera una realidad en general, ¿no?
+una fuerza de realidad en general
+y entonces retoma ese concepto de vida
+que había aparecido en el final
+de la última parte de la conciencia
+en relación con el entendimiento
+para vincularlo con el problema de la autoconciencia
+entonces
+la cuestión de la apetencia
+aparece en relación con la cuestión de la vida
+¿por qué? porque los animales también consumen la naturaleza
+es decir, cuando uno piensa en el concepto de vida
+se da cuenta que también los animales
+tienen una relación con el mundo
+que no es de contemplación
+ni de conocimiento, sino de consumo. O sea, la relación de sujeto-objeto de los animales,
+por ejemplo, es una relación de consumo. Nosotros también tenemos una relación de consumo,
+a la vez que también tenemos una relación de transformación de ese mundo, que sería
+el trabajo. Vamos, ya, vamos a llegar ahí, pero vamos a ver por partes. Sin embargo,
+que los otros pasen en una parte de la luna.
+Vuelvo entonces a la cuestión de la autoconciencia.
+Con la autoconciencia entramos en el reino propio de la verdad.
+Y dice, hay que ver cómo comienza surgiendo esta figura de la autoconciencia.
+bueno, Hegel dice, bueno, ahora vamos a empezar de a poquito a ver cómo se despliega esta figura nueva
+que es la de la autoconciencia.
+Dice, si consideramos esta nueva figura del saber, el saber de sí mismo,
+en relación con la anterior, el saber de otro, vemos que este último, el saber de otro,
+ha desaparecido, ciertamente, pero sus momentos al mismo tiempo se han conservado
+y la pérdida consiste en que dichos momentos están presentes aquí tal y como son en sí.
+¿Qué quiere decir esto, no?
+Por un lado, díganse, hemos cambiado y cambiamos de objeto.
+No, o sea, el objeto ya no es el saber del otro, sino el saber de sí mismo.
+Eso por un lado.
+Pero ese saber del otro, por el que habíamos pasado ya, no desaparece completamente,
+sino que se conserva.
+pero se conserva como y, como lo que es en sí, con su verdad en sí, quiere decir como una verdad abstracta, se conserva, pero como verdad abstracta, ¿no? ¿Se entiende esto?
+está presente, dice aquí, tal como son en sí.
+El ser de la suposición, lo singular, y contrapuesta a ella la universalidad de la percepción,
+al igual que el interior vacío del entendimiento, no son ya como esencias, sino, o sea, como verdades,
+sino como momentos de la autoconciencia.
+Y aquí esto es fundamental, está diciendo, bueno, todo lo que habíamos visto antes,
+en realidad son momentos de esta nueva figura que es la autoconciencia, digamos, ¿no?
+Es decir, abstracciones, o sea, momentos menos verdaderos de la autoconciencia,
+abstracciones o diferencias, que para la conciencia son ellas mismas al mismo tiempo,
+nulas o no son tales diferencias, sino esencias que tienden puramente a desaparecer.
+¿Por qué tienden puramente a desaparecer?
+porque justamente la nueva figura, que es la autoconciencia, ya no va a tener como,
+además de que no tiene como objeto lo otro, ya no lo tiene como problema.
+O sea, no es un problema la existencia de ese mundo, sino que su problema va a ser su propia existencia.
+Ahora bien, eso no significa que el mundo deje de existir.
+Y cito en este punto, ¿no?
+O sea, cuando él dice que se conservan, se conservan de manera abstracta, claro,
+porque ya no son el problema, nuestro problema ya no va a ser fundamental nociológicamente
+la teoría del conocimiento, va a ser otro, nos corremos ese problema, pero ese problema
+sigue estando ahí, como una dimensión anterior, como una figura anterior de la autoconciencia.
+¿Se entiende esto?
+La flor es una de las cosas.
+Exacto, es como si fuera el momento inicial de la flor, pero ahora ya estamos en el fruto.
+La flor sigue hermosa, ahora el fruto, que era lo importante para Hegel, en respecto
+que siempre lo que viene después es más importante que lo que estaba antes.
+Entonces ese movimiento tiene que ver con que hay algo que parece desaparecer,
+pero en realidad va a seguir subsistiendo en un punto.
+Y en algún momento va a volver también, pero bueno.
+Avanzo un poquitito más.
+Dice, la autoconciencia es la reflexión,
+que desde el ser del mundo sensible y percibido
+es esencialmente el retorno del ser otro.
+Esto es muy importante, porque justamente es lo que va a impedir lo que viene después,
+que es el solipsismo.
+Si la autoconciencia es el momento del retorno,
+quiere decir que no se puede postular nunca la autoconciencia antes de ese retorno.
+No se puede postular la autoconciencia antes de haber pasado por mi relación con el mundo,
+pensando en el mundo como un otro.
+Primero tengo que pasar por esa relación de diferenciación respecto del mundo
+para luego llegar al momento de la autoconciencia.
+La autoconciencia ya es un retorno.
+Si no lo fuera, no sería reflexiva, no sería autoconciencia, diríamos, ¿no?
+Si no fuera ya retorno.
+Sería simplemente postulación.
+Una postulación abstracta, si se quiere.
+Como podríamos decir, no sé, no es exactamente lo que hace de acá,
+pero un poco sí, es decir, bueno, hago abstracción del mundo,
+postulo mi existencia
+¿no?
+esto es lo que está tratando de evitar acá
+Hegel, Hegel no quiere
+que la autoconciencia cuando se toma
+a sí misma como objeto
+olvide el mundo
+¿no? y se tome como sea, abstractamente
+también sería, como objeto
+sino que el tomarse como objeto
+implica que ya pasó
+por esa salida del mundo
+ya fue afuera y volvió
+¿no?
+¿Puede ser que tenga puntos en común con los amigos?
+los tinos, los vas a acordar mucho. Y después la idea sería uno, se hace ahora equiparar
+con ellos. ¿Cómo sería la comparación?
+Y porque eso de devolver la conciencia, la reflexión, el concepto de mismo.
+Si a mi también me hace una muy equistrofeo, el produs, todo el...
+Todo el círculo es devolver a él, al bien, a uno, y equipar al espíritu absoluto,
+poliregalesa
+barra verdad
+con el Dios
+en los sinónimos de carros
+¿se puede pensar de esta manera?
+si le incorporamos
+una dimensión
+diríamos temporal narrativa
+y donde en el principio
+no era lo mismo que el final
+diríamos
+claro, bueno, todo el trabajo
+que hacemos
+en el retorno
+El retorno, pero en lo uno, no es que estaba lo uno, salimos, volvimos a ver y volvimos a lo uno.
+Lo uno cambió. Es un importante.
+O sea, lo importante en general es que esta es la diferencia fundamental entre el Espíritu Absoluto y Dios.
+Yo puedo pensar en el Espíritu Absoluto como si fuera un Dios, pero es un Dios que está desplegado en el tiempo.
+Entonces no es lo mismo que está acá, que acá.
+Fuera del tiempo.
+¿Cómo?
+No estás fuera del tiempo, es en el tiempo.
+Entonces, ¿por qué duro todo el tiempo cuando me dicen, bueno?
+No vas a acordar los pasos, pero sí.
+Lo mismo no es que yo estoy acá y salgo, hago mi vida y vuelvo acá.
+Esto ya cambió. Si yo salí, esto cambió.
+Pero ¿por qué? Porque yo no puedo... o sea, la única manera de que yo esté acá, en su absoluto desfile, es en el final de la historia.
+Que es como un lugar, tampoco es humano, no es una narrativa humana, imposible.
+Pero si uno narrativiza, digamos, ese viaje, ahí sí uno lo puede pensar, porque es como si uno dijera, bueno, en realidad,
+si esta es la historia de la antropología, si esta es la historia humana, uno lo puede pensar como si fuera una novela
+y entonces una serie de figuras, de personaje va pasando por una serie de figuras, una serie de cosas que le pasan
+va creciendo el personaje, va incorporando sus luchas, sus problemas, etc. etc.
+y se va desarrollando hasta el final
+¿Dónde está el espíritu absoluto?
+En todos lados, es la novela entera, diríamos, ¿no?
+No está ni al principio ni al final.
+¿Hay un final para Hegel o continúa...?
+Es una discusión.
+Les decía hace un rato que en la historia de Hegel aparece la frase
+y aquí hemos llegado al final de la historia.
+Entonces, hay una discusión respecto de si eso significa
+que efectivamente Hegel está pensando que su época es el final de la historia
+o si está terminando la clase simplemente es el final de la historia.
+Pero esto puede ser un chiste, pero no es un chiste,
+porque desde el punto de vista lógico podría ser que Hegel estuviera pensando,
+y es probable, que su momento histórico es el final de la historia.
+Pero desde el punto de vista lógico tiene sentido pensar que hay un final de la historia.
+porque la idea
+aunque sea infinita
+se puede despliegar completamente
+en realidad
+en su total verdad
+diríamos, ¿no?
+como que sea eterna
+pero podría llegar a un punto de despliegue
+total
+desde el punto de vista de la eternidad
+podría estar completamente despliegue
+ok
+de hecho
+cuando por siempre lo se pide
+la historia con Verónica, pero si uno de los profesores nos contó una anécdota, que
+es el tipo de anécdotas que no se sabe si es exactamente así, pero en la época de
+Hegel está la pandemia de la colera, y dan la cuarentena y los mandan al campo. Schopenhauer
+no cree en nada, en un vecinista y Hegel, él cree que la idea se está desplegando en su perfección
+y el Estado alemán es, para él está convencido de que es el despliegue máximo de la idea,
+el Estado absoluto es el Estado alemán y cuando el Estado comunica que ya está controlada la pandemia
+y que no puede volver, él vuelve, se contagia y muere.
+y Schopenhauer no cree, no vuelve y dice, así que voy a estar.
+Es lindo el cachillo.
+Es muy hegeliano porque tiene sentido, pero tiene sentido, porque justamente para Hegel el estado alemán de esa época es en realidad, es el momento más expreso.
+uno podría leer ese momento más acabado, lo cual sería lógico, ¿no?
+El momento más perfecto hasta ese momento.
+¿No es el pueblo de la Frusia?
+¿Qué es?
+¿Pero era el Estado?
+No, no, no.
+Claro, ok.
+Es el pueblo de la Frusia.
+Pero lo dice por eso, ¿no?
+Que hubieran los pequeños pueblitos germanos y...
+Había Napoleón como...
+¡Ya, ya, ya!
+¡Está un modelo!
+O sea, él es un pensador del Estado, ¿no?
+No sé si se sigue dando la filosofía política.
+En la época se da filosofía política y nosotros tenemos que leer la filosofía de Derecho.
+La filosofía del derecho es como que al final de todo uno entiende por qué la palabra del soberano es la ley, diríamos.
+Esa sería la última línea de nosotros.
+Usted tiene que explicar la teoría de política.
+¿Por qué?
+Bueno, tiene que explicar todas las mediaciones.
+Entonces, evidentemente para Hegel, Hegel es un pensador estatalista, no es un pensador contractualista.
+Para Hegel, el Estado, justamente es un momento racional de la manifestación del interés.
+absoluto y no es la arbitrariedad del contrato entre individuos. Por otra parte, lo que piensan
+los individuos es algo total de accesorio respecto del despliegue de la verdad, diríamos.
+No importan tanto las verdades individuales, lo que le pasa a cada uno, la certeza sensible,
+todas cosas que me trajé, no tienen sentido, no tienen sentido desde el punto de vista
+de lo verdadero. O sea que hay que aspirar justamente a lo verdadero. ¿Qué es lo verdadero?
+lo más universal, lo más universal de qué manera, no abstracta, instanciada en lo general.
+Entonces, por eso el Estado es en realidad, y el Estado en un sentido estatalista,
+en un Estado liberal, es lo más verdadero para creer.
+Les decía también hace un rato que Puyama, cuando se cae en el muro de Berlín, dice lo contrario,
+en realidad el fin de la historia ha llegado porque el Estado neoliberal es el Estado
+que ha anulado todas las contradicciones
+y las ha absorbido todas
+y bueno, ahí está el fin de la historia
+pero bueno, vuelvo a la cuestión del Espíritu Absoluto
+el Espíritu Absoluto, cuando yo
+podemos asimilar la idea del divino
+si, siempre y cuando
+esté extorsado
+siempre y cuando lo divino no sea siempre igual a sí mismo
+porque lo característico
+del despliegue del Espíritu Absoluto
+es que justamente
+es el despliegue de las figuras
+no es que hay una identidad
+que es igual a sí misma
+es diferente de sí misma
+igual a sí misma
+esto de la identidad
+nunca se trata de una identidad
+sin diferencias ni de una diferencia sin identidad
+son las dos cosas al mismo tiempo
+diferencias y identidad
+y ahí es donde
+choca esta
+esta concepción del espíritu absoluto
+con otras concepciones de lo divino
+porque no todas las concepciones
+de lo divino, se puede pensar en realidad una especie de diferenciación, multiplicidad
+de figuras. Uno tiende a pensar la unidad así de Dios, la identidad así, y para Hegel
+la identidad así es un momento extraño. Sería como el momento de la A igual a que
+que habíamos dicho antes. Bien, avance un poquitito más, a ver si llegamos a lo que
+tenemos que ir a tu carro, llegamos. Bueno, no importa igual, es una buena experiencia
+de todo. Bueno, entonces, decíamos, la autoconciencia es la reflexión, que desde el ser del mundo
+sensible y percibido es esencialmente retorno desde el ser otro, ¿no? Por eso es el autoconciencia.
+como autoconciencia es movimiento
+siempre tiene que ver con este movimiento reflexivo
+pero, y acá es un pero
+dice
+en cuanto se distingue solamente a sí mismo
+como el sí mismo de sí
+es decir, más que en cuanto debería decir
+pero sí, se distinguiera
+o sea, esa es la idea
+si se distinguiera solamente a sí mismo
+como el sí mismo de sí
+la diferencia es superada para ella de un modo inmediato
+y acá está en inclusiva, inmediato
+porque obviamente sabemos que si es inmediato
+es atraso
+como un ser otro
+la diferencia no es y la autoconciencia
+es solamente la tautología sin movimiento
+del yo soy yo
+este es el primer peligro
+diríamos
+de postular la autoconciencia
+como separada del mundo
+y no como esencialmente
+retorno desde el ser otro
+que es lo que había dicho antes
+Fíjense que, ¿cómo está construido el texto? Esto también es importante que lo vean.
+Afirma algo, dice lo contrario, y luego vuelve a la síntesis de las dos cosas.
+Entonces por eso a veces es difícil subrayar el texto.
+No, no, no, no se puede subrayar. Porque si no uno de repente puede subrayar justo la parte esta.
+Entonces, dice, la autoconciencia es el inmediato como lo puedo hacer.
+Eso no es.
+Y cuanto que para ella la diferencia no tiene tampoco la figura del ser, no es autoconciencia.
+Es decir, si yo no pienso la diferencia como algo efectivamente existente en mí,
+yo entonces no estoy pensando desde el punto de vista de la autoconciencia.
+Eso es lo que está diciendo Hegel.
+así pues para ella
+el ser otro es como un ser
+o como un momento diferenciado
+pero para ella es también la unidad de sí misma
+con esta diferencia como segundo momento diferenciado
+es decir
+yo tengo la autoconciencia
+que es
+en sí misma
+más el otro
+que es la diferencia
+y yo soy las dos cosas
+las dos cosas
+la conciencia
+de sí misma, más esta especie de relación con lo otro diferenciado.
+Las dos cosas forman parte de la autoconciencia.
+Por eso es el segundo momento, ¿no? Por eso es el segundo momento de la autoconciencia.
+Dice, con aquel primer momento la autoconciencia es conciencia, lo habíamos visto antes, ¿no?
+Y para ella se mantiene toda la extensión del mundo sensible, pero al mismo tiempo,
+solo como referida al segundo momento, que es el que está ahí, ¿no?
+Al segundo momento, a la unidad de la autoconciencia consigo misma,
+por consiguiente el mundo sensible es para ella una subsistencia,
+pero una subsistencia que es solamente manifestación o diferencia.
+Y acá es donde está la cuestión, dice que no tiene en sí ser alguno.
+es decir, solamente es como una manifestación
+¿de qué? diríamos nosotros
+bueno, el espíritu
+se presenta como un momento
+diríamos también
+como una figura del espíritu
+no es que el mundo se esté separado de mí
+es otra figura
+como yo también soy una figura
+es una figura que yo ahora estoy entendiendo
+en tanto que me examino a mí misma
+como autoconciencia
+¿estamos ahí?
+en la conciencia no veo al otro entonces
+nada más veo que un líquido
+en la conciencia veo al otro, pero lo veo como otro
+lo veo como separado de mí
+en la autoconciencia ya me lo comí
+lo comí literalmente, después vamos a ver que es liberado
+pero digamos, en la autoconciencia yo ya lo incorporé al otro
+es parte de mí, ese mundo otro es parte de mí
+subsiste como manifestación, como figura, pero yo me doy cuenta de que en realidad tiene,
+y acá es donde aparece la cuestión justamente de la verdad, yo digo el del sentido,
+cuando yo digo tiene sentido es que justamente forma parte del discurso de la verdad,
+en el momento en que yo la puedo incorporar a la autoconciencia, sino es un puro ser ahí en sí.
+no lo incorporo como una diferencia respecto de mí
+es una diferencia pero está fuera
+en cambio en este segundo momento
+yo me doy cuenta
+que yo soy yo y la diferencia
+las dos cosas a la vez
+ya incorporadas
+como parte de la misma
+de las manifestaciones de las figuras
+de los proponciedos y los dios
+¿se entiende eso más o menos?
+¿cómo se despegó?
+No, bueno, bueno, pero quiere ir en el texto, porque si no el texto, cuando ustedes lo lean, es esto el texto.
+Entonces si yo solamente digo así y le juego en el texto, no se entiende nada.
+Entonces para mí es muy importante ir pasando paso por paso, al menos en algunos parágrafos,
+en la vida lo vamos a pasar un poco de largo y después ya vamos a ir a ir al deseo.
+Pero hay algo de poder ir avanzando de a poquito, porque si no, cuando uno se encuentra con el texto,
+no puede hacer nada con el texto.
+De todas maneras, hay un montón de textos que lo explican
+Y bueno, por eso les decía, bueno, existen todos esos textos para que les interese
+Pero yo creo que es interesante también
+Vérselas con la fuente directamente
+Porque si no, no lo podemos manejar, nunca lo podemos manejar al texto
+Tenemos que siempre a Banplan
+A ver qué decía, pero a Banplan es buenísimo, ¿eh?
+Oración por oración, le explica oración por oración
+Esto significa tal cosa, esto quiere decir
+Bueno, recordemos que acá habíamos dicho tal cosa
+No, y así, oración por oración.
+Es medio muy fuerte.
+Yo traté de leer y es muy fuerte.
+¿Es de la plana? No, no, Hegel.
+¡Ah, eh! Eso...
+Demasiado. Que es hermoso.
+Pero, bueno, es hermoso. Es terrible.
+Pero es tan difícil. Es como esos textos de filosofía, como...
+A mí me pasa con la ética de filosofía.
+Es que era como una especie de...
+Pero cuando uno lo puede más o menos manejar,
+digo, de todo, pero es poquito,
+es una alegría...
+Entonces, continúo. Dice, esta contraposición entre su fenómeno y su verdad solo tiene por esencia la verdad, o sea, la unidad de la conciencia consigo misma, esta unidad de ser esencial a la autoconciencia, ¿no?
+O sea, la idea de que yo necesito la unidad de la conciencia, o sea, del primer momento con la autoconciencia, lo que habíamos dicho antes, ¿no?
+Siempre tenemos los dos momentos que a la vez tenemos que pensar como unidos.
+Esa es su verdad, el que están unidos, el momento contrapuesto y el momento siguiente,
+que parecían opuestos, parecían dos cosas diferentes, en realidad son dos partes de lo mismo.
+Como lo de la flor, el capullo, etc.
+Siempre se sale esa misma metáfora.
+O sea, la unidad de la nos dice consigo misma.
+Y acá, esta unidad debe ser esencial de autoconciencia.
+Es decir, que esta es en general una potencia.
+Y acá uno dice, ¿qué pasó?
+Apareció el concepto de deseo, ¿no?
+Uno no lo había visto antes, no había aparecido antes, en ningún momento.
+Y uno dice, ¿cómo aparece ese concepto de deseo?
+Aparece justamente cuando dice, bueno, hay que poder pensar la unidad de la conciencia consigo misma
+y al mismo tiempo de la conciencia con la autoconciencia.
+O sea, tengo que poder pensar la unidad de esto con esto y cuando yo pienso la unidad de esto con esto, lo que deduzco es justamente la relación práctica, la relación de acción en el mundo.
+Me doy cuenta de que cuando yo, uno, esta forma de pensar mi relación con el mundo,
+con esta forma de pensar mi relación con el mundo,
+me doy cuenta de que en realidad mi relación con el mundo no es una relación contemplativa,
+sino una relación práctica.
+Por necesidad sería.
+Exacto, bueno, por necesidad o por interés, tal vez puedo decir.
+Porque hay algo de donde la necesidad es lo mismo que le pasa a los animales.
+La pregunta es más desde lo biológico, no sé, como que siento que la necesidad está más orientada a esas partes.
+Está más orientada, claro, a esas partes.
+También el que tiene que ver algo más con el orden del deseo, de la mente.
+Exacto, ahí es donde se entiende mejor la palabra deseo, porque si uno dice que es apetencia,
+¿en cuál la necesidad?
+Bueno, apetencia parece que eran las necesidades.
+En cambio, luego vamos a ver que la apetencia, en el caso humano, es más que las necesidades,
+porque justamente es deseo
+entonces yo deseo
+deseo lo que quiero comer, claro
+pero al mismo tiempo necesito otra cosa
+hay algo que dice
+antes
+todavía en la parte
+digamos de la certeza sensible
+dice
+a este respecto cabe decir a quienes afirman
+aquella verdad y certeza de la realidad
+de los objetos sensibles, porque ahora estamos criticando a la gente que cree en la certeza
+sensible. Y si a este respecto cabe decir a quienes afirman aquella verdad de certeza
+de la realidad de los objetos sensibles, que debieran volver a la escuela más elemental
+de la sabiduría, es decir, a los antiguos misterios eleusinos de seres y vajos, para
+que empezaran por aprender el misterio del pan y el vino, pues el iniciado en estos misterios
+no sólo se elevaba a la duda acerca de que la vida de las cosas sensibles,
+sino a la desesperación de él, ya que por una parte consumada en ella su aniquilación,
+se las comía, mientras que por otra parte las veía aniquilarse a ellas mismas.
+Esto es buenísimo para entender este paso de la conciencia a la autoconciencia.
+Dice, aquellos que creen en la certeza sensible deberían volver a la sabiduría de los mitos, de los ritos eleusinos.
+¿Qué son los ritos eleusinos? Son los ritos de Deméter, los ritos vinculados con el trigo y con el pan y el vino, como dice acá.
+¿Qué quiere decir los ritos del pan y el vino? ¿Qué habla?
+Bueno, habla simplemente del misterio de la comida. De eso está hablando.
+de él, está hablando del misterio de la comida, y el misterio de mi relación con
+el mundo, que es, en primer lugar, el comérmelo, el comerme el mundo, el aniquilar el mundo
+en la comida. A mí que los productos se los tienen, los signos también tienen que ver
+con los productos de la muerte, o sea, con la relación con el mundo, digamos, subterráneo,
+de vuelta con la cuestión de la semilla
+son los mitos de Peter Persephone
+hay un libro de Agambe
+que se llama
+La muchacha
+que es simple
+donde analiza
+los mitos seducinos
+son también los mitos que cita Nietzsche
+en el nacimiento de la tragedia
+pero
+me parece muy interesante
+volver a pensar acá
+esta es la manera de refutar
+el problema de la certeza sensible
+o sea, el problema de refutar
+el problema de la certeza sensible
+es que nuestra relación con el mundo
+siempre implica una relación de atentencia
+respecto del mundo
+una relación, diríamos
+bueno, relacional
+valga la redundancia
+no de contemplación, nunca de contemplación
+siempre es una
+algún tipo de vínculo de necesidad
+me pone en relación con
+el mundo, ¿no?
+y dice
+tampoco los animales se hayan excluido
+de esta salud guía
+sino que por el contrario
+se encuentran muy profundamente iniciados en ella
+pues no se detienen ante las cosas sensibles
+como si fuesen cosas en sí
+sino que desesperando
+de esta realidad
+y en la plena certeza de su humildad
+se apodian ellas y más
+y las devoran
+Y toda la naturaleza celebra, como ellos, estos misterios revelados que enseñan cuál es la verdad de las cosas sensibles.
+Entonces, ¿por qué traigo esta referencia acá?
+Porque justamente lo que está tratando de decir Hegel es, en realidad, este movimiento que nos saca de la certeza sensible
+y nos pasa al momento de la apetencia, tiene que ver con entender cuál es efectivamente nuestra relación con el mundo
+en el momento que nos analizamos nosotros
+en tanto que relacionados con el mundo
+y lo que primero aparece
+en esa relación
+es justamente la apetencia
+y no la contemplación
+la contemplación es una aflicción
+en lo que aparece ahí
+hasta ahí vamos
+vamos a terminar este párrafo en todo
+bueno, la conciencia
+tiene ahora, dice que
+como autoconciencia
+es un doble objeto
+uno, el objeto inmediato de la certeza sensible y de la percepción
+pero que se haya señalado para ella
+o sea, está en el momento reflexivo
+con el carácter de lo negativo
+y el segundo, precisamente, ella misma
+que es verdadera esencia y que de momento
+solo está presente en la contraposición del primero
+claro, estamos en este primer momento
+donde solamente aparecen contrapuestos
+ella y su negación
+que sería esa certeza sencilla.
+La autoconciencia se presenta aquí como el movimiento en que esta contraposición
+se ha superado y en que deviene la igualdad de sí misma consigo mismo.
+Es decir, eso es lo que tenemos que recordar.
+Tenemos que ver cómo se supera esa mera contraposición
+entre la conciencia y el mundo como negado,
+que es el mundo como objeto de la apetencia,
+el mundo para ser devorado,
+cómo se supera esa contradicción, que me acabo de decir aquí,
+cuando la conciencia aparece efectivamente revelada para el mismo.
+Es decir, cuando pasemos de acá a acá.
+Y ese es el camino, el camino que va a recobrar Fegel,
+el capítulo, diría, ¿no?
+Todo el capítulo de eso.
+Nosotros no vamos a llegar allá, no se preocupen.
+No vamos a deseguir antes.
+Pero digamos que me parece que es importante entender hasta acá,
+¿no? Por dónde va el camino de Fegel, ¿no?
+Entonces, ¿cuál es el programa que aparece acá en esta primera parte del capítulo?
+Es llegar a esa certeza de sí, que en un punto es el nombre, la verdad de la certeza de sí mismo,
+llegar a la certeza de sí, pero a través del otro.
+O sea, yo tengo que poder llegar a esa certeza de sí, llegar a esa verdad,
+pero esa verdad se llega no a través de un autoexamen, diríamos, de conciencia,
+sino a través del otro.
+¿Qué es ese otro que se me presenta a mí?
+Por un lado va a ser la naturaleza, por un lado va a ser esta dimensión casi como animal de la presencia
+y a la vez también una relación con la naturaleza vinculada con la acción en la naturaleza,
+el trabajo, la transformación, dice el compañero de la naturaleza.
+O sea, hay algo de pensarme aquí en relación con ese otro y ese otro es la naturaleza.
+pero, y acá es donde me parece lo más interesante de Hegel
+en esa salida, digamos, en ese camino
+que recorde este personaje que es la conciencia
+en el momento de la autoconciencia
+no solamente me voy a encontrar con cosas en el mundo
+objetos, animales, sillas, etc.
+también me encuentro con otros
+con otras conciencias
+con otras autoconciencias en este Hegel
+entonces vamos a tener que pensar
+cuál va a ser nuestra relación
+no solamente con el mundo
+sino también con esas otras autoconciencias
+que también están en el mundo
+y que también forman parte del mundo
+y acá también hay algo en la filosofía megeliana
+donde para mí es como algo
+absolutamente novedoso
+que es, insisto, decir
+Bueno, el sujeto solo no nos sirve para nada, o es un momento abstracto.
+El sujeto solo es un momento abstracto, diríamos.
+El individuo es un momento anterior, es un momento previo a aquel y previo a nosotros.
+Así se llama el libro de Barclana, del yo al nosotros.
+El individuo como individuo no solamente es menos que nosotros, es más abstracto, es menos verdadero.
+en realidad la verdad no está en el individuo
+está en ese momento
+que viene después
+que es justamente ese pasaje
+a
+a la relación con el otro
+¿qué pasa cuando yo me encuentro no solamente con la naturaleza
+sino con otra autoconciencia
+en el mundo, diríamos
+entonces ahí cuando yo me encuentre
+con otra autoconciencia
+en realidad lo que me voy a dar cuenta es que ese otro
+que yo me encuentro en el mundo
+justamente no es una cosa del mundo
+sino que es otro como yo
+es otra autoconciencia
+una especie de autoconciencia duplicada
+la autoconciencia duplicada
+lo que hace que yo me dé cuenta
+que tengo un límite también en el mundo
+que tengo que superar
+de alguna manera
+pero lo interesante acá es que la reflexión
+o sea, el proceso de verdad
+de la autoconciencia
+no se puede producir nunca de una manera individual
+siempre se produce como una especie
+de proceso de co-reflexión
+necesito encontrarme con el otro
+para poder pasar, vivíamos, al estadio siguiente de la conciencia.
+Como poder salir de alguna manera de esa especie de identidad
+metida sobre sí misma, que sería ese yo igual a yo, etc.
+Entonces, a mí me parece que acá lo interesante es que el sujeto, el G,
+que aparece acá y que habíamos dicho también que le equivalente al concepto,
+porque también es el motor, el sujeto es el motor de la historia, pero es un motor que es también el sujeto entendido en su carácter práctico,
+es decir, el sujeto como ya actuando en el mundo, el sujeto que actúa en el mundo, individualmente, pero sobre todo colectivamente,
+o sea, el sujeto como colectivo que actúa en el mundo.
+Entonces, insisto, si la relación con el mundo es una relación de deseo,
+o sea, esa relación primaria con el mundo es una relación de deseo,
+entonces ese sujeto que motoriza de alguna manera el avance de la verdad en el mundo,
+para decirlo de alguna manera, no es el sujeto como un sujeto contemplativo, individual,
+autoconsciente, sino justamente como aquel sujeto que está dado al mundo en relación,
+mediado por el deseo y mediado por su relación con los otros.
+Esa sería como la base, diríamos, de la constitución del sujeto en G.
+Sobre todo el sujeto no es nunca un espectador, sino que está como lanzado al drama del mundo.
+Es decir, que G es muy trágico cuando habla.
+Ustedes lo van a leer, siempre hay como una especie de dramatismo,
+pero está bien el dramatismo porque en parte Hegel lo que está queriendo explicar
+es el dramatismo del mundo, ¿no?
+O sea, ¿por qué en realidad la historia avanza racionalmente como avanza?
+Y que en ese avance racional, en realidad lo que vemos todo el tiempo es lo que dice Beñan,
+las ruinas sobre ruinas, es decir, la guerra, la muerte, etc.
+Todo eso va a aparecer justamente como el elemento que motoriza en realidad
+el avance del espíritu basurista y por lo tanto es un drama, es el drama de la humanidad,
+es el drama de esta razón, pero que de todas maneras se tiene que desplegar, es inevitable
+que la razón se despliegue.
+Entonces, ¿avanzamos a la siguiente parte?
+¿O lo dejamos para la próxima?
+Presento la cuestión, les pido que para la próxima ustedes lo lean sobre todo desde el yo y la apetencia y toda la dialéctica de la monedicla.
+hasta donde empieza la parte B
+y entonces, en el yo de la pretensia
+lo que va a aparecer es justamente
+cómo piensa Fegel
+la dialéctica del deseo
+el deseo va a tener como dos grandes partes
+como ya dijimos, una primera figura
+del deseo que es la que compartimos con los animales
+que tiene que ver con
+el consumo de los objetos
+eso mismo que decía respecto de los objetos eleusinos, el misterio del pan y el vino,
+el del consumo, el de la aniquilación, el de tener no solamente la experiencia de necesidad respecto del mundo,
+sino también la experiencia de aniquilación del mundo, que es algo muy importante para el que velo.
+Justamente tiene que ver con la acción negadora del mundo, de la acción humana del mundo.
+Es decir, el hombre cuando actúa y niega, no niega solo normalmente, también aniquila el mundo.
+O sea, necesariamente en la transformación hay muerte, dice Hegel literalmente.
+O sea, cuando yo me como al animal, necesito matarlo.
+Y esa experiencia, esa experiencia de aniquilación, es la que Hegel incorpora también a la experiencia de la subjetividad.
+es parte de la experiencia de la subjetividad
+de la construcción de este personaje
+que es el sujeto que estamos armando
+pasar
+por esa experiencia
+pasar por la experiencia de la aniquilación
+de la naturaleza
+lo que yo consumo desaparece
+lo que yo consumo deja de existir
+¿y qué pasa? bueno, forma parte de mí
+lo incorporo
+lo incorporo, bueno
+es importante entender
+también esa manera
+de incorporar de alguna forma
+a lo otro de la naturaleza
+¿es algo?
+¿es algo?
+¿es algo?
+¿es algo que consumo deja de existir
+y incorporo?
+¿con los distintos momentos
+del pasaje
+por ejemplo de la conciencia
+a la conciencia
+deja, en algún punto deja de existir
+la conciencia porque queda subsumida
+adentro de autoconciencia?
+Sí, deja de existir
+pero al mismo tiempo existe como lo que decía
+a mí, diríamos, ¿no?
+O sea, uno diría, bueno, deja de existir.
+En realidad deja de existir. Yo me comí
+una vaca, vaca,
+¿de puedo existir? Sí.
+Sí, de puedo existir, pero existe
+en vos, pero no existe como vaca.
+Existe en otro
+claro.
+¿Qué ha sido por cualquier
+momento de despliegue
+de la historia? Exacto, exacto.
+Es decir, cuando piensa el concepto de la vida, vamos a ver si encuentro la cita correcta.
+En la página 109 estoy.
+Dice, la determinación de la vida, tal como se deriva del concepto de resultado universal
+con el que hemos entrado en esta esfera, basta para caracterizar la vida
+sin necesidad de seguir desarrollando su naturaleza.
+Su ciclo se cierra con los siguientes momentos.
+La esencia es la infinitud como el ser superado de todas las diferencias.
+el puro movimiento de rotación alrededor de su eje, la quietud de sí misma con infinitud absolutamente inquieta.
+O sea, la vida, en realidad, no es, y esto ya lo dije a su rádico, pero lo que toca a partir de esto,
+el ser separado de todas las diferencias. ¿Qué quiere decir eso?
+No es los individuos individuales que conforman los selectivos, la vida.
+Sino que es una fuerza, una inquietud. ¿Qué quiere decir esa inquietud?
+que implica que el ser de los seres vivos incluidos en la fuerza de la vida
+es en realidad ser parte de esa fuerza, por lo tanto que se muera, que esa persona no tiene ninguna importancia
+lo que importa es cómo forman parte en realidad de ese todo que sería la vida en general
+dice, la independencia misma en la que se disuelven las diferencias del movimiento
+esencia simple del tiempo que tiene en este volcán con el mismo a la figura compacta del espacio.
+Pero en este medio simple y universal las diferencias son también como diferencias,
+pues esta fluidez universal solo tiene su naturaleza negativa en cuanto a superación de ellas.
+O sea, la superación de esas diferencias en el campo de la vida tiene que ver con poder pensar la vida
+más allá de las partes individuales. O sea, las partes individuales se reincorporan al ciclo de la vida
+en tanto que forman parte, o sea, están ahí negadas, porque justamente es lo que motoriza la existencia de la vida,
+pero necesitan estar negadas como puertas.
+¿Qué quiero decir con esto?
+Él dice en un momento, bueno, para que la vida continúe necesitamos obviamente morir.
+Y los cuerpos fuertes se incorporan nuevamente al ser de la vida.
+Los seres vivos individuales, en realidad, pueden pensarse obviamente como un momento,
+pero no tienen ninguna importancia en sí. Tampoco los seres humanos individuales,
+o sea, no solamente los animales, los seres humanos tampoco, porque lo que interesa en realidad
+es la fuerza de la humanidad como totalidad. Por eso también Hegel es tan resistido en otro sentido,
+sentido porque es una filosofía que permite justificar absolutamente todos.
+Después uno ve y uno dice, bueno, pero por qué es así?
+Pero lo más dentro del hegelianismo, por lo menos una semana, van a ver qué es lo que se encuentra, es horrible.
+Pero van a ver qué les parece consistente en su carácter horrible.
+El mundo es consistente en su carácter horrible porque es absolutamente racional desde el punto de vista hegeliano.
+O sea, claro, todas las oposiciones se dan en el mundo en pos de algo que en realidad todo el tiempo nos excede.
+Entonces no tiene ninguna importancia la existencia individual y de los seres humanos y de los seres vivos
+porque su existencia en realidad depende de algo que los excede completamente,
+que es, en todo caso, en el espíritu absoluto, la razón, la vida.
+La vida como forma general.
+Hay un texto de Foucault, yo decía hace un rato, la vida como concepto sintético, en las palabras y las cosas, creo que es uno de los últimos capítulos, no recuerdo el capítulo exacto, pero es uno de los últimos capítulos, donde Foucault analiza justamente el concepto de vida sintética y piensa cómo surge en la modernidad, en los autores, el concepto de vida como algo separado de los seres vivos, digamos, ¿no?
+¿Qué pasa? No siempre existió el concepto de vida sin serébicos concretos a los que estuviera asignado.
+Esto de que existe algo así como la vida.
+Cuando uno dice, bueno, no sé, es un atentado contra la vida.
+Un atentado contra la vida.
+También decimos, es contra la vida.
+¿La vida qué es la vida?
+La vida, así en términos generales, es un concepto moderno.
+El que es uno de los que lo construye, los autores también.
+y ahí Foucault analiza justamente
+cuáles son las consecuencias de pensar
+esa idea general de la vida
+por fuera de los individuos concretos
+lo que permite después pensar
+una biopolítica, un montón de cosas
+que tiene como presupuesto
+esta idea, la idea de una vida general
+que es independiente
+de los seres individuales
+obviamente en el sistema de Hegel
+es necesario el concepto de vida
+¿por qué?
+Hegel no lo llama concepto de vida
+esta noción
+¿Por qué es necesario?
+Bueno, justamente porque tiene que ver con poder pensar desde el punto de vista de lo general y de lo virtual.
+Siempre desde ese punto de vista para mí.
+Siempre desde lo general y lo mismo.
+Bueno, no sé si voy a terminar tu pregunta, pero me fui muy borrada.
+Pero me parece que lo interesante, digamos, en relación a la cuestión del deseo,
+que es lo que viene después, es que justamente mi relación con la naturaleza,
+naturaleza, como una relación de aniquilación, está justificada, digamos, es necesaria respecto
+de esta perspectiva. Yo tengo que tener esa relación con la naturaleza porque mi acción
+sobre la naturaleza forma parte de ese despliegue de las figuras de la naturaleza. El hecho
+de que yo la aniquile o la transforme, como humanidad, quiero decir, como seres humanos.
+Y entonces ahí, en el deseo, aparecen como esas dos figuras, la figura directamente vinculada
+con la apetencia y la otra que es mucho más productiva si se quiere, que es la idea de
+transformación, o sea la naturaleza está ahí, el mundo está ahí para que la humanidad
+lo transforme y lo modifique y lo modele en función de su relación con la naturaleza,
+por medio del trabajo. Es también la forma que tiene Marx de pensar lo que hace con la
+naturaleza, la relación con la naturaleza es la mediación con el trabajo, o sea la
+naturaleza está ahí para el trabajo humano, para ser modificada en pos de la acción humana
+en el mundo, que está mediada por el trabajo. Y esta segunda imagen, que es la imagen, digamos,
+de la naturaleza domesticada, o de la naturaleza puesta ahí para ser trabajada, es fundamental
+también para que lo va a venir después
+porque justamente nos permite entender
+por qué el siervo
+finalmente es una figura
+más
+diríamos verdadera
+que el amo
+justamente porque el siervo
+pasa por el momento del trabajo
+el amo no
+entonces no tiene ese momento de pediación
+por la naturaleza que si tiene
+el siervo
+eso va a aparecer en la
+en el capítulo siguiente
+Bueno, vamos a dejar aquí
+Les pido eso para la próxima
+El camino de Joy, la apetencia
+Y toda la parte de
+El ciervo y el amo
+Si pueden hacer una lectura anotada
+Cuidamos, de a poquito
+Ir leyendo el texto hasta donde lleguen
+Tal vez no llegan a la noticia
+Porque es muy lento
+Y es normal

@@ -4,7 +4,7 @@
 
 | Campo | Información |
 |-------|-------------|
-| Fecha | 2026-09-17 |
+| Fecha | 2026-09-16 |
 | Docente | Guadalupe Lucero (según la comisión de teóricos registrada) |
 | Tipo de clase | Teórico |
 | Bibliografía trabajada | Platón, *Banquete*; estudio preliminar de Lucas Soares; mención de Roland Barthes, *Fragmentos de un discurso amoroso* |

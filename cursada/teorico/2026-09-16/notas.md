@@ -1,4 +1,4 @@
-# Notas — Teórico · 17/09/2026
+# Notas — Teórico · 16/09/2026
 
 **Tema:** *Banquete*: deseo, discursos y comunidad.  
 **Docente:** Guadalupe Lucero, según la comisión de teóricos registrada.  
@@ -28,6 +28,6 @@ Inicio de la unidad 2 a partir del *Banquete* de Platón. La clase atiende tanto
 
 Una sola clase: `parte1.m4a` → `parte2.m4a`, **1:36:54,507 + 1:31:14,624 = 3:08:09,131**. Unión sin recomprimir; originales conservados. Se publica un único TXT y un único apunte MD. Música, pausa y ruido de cierre no recuperados con fiabilidad están señalados en el TXT.
 
-Fecha **17/09** indicada por el estudiante; no se cambia al miércoles 16/09 por inferencia del cronograma. [Procedencia y controles](../../../administracion/auditorias/2026-09-17-clase-teorico.md).
+Fecha corregida al **16/09/2026** por indicación del estudiante el 22/09. El audio es idéntico al previamente incorporado como 17/09 (SHA-256 verificado); se conservan el desgrabado, apunte y lecture ya existentes, sin generar una nueva lecture. [Procedencia y controles](../../../administracion/auditorias/2026-09-17-clase-teorico.md).
 
 Espacio para dudas y observaciones personales.

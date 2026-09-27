@@ -46,22 +46,8 @@
       "ranges": []
     },
     {
-      "id": "433d3db6-db5f-433f-93cf-4ff95388307e",
-      "tag_id": "primer_parcial",
-      "path": "bibliografia/teorico/unidad_1/platon_ion.md",
-      "full": true,
-      "ranges": []
-    },
-    {
       "id": "c4463073-46ff-4590-8595-d799f09c5156",
       "tag_id": "primaria",
-      "path": "bibliografia/teorico/unidad_1/platon_fedro.md",
-      "full": true,
-      "ranges": []
-    },
-    {
-      "id": "2a28ff43-1e5c-4a5d-b93e-5e6f3f6ef61e",
-      "tag_id": "primer_parcial",
       "path": "bibliografia/teorico/unidad_1/platon_fedro.md",
       "full": true,
       "ranges": []
@@ -74,22 +60,8 @@
       "ranges": []
     },
     {
-      "id": "5fd322c0-37b7-4b6a-8e4f-601fd859ab23",
-      "tag_id": "primer_parcial",
-      "path": "bibliografia/teorico/unidad_1/platon_republica_libro_vii.md",
-      "full": true,
-      "ranges": []
-    },
-    {
       "id": "5cb6030d-a287-41e3-8f3f-8d9d6814fce7",
       "tag_id": "secundaria",
-      "path": "bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md",
-      "full": true,
-      "ranges": []
-    },
-    {
-      "id": "c8eb4618-6761-45e4-9f0c-ff270074d8a3",
-      "tag_id": "primer_parcial",
       "path": "bibliografia/teorico/unidad_1/derrida_la_farmacia_de_platon.md",
       "full": true,
       "ranges": []
@@ -107,27 +79,8 @@
       ]
     },
     {
-      "id": "f8fd999b-70d4-43c6-bade-e3a95cf58a8b",
-      "tag_id": "primer_parcial",
-      "path": "bibliografia/teorico/unidad_1/foucault_tecnologias_del_yo_y_otros_textos_afines.md",
-      "full": false,
-      "ranges": [
-        [
-          45,
-          94
-        ]
-      ]
-    },
-    {
       "id": "9a8c6f18-5cd1-4369-b321-68db13483c28",
       "tag_id": "primaria",
-      "path": "bibliografia/teorico/unidad_1/schwarzbock_los_monstruos_mas_frios.md",
-      "full": true,
-      "ranges": []
-    },
-    {
-      "id": "54ed9bd5-5c9e-4c47-9c22-038e10b3ae5b",
-      "tag_id": "primer_parcial",
       "path": "bibliografia/teorico/unidad_1/schwarzbock_los_monstruos_mas_frios.md",
       "full": true,
       "ranges": []
@@ -140,13 +93,6 @@
       "ranges": []
     },
     {
-      "id": "6029e0e8-9cbf-4d37-8145-73344979fbce",
-      "tag_id": "primer_parcial",
-      "path": "bibliografia/teorico/unidad_1/lovink_tristes_por_diseno.md",
-      "full": true,
-      "ranges": []
-    },
-    {
       "id": "1aa20225-53ec-44af-8786-27f9b05f4d20",
       "tag_id": "primaria",
       "path": "bibliografia/teorico/campus/stiegler_la_tecnica_y_el_tiempo_i.md",
@@ -154,22 +100,8 @@
       "ranges": []
     },
     {
-      "id": "bdd40cd7-21ac-49cc-96ef-4f203053b710",
-      "tag_id": "primer_parcial",
-      "path": "bibliografia/teorico/campus/stiegler_la_tecnica_y_el_tiempo_i.md",
-      "full": true,
-      "ranges": []
-    },
-    {
       "id": "9a18ea52-62b5-40fb-a166-b7f58fa2475f",
       "tag_id": "primaria",
-      "path": "bibliografia/teorico/campus/bataille_lascaux_o_el_nacimiento_del_arte.md",
-      "full": true,
-      "ranges": []
-    },
-    {
-      "id": "ac70f91c-a0f3-413f-a62a-7d2dcf033cf7",
-      "tag_id": "primer_parcial",
       "path": "bibliografia/teorico/campus/bataille_lascaux_o_el_nacimiento_del_arte.md",
       "full": true,
       "ranges": []
@@ -187,18 +119,6 @@
       ]
     },
     {
-      "id": "d2ac4337-c96c-49a7-bfc2-f44a26978257",
-      "tag_id": "primer_parcial",
-      "path": "bibliografia/teorico/unidad_1/deleuze_guattari_que_es_la_filosofia.md",
-      "full": false,
-      "ranges": [
-        [
-          18,
-          35
-        ]
-      ]
-    },
-    {
       "id": "4988a3d7-c0d0-4e2d-ae88-83beba9417d9",
       "tag_id": "primaria",
       "path": "bibliografia/teorico/unidad_2/platon_dialogos_iii_fedon_banquete_fedro_gredos.md",
@@ -206,22 +126,8 @@
       "ranges": []
     },
     {
-      "id": "01128f7d-cc29-4f0b-b743-1c51762591f2",
-      "tag_id": "primer_parcial",
-      "path": "bibliografia/teorico/unidad_2/platon_dialogos_iii_fedon_banquete_fedro_gredos.md",
-      "full": true,
-      "ranges": []
-    },
-    {
       "id": "40384cdf-d668-415d-825d-0690347a8b38",
       "tag_id": "primaria",
-      "path": "bibliografia/teorico/campus/hegel_fenomenologia_del_espiritu_seleccion.md",
-      "full": true,
-      "ranges": []
-    },
-    {
-      "id": "3ef828ef-977e-4b75-81b6-2cd3fa240077",
-      "tag_id": "primer_parcial",
       "path": "bibliografia/teorico/campus/hegel_fenomenologia_del_espiritu_seleccion.md",
       "full": true,
       "ranges": []
@@ -290,13 +196,6 @@
       "ranges": []
     },
     {
-      "id": "7a110559-4793-474c-9cb3-175b2d8ca36a",
-      "tag_id": "primer_parcial",
-      "path": "bibliografia/practica/blackburn_pensar_una_incitacion_a_la_filosofia_seleccion.md",
-      "full": true,
-      "ranges": []
-    },
-    {
       "id": "f8a5cd1a-1a6a-46d0-bb53-c9347a904af6",
       "tag_id": "secundaria",
       "path": "bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.md",
@@ -332,22 +231,8 @@
       "ranges": []
     },
     {
-      "id": "5ce68dd2-7dbf-4ce3-88dc-7b394477411a",
-      "tag_id": "primer_parcial",
-      "path": "bibliografia/teorico/campus/agamben_infancia_e_historia.md",
-      "full": true,
-      "ranges": []
-    },
-    {
       "id": "42517881-4729-4b1f-b0c4-5a592c8edd38",
       "tag_id": "secundaria",
-      "path": "bibliografia/teorico/campus/stengers_an_ecology_of_practices.md",
-      "full": true,
-      "ranges": []
-    },
-    {
-      "id": "a8f2cc63-6743-4ede-a1e9-f3b0654745aa",
-      "tag_id": "primer_parcial",
       "path": "bibliografia/teorico/campus/stengers_an_ecology_of_practices.md",
       "full": true,
       "ranges": []
@@ -360,13 +245,6 @@
       "ranges": []
     },
     {
-      "id": "d7180bd1-629c-439b-9a7d-3826afe5a74f",
-      "tag_id": "primer_parcial",
-      "path": "bibliografia/teorico/campus/colli_el_nacimiento_de_la_filosofia.md",
-      "full": true,
-      "ranges": []
-    },
-    {
       "id": "86bf4a8e-630b-46f5-9213-534c80cec81e",
       "tag_id": "secundaria",
       "path": "bibliografia/teorico/campus/la_palabra_y_la_ciudad_intro.md",
@@ -374,22 +252,8 @@
       "ranges": []
     },
     {
-      "id": "ca8df75e-a0ae-468b-8452-1fba96174ca7",
-      "tag_id": "primer_parcial",
-      "path": "bibliografia/teorico/campus/la_palabra_y_la_ciudad_intro.md",
-      "full": true,
-      "ranges": []
-    },
-    {
       "id": "6b3e7bfa-0770-463f-89f4-375c721cb3a8",
       "tag_id": "secundaria",
-      "path": "bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.md",
-      "full": true,
-      "ranges": []
-    },
-    {
-      "id": "ef1e4cfe-ec07-40df-b27b-409d0fae92c1",
-      "tag_id": "primer_parcial",
       "path": "bibliografia/practica/forciniti_para_leer_a_platon_apunte_de_catedra.md",
       "full": true,
       "ranges": []
@@ -677,13 +541,6 @@
     {
       "id": "campus-20260908-88-primaria",
       "tag_id": "primaria",
-      "path": "bibliografia/teorico/unidad_1/deleuze_postdata_sobre_las_sociedades_de_control.md",
-      "full": true,
-      "ranges": []
-    },
-    {
-      "id": "campus-20260908-89-primer_parcial",
-      "tag_id": "primer_parcial",
       "path": "bibliografia/teorico/unidad_1/deleuze_postdata_sobre_las_sociedades_de_control.md",
       "full": true,
       "ranges": []
