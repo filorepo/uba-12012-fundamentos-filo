@@ -38,6 +38,637 @@
       "created": "2026-09-27T03:14:50.508Z",
       "updated": "2026-09-27T03:14:50.508Z",
       "comment": "# Louise Antony, «Thinking»: resumen exhaustivo y guía de estudio\n\n## 1. La pregunta central y la tesis del artículo\n\nLouise Antony parte de la pregunta que Descartes dejó abierta tras el *cogito*: **¿qué es pensar?** Su respuesta se construye a lo largo del artículo, mediante una discusión con Descartes, Turing, el funcionalismo, Fodor, Searle y el empirismo.\n\nLa propuesta a la que llega es esta:\n\n> **Pensar consiste en operar, de manera sensible a su estructura, sobre representaciones compuestas de símbolos que poseen intencionalidad original.**\n\nLa frase concentra tres exigencias que conviene mantener separadas:\n\n1. **Representación:** los pensamientos son *acerca de* algo; tienen contenido.\n2. **Estructura composicional:** sus componentes —los conceptos— se combinan de acuerdo con ciertas reglas. Esa estructura permite producir pensamientos nuevos e inferir unos pensamientos a partir de otros.\n3. **Intencionalidad original:** el significado de las representaciones mentales debe estar conectado con el mundo de una manera que no dependa simplemente de la interpretación que otra persona decida darles.\n\nLa tesis de Antony es que estos rasgos **pueden realizarse en un sistema físico**. Turing mostró por qué la flexibilidad y la sistematicidad no exigen una sustancia inmaterial. Pero eso no basta para afirmar que cualquier programa, o cualquier dispositivo que parezca conversar, piense. Todavía hay que explicar de dónde obtiene contenido lo que procesa.\n\nUna forma de orientarse durante la lectura es seguir estas tres preguntas:\n\n| Pregunta | Interlocutor principal | Problema |\n|---|---|---|\n| ¿Qué distingue una respuesta inteligente de un reflejo? | Descartes | La conducta debe depender de representaciones y razones. |\n| ¿Puede un mecanismo producir pensamiento flexible y sistemático? | Turing y el computacionalismo | La computación permite aplicar reglas a símbolos estructurados. |\n| ¿Puede un sistema computacional entender lo que procesa? | Searle, Fodor y Antony | Hace falta explicar el significado de sus símbolos. |\n\n---\n\n## 2. El punto de partida cartesiano: pensar parece distinto de actuar corporalmente\n\nCaminar o tocar un instrumento exige movimientos corporales visibles. Percibir depende de órganos sensoriales. En cambio, puedo pensar quieto, con los ojos cerrados y los oídos tapados. Esta diferencia vuelve tentadora la pregunta: **¿necesita el pensamiento un cuerpo?**\n\nDescartes defendió el dualismo de sustancias: mente y cuerpo son realmente distintos. Antony menciona su argumento conocido, basado en la posibilidad de concebirlos por separado, pero se concentra en otro argumento del *Discurso del método*. Allí Descartes compara a los seres humanos con animales y máquinas.\n\nDescartes acepta que los órganos de un animal pueden funcionar como un mecanismo complejo. También concede que una máquina podría superar a una persona en tareas particulares. Un reloj, por ejemplo, mide el tiempo mejor que nosotros. Su objeción es que un mecanismo necesita una disposición específica para cada tipo de respuesta, mientras que la razón humana parece servir **en toda clase de circunstancias**. Por eso la llama un *instrumento universal*.\n\n### Dos maneras de producir una conducta aparentemente adecuada\n\nAntony reconstruye la distinción cartesiana mediante dos casos:\n\n- **Reflejo:** un médico golpea mi rodilla con un martillo y mi pierna se mueve.\n- **Acción racional:** alguien me ataca con un martillo y le doy una patada para alejarlo.\n\nEl movimiento físico puede parecer similar. La diferencia está en **cómo se produce**.\n\nEn el reflejo, el golpe desencadena la respuesta por la disposición del organismo. En la acción racional, la patada depende de cómo entiendo la situación: creo que me están atacando, quiero evitar otro golpe y creo que patear puede ayudarme. Estas representaciones mantienen relaciones entre sí que explican por qué la acción tiene sentido.\n\nPodemos verlo con un **contrafáctico** —preguntando qué habría ocurrido si algo hubiera sido diferente—:\n\n- Si el médico golpeara mi rodilla, la pierna se movería aunque yo interpretara la situación de otra manera.\n- Si no creyera que la otra persona está agrediéndome, quizá no la patearía.\n\nLa acción racional es flexible porque **depende de representaciones de las circunstancias, los objetivos y los medios disponibles**. Cuando esas representaciones son correctas y guían la conducta, la respuesta puede ajustarse a situaciones nuevas.\n\nAntony llama **causalidad bruta** al primer tipo de producción de conducta y **causalidad racional** al segundo. La distinción no equivale simplemente a «conducta inadecuada» frente a «conducta adecuada»: un reflejo o un instinto pueden ser muy útiles. La pregunta es si la adecuación se debe a la comprensión de la situación.\n\n### Las dos propiedades del pensamiento que aparecen aquí\n\nLa reconstrucción permite identificar dos rasgos fundamentales:\n\n- **Intencionalidad:** un pensamiento representa algo o es *acerca de* algo. Mi creencia de que alguien me ataca representa una situación posible.\n- **Estructura racional:** distintos pensamientos pueden relacionarse como razones para una conclusión o una acción. Por ejemplo: «quiero alejarlo» y «patearlo puede alejarlo» contribuyen a la decisión de patearlo.\n\nEstas propiedades acompañarán todo el artículo. Descartes cree que una máquina material no podría poseerlas con la flexibilidad humana; Antony acepta la importancia de las propiedades, pero discute esa conclusión.\n\n---\n\n## 3. Por qué Descartes recurre al lenguaje\n\nDescartes necesita una prueba de que los seres humanos poseemos una flexibilidad que no podría explicarse mediante un repertorio finito de respuestas especializadas. La encuentra en el **uso del lenguaje**.\n\nSegún su primera prueba para distinguir a una persona de una máquina, un mecanismo podría emitir palabras apropiadas ante ciertos estímulos: por ejemplo, decir «No hagas eso» cuando lo golpean. Lo que, según Descartes, no podría hacer es **organizar palabras de múltiples maneras para responder al sentido de lo que se le dice**, incluso ante situaciones nuevas.\n\nLa propiedad relevante no es, entonces, producir sonidos semejantes a palabras. Es **recombinar partes significativas para formar expresiones nuevas y pertinentes**.\n\n### Semántica, sintaxis y composicionalidad\n\nEstos términos cumplen funciones distintas:\n\n| Concepto | Significado en el artículo | Ejemplo |\n|---|---|---|\n| **Semántica** | Relaciones entre los signos y aquello que representan. | La palabra «águila» se refiere a un tipo de ave. |\n| **Sintaxis** | Reglas de combinación de signos en expresiones más complejas. | Reglas que permiten formar «hay un águila en la hierba». |\n| **Composicionalidad** | Las expresiones complejas se forman a partir de componentes que pueden intervenir en otras combinaciones. | «Águila» puede aparecer en oraciones distintas. |\n\nEl lenguaje humano no es el único sistema natural de señales. Los monos vervet emiten alarmas distintas ante ciertos depredadores. Las danzas de algunas abejas contienen elementos que comunican dirección y distancia de una fuente de alimento. Antony reconoce, por tanto, comunicación animal e incluso formas rudimentarias de estructura.\n\nLa diferencia que le interesa es la **recombinación**. En el ejemplo del texto, un vervet puede tener una señal para un águila y otra para una serpiente, pero no puede tomar partes de ambas para comunicar «hay un águila en la hierba». Una persona que puede decir «hay un águila sobre mi cabeza» y «hay una serpiente en la hierba» también puede combinar esas partes de otras maneras.\n\n### Sistematicidad, recursividad y productividad\n\nSon tres nociones relacionadas, pero no idénticas:\n\n- **Sistematicidad:** poder expresar cierto pensamiento está conectado con poder expresar otros pensamientos relacionados. Si puedo combinar «águila» con «sobre mi cabeza» y «serpiente» con «en la hierba», puedo formar las combinaciones cruzadas.\n- **Recursividad:** una regla puede volver a aplicarse al resultado de su aplicación anterior. Si puedo formar «Bob y Carol», puedo ampliar esa expresión: «Bob y Carol y Ted», y seguir haciéndolo.\n- **Productividad** o **creatividad:** gracias a esas posibilidades de combinación y reaplicación de reglas, el lenguaje puede generar un número potencialmente ilimitado de expresiones con significado.\n\nDescartes toma esta capacidad lingüística como **evidencia de una capacidad correspondiente del pensamiento**: si podemos formular expresiones nuevas de manera sistemática, debemos poder tener los pensamientos que expresan. Así obtiene la premisa que necesita para su argumento: la razón humana dispone de un repertorio abierto de pensamientos, que a su juicio ningún mecanismo material podría producir.\n\nHay una precisión importante en la reconstrucción de Antony: **para usar el lenguaje como prueba de pensamiento, basta con sostener que el uso lingüístico adecuado es suficiente para atribuir razón**. Descartes fue más lejos al negar pensamiento a criaturas sin lenguaje; esa conclusión adicional será cuestionada más adelante.\n\n---\n\n## 4. La estructura interna del pensamiento: conceptos e intensionalidad\n\nAntony acepta que el pensamiento tiene componentes. Pensar **LOS BESOS DE HERSHEY ESTÁN HECHOS DE CHOCOLATE** parece requerir, entre otros, un concepto relativo a los besos de Hershey, otro relativo al chocolate y uno relativo a estar hecho de algo. A esas partes del pensamiento las llama **conceptos**.\n\nEste carácter articulado contrasta con una experiencia cualitativa, como *saborear* ese chocolate. No resulta igualmente natural dividir el sabor vivido en una parte «beso de Hershey» y otra «chocolate». Antony usa el contraste para introducir una distinción:\n\n- Los **pensamientos son conceptuales**: pensar que algo es un beso de Hershey requiere disponer del concepto correspondiente.\n- Ciertos **estados cualitativos son no conceptuales**: alguien puede experimentar ese sabor sin saber qué es un beso de Hershey.\n\nEsto no resuelve si las sensaciones y emociones tienen algún contenido representacional. Antony señala que la cuestión está discutida. Su afirmación más acotada es que, **si representan, no lo hacen del mismo modo conceptual en que representan los pensamientos**.\n\n### Intencionalidad con «c» e intensionalidad con «s»\n\nEsta distinción es decisiva, especialmente porque los términos se parecen:\n\n| Término | Pregunta que responde | Ejemplo |\n|---|---|---|\n| **Intencionalidad** | ¿Acerca de qué es el pensamiento? | Pensar en Superman es pensar acerca de una persona. |\n| **Intensionalidad** | ¿Bajo qué concepto o modo de presentación se piensa en ella? | Pensar en esa persona *como Superman* difiere de pensar en ella *como Clark Kent*. |\n\n**Intencionalidad** es la propiedad general de representar o ser acerca de algo. **Intensionalidad** señala que el contenido de un pensamiento depende también de *cómo* se concibe su objeto, no sólo de cuál es ese objeto.\n\nEl caso de Lois Lane lo muestra. Lois cree que Superman es fuerte y valiente, pero cree que Clark Kent es débil y cobarde. Superman y Clark Kent son la misma persona. Sin embargo, no corresponde concluir sin más que Lois cree, bajo un mismo concepto, cosas contradictorias sobre alguien cuya identidad conoce. Ella **ignora esa identidad y piensa en la misma persona mediante dos conceptos distintos**.\n\nPor eso, en contextos que describen creencias, sustituir «Superman» por «Clark Kent» puede cambiar lo que atribuimos a Lois, aunque ambos nombres designen al mismo individuo. De forma parecida, pensar que «la langosta tiene mucho colesterol» no es necesariamente el mismo pensamiento que «lo más caro del menú tiene mucho colesterol», aunque en cierta ocasión la langosta sea lo más caro.\n\n### Los conceptos tienen distintos papeles estructurales\n\nLos conceptos no son piezas intercambiables sin restricciones. En el ejemplo de Antony, BESO DE HERSHEY y CHOCOLATE se refieren, aproximadamente, a cosas o tipos de cosas; ESTÁ HECHO DE expresa una relación. Para formar un pensamiento inteligible, deben combinarse de acuerdo con sus papeles.\n\nLa comparación lingüística inicial es la de **sujeto y predicado**. Antony la presenta sólo como una primera aproximación: la estructura conceptual real es más rica. El punto, asociado en el artículo con Frege, es que **los componentes del pensamiento difieren en el tipo de contribución que hacen al pensamiento completo**. Gracias a eso puede haber composición e inferencia, y no una mera colección de ideas colocadas una junto a otra.\n\n---\n\n## 5. Turing: cómo una máquina puede tener flexibilidad sistemática\n\nAquí se produce lo que Antony llama una ironía: Descartes señaló la **sistematicidad** como razón para negar una explicación material del pensamiento, pero esa misma propiedad abrió el camino para explicar cómo un mecanismo podría producirla.\n\nEn los trabajos lógicos del siglo XX, Turing describió una máquina matemática que opera paso a paso sobre símbolos inscritos en una cinta. Su funcionamiento depende de su estado, del símbolo que encuentra y de una tabla de reglas que determina qué símbolo escribir, si moverse y qué estado adoptar después.\n\nLa idea crucial es que **reglas simples pueden aplicarse repetidamente a configuraciones de símbolos cada vez más complejas**. Así, un procedimiento mecánico no queda limitado a una respuesta distinta, prevista por separado, para cada problema.\n\n### Máquina universal y «órganos especializados»\n\nUna máquina de Turing particular puede implementar un procedimiento particular. Una **máquina de Turing universal** puede recibir una codificación de otra máquina y simular su funcionamiento. Por eso un mismo sistema puede ejecutar procedimientos diferentes según la información codificada que recibe.\n\nEsta posibilidad ataca una premisa clave del argumento cartesiano. Descartes suponía que, para responder a un número indefinido de problemas, un mecanismo necesitaría un número descomunal de órganos especializados. Turing muestra otra posibilidad: **un mecanismo general que procesa representaciones estructuradas de procedimientos y datos**.\n\nLa consecuencia filosófica tiene un límite preciso. Mostrar que una máquina puede realizar computaciones sistemáticas **no demuestra todavía que comprenda** ni que todos los aspectos de la mente sean computacionales. Sí debilita el argumento según el cual la flexibilidad sistemática, por sí sola, exige inmaterialidad.\n\n### Del modelo matemático al funcionalismo\n\nLas computadoras digitales llevaron a la práctica la idea de calcular mediante operaciones sobre símbolos estructurados, aunque su arquitectura concreta no sea simplemente la de la máquina matemática descrita por Turing.\n\nHilary Putnam propuso usar la relación entre **estados de máquina** y **hardware** como modelo de la relación entre mente y cuerpo. Lo que define un estado de máquina no es únicamente el material del que está hecho el dispositivo, sino su papel en un sistema: cómo se relaciona con entradas, salidas y otros estados. Aplicado a la mente, esto da lugar al **funcionalismo**: caracterizar estados mentales por esas relaciones funcionales.\n\nAntony distingue así dos ideas cercanas:\n\n- **Funcionalismo:** los estados mentales se caracterizan por el papel que desempeñan en un sistema.\n- **Modelo computacional del pensamiento:** pensar consiste en transiciones entre estados que implementan operaciones o inferencias sobre representaciones.\n\n---\n\n## 6. Fodor y el lenguaje del pensamiento\n\nJerry Fodor desarrolla la analogía computacional. Si pensar consiste en computar, debe haber **representaciones sobre las que operan los procesos mentales**. Propone entonces un lenguaje interno o *lenguaje del pensamiento* —a veces llamado *mentalés*— cuyas expresiones poseen estructura.\n\nEn esta propuesta, los pensamientos se parecen, en cierto aspecto relevante, a oraciones internas: están formados por componentes que pueden combinarse, y los procesos mentales operan sobre esas estructuras. El lenguaje público que aprendemos podría entenderse como un medio para expresar, interpretar o traducir contenidos de ese sistema interno.\n\nEsto permite revisar la posición cartesiana sobre los animales y los bebés. **Hablar no sería una condición necesaria para pensar**. Una criatura sin lenguaje público podría tener pensamientos si dispone de un sistema interno de representación composicional que interviene en su conducta. Antony señala que la investigación sobre animales y niños prelingüísticos ofrece motivos para tomar en serio sus capacidades flexibles, algo que podría haber cambiado el juicio de Descartes.\n\n---\n\n## 7. La prueba de Turing y su límite: parecer inteligente no basta\n\nTuring también propuso evaluar la capacidad de una máquina mediante una interacción verbal: si un interrogador conversa por escrito con una persona y una máquina, y no logra distinguirlas, la máquina supera la prueba. En el artículo, Antony subraya el parentesco con Descartes: **ambos consideran significativa una interacción verbal flexible y sostenida**. Discrepan sobre si una máquina puede lograrla.\n\nSin embargo, una prueba basada únicamente en el desempeño externo deja abierta una pregunta: **¿qué produce las respuestas?** Si cualquier mecanismo capaz de conversar convincentemente contara como pensador, sería posible atribuir pensamiento a sistemas que parecen no entender nada.\n\n### La máquina de Ned Block: un inmenso repertorio de conversaciones\n\nBlock imagina una máquina con una lista gigantesca de conversaciones posibles durante un período limitado, por ejemplo una hora. Ante cada intervención del interrogador, busca una conversación cuyo comienzo coincida con lo dicho hasta ese momento y emite la siguiente intervención almacenada.\n\nLa máquina podría responder de manera sorprendentemente convincente si la lista fuera lo bastante amplia. Incluso podría incorporar respuestas para entradas extrañas, como comentarios evasivos de una «tía Bubbles». Sin embargo, **no compone ni comprende sus respuestas**: recupera segmentos ya previstos.\n\nEl ejemplo muestra que superar una prueba conversacional durante un tiempo fijado **no basta por sí mismo para identificar el mecanismo responsable como pensamiento**. La conducta externa deja indeterminada su causa.\n\nAntony añade una consideración práctica. Aunque una tabla de consulta así pueda describirse como posibilidad lógica para ciertos límites, el volumen de información y el tiempo de búsqueda serían descomunales. No es una explicación plausible de la flexibilidad de las personas. En esto recupera una intuición de Descartes: nuestras capacidades no parecen provenir de una colección gigantesca de trucos especializados para cada caso.\n\n### El papel de los menús telefónicos y de ELIZA\n\nLos **menús telefónicos** ilustran sistemas que enlazan entradas previstas con respuestas previstas. Funcionan bien dentro de un dominio estrecho; sus límites aparecen cuando la necesidad del usuario no coincide con las opciones o formatos esperados.\n\n**ELIZA**, el programa de Joseph Weizenbaum, muestra otra manera de generar apariencia conversacional. En su versión de terapeuta, podía responder con preguntas generales o reutilizar palabras del interlocutor: «Mi jefe está descontento» → «Cuénteme más sobre su jefe». Algunas personas podían tomar la interacción por una conversación comprensiva, aunque el programa fuera relativamente fácil de desenmascarar.\n\nLos ejemplos cumplen funciones distintas: ELIZA y los menús ayudan a imaginar **cómo surge una apariencia de comprensión**; la máquina de Block lleva esa posibilidad al extremo para cuestionar que la apariencia conductual sea suficiente.\n\n---\n\n## 8. La habitación china: el desafío de Searle\n\nHasta este punto, un defensor del computacionalismo podría responder a Block: «Su máquina usa un procedimiento torpe de búsqueda. Una máquina que procesara la **estructura composicional** de lo que recibe sería diferente». El experimento de la **habitación china** de John Searle apunta precisamente a esa respuesta.\n\nImaginemos a una persona que no entiende chino. Recibe caracteres chinos, consulta instrucciones escritas en un idioma que sí entiende y devuelve otros caracteres. Si las instrucciones son adecuadas, sus respuestas pueden parecer las de alguien que conversa en chino. No obstante, la persona **manipula signos sin comprender lo que dicen**.\n\nLa conclusión que Searle quiere defender es más fuerte que la de Block:\n\n- **Block:** un repertorio de respuestas prefijadas puede imitar la inteligencia; hace falta atender al tipo de procesamiento.\n- **Searle:** seguir un programa, cualquiera que sea, no proporciona por sí solo comprensión, porque las reglas computacionales operan sobre la **forma** de los símbolos, no sobre su significado.\n\nSearle concede, en el experimento, todas las mejoras que sus críticos puedan pedir: instrucciones más sofisticadas, un programa que modele la competencia lingüística, incluso la memorización de todas las reglas. Sostiene que la persona seguiría sin entender chino. Tampoco cree que baste añadir una cámara y miembros robóticos: la persona podría controlar adecuadamente un robot sin comprender los signos chinos que procesa.\n\n### Intencionalidad derivada e intencionalidad original\n\nSearle formula el problema en términos del origen del significado:\n\n- Un semáforo, una palabra escrita o un gesto tienen **intencionalidad derivada**: significan algo porque personas capaces de pensar usan e interpretan esos signos de cierta manera.\n- Los pensamientos, según esta distinción, poseen **intencionalidad original**: su carácter de ser acerca de algo no dependería de que otro intérprete les asignase significado.\n\nPodemos decidir que cierta secuencia de unos y ceros represente una posición de ajedrez. También podríamos usarla, bajo otra convención, para representar otra cosa. **El significado que le atribuimos como usuarios del dispositivo procede de nuestras prácticas e intenciones.** El desafío para el computacionalista es explicar cómo una representación procesada físicamente podría tener contenido que no fuera sólo una interpretación prestada.\n\n---\n\n## 9. La respuesta de Antony a Searle: qué significa «usar» un símbolo\n\nAntony no acepta que la habitación china cierre la cuestión. Observa primero una diferencia dentro del propio experimento: la persona **no entiende los símbolos chinos**, pero **sí entiende las instrucciones** que utiliza para procesarlos. Por tanto, el caso ya contiene dos relaciones funcionales distintas entre una persona y dos conjuntos de símbolos.\n\nEsta observación abre la posibilidad de describir, en términos funcionales, qué les falta a los caracteres chinos en ese caso.\n\n### Uso y mención\n\nAntony propone imaginar una computadora cuyo lenguaje básico contiene una instrucción como esta:\n\n> SI ENCUENTRA «ENCUENTRA», ENTONCES DI «OK».\n\nLas dos apariciones de «ENCUENTRA» cumplen papeles diferentes:\n\n- La primera **se usa** como instrucción: pone en marcha una operación de búsqueda.\n- La segunda **se menciona**: aparece entre comillas como objeto que debe localizarse.\n\nAunque los caracteres se parezcan, su **papel causal dentro del sistema** difiere. La primera aparición participa como instrucción en las operaciones de la máquina; la segunda es una forma que el sistema debe reconocer.\n\nDe manera análoga, los caracteres chinos de la habitación están presentes para que la operadora los compare y manipule, pero no cumplen en su vida mental el papel que cumplen las instrucciones que ella entiende. El experimento muestra que **esa persona no comprende esos signos chinos**. Según Antony, no muestra sin más que sea imposible construir un sistema en el que tales signos desempeñen un papel diferente.\n\n### Papel conceptual\n\nAntony llama **papel conceptual** al patrón de relaciones que un símbolo mantiene con otros estados del sistema, con entradas, con salidas y con otros símbolos. Un símbolo entendido por el sistema está integrado en su funcionamiento de una manera que un símbolo simplemente citado o copiado no lo está.\n\nEsto permite formular una diferencia funcional entre:\n\n- **Procesar un signo como objeto**, según reglas que se comprenden por otra vía.\n- **Usar un signo como parte del propio sistema de representación**.\n\nLa propuesta responde a una limitación del experimento de Searle, pero **todavía no resuelve todo el problema del significado**. Antony pregunta a continuación: si las instrucciones de una computadora tienen un papel interno, ¿debemos decir que la computadora las entiende realmente? Su respuesta es **no**.\n\n---\n\n## 10. Por qué el papel interno necesita conexión con el mundo\n\nUn símbolo puede desempeñar un papel estable dentro de una máquina y, aun así, deber su significado a la interpretación de sus usuarios. Para Antony, las representaciones de un pensador genuino tienen además conexiones relevantes con el entorno:\n\n- Sus **entradas aportan información**: varían de manera fiable según lo que ocurre fuera del sistema.\n- Sus **salidas tienen consecuencias**: intervienen en acciones y efectos en ese entorno.\n- Sus estados internos coordinan esas entradas y salidas con otros estados y representaciones.\n\nLa idea es que estas relaciones **restringen naturalmente qué puede representar un símbolo**. Si en mi sistema psicológico aparece una representación PERRO, su significado no queda a libre elección de un observador externo: está ligado, mediante mis capacidades perceptivas, cognitivas y de acción, con circunstancias del entorno relacionadas con perros.\n\nAntony propone así que el contenido de los símbolos mentales **se origina en relaciones naturales con el mundo**, aunque los procesos computacionales internos operen atendiendo a sus propiedades formales. Esto intenta responder al desafío de la intencionalidad original.\n\nConviene leer el pasaje con precisión: el artículo ofrece una **caracterización y una dirección explicativa**, no una teoría completa de todas las condiciones que fijan el contenido de cada concepto. Antony misma reconoce al final que deja cuestiones abiertas.\n\n### «Operaciones formales» no significa «símbolos sin significado»\n\nAquí aparece la distinción de Fodor que Antony considera decisiva. El **solipsismo metodológico**, en este contexto, sostiene que el mecanismo computacional responde a características internas y formales de las representaciones que procesa. Una operación puede depender de la forma o estructura de un símbolo sin consultar directamente aquello a lo que el símbolo se refiere.\n\nSearle, según la crítica de Fodor, pasa indebidamente de esta premisa:\n\n> «La computación opera formalmente sobre los símbolos»\n\na esta conclusión:\n\n> «Los símbolos sobre los que opera carecen de significado».\n\nPero no se sigue. **Una operación formal puede operar sobre un símbolo que sí tiene significado**, aunque ese significado no sea la propiedad a la que responde directamente el mecanismo durante el cálculo.\n\nÉsta es la diferencia entre:\n\n- **Operaciones formales sobre símbolos:** la operación depende de su forma; los símbolos pueden tener contenido.\n- **Operaciones sobre símbolos meramente formales:** los símbolos carecen de contenido más allá de la interpretación que se les imponga.\n\nAntony acepta lo primero como parte del computacionalismo y rechaza que implique lo segundo. De ahí su definición final: pensar es operar sobre **símbolos composicionalmente estructurados que poseen intencionalidad original**.\n\n---\n\n## 11. ¿Qué lugar ocupa el cerebro biológico?\n\nSearle sostiene que la intencionalidad es producida por las capacidades causales del cerebro. A la vez, admite en principio que un cerebro artificial podría producirla si tuviera las capacidades causales pertinentes.\n\nAntony objeta que esta respuesta necesita especificación: **¿cuáles de las muchas capacidades causales del cerebro son las que importan para pensar?** Un corazón artificial, por ejemplo, debe conservar lo necesario para bombear sangre; no necesita reproducir todas las propiedades de un corazón biológico. De forma semejante, un cerebro artificial necesitaría conservar las capacidades relevantes para las funciones mentales.\n\nPero si identificamos esas capacidades por **lo que hacen**, estamos apelando a criterios funcionales. Antony pregunta entonces en qué se distingue, en ese punto, la propuesta de Searle del funcionalismo que critica.\n\nSu conclusión no es que un cerebro concreto carezca de importancia para nosotros. Es que **la explicación del pensamiento no exige afirmar que sólo un cerebro hecho de material biológico pueda pensar**.\n\n---\n\n## 12. La consciencia: una cuestión que el artículo deja abierta\n\nAntony reconoce expresamente una omisión: **no explica la relación entre pensamiento y consciencia**. Esto importa porque al comienzo parecía plausible decir que para pensar basta con estar consciente, y porque Descartes y Searle conceden gran importancia a la experiencia consciente.\n\nLa autora sugiere que las dudas sobre los argumentos cartesianos relativos a la capacidad de la materia también afectan a ciertas afirmaciones sobre la conexión necesaria entre pensamiento y consciencia. Sin embargo, **no desarrolla aquí una demostración**. Al estudiar el artículo, conviene no atribuirle una solución al problema de la consciencia: su explicación se concentra en el pensamiento representacional, su estructura y su significado.\n\n---\n\n## 13. Apéndice: empirismo, asociación y conexionismo\n\nHasta aquí Antony trabajó con una imagen principalmente **racionalista** del pensamiento: los conceptos forman estructuras, y algunas transiciones entre pensamientos constituyen inferencias. En el apéndice reconoce que gran parte de nuestra vida mental **no transcurre como una inferencia lógica**.\n\nPodemos oír hablar de Iowa, recordar un musical ambientado allí, pasar de su título a una frase parecida, pensar en una revista donde vimos esa frase y terminar recordando una factura situada junto a la revista. Las transiciones responden a vínculos como **semejanza, contigüidad y asociación**, no a que cada pensamiento se siga lógicamente del anterior.\n\n### La propuesta empirista\n\nLos empiristas británicos intentaron explicar el pensamiento, en general, a partir de principios de asociación:\n\n- **Semejanza:** una idea evoca otra por parecido.\n- **Contigüidad:** una cosa evoca otra con la que estuvo próxima.\n- **Causalidad:** ciertos acontecimientos regularmente conectados suscitan ideas relacionadas.\n\nTambién explicaban el origen de muchos contenidos mediante la experiencia: la idea de perro se relacionaría con perros porque las percepciones de perros suelen provocar ideas de ese tipo. Antony observa aquí un punto de encuentro entre el empirismo clásico y ciertas teorías contemporáneas que conectan contenido y mundo mediante relaciones causales.\n\nLa asociación ofrece explicaciones plausibles de aspectos de la **memoria**, del aprendizaje a partir de la experiencia y de la formación de **estereotipos** o plantillas usadas para emitir juicios rápidos.\n\n### Por qué la asociación no basta para explicar la inferencia\n\nConsideremos las premisas del artículo:\n\n1. Clinton acepta dinero de grandes compañías de seguros.\n2. Nadie que acepte ese dinero llevará a cabo una verdadera reforma sanitaria.\n\nDe ellas podemos inferir que Clinton no llevará a cabo una verdadera reforma sanitaria. La conclusión no aparece porque sea simplemente la idea más parecida o más frecuente junto a las premisas. Aparece porque **la estructura y el contenido de las premisas restringen qué conclusión se sigue de ellas**.\n\nPodríamos asociar psicológicamente esas premisas con «Clinton sí llevará a cabo la reforma»; basta repetirlas juntas para crear una asociación. Pero eso **no convierte la última afirmación en una consecuencia lógica**. La asociación describe posibles transiciones mentales; la inferencia lógica distingue transiciones justificadas por relaciones entre contenidos.\n\nSegún Antony, el empirismo clásico tropieza aquí también por no dar suficiente lugar a la **estructura composicional** y a la diferencia entre los papeles de los componentes de un pensamiento que Frege destacó. Juntar ideas por adición o abstraer rasgos comunes no proporciona, por sí solo, los recursos necesarios para explicar todas las relaciones lógicas.\n\n### Las redes conexionistas\n\nAntony presenta el **conexionismo** como una forma computacional afín a ciertas intuiciones empiristas. Una red conexionista consta de nodos interconectados, organizados en capas. Los nodos reciben señales; las conexiones tienen intensidades que pueden cambiar; y el sistema modifica sus respuestas según los patrones de activación que encuentra durante el aprendizaje.\n\nEn el ejemplo simplificado del artículo, una red recibe información de cualidades sensoriales. Con la experiencia, se vuelve sensible a patrones que aparecen juntos y produce salidas características ante ellos. Esas salidas pueden interpretarse como conceptos adquiridos mediante procesos semejantes a la asociación y la abstracción.\n\nAntony reconoce la utilidad de estas redes para modelar **memoria, ciertos tipos de percepción y aprendizaje asociativo**. El debate aparece cuando se les atribuye la capacidad de ofrecer una explicación **completa** del pensamiento. Los críticos que cita sostienen que algunas arquitecturas conexionistas no explican adecuadamente los procesos que dependen de explotar la estructura composicional de las representaciones.\n\nLa oposición final del artículo puede resumirse así:\n\n| Aspecto | Enfoque racionalista/computacional clásico | Enfoque empirista/conexionista presentado |\n|---|---|---|\n| Transición mental destacada | Inferencia según la estructura de los pensamientos. | Asociación y detección de patrones. |\n| Modelo computacional característico | Operaciones sobre símbolos estructurados. | Cambios y propagación de activación en redes. |\n| Fenómenos que ilumina especialmente | Sistematicidad e inferencia lógica. | Memoria, percepción y aprendizaje asociativo. |\n| Desafío señalado por Antony | Explicar plenamente el contenido y otros aspectos de la mente. | Explicar la inferencia que depende de estructura composicional. |\n\nAntony no niega que haya pensamiento asociativo. Su objeción se dirige a presentarlo como **explicación suficiente de todo pensamiento**.\n\n---\n\n## 14. Reconstrucción del argumento completo\n\nPara estudiar el texto, ayuda ver qué aporta cada etapa a la conclusión:\n\n1. **Descartes identifica un fenómeno real:** los humanos podemos responder de manera flexible a circunstancias nuevas. Nuestras acciones racionales dependen de representaciones y relaciones entre ellas.\n2. **El lenguaje vuelve visible parte de esa flexibilidad:** formamos expresiones nuevas mediante combinaciones sistemáticas y reglas recursivas. Esto sugiere una capacidad correspondiente para formar pensamientos estructurados.\n3. **Descartes extrae una conclusión que Antony rechaza:** sostiene que la materia no podría producir tal flexibilidad y que, por tanto, la razón debe ser inmaterial.\n4. **Turing muestra una posibilidad mecánica:** un sistema físico puede implementar reglas generales que procesan símbolos recombinables. La sistematicidad ya no prueba la inmaterialidad.\n5. **El funcionalismo y Fodor proponen un modelo de la mente:** los estados mentales tienen papeles funcionales y el pensamiento puede consistir en operaciones sobre representaciones internas estructuradas.\n6. **Block muestra un límite del criterio conductual:** una conversación convincente podría proceder de una inmensa tabla de respuestas. Hay que atender al mecanismo que produce la conducta.\n7. **Searle plantea el problema del significado:** manipular símbolos según reglas formales parece compatible con no entenderlos. La computación sola no explica automáticamente la intencionalidad original.\n8. **Antony distingue distintas relaciones con los símbolos:** un signo que el sistema *usa* en su funcionamiento tiene un papel diferente de uno que sólo *menciona* o copia.\n9. **Antony agrega la conexión natural con el entorno:** el papel interno, coordinado con entradas informativas y salidas que actúan sobre el mundo, permite explicar por qué el contenido de una representación no queda a la libre interpretación de un usuario externo.\n10. **La conclusión propuesta:** un sistema físico puede pensar si realiza operaciones sensibles a la estructura sobre representaciones composicionales con intencionalidad original. La explicación sigue abierta en aspectos importantes, especialmente la consciencia.\n11. **El apéndice delimita su alcance:** los procesos asociativos también forman parte de la mente, pero una teoría general debe poder explicar además la inferencia y la sistematicidad.\n\n## 15. Conceptos que conviene poder explicar en un examen\n\n| Concepto | Definición breve | Distinción que conviene recordar |\n|---|---|---|\n| **Causalidad racional** | Una conducta se produce mediante representaciones de la situación, fines y medios. | Una conducta adecuada también puede surgir de un reflejo. |\n| **Intencionalidad** | Propiedad de representar o ser acerca de algo. | No es lo mismo que *intensionalidad*. |\n| **Intensionalidad** | Importancia del concepto bajo el cual se piensa un objeto. | Superman y Clark Kent son uno, pero Lois los concibe de modos distintos. |\n| **Composicionalidad** | Formación de representaciones complejas mediante componentes combinables. | Hace posible recombinar conceptos. |\n| **Sistematicidad** | La capacidad de representar ciertos pensamientos se relaciona con la de representar otros de estructura similar. | «Águila arriba» y «serpiente en la hierba» permiten combinaciones cruzadas. |\n| **Recursividad** | Reaplicación de una regla a su propio resultado. | Permite extender expresiones ya formadas. |\n| **Productividad** | Capacidad de generar potencialmente un número ilimitado de expresiones. | Surge de recursos finitos usados de forma combinatoria y recursiva. |\n| **Funcionalismo** | Caracterización de estados por su papel entre entradas, salidas y otros estados. | El papel no se reduce al material concreto que lo realiza. |\n| **Lenguaje del pensamiento** | Hipótesis de representaciones internas estructuradas sobre las que operan procesos mentales. | Permite atribuir pensamiento a criaturas sin habla. |\n| **Intencionalidad derivada** | Significado que depende de la interpretación o uso por pensadores. | Como el de signos públicos o códigos a los que asignamos una lectura. |\n| **Intencionalidad original** | Contenido que no se limita a una interpretación asignada por otro. | Antony busca explicarlo mediante el papel de las representaciones en un sistema conectado naturalmente con el mundo. |\n| **Papel conceptual** | Conjunto de relaciones funcionales de un símbolo dentro de un sistema. | No equivale, por sí solo, a significado original. |\n| **Solipsismo metodológico** | La computación responde a propiedades internas y formales de sus representaciones. | No implica que las representaciones carezcan de significado. |\n| **Asociación** | Transición entre ideas por vínculos como semejanza o contigüidad. | Puede explicar que una idea evoque otra, sin explicar que una conclusión *se siga* de unas premisas. |\n\n### La idea que organiza todo el artículo\n\nAntony intenta conservar lo mejor de dos intuiciones enfrentadas. **Descartes y Searle tienen razón en exigir algo más que respuestas exteriormente convincentes; Turing y el computacionalismo muestran cómo una organización física puede producir operaciones flexibles sobre representaciones estructuradas.** La tarea filosófica consiste en explicar, además, cómo esas representaciones llegan a ser *acerca del mundo*. Su respuesta reúne estructura computacional, papel conceptual y conexiones naturales con el entorno, y reconoce que la relación entre pensamiento y consciencia queda pendiente."
+    },
+    {
+      "id": "4cd3b202-738e-44a6-9c5d-b294dd24519f",
+      "type": "highlight",
+      "quote": "Pero lo que distingue al lenguaje humano -y la característica que Descartes destacaba- es que la sintaxis del mismo nos permite tomar partes de signos y recombinarlas con partes de otros signos.",
+      "prefix": "a de la colmena a una fuente de néctar. ",
+      "suffix": "\nPalabras clave: sistema de símbolos, le",
+      "created": "2026-09-27T04:28:49.277Z",
+      "updated": "2026-09-27T04:28:49.277Z"
+    },
+    {
+      "id": "b6e51e0e-b29e-4f0e-9651-2dedccfc262c",
+      "type": "highlight",
+      "quote": "Lo único que parece necesario para que piense es que esté consciente. ¿Podría ser que pensar no requiriera un cuerpo en absoluto?",
+      "prefix": " los ojos cerrados y los oídos tapados. ",
+      "suffix": "\nRené Descartes llegó precisamente a est",
+      "created": "2026-09-27T04:30:41.355Z",
+      "updated": "2026-09-27T04:30:41.355Z"
+    },
+    {
+      "id": "84080c7f-be85-4241-af49-724e3490c61f",
+      "type": "highlight",
+      "quote": "René Descartes llegó precisamente a esta conclusión. En Meditaciones sobre una filosofía primera argumentó que, dado que la mente y el cuerpo eran conceptualmente distintos, era posible que uno existiera sin el otro.",
+      "prefix": "ar no requiriera un cuerpo en absoluto?\n",
+      "suffix": " Por lo tanto, la mente y el cuerpo eran",
+      "created": "2026-09-27T04:31:03.976Z",
+      "updated": "2026-09-27T04:31:03.976Z"
+    },
+    {
+      "id": "7303f4e0-3cbe-4608-a191-9b99f8963e14",
+      "type": "highlight",
+      "quote": "Descartes exalta las maravillas de la anatomía animal. Reconoce que la compleja estructura y el afinado funcionamiento de los órganos biológicos hacen pensar que los seres vivos podrían ser una especie de máquinas.",
+      "prefix": "artida para nuestra investigación.\n2\n\n\n\n",
+      "suffix": " Aunque cree que esta sugerencia es perf",
+      "created": "2026-09-27T04:32:09.482Z",
+      "updated": "2026-09-27T04:32:09.482Z"
+    },
+    {
+      "id": "5423bd53-e974-4d47-a7a2-c2ae3d4af572",
+      "type": "highlight",
+      "quote": "Para comprender el argumento, hay que apreciar primero la distinción que establece Descartes entre dos formas en que puede producirse un comportamiento aparentemente inteligente: puede ser simplemente necesario por el estado físico previo de la máquina -por la \"disposición de sus órganos\"- o puede ser producido \"por el conocimiento\".",
+      "prefix": "ctuar\n(Descartes 1637: pt. v, párr. 35)\n",
+      "suffix": " Según Descartes, sólo en el segundo cas",
+      "created": "2026-09-27T04:33:43.732Z",
+      "updated": "2026-09-27T04:33:43.732Z"
+    },
+    {
+      "id": "31a7a1cc-bf24-4237-83ba-cd7d4920a5b1",
+      "type": "comment",
+      "quote": "[Aunque estas máquinas puedan hacer varias cosas tan bien o quizá mejor que nosotros, carecen inevitablemente de alguna otra, por lo que descubrimos que actúan, no por conocimiento, sino sólo por la disposición [arreglo] de sus órganos. Pues, mientras que la razón es un instrumento universal que puede servir en toda clase de encuentros, estos órganos necesitan alguna disposición particular para cada acción concreta. Como consecuencia de ello, es moralmente imposible que exista en los órganos de una máquina variedad suficiente para actuar en todos los acontecimientos de nuestra vida de la misma manera que nuestra razón nos faculta para actuar\n(Descartes 1637: pt. v, párr. 35)\nPara comprender el argumento, hay que apreciar primero la distinción que establece Descartes entre dos formas en que puede producirse un comportamiento aparentemente inteligente: puede ser simplemente necesario por el estado físico previo de la máquina -por la \"disposición de sus órganos\"- o puede ser producido \"por el conocimiento\".",
+      "prefix": "asa en la segunda de estas dos pruebas:\n",
+      "suffix": " Según Descartes, sólo en el segundo cas",
+      "created": "2026-09-27T04:34:37.985Z",
+      "updated": "2026-09-27T04:34:37.985Z",
+      "comment": "Descartes dice que **hacer algo bien no demuestra, por sí solo, que se comprenda lo que se hace**.\n\nUn reloj marca la hora mejor que vos, pero lo hace porque sus piezas están dispuestas para esa tarea. En cambio, si cambiás de situación, vos podés **entender qué ocurre y adaptar tu respuesta**. A eso Descartes llama actuar «por conocimiento»: usar la razón como un instrumento que sirve para muchos problemas distintos.\n\nPor eso sostiene que una máquina puede superar a una persona en tareas particulares, pero no responder con esa flexibilidad a *todas* las situaciones de la vida. **«Moralmente imposible» aquí quiere decir prácticamente imposible**, no que sea algo malo desde el punto de vista ético."
+    },
+    {
+      "id": "697a284d-43f0-493b-9d8a-7e9326fde0a4",
+      "type": "highlight",
+      "quote": "dice Descartes, nuestra facultad de la razón, que nos permite actuar a partir del conocimiento, es \"un instrumento universal que puede servir en toda clase de encuentros\".",
+      "prefix": "o unos pocos ámbitos. Por el contrario, ",
+      "suffix": "\nSupongamos por el momento que Descartes",
+      "created": "2026-09-27T04:36:25.599Z",
+      "updated": "2026-09-27T04:36:25.599Z"
+    },
+    {
+      "id": "84c154e6-bb45-458a-ab7d-b08ec3dd1d75",
+      "type": "highlight",
+      "quote": "Supongamos por el momento que Descartes ha establecido una diferencia categórica entre dos tipos de producción del comportamiento. (Llamemos al primer tipo \"causalidad bruta\" y al segundo \"causalidad racional\"). ",
+      "prefix": "de servir en toda clase de encuentros\".\n",
+      "suffix": "¿Cómo llega de esta premisa a la conclus",
+      "created": "2026-09-27T04:36:39.995Z",
+      "updated": "2026-09-27T04:36:39.995Z"
+    },
+    {
+      "id": "33c27d9b-0465-4683-bd7d-d87ab457a20f",
+      "type": "highlight",
+      "quote": "Para que podamos siquiera sospechar que un comportamiento es realmente inteligente, éste tiene que ser adecuado a las circunstancias en que se manifiesta.",
+      "prefix": "ortamiento \"es debido al conocimiento\".\n",
+      "suffix": " Contrasta, por ejemplo, los\n3\n\n\n\ndos ca",
+      "created": "2026-09-27T04:37:23.644Z",
+      "updated": "2026-09-27T04:37:23.644Z"
+    },
+    {
+      "id": "84763530-8d0b-482b-8dc6-aa57f2e10524",
+      "type": "highlight",
+      "quote": "En el segundo caso, como sabemos, Descartes diría que mi respuesta conductual a las circunstancias a las que me enfrento está mediada por el conocimiento. Esto significa que uno de los antecedentes de mi comportamiento es una representación de la situación a la que me enfrento.",
+      "prefix": " acto racional. ¿Cuál es la diferencia?\n",
+      "suffix": " De hecho, hay varias representaciones i",
+      "created": "2026-09-27T04:38:23.430Z",
+      "updated": "2026-09-27T04:38:23.430Z"
+    },
+    {
+      "id": "1e765820-9e41-4242-b99f-c96f4450b880",
+      "type": "highlight",
+      "quote": "nto. De hecho, hay varias representaciones implicadas. No sólo tengo que representarme mis circunstancias, sino también el objetivo que quiero alcanzar y los medios para conseguirlo.",
+      "prefix": "tación de la situación a la que me enfre",
+      "suffix": " Estas representaciones están en relacio",
+      "created": "2026-09-27T04:38:34.524Z",
+      "updated": "2026-09-27T04:38:34.524Z"
+    },
+    {
+      "id": "23fcbff4-dbba-405e-ab80-25102029d12e",
+      "type": "highlight",
+      "quote": "lo. Estas representaciones están en relaciones racionales entre sí. Como quiero alejar a mi agresor y creo que patearlo puede alejarlo, llego a la conclusión de que patearlo sería una buena acción. Si todas estas representaciones son exactas -si representan correctamente mi situación, mis objetivos y mis opciones-, el comportamiento resultante de este proceso será adecuado a la situación: promoverá mi objetivo.",
+      "prefix": "ero alcanzar y los medios para conseguir",
+      "suffix": "\nHe aquí, pues, dos características suma",
+      "created": "2026-09-27T04:39:39.085Z",
+      "updated": "2026-09-27T04:39:39.085Z"
+    },
+    {
+      "id": "eb9ebc12-d29a-4b7c-8ce4-fd51fac3864e",
+      "type": "highlight",
+      "quote": "Ésta es, pues, la distinción categorial que Descartes necesita: entre seres que pueden y seres que no pueden condicionar su comportamiento a representaciones de sus circunstancias, objetivos y opciones. Pero, ¿por qué pensar que los animales no humanos y las máquinas pertenecen a la segunda categoría y no a la primera?",
+      "prefix": "a mis circunstancias, sean cuales sean.\n",
+      "suffix": "\nEl comportamiento reflejo, por supuesto",
+      "created": "2026-09-27T04:41:44.476Z",
+      "updated": "2026-09-27T04:41:44.476Z"
+    },
+    {
+      "id": "26e2e950-990f-4d05-929e-63de26bae431",
+      "type": "comment",
+      "quote": "etiología",
+      "prefix": "r parte de un reloj-, pero la verdadera ",
+      "suffix": " de ese comportamiento quedaría traicion",
+      "created": "2026-09-27T04:43:35.507Z",
+      "updated": "2026-09-27T04:43:35.507Z",
+      "comment": "La etiología (del griego αἰτιολογία ‘estudio de la causa’) es la ciencia centrada en el estudio de la causalidad. En medicina, patogénesis se refiere al origen de las enfermedades. La palabra se usa en filosofía, biología, derecho penal, física, y psicología para referirse a las causas de los fenómenos."
+    },
+    {
+      "id": "78a745b4-cb56-45cc-a304-6271aa0e93aa",
+      "type": "highlight",
+      "quote": "pero la verdadera etiología de ese comportamiento quedaría traicionada en cuanto colocáramos al animal o a la máquina en una circunstancia novedosa.",
+      "prefix": " de los minutos por parte de un reloj-, ",
+      "suffix": " Como el bruto o el mecanismo no sabe lo",
+      "created": "2026-09-27T04:44:25.264Z",
+      "updated": "2026-09-27T04:44:25.264Z"
+    },
+    {
+      "id": "bc5af683-fc9f-4fc7-8486-ce2a7d25447c",
+      "type": "highlight",
+      "quote": "osa. Como el bruto o el mecanismo no sabe lo que ocurre -porque carece de capacidad de representación-, no puede adaptar su comportamiento a las circunstancias.",
+      "prefix": " a la máquina en una circunstancia noved",
+      "suffix": " Según Descartes, el hecho de que el com",
+      "created": "2026-09-27T04:44:41.255Z",
+      "updated": "2026-09-27T04:44:41.255Z"
+    },
+    {
+      "id": "db83ff9d-5f84-42c9-b330-29515b69dc13",
+      "type": "highlight",
+      "quote": "to a las circunstancias. Según Descartes, el hecho de que el comportamiento de los animales y las máquinas sea tan desigual -mejor que el humano en algunas circunstancias, pero peor en otras- es lo que nos asegura que no actúan por medio de la razón.",
+      "prefix": "ación-, no puede adaptar su comportamien",
+      "suffix": " Si las mejores actuaciones se debieran ",
+      "created": "2026-09-27T04:44:57.521Z",
+      "updated": "2026-09-27T04:44:57.521Z"
+    },
+    {
+      "id": "7861c9ce-befa-448c-b7cb-79968dda7481",
+      "type": "highlight",
+      "quote": "Así pues, el hecho de que les vaya mejor que a nosotros no prueba que tengan mente, pues, de ser así, tendrían más de ella que cualquiera de nosotros y les iría mejor en todas las demás cosas; más bien demuestra que no tienen razón alguna, y que es la naturaleza la que los ha activado según la disposición de sus órganos, del mismo modo que uno ve que un reloj, que sólo está compuesto de ruedas y muelles, puede llevar la cuenta de las horas y medir el tiempo con más precisión que nosotros, a pesar de todos nuestros cuidados.",
+      "prefix": " apropiado en todas las circunstancias:\n",
+      "suffix": "\n(Descartes 1637: pt. v, párr. 38)\nEl ar",
+      "created": "2026-09-27T04:45:38.048Z",
+      "updated": "2026-09-27T04:45:38.048Z"
+    },
+    {
+      "id": "cc4ad96d-8743-433c-9284-f26ba4a1eb01",
+      "type": "highlight",
+      "quote": "El argumento a favor del dualismo es el siguiente: puesto que los seres que carecen de razón sólo pueden producir un comportamiento adecuado mediante el funcionamiento de órganos especializados, necesitarían un órgano especializado distinto para cada una de las tareas a las que se enfrentan. Sería imposible -moralmente imposible, dice Descartes, y esto es importante- dotar a un ser puramente material con suficientes órganos de este tipo como para permitirle responder adecuadamente a cualquier circunstancia. Puesto que los seres humanos poseemos este tipo de flexibilidad general, la facultad que la permite -la \"razón\", en términos de Descartes- debe residir en una sustancia inmaterial.",
+      "prefix": "ados.\n(Descartes 1637: pt. v, párr. 38)\n",
+      "suffix": "\nPero aún falta una pieza: ¿por qué Desc",
+      "created": "2026-09-27T04:46:31.272Z",
+      "updated": "2026-09-27T04:46:31.272Z"
+    },
+    {
+      "id": "d40e04a1-6e87-44d8-9e9f-68d69b1996cd",
+      "type": "highlight",
+      "quote": "ninguna máquina puede recombinar las partes de su \"enunciado\" para componer nuevos enunciados que tengan sentido en relación con nuevas circunstancias.",
+      "prefix": "que se dice en su presencia\". Es decir, ",
+      "suffix": "\nDescartes señala aquí un rasgo sorprend",
+      "created": "2026-09-27T04:48:45.536Z",
+      "updated": "2026-09-27T04:48:45.536Z"
+    },
+    {
+      "id": "926886d4-2857-482a-a3a6-93dc43e727c5",
+      "type": "highlight",
+      "quote": "Descartes señala aquí un rasgo sorprendentemente distintivo del sistema de comunicación humano: su composicionalidad. Ya hemos señalado que el pensamiento es representacional, que tiene contenido intencional o significado.",
+      "prefix": " en relación con nuevas circunstancias.\n",
+      "suffix": " El lenguaje también lo tiene: está comp",
+      "created": "2026-09-27T04:49:04.754Z",
+      "updated": "2026-09-27T04:49:04.754Z"
+    },
+    {
+      "id": "d79cfc00-dc56-45f1-9bb8-6f11af2cb67d",
+      "type": "highlight",
+      "quote": "El conjunto de relaciones entre los símbolos y las cosas que representan se denomina semántica del sistema de símbolos.",
+      "prefix": "e símbolos que representan otras cosas. ",
+      "suffix": " Aunque todos los sistemas de símbolos t",
+      "created": "2026-09-27T04:49:25.100Z",
+      "updated": "2026-09-27T04:49:25.100Z"
+    },
+    {
+      "id": "27c0c02a-c7d9-4bef-8309-2536606bb741",
+      "type": "highlight",
+      "quote": "el sistema de símbolos. Aunque todos los sistemas de símbolos tienen semántica, sólo algunos tienen sintaxis, es decir, reglas que rigen la forma en que los signos primitivos pueden combinarse para producir signos más complejos.",
+      "prefix": " que representan se denomina semántica d",
+      "suffix": "\nEl lenguaje humano no es el único siste",
+      "created": "2026-09-27T04:49:37.971Z",
+      "updated": "2026-09-27T04:49:37.971Z"
+    },
+    {
+      "id": "1973a5cf-d63d-477b-a6f8-5677fbee8843",
+      "type": "highlight",
+      "quote": "Pero lo que distingue al lenguaje humano -y la característica que Descartes destacaba- es que la sintaxis del lenguaje humano nos permite tomar partes de signos y recombinarlas con partes de otros signos.",
+      "prefix": "a de la colmena a una fuente de néctar. ",
+      "suffix": " El mono vervet puede emitir un chillido",
+      "created": "2026-09-27T04:50:17.263Z",
+      "updated": "2026-09-27T04:50:17.263Z"
+    },
+    {
+      "id": "5a98c54e-bb07-49d8-9593-bef37328c329",
+      "type": "highlight",
+      "quote": "cualquier ser humano que pueda decir tanto que hay un águila sobre su cabeza como que hay una serpiente en la hierba también puede decir que hay una serpiente sobre su cabeza o que hay un águila en la hierba, lo cual está garantizado por la forma en que se componen las frases de las lenguas humanas. Jerry Fodor y Zenon Pylyshyn llaman a esta propiedad sistematicidad: el código de comunicación es sistemático si, al poseer la capacidad de expresar un pensamiento, está automáticamente equipado para expresar muchos (Fodor y Pylyshyn 1988).",
+      "prefix": "ba (Cheney y Seyfarth 1990). En cambio, ",
+      "suffix": "\nPero hay otra propiedad importante de l",
+      "created": "2026-09-27T04:51:05.047Z",
+      "updated": "2026-09-27T04:51:05.047Z"
+    },
+    {
+      "id": "2f3db861-2695-4477-a619-e1d946ac111c",
+      "type": "highlight",
+      "quote": "Pero hay otra propiedad importante de la sintaxis humana: es recursiva. Esto significa que podemos tomar la expresión resultante de la aplicación de alguna regla de combinación y volver a aplicar esa misma regla a la nueva expresión. Por ejemplo, puedo formar una frase sustantiva compleja uniendo dos sustantivos:",
+      "prefix": "xpresar muchos (Fodor y Pylyshyn 1988).\n",
+      "suffix": " 'Bob' y 'Carol' → 'Bob y Carol'. Pero t",
+      "created": "2026-09-27T04:54:25.933Z",
+      "updated": "2026-09-27T04:54:25.933Z"
+    },
+    {
+      "id": "6f025f69-7ae1-46b9-aa77-8caeeb6e530d",
+      "type": "highlight",
+      "quote": "Puesto que el lenguaje es compositivo y \n6\n\n\n\nrecursivo, sabemos que no somos como los monos vervet, atascados con un repertorio fijo de signos.",
+      "prefix": "to humano era sistemático y productivo. ",
+      "suffix": " Pero si disponemos de un número ilimita",
+      "created": "2026-09-27T04:55:06.640Z",
+      "updated": "2026-09-27T04:55:06.640Z"
+    },
+    {
+      "id": "a26d06f3-b059-4117-ae88-7a30fa179d88",
+      "type": "comment",
+      "quote": "Pero si disponemos de un número ilimitado de signos lingüísticos distintos, relacionados de forma sistemática, entonces también debemos tener a nuestra disposición un repertorio elástico de pensamientos distintos, correspondientes a cada uno de esos signos. Por tanto, nuestra capacidad observada para utilizar un lenguaje compositivo (y recursivo) es prueba ipso facto de nuestra capacidad para pensar y expresar un número ilimitado de pensamientos distintos. Y ésa es la premisa que Descartes necesitaba para completar su argumento empírico a favor de la inmaterialidad del pensamiento.",
+      "prefix": "cados con un repertorio fijo de signos. ",
+      "suffix": "\nPero aquí reside la gran ironía. Al des",
+      "created": "2026-09-27T04:57:28.351Z",
+      "updated": "2026-09-27T04:57:28.351Z",
+      "comment": "Descartes razona así: **podemos formar frases nuevas combinando palabras conocidas**, sin necesitar una frase ya preparada para cada situación. Por ejemplo, aunque nunca hayas dicho «un elefante duerme en mi cocina», podés construir la frase y entenderla.\n\nSi podemos producir y comprender una cantidad potencialmente ilimitada de frases, Descartes infiere que también podemos formar los **pensamientos nuevos** que esas frases expresan. Esa capacidad abierta es lo que llama razón.\n\nLuego da el paso polémico: cree que un mecanismo material sólo podría disponer de respuestas particulares ya previstas y, por eso, **no podría tener esa flexibilidad**. Concluye que el pensamiento debe ser inmaterial. Antony acepta que el lenguaje muestra nuestra flexibilidad, pero cuestiona ese último paso: Turing mostrará cómo reglas mecánicas pueden combinar símbolos para producir resultados nuevos."
+    },
+    {
+      "id": "f764cef0-a889-45a6-94a4-6af21f713c7e",
+      "type": "highlight",
+      "quote": "Pero aquí reside la gran ironía. Al destacar la sistematicidad del pensamiento, Descartes sentó inadvertidamente las bases de una teoría materialista de la mente. Si es la sistematicidad de la mente -en lugar de, digamos, su subjetividad- el punto de fricción para una posición materialista de la mente, entonces el argumento del Discurso a favor del dualismo podría neutralizarse si alguien pudiera mostrar cómo se puede mecanizar la sistematicidad. Y resulta que esto es exactamente lo que hizo Alan Turing.",
+      "prefix": "r de la inmaterialidad del pensamiento.\n",
+      "suffix": "\nComo hemos visto, Descartes suponía que",
+      "created": "2026-09-27T04:58:52.180Z",
+      "updated": "2026-09-27T04:58:52.180Z"
+    },
+    {
+      "id": "04f2d453-4b3e-41a5-8ac3-c6b92569b8c1",
+      "type": "comment",
+      "quote": "Pero aquí reside la gran ironía. Al destacar la sistematicidad del pensamiento, Descartes sentó inadvertidamente las bases de una teoría materialista de la mente. Si es la sistematicidad de la mente -en lugar de, digamos, su subjetividad- el punto de fricción para una posición materialista de la mente, entonces el argumento del Discurso a favor del dualismo podría neutralizarse si alguien pudiera mostrar cómo se puede mecanizar la sistematicidad. Y resulta que esto es exactamente lo que hizo Alan Turing.\nComo hemos visto, Descartes suponía que la estructura del lenguaje reflejaba la estructura del pensamiento, que el lenguaje era, de hecho, la mera expresión externa del pensamiento. El aspecto más importante de este isomorfismo era la estructura racional, asegurada por la composicionalidad. Este énfasis en la estructura racional fue una de las cosas que distinguió al racionalismo filosófico del empirismo que surgió en Gran Bretaña alrededor de medio siglo después de la publicación del Discurso de Descartes (Locke 1690/1975). Así que seamos más explícitos sobre lo que implica la composicionalidad. Necesariamente iremos más allá de las breves observaciones de Descartes en el Discurso.",
+      "prefix": "r de la inmaterialidad del pensamiento.\n",
+      "suffix": "\nEl lenguaje es compositivo: sus partes ",
+      "created": "2026-09-27T05:00:35.854Z",
+      "updated": "2026-09-27T05:00:35.854Z",
+      "comment": "La **ironía** es esta: Descartes observó que podemos formar pensamientos nuevos combinando sus partes de manera ordenada. Creyó que esa capacidad era demasiado flexible para una máquina y que, por tanto, el pensamiento debía ser inmaterial.\n\nPero al describir el pensamiento como algo que **combina elementos siguiendo reglas**, señaló justamente una capacidad que Turing mostró que podía realizarse mecánicamente: una máquina puede aplicar reglas a símbolos y generar resultados que no estaban previstos uno por uno.\n\nLa segunda parte dice que, para Descartes, el lenguaje **refleja la estructura del pensamiento**. Si podés combinar «el perro», «persigue» y «al gato» para formar una oración, la idea es que también podés combinar conceptos para formar el pensamiento correspondiente. A esa posibilidad de construir un todo a partir de partes la llama **composicionalidad**. Antony va a examinarla con más detalle.\n\n**El límite del argumento:** Turing muestra que una máquina puede tener esa flexibilidad *formal*. Eso debilita la razón que daba Descartes para exigir una mente inmaterial; todavía no demuestra, por sí solo, que la máquina comprenda lo que procesa."
+    },
+    {
+      "id": "15909a98-19b0-42cc-a34f-d434e6b8ceb9",
+      "type": "highlight",
+      "quote": "La experiencia de saborear el caramelo no parece en absoluto estar segmentada como lo está el pensamiento: sería difícil distinguir la parte del BESO DE HERSHEY de la experiencia de comer CARAMELO de la parte del CHOCOLATE.",
+      "prefix": "mentaría si probara un beso de Hershey. ",
+      "suffix": "3\nTenemos un nombre para las partes del ",
+      "created": "2026-09-27T05:03:28.927Z",
+      "updated": "2026-09-27T05:03:28.927Z"
+    },
+    {
+      "id": "962f8e02-090d-4723-b891-088a118fd14a",
+      "type": "highlight",
+      "quote": "Tenemos un nombre para las partes del pensamiento: las llamamos \"conceptos\", e individualizamos los pensamientos según los conceptos que los componen.",
+      "prefix": "er CARAMELO de la parte del CHOCOLATE.3\n",
+      "suffix": " El pensamiento de que la langosta tiene",
+      "created": "2026-09-27T05:03:39.976Z",
+      "updated": "2026-09-27T05:03:39.976Z"
+    },
+    {
+      "id": "523bce05-3f83-4e7b-b41d-c77b22ab22c2",
+      "type": "highlight",
+      "quote": "En otras palabras, una cosa es pensar en la langosta como langosta y otra cosa es pensar en ella como lo más caro del menú. Los pensamientos nos permiten hacer esto, y lo hacen permitiéndonos elegir la misma cosa bajo conceptos diferentes.\nEsta característica del pensamiento se denomina \"intensionalidad\" (y a veces \"intensionalidadcon-s\" para distinguirla de la \"intencionalidad\"-\"intencionalidad-con-c\").4 La intensionalidad del pensamiento explica algunos fenómenos que, de otro modo, resultarían desconcertantes. Lois Lane, como sabe cualquier persona bien educada, cree que Superman es fuerte y valiente. No cree que Clark Kent sea fuerte y valiente, sino todo lo contrario. Cree que Clark Kent es",
+      "prefix": ", lo más caro del menú sea la langosta. ",
+      "suffix": "\n7\n\n\n\ndébil y cobarde. Pero resulta que ",
+      "created": "2026-09-27T05:04:38.387Z",
+      "updated": "2026-09-27T05:04:38.387Z"
+    },
+    {
+      "id": "d1160ae7-346b-42a1-97c6-63979665722c",
+      "type": "highlight",
+      "quote": "ontrario. Cree que Clark Kent es\n7\n\n\n\ndébil y cobarde.",
+      "prefix": "nt sea fuerte y valiente, sino todo lo c",
+      "suffix": " Pero resulta que Superman es Clark Kent",
+      "created": "2026-09-27T05:04:47.003Z",
+      "updated": "2026-09-27T05:04:47.003Z"
+    },
+    {
+      "id": "f5f2dea6-02fa-44d6-82f5-5c7f09f2ff6b",
+      "type": "highlight",
+      "quote": "Brentano sostenía que la intencionalidad era el \"sello distintivo de lo mental\", es decir, que lo que hacía que un estado fuera mental era que fuera representacional. Actualmente es un tema candente en filosofía si esta afirmación es cierta.",
+      "prefix": "s de sus pensamientos sobre CLARK KENT.\n",
+      "suffix": " Está claro que las sensaciones y las em",
+      "created": "2026-09-27T05:06:17.621Z",
+      "updated": "2026-09-27T05:06:17.621Z"
+    },
+    {
+      "id": "97fb2d23-0e67-48e8-9e6f-1b14a8ba533b",
+      "type": "comment",
+      "quote": "Brentano sostenía que la intencionalidad era el \"sello distintivo de lo mental\", es decir, que lo que hacía que un estado fuera mental era que fuera representacional. Actualmente es un tema candente en filosofía si esta afirmación es cierta. Está claro que las sensaciones y las emociones forman parte de nuestra psicología, pero no está tan claro que tengan contenido representacional; algunos filósofos dicen que sí, y otros que no.5Pero si tales estados representan, lo hacen de un modo diferente a como lo hacen los pensamientos. No tengo a mi disposición distintas formas de experimentar el sabor del caramelo, una como \"beso de Hershey\" y otra como \"chocolate\". El sabor de un beso de Hershey es único y ese único sabor define el carácter cualitativo de la experiencia. En relación con esto, mi experiencia del sabor de un beso Hershey's no depende de mi conocimiento o comprensión de la \"Hersheidad\". Necesito el concepto BESO DE HERSHEY para pensar \"Un beso de Hershey está hecho de chocolate\", pero no lo necesito para experimentar su sabor a chocolate. Podemos captar estas diferencias diciendo que los pensamientos son conceptuales, mientras que los estados mentales cualitativos son no conceptuales.",
+      "prefix": "s de sus pensamientos sobre CLARK KENT.\n",
+      "suffix": "\nNo todos los conceptos son iguales. Los",
+      "created": "2026-09-27T05:06:52.599Z",
+      "updated": "2026-09-27T05:06:52.599Z",
+      "comment": "Brentano decía que **todo estado mental es acerca de algo**: por ejemplo, *creer* que va a llover es acerca de la lluvia. Eso es la **intencionalidad**. La autora señala una dificultad: un sabor o un dolor son estados mentales, pero se discute si también representan algo.\n\nSu ejemplo distingue **pensar** de **saborear**:\n\n- Para pensar «un beso de Hershey está hecho de chocolate», necesitás los conceptos **BESO DE HERSHEY** y **CHOCOLATE**.\n- Para sentir su sabor, no necesitás saber qué es Hershey ni conocer su nombre. Podés probarlo por primera vez y sentirlo igual.\n\nPor eso dice que el pensamiento es **conceptual**, mientras que la experiencia cualitativa del sabor es **no conceptual**: podés tener la experiencia sin poseer el concepto con el que después la describís. Esto no resuelve si el sabor representa algo; sólo marca que, si lo hace, **no representa del mismo modo que un pensamiento**."
+    },
+    {
+      "id": "7cd16492-e3a4-423c-954f-da52d1d66e21",
+      "type": "highlight",
+      "quote": "Obviamente, esto no es todo lo que hay en la estructura conceptual, pero puede ser la característica fundamental de la representación conceptualmente estructurada (Evans 1982; Fodor 2007).",
+      "prefix": "érminos sujetos y términos predicados). ",
+      "suffix": "\nLa versión del computacionalismo que pr",
+      "created": "2026-09-27T05:09:26.110Z",
+      "updated": "2026-09-27T05:09:26.110Z"
+    },
+    {
+      "id": "f710e2f8-ab38-4533-b45a-1c5e68a3c7a0",
+      "type": "highlight",
+      "quote": "La versión del computacionalismo que presentaré a continuación es cartesiana o racionalista, en el sentido de que da por sentado que el pensamiento está estructurado composicionalmente.",
+      "prefix": " estructurada (Evans 1982; Fodor 2007).\n",
+      "suffix": " Al final me referiré brevemente a la al",
+      "created": "2026-09-27T05:11:32.194Z",
+      "updated": "2026-09-27T05:11:32.194Z"
+    },
+    {
+      "id": "2b3d5564-2f27-4f61-8d4c-400109e8d278",
+      "type": "highlight",
+      "quote": "A primera vista, parecería que no hay dos cosas más profundamente opuestas que la creatividad y lo mecánico. Como acabamos de ver, Descartes se basó precisamente en la intuición de que los procesos deterministas no podían dar lugar a la novedad para enmarcar su \n8\n\n\n\nsegundo argumento a favor del dualismo.",
+      "prefix": "to como procesamiento de la información\n",
+      "suffix": " Pero los importantes trabajos en lógica",
+      "created": "2026-09-27T05:12:04.717Z",
+      "updated": "2026-09-27T05:12:04.717Z"
+    },
+    {
+      "id": "c475090e-b33c-45ee-98a4-81d162cdaa86",
+      "type": "highlight",
+      "quote": "Turing demostró que una \"máquina\" determinista -en realidad un objeto matemático, más que un dispositivo físico- podía incorporar procedimientos recursivos (1937).",
+      "prefix": "esafío a esta intuición. En particular, ",
+      "suffix": " En esencia, la máquina se concibió como",
+      "created": "2026-09-27T05:12:29.725Z",
+      "updated": "2026-09-27T05:12:29.725Z"
+    },
+    {
+      "id": "92f1868a-847e-4151-8be1-208709d339b0",
+      "type": "highlight",
+      "quote": "La tabla también especifica un estado inicial y un estado final para la máquina. La configuración de símbolos en la cinta al inicio representa la entrada a la máquina, y la configuración al final representa la salida.",
+      "prefix": "re un símbolo que aparezca en la cinta. ",
+      "suffix": "\nLo que Turing demostró fue que para cua",
+      "created": "2026-09-27T05:13:23.378Z",
+      "updated": "2026-09-27T05:13:23.378Z"
+    },
+    {
+      "id": "eb5d088d-82d1-4f5f-9ce1-b879f4f062fb",
+      "type": "highlight",
+      "quote": "Por lo tanto, si una función es computable es decir, si existe un algoritmo que garantice un valor para cualquier argumento, habrá una máquina de Turing que pueda calcularlo.",
+      "prefix": " por alguna tabla de máquina de Turing. ",
+      "suffix": " Así, por ejemplo, hay al menos una máqu",
+      "created": "2026-09-27T05:14:09.876Z",
+      "updated": "2026-09-27T05:14:09.876Z"
+    },
+    {
+      "id": "b1dbc979-690e-4d61-920c-910d1c5c3cf2",
+      "type": "highlight",
+      "quote": "La capacidad de la máquina de Turing universal para simular la actividad de cualquier máquina de Turing simple le proporciona precisamente el tipo de flexibilidad que Descartes pensaba que estaba más allá de las capacidades de la materia ordinaria: la flexibilidad para dar respuestas adecuadas a un número ilimitado de problemas distintos.",
+      "prefix": " instrucciones asociadas a esa máquina.\n",
+      "suffix": " Además, la flexibilidad de la máquina e",
+      "created": "2026-09-27T05:15:12.645Z",
+      "updated": "2026-09-27T05:15:12.645Z"
+    },
+    {
+      "id": "e5a616a7-d569-4f8a-af53-31ce0da51f58",
+      "type": "highlight",
+      "quote": "Los estados mentales, según este modelo, serían estados caracterizados abstractamente de un cerebro humano, del mismo modo que los estados de máquina eran estados caracterizados abstractamente de un mecanismo electrónico. ",
+      "prefix": " el cuerpo (Putnam 1960, 1967a, 1967b). ",
+      "suffix": "Dado que los rasgos definitorios de esto",
+      "created": "2026-09-27T05:18:42.054Z",
+      "updated": "2026-09-27T05:18:42.054Z"
+    },
+    {
+      "id": "ffa5b940-a8ac-44fe-8e3d-a4dbcf2c9a9c",
+      "type": "highlight",
+      "quote": " Dado que los rasgos definitorios de estos estados abstractos eran las relaciones funcionales entre estados individuales, entradas y salidas, esta visión general de la mentalidad pasó a conocerse como funcionalismo. 8",
+      "prefix": "tractamente de un mecanismo electrónico.",
+      "suffix": "\nSi tomamos la analogía de la máquina al",
+      "created": "2026-09-27T05:18:58.954Z",
+      "updated": "2026-09-27T05:18:58.954Z"
+    },
+    {
+      "id": "0b4168b3-455d-4abf-b7e8-bd5082e14b41",
+      "type": "highlight",
+      "quote": "Las máquinas, dice Descartes,\nnunca serán capaces de utilizar palabras u otros signos... como hacemos nosotros para declarar nuestros pensamientos a los demás. Porque uno puede imaginar fácilmente una máquina hecha de tal manera que exprese palabras, incluso que exprese algunas palabras relevantes para algunas acciones físicas que provoquen algún cambio en sus órganos... pero uno no puede imaginar una máquina que disponga las palabras de varias maneras para responder al sentido de todo lo que se dice en su presencia, como los seres humanos más estúpidos son capaces de hacer.",
+      "prefix": "ánico, y tiene que ver con el lenguaje. ",
+      "suffix": "\n(1637: pt. v, párr. 34)\n5\n\n\n\nObsérvese ",
+      "created": "2026-09-27T13:27:29.903Z",
+      "updated": "2026-09-27T13:27:29.903Z"
+    },
+    {
+      "id": "e1d8a863-0761-4c18-9baf-d66ea9f20c52",
+      "type": "highlight",
+      "quote": "Como hemos visto, Descartes suponía que la estructura del lenguaje reflejaba la estructura del pensamiento, que el lenguaje era, de hecho, la mera expresión externa del pensamiento. ",
+      "prefix": "es exactamente lo que hizo Alan Turing.\n",
+      "suffix": "El aspecto más importante de este isomor",
+      "created": "2026-09-27T13:33:19.181Z",
+      "updated": "2026-09-27T13:33:19.181Z"
+    },
+    {
+      "id": "8e120807-7ae2-4e2d-99c6-f10ea8449072",
+      "type": "highlight",
+      "quote": "Necesito el concepto BESO DE HERSHEY para pensar \"Un beso de Hershey está hecho de chocolate\", pero no lo necesito para experimentar su sabor a chocolate. Podemos captar estas diferencias diciendo que los pensamientos son conceptuales, mientras que los estados mentales cualitativos son no conceptuales.",
+      "prefix": "iento o comprensión de la \"Hersheidad\". ",
+      "suffix": "\nNo todos los conceptos son iguales. Los",
+      "created": "2026-09-27T13:37:03.926Z",
+      "updated": "2026-09-27T13:37:03.926Z"
+    },
+    {
+      "id": "22cdf7ea-62e2-49b2-98aa-1a5e2cdf6800",
+      "type": "highlight",
+      "quote": "Sin embargo, antes de abandonar este punto, permítanme señalar que la opinión de Fodor plantea una posibilidad que Descartes no habría permitido, a saber, que los \"mudos brutos\" pudieran tener pensamientos.",
+      "prefix": "dea de un \"lenguaje de máquina\" mental.\n",
+      "suffix": " Descartes, como vimos, presumía que la ",
+      "created": "2026-09-27T22:06:51.207Z",
+      "updated": "2026-09-27T22:06:51.207Z"
+    },
+    {
+      "id": "8f157f59-3817-468b-a9d5-2e1a56d0da36",
+      "type": "highlight",
+      "quote": "itido, a saber, que los \"mudos brutos\" pudieran tener pensamientos. Descartes, como vimos, presumía que la capacidad de usar el lenguaje rastreaba la capacidad de pensar: que todos y sólo los usuarios del lenguaje poseían la facultad de la razón. ",
+      "prefix": "posibilidad que Descartes no habría perm",
+      "suffix": "(Esto es así a pesar de que su argumento",
+      "created": "2026-09-27T22:06:58.711Z",
+      "updated": "2026-09-27T22:06:58.711Z"
+    },
+    {
+      "id": "e020babd-6e70-4784-835f-64526f554cb7",
+      "type": "highlight",
+      "quote": "Aunque Turing no desarrolló una teoría computacional del pensamiento humano, sí se adhirió explícitamente a la proposición de que una máquina podía -al menos en principio- pensar. Irónicamente (de nuevo), Turing respaldó el mismo criterio de pensamiento al que apeló Descartes en su argumento a favor del dualismo (Turing 1950). Turing, como Descartes, pensaba que la capacidad sostenida de responder adecuadamente a una variedad de circunstancias era suficiente para ser un pensador genuino. Y, al igual que Descartes,\n10\n\n\n\nconsideraba que la interacción verbal era la prueba decisiva.",
+      "prefix": " (Gallistel 1990; Carey y Spelke 1994).\n",
+      "suffix": " Sólo que, a diferencia de Descartes, Tu",
+      "created": "2026-09-27T22:08:52.575Z",
+      "updated": "2026-09-27T22:08:52.575Z"
+    },
+    {
+      "id": "b852ce92-c8c3-4d61-9bc0-7c3f59257dfd",
+      "type": "highlight",
+      "quote": "no estamos dispuestos a identificar el pensamiento con cualquier cosa que sea responsable de un comportamiento aparentemente  inteligente.",
+      "prefix": "ando. El ejemplo de Block demuestra que ",
+      "suffix": " Queremos algo más que respuestas de com",
+      "created": "2026-09-27T22:17:31.209Z",
+      "updated": "2026-09-27T22:17:31.209Z"
+    },
+    {
+      "id": "ff97d578-48a8-45c5-af59-e77f0a230b1d",
+      "type": "highlight",
+      "quote": "Pero esto, por supuesto, es justo el punto que Descartes enfatizó en su argumento del Discurso. El comportamiento puede parecer el resultado del pensamiento, sin que realmente haya pensamiento detrás de él.",
+      "prefix": "tén causadas de una determinada manera.\n",
+      "suffix": " Obsérvese que la máquina de Block es un",
+      "created": "2026-09-27T22:17:57.788Z",
+      "updated": "2026-09-27T22:17:57.788Z"
+    },
+    {
+      "id": "d6a3d2ae-1077-4d14-8572-74884a1160f7",
+      "type": "highlight",
+      "quote": "Eso es lo que Turing nos enseñó que podíamos hacer: idear un dispositivo mecánico cuyo funcionamiento refleje cualquier proceso de pensamiento que pueda llevarse a cabo paso a paso. Pero decir que el reflejo es formal es decir que las operaciones sólo son sensibles a las propiedades formales de los símbolos, que funcionarían de la misma manera sin importar el significado de los símbolos. De hecho, en lo que respecta al funcionamiento de la máquina, los símbolos no significan nada en absoluto, al igual que los símbolos chinos manipulados por nuestra operadora Tía Bubbles no significan nada en absoluto para ella.",
+      "prefix": "que queremos aplicar a esa información. ",
+      "suffix": "\n¿Demuestran estas consideraciones, como",
+      "created": "2026-09-27T22:22:56.182Z",
+      "updated": "2026-09-27T22:22:56.182Z"
+    },
+    {
+      "id": "5198ad38-7ed3-4b86-bf3a-e86ce7addccd",
+      "type": "highlight",
+      "quote": "De hecho, añade Searle, podemos incluso imaginar que la operadora memoriza el programa, de modo que sus instrucciones están completamente interiorizadas, como lo está, presumiblemente, el programa que \"corre\" en la cabeza de un hablante de chino. La intuición persiste: nuestra operadora no entiende el chino.",
+      "prefix": " seguirlas con éxito sin entender nada. ",
+      "suffix": "\nOtra respuesta de los defensores del mo",
+      "created": "2026-09-27T22:25:10.271Z",
+      "updated": "2026-09-27T22:25:10.271Z"
+    },
+    {
+      "id": "97ce565f-e16f-4cf5-bf07-13063ecb8901",
+      "type": "highlight",
+      "quote": "La respuesta de Searle a esta pregunta es notoriamente oscura. La intencionalidad, dice, es una cuestión biológica producto del cerebro humano. Al decir esto, insiste en que no descarta la posibilidad de un cerebro artificial, es decir, fabricado con materiales no biológicos. Un \"cerebro\" así, dice, podría incluso estar hecho de electrónica, siempre y cuando posea los mismos poderes causales que un cerebro humano (1980, 1992).",
+      "prefix": "epresenten cosas fuera de ellos mismos? ",
+      "suffix": " Pero es difícil entender lo que Searle ",
+      "created": "2026-09-27T22:27:30.126Z",
+      "updated": "2026-09-27T22:27:30.126Z"
+    },
+    {
+      "id": "de31cc93-94bf-46a8-8d3b-d08750d2222d",
+      "type": "comment",
+      "quote": "Pero si Searle tiene razón, que nada que podamos añadir a la situación del operador hará que los símbolos manipulados cobren vida con significado, ¿de dónde procede la intencionalidad? ¿Qué hace que los pensamientos representen cosas fuera de ellos mismos? La respuesta de Searle a esta pregunta es notoriamente oscura. La intencionalidad, dice, es una cuestión biológica producto del cerebro humano. Al decir esto, insiste en que no descarta la posibilidad de un cerebro artificial, es decir, fabricado con materiales no biológicos. Un \"cerebro\" así, dice, podría incluso estar hecho de electrónica, siempre y cuando posea los mismos poderes causales que un cerebro humano (1980, 1992). Pero es difícil entender lo que Searle tiene en mente. El cerebro tiene muchas disposiciones causales; un cerebro artificial necesitaría presumiblemente poseer sólo algunas de ellas. ¿Qué facultades causales serían las esenciales para la \"producción\" de intencionalidad, y cuáles podría descuidar el diseñador de un cerebro artificial? En el caso de los corazones artificiales, lo que queremos conservar son las facultades causales relacionadas con el funcionamiento del corazón. Las que tienen que ver con su reacción a, por ejemplo, el colesterol sérico, no son propiedades que queramos conservar; de hecho, son las que evitaremos duplicar. Por tanto, es de suponer que las propiedades del cerebro relevantes para la función del pensamiento son las importantes. Pero si utilizamos criterios funcionales para seleccionar los \"poderes causales\" del cerebro que son cruciales para la intencionalidad, entonces no está claro en qué difiere la opinión de Searle de la de los funcionalistas.14",
+      "prefix": "a comprensión de los caracteres chinos.\n",
+      "suffix": "\nPero, en cualquier caso, hay un aspecto",
+      "created": "2026-09-27T22:30:36.494Z",
+      "updated": "2026-09-27T22:30:36.494Z",
+      "comment": "Searle dice que **seguir reglas para manipular símbolos no basta para entenderlos**. En la habitación china, el operador produce respuestas correctas en chino, pero no entiende chino. Según Searle, la intencionalidad —que un pensamiento sea *acerca de algo*— surge de los poderes causales del cerebro.\n\nLos **funcionalistas** sostienen, en términos generales, que un estado mental se define por **lo que hace**: qué lo causa, cómo se relaciona con otros estados y qué conducta produce. Por ejemplo, una creencia podría existir en distintos materiales si en todos cumple el papel adecuado.\n\nEl texto le plantea una dificultad a Searle: si un cerebro artificial puede tener intencionalidad siempre que conserve los *poderes causales relevantes*, **¿cómo decidimos cuáles son relevantes?** Si respondemos «los que permiten pensar y comprender», parece que estamos eligiéndolos por su función, justo como haría un funcionalista.\n\nEsa es la crítica, no una demostración de que Searle *sea* funcionalista. Searle insistiría en que **imitar la función observable no garantiza producir comprensión**; el problema es que no explica con suficiente precisión qué poderes causales adicionales habría que reproducir."
+    },
+    {
+      "id": "e0ad0418-ad81-4547-94a4-faf5e03be4a5",
+      "type": "comment",
+      "quote": "Pero, en cualquier caso, hay un aspecto del experimento de la Habitación China que estamos pasando por alto y que es clave para entender cómo el pensamiento puede ser computable después de todo. Consideremos el hecho de que, aunque la operadora de la Habitación China no entiende los símbolos chinos que está manipulando, sí entiende algo: las instrucciones en inglés. Esto sugiere que el paradigma puede no proporcionar una prueba justa de la hipótesis computacionalista. Dado que la operadora con las instrucciones en inglés que entiende es, obviamente, funcionalmente diferente de su relación con los símbolos chinos que no entiende, el computacionalista puede decir que el experimento mental no capta las relaciones relevantes entre la operadora y el lenguaje, que sea cual sea el programa que ejecuta la operadora, no es el \"programa\" que los seres humanos \"ejecutan\" en el curso de la comprensión del lenguaje.",
+      "prefix": "e Searle de la de los funcionalistas.14\n",
+      "suffix": "\nY ya que estamos, volvamos a la máquina",
+      "created": "2026-09-27T22:32:48.094Z",
+      "updated": "2026-09-27T22:32:48.094Z",
+      "comment": "El punto es que **la operadora entiende las instrucciones en inglés, pero no los símbolos chinos**. Por lo tanto, dentro de la misma habitación hay una diferencia entre comprender un lenguaje y manipular otro sin comprenderlo.\n\nEl computacionalista puede responderle a Searle: «Tu experimento muestra que **ese modo de procesar chino** no produce comprensión en la operadora. Pero no muestra que *ningún* proceso computacional pueda producirla. Quizás, para comprender chino, hace falta una organización de procesos distinta, más parecida a la que le permite comprender inglés».\n\nEn otras palabras, Searle toma la falta de comprensión del chino de la operadora como argumento contra el computacionalismo en general. El texto objeta que el experimento solo examina **un programa particular** y no demuestra que sea equivalente al proceso con el que una persona comprende un idioma."
+    },
+    {
+      "id": "15efd803-5c82-447a-b8e6-78138d1b41e7",
+      "type": "highlight",
+      "quote": "Quizá si pudiéramos aclarar qué significa que la máquina entienda figuradamente su propio lenguaje de máquina, podríamos hacernos una idea de lo que significa, en términos computacionales, que la operadora de la habitación china entienda realmente sus instrucciones. Cuando lo averigüemos, quizá podamos caracterizar la diferencia, en términos computacionales, entre la relación de la operadora con las instrucciones en inglés y su relación con los caracteres chinos que no entiende.",
+      "prefix": " los cambios de estado en el ordenador. ",
+      "suffix": "\nImaginemos que la máquina de la tía Bub",
+      "created": "2026-09-27T22:34:29.798Z",
+      "updated": "2026-09-27T22:34:29.798Z"
+    },
+    {
+      "id": "bcfb60e0-ff15-4782-826b-1ef5b443ddcb",
+      "type": "highlight",
+      "quote": "Funcionalmente hablando, podemos marcar esta distinción diciendo que el símbolo no entrecomillado posee, para la máquina, un papel conceptual, un patrón distintivo de relaciones causales con los estados internos del ordenador, con sus otras entradas y salidas potenciales y, en particular, con los otros símbolos que constituyen el lenguaje de máquina. El símbolo entrecomillado, en cambio, no tiene ese perfil causal distintivo (aunque las propias comillas sí lo tienen).",
+      "prefix": " se limita a mencionarlo en el segundo.\n",
+      "suffix": " Ésta es, pues, la diferencia entre la r",
+      "created": "2026-09-27T22:36:39.961Z",
+      "updated": "2026-09-27T22:36:39.961Z"
+    },
+    {
+      "id": "74587d2d-63fb-4ee3-9ae3-d897c4e6bd84",
+      "type": "comment",
+      "quote": "Pero, ¿es la función conceptual lo único que tiene sentido? Dicho de otro modo, ¿debemos decir ahora que la máquina de la tía Bubbles entiende realmente sus instrucciones? No es así. Porque hay una diferencia entre el tipo de función conceptual que poseen los símbolos en el lenguaje de una máquina y el tipo que poseen las representaciones mentales en las mentes de los pensadores reales. La diferencia tiene que ver con la forma en que los símbolos están conectados -o no- a los estados de cosas del mundo exterior. En la \"economía conceptual\" de una simple computadora, las relaciones internas entre los estados internos de la máquina son independientes de los acontecimientos del mundo exterior. Todos estos estados están interconectados con las entradas y salidas que recibe la máquina, pero las entradas que recibe \n17\n\n\n\nla máquina y los efectos de las salidas que produce no están relacionados con nada que no sean las intenciones y los intereses de la persona que utiliza la máquina.",
+      "prefix": " explicar por qué ésta no los entiende.\n",
+      "suffix": "\nPor el contrario, los inputs que recibe",
+      "created": "2026-09-27T22:41:04.983Z",
+      "updated": "2026-09-27T22:41:04.983Z",
+      "comment": "Sí. Antony está distinguiendo **dos maneras en que un símbolo puede “tener significado”**.\n\nLa máquina de la **tía Bubbles**, imaginada por Ned Block, contiene una cantidad gigantesca de conversaciones previstas: ante cierta frase, da una respuesta apropiada; según cómo siga la charla, da otra. Podría conversar como la tía Bubbles y superar una prueba de conversación, aunque en este ejemplo sus respuestas ya fueron dispuestas de antemano. :chatgpt-content-reference{index=\"0\"}\n\nAhora imaginá que en la máquina hay un símbolo que nosotros interpretamos como **«llueve»**. Ese símbolo puede ocupar un lugar preciso en sus reglas: después de «llueve», la máquina responde «llevá paraguas». Eso es su **función conceptual interna**: cómo se conecta con otros símbolos y respuestas. Pero, según la objeción que Antony está exponiendo, **la máquina no comprueba por sí misma si afuera llueve**. La conexión entre ese símbolo y la lluvia la aportamos quienes construimos y usamos el sistema.\n\nAhí se relaciona con **Searle**: en la Habitación China también salen respuestas lingüísticas apropiadas sin que la persona que manipula los símbolos entienda lo que dicen. La diferencia que destaca Antony es más específica: **tener relaciones coherentes entre símbolos no explica todavía cómo esos símbolos llegan a referirse al mundo**. Para entender el problema hay que preguntar qué conecta el pensamiento «llueve» con *la lluvia misma*, además de conectarlo con «paraguas»."
+    },
+    {
+      "id": "f7bfd736-e4c0-49ee-9456-31dbd3608d78",
+      "type": "highlight",
+      "quote": "Así pues, la intencionalidad o el significado de mis símbolos mentales se origina en el mundo natural no intencional.",
+      "prefix": "dio ambiente relacionadas con perros.16 ",
+      "suffix": "\nDecir que los símbolos mentales despleg",
+      "created": "2026-09-27T22:44:32.080Z",
+      "updated": "2026-09-27T22:44:32.080Z"
+    },
+    {
+      "id": "4146dc1b-d12f-4dc6-bc09-4132e0e7e60a",
+      "type": "highlight",
+      "quote": "Decir que los símbolos mentales desplegados por los pensadores reales poseen intencionalidad original no es decir que el contenido intencional de los símbolos afecte a las operaciones del dispositivo computacional que realiza la mente del pensador.",
+      "prefix": "ina en el mundo natural no intencional.\n",
+      "suffix": " Fodor ha argumentado que el computacion",
+      "created": "2026-09-27T22:49:51.483Z",
+      "updated": "2026-09-27T22:49:51.483Z"
+    },
+    {
+      "id": "cc36667a-acab-4d43-a418-08a8c914ecc1",
+      "type": "comment",
+      "quote": "Decir que los símbolos mentales desplegados por los pensadores reales poseen intencionalidad original no es decir que el contenido intencional de los símbolos afecte a las operaciones del dispositivo computacional que realiza la mente del pensador. Fodor ha argumentado que el computacionalismo está comprometido con un principio que él llama solipsismo metodológico: el principio de que los mecanismos computacionales son sensibles sólo a las características intrínsecas y formales de los símbolos que manipulan, y a fortiori no a las propiedades relacionales que determinan sus significados.17 Pero el solipsismo metodológico, insiste Fodor, no implica que los símbolos manipulados no tengan significado. Acusa a Searle de hacer exactamente esta inferencia errónea, confundiendo operaciones formales sobre símbolos con operaciones sobre símbolos formales. Decir que las operaciones que realiza un ordenador (o, como querría el computacionalismo, un cerebro) son formales es decir que las características causalmente relevantes de las representaciones sobre las que se definen las operaciones son características formales. Esto no es más que la doctrina del solipsismo metodológico, y de hecho es algo con lo que el computacionalismo está comprometido. Pero no forma parte del computacionalismo decir que los símbolos sobre los que funcionan las operaciones mentales son símbolos formales; es decir, símbolos desprovistos de significado (Fodor 1991).",
+      "prefix": "ina en el mundo natural no intencional.\n",
+      "suffix": "\nHe aquí, por último, una caracterizació",
+      "created": "2026-09-27T22:52:56.684Z",
+      "updated": "2026-09-27T22:52:56.684Z",
+      "comment": "La clave está en separar estas dos preguntas:\n\n1. **¿El símbolo significa algo?**\n2. **¿La máquina necesita conocer ese significado para operar con él?**\n\nFodor responde: **puede significar algo, aunque el mecanismo opere sin consultar su significado**.\n\nImaginá que escribís en una tarjeta **«lluvia»**. La tarjeta se refiere a la lluvia. Pero alguien podría seguir esta regla: «Si la tarjeta dice *lluvia*, colocá al lado la tarjeta *paraguas*». Para ejecutar la regla le basta reconocer la forma de las palabras; no necesita mirar por la ventana ni saber qué es la lluvia.\n\nEso es, en este contexto, el **solipsismo metodológico** de Fodor: al explicar *cómo funciona el mecanismo mental*, miramos las propiedades de los símbolos que el mecanismo puede detectar, como su forma y sus relaciones con otros símbolos. La relación entre «lluvia» y la lluvia real no es algo que el mecanismo tenga que consultar en cada paso.\n\nEntonces aparece la distinción difícil del párrafo:\n\n| Expresión | Qué quiere decir |\n|---|---|\n| **Operaciones formales sobre símbolos** | El mecanismo trata los símbolos según su forma. **Los símbolos podrían tener significado.** |\n| **Operaciones sobre símbolos formales** | El mecanismo trata símbolos que **carecen de significado**. |\n\nFodor dice que Searle pasa indebidamente de la primera afirmación a la segunda: «Como la Habitación China manipula símbolos atendiendo solo a su forma, esos símbolos no pueden significar nada». Para Fodor, **que el mecanismo no use el significado no prueba que el significado no exista**.\n\nLa pregunta que queda abierta —y que conecta con el pasaje anterior— es: *si el mecanismo solo atiende a la forma, ¿cómo adquieren los símbolos mentales su relación con el mundo?* Fodor sostiene que pueden adquirirla, pero eso requiere una explicación adicional."
+    },
+    {
+      "id": "09d74cf4-b133-4129-b1b0-ef850bbe230c",
+      "type": "highlight",
+      "quote": "Como he señalado antes, la concepción del pensamiento que he estado asumiendo es la cartesiana, racionalista, que trata la inferencia como el proceso mental paradigmático.",
+      "prefix": "ado.\nAPÉNDICE: Empirismo y conexionismo\n",
+      "suffix": " Pero hay que reconocer que gran parte d",
+      "created": "2026-09-27T22:57:07.475Z",
+      "updated": "2026-09-27T22:57:07.475Z"
+    },
+    {
+      "id": "cc4d6497-dcfb-4d58-8fc4-bf34febe53b4",
+      "type": "highlight",
+      "quote": "Los empiristas no sólo pensaban que las asociaciones unían los pensamientos en la mente, sino que sostenían que la asociación unía los pensamientos a sus contenidos. Según estos filósofos, las ideas individuales obtenían su contenido a través de la asociación con cosas del mundo exterior. Mi idea de un perro era una idea-perro, una idea que significaba 'perro', porque era una idea del tipo que se ocasionaba regularmente en mi mente por percepciones de perros. ",
+      "prefix": "l pago de facturas y los descubiertos).\n",
+      "suffix": "(Este punto de vista sobre el origen del",
+      "created": "2026-09-27T22:59:22.796Z",
+      "updated": "2026-09-27T22:59:22.796Z"
+    },
+    {
+      "id": "9f96049b-0711-42fe-9c89-f8f7608e1de2",
+      "type": "highlight",
+      "quote": "Pero el empirismo fracasa como explicación general del pensamiento al no ofrecer ninguna explicación de los tipos de procesos de pensamiento en los que se centraron los racionalistas; es decir, los procesos racionales.",
+      "prefix": " a partir de experiencias particulares.\n",
+      "suffix": " A partir de los pensamientos \"Clinton a",
+      "created": "2026-09-27T23:00:56.225Z",
+      "updated": "2026-09-27T23:00:56.225Z"
+    },
+    {
+      "id": "ec755b80-7930-4c69-9fe5-24a1066e0b5b",
+      "type": "highlight",
+      "quote": "La incapacidad de los modelos empiristas para dar cuenta de la inferencia lógica está relacionada con la incapacidad de los empiristas para reconocer la existencia, o al menos la importancia, de la estructura composicional del pensamiento. Y lo que es más importante, no comprendieron lo que Frege observó: que las partes que componen el pensamiento difieren entre sí por su carácter. Esto significaba que no tenían más materiales con los que construir una estructura conceptual que la adición y la abstracción, y éstas no son suficientes.",
+      "prefix": "n el sentido lógico- de cualquier otro.\n",
+      "suffix": "\nAsí como la máquina de von Neumann prop",
+      "created": "2026-09-27T23:02:37.031Z",
+      "updated": "2026-09-27T23:02:37.031Z"
+    },
+    {
+      "id": "e97b9d00-7fa5-4905-b2c7-b278dcd57ce6",
+      "type": "comment",
+      "quote": "Así como la máquina de von Neumann proporciona un modelo natural para la concepción racionalista del pensamiento, un tipo diferente de ordenador, denominado red conexionista, ofrece una forma de realizar la concepción empirista. Una red conexionista consiste en capas de nodos interconectados. Cada nodo puede enviar señales a cualquier nodo de la capa superior a la que esté conectado. Cada nodo tiene un umbral de activación, lo que significa que el nodo se activará cuando la intensidad total de la señal que le llega (obtenida sumando las intensidades de todas las señales) alcance ese umbral. Las intensidades de conexión pueden cambiar con el tiempo, en parte en función de la frecuencia con la que se dispara un nodo conectado. La primera capa de nodos se denomina \"capa de entrada\" y la última \"capa de salida\". Las intensidades de conexión entre los nodos pueden cambiar en respuesta a la frecuencia y los patrones de disparo de los nodos del nivel inferior. Cuando una red llega a un punto en el que las nuevas entradas no producen ningún cambio en la intensidad de las conexiones, se dice que la red está \"asentada\".\nLas redes conexionistas son buenas integrando y propagando información, y extrayendo patrones, es decir, realizando exactamente el tipo de operaciones mentales que los empiristas consideraban constitutivas de la vida mental. El siguiente ejemplo, aunque poco realista, nos dará una idea de cómo podría funcionar. Imaginemos una red con una capa de entrada en la que cada nodo es selectivamente sensible a la instanciación de alguna cualidad sensorial. La\n20\n\n\n\nred puede adquirir \"experiencia\" activando sus nodos de entrada mediante señales enviadas por los receptores sensoriales correspondientes. A medida que la red adquiera experiencia, empezará a ser sensible a patrones de cualidades sensoriales concurrentes y, con el tiempo, empezará a producir una salida distintiva cada vez que se produzca un patrón de este tipo. Estos resultados pueden considerarse conceptos, construidos por asociación y abstracción de ideas sensoriales primitivas.\nLas redes conexionistas están demostrando ser valiosas como modelos de aquellos aspectos del pensamiento que se ajustan a los principios empiristas: la memoria, algunos tipos de procesamiento perceptivo y algunos tipos de aprendizaje asociativo. Muchos filósofos y científicos cognitivos, especialmente los que se oponen al modelo computacional/representacional de la mente promovido en este capítulo, sostienen que el conexionismo puede ofrecer una explicación exhaustiva del pensamiento (véase Rumelhart y McClelland 1986; Smolensky 1988; Ramsey, Stich y Garon 1991). Pero algunos filósofos sostienen que estas redes son inherentemente incapaces de modelar aquellos tipos de pensamiento que dependen de la explotación de la estructura composicional (Fodor y Pylyshyn 1988; Fodor y McLaughlin 1990; McLaughlin 1993).",
+      "prefix": "bstracción, y éstas no son suficientes.\n",
+      "suffix": "\nNotas:\n\n(1) Véase el capítulo 3 para un",
+      "created": "2026-09-27T23:09:09.472Z",
+      "updated": "2026-09-27T23:09:09.472Z",
+      "comment": "La idea central es esta: **una red conexionista aprende ajustando conexiones a partir de ejemplos**. En vez de recibir una lista explícita de reglas como «si aparece A, hacé B», modifica la fuerza de sus conexiones hasta que ciertas entradas tienden a producir ciertas salidas.\n\nImaginá una red que aprende a reconocer perros en fotos:\n\n1. La **entrada** recibe información de la imagen.\n2. Los nodos de las capas intermedias se activan en distintas combinaciones.\n3. La **salida** indica, por ejemplo, «perro».\n4. Si se equivoca durante el entrenamiento, se ajustan los *pesos* de las conexiones. Con muchos ejemplos, aprende patrones que le permiten reconocer fotos nuevas. El trabajo clásico de Rumelhart, Hinton y Williams describe un método para hacer esos ajustes a partir de los errores. :chatgpt-content-reference{index=\"0\"}\n\nEso le recuerda a Antony al **empirismo**: adquirir experiencia, detectar regularidades y formar categorías a partir de ellas. En el ejemplo, la red aprende a distinguir perros a partir de imágenes, sin que alguien tenga que escribirle una definición verbal de *perro*.\n\nDos **redes conexionistas reales** más cercanas a los temas del texto son:\n\n- **Reconocimiento de dígitos manuscritos:** LeNet aprendía a reconocer números escritos de distintas maneras. Es un ejemplo concreto de aprendizaje perceptivo. :chatgpt-content-reference{index=\"1\"}\n- **Aprendizaje de pasados verbales en inglés:** McClelland y Rumelhart construyeron un modelo conexionista para estudiar cómo se aprenden formas como *walk → walked* y las irregularidades. Ahí la pregunta ya no es solo perceptiva: es si una red puede aprender aspectos del lenguaje a partir de patrones. :chatgpt-content-reference{index=\"2\"}\n\n**¿Dónde aparece la disputa con Fodor?** Reconocer patrones no parece ser todo lo que hacemos al pensar. También combinamos partes para formar pensamientos nuevos: si entiendo «Ana quiere a Luis», puedo entender «Luis quiere a Ana», aunque la relación se haya invertido. Fodor y Pylyshyn preguntan si una red puede explicar **por qué esas capacidades van juntas**, respetando la estructura de la oración, o si solo aprende muchas asociaciones particulares. Esa es su objeción sobre la *composicionalidad*; es un debate, no una incapacidad de las redes ya demostrada. :chatgpt-content-reference{index=\"3\"}\n\nUna precisión sobre «asentada»: el texto simplifica. En la práctica, entrenar una red no suele terminar en un punto donde **ninguna** entrada pueda cambiar **ningún** peso; normalmente se detiene cuando el rendimiento es suficientemente bueno o deja de mejorar de manera útil."
     }
   ]
 }

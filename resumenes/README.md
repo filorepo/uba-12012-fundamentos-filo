@@ -11,6 +11,7 @@ Skill: `uba-filo-resumen-bib` · CLI: `sk summary` (prompt [`../prompts/SUMMARY_
 
 | Fuente | Resumen |
 | --- | --- |
+| Primer parcial — Turing, Searle, Dennett, Antony y Hofstadter | [Resumen 1er Parcial](resumen_1er_parcial/resumen_1er_parcial.md) |
 | Platón, *Ion* (*Diálogos* I, Gredos) | [platon_i_gredos/platon_ion.md](platon_i_gredos/platon_ion.md) |
 | Turing (1950), *Computing Machinery and Intelligence* | [turing_maquinas/turing_maquinas.md](turing_maquinas/turing_maquinas.md) |
 | SEP — *The Turing Test* (trad. ES, parte 1) | [sep_turing_test_parte1.md](turing_test_stanford_encyclopedia_traduccion_parte1/sep_turing_test_parte1.md) |
