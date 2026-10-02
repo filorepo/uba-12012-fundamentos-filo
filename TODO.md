@@ -2,7 +2,7 @@
 
 ## Items
 
-- [ ] Conseguir la traducción de *Banquete* de Claudia Mársico (Miluno), citada en el cronograma de teóricos. El Drive auditado el 08/09 ofrece Gredos, no esa edición. No sustituir traducciones sin aclaración.
+- [x] Conseguir la traducción de *Banquete* de Claudia Mársico (Miluno), citada en el cronograma de teóricos. El Drive auditado el 08/09 ofrece Gredos, no esa edición. No sustituir traducciones sin aclaración.
 
 - [x] Incorporar Louise Antony, *Thinking* (trad. M. Zeller): [MD](bibliografia/practica/antony_thinking_traduccion.md) · [PDF](bibliografia/practica/antony_thinking_traduccion.pdf). Verificado en Parte 1 del Campus el 08/09/2026; lectura del práctico 07/09, no reemplazar por Blackburn.
 - [x] Ver [explicación simple de máquina de Turing](https://youtu.be/5N10zzmpGRc)

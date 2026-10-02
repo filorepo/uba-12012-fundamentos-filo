@@ -2,6 +2,8 @@
 
 Instrucciones mínimas para agentes que operan en este repositorio.
 
+**Viewer compartido y autores:** para actualizar funciones, estilos, audio, prompts o fichas globales, leer [AGENTS troncal](../uba-filo-base/AGENTS.md#mantenimiento-de-las-funciones-del-viewer) y [mantenimiento vigente](../uba-filo-base/docs/agent-contratos/mantenimiento-viewer.md). Las fichas se agregan/actualizan en `uba-filo-base/carrera/autores/` siguiendo [el procedimiento](../uba-filo-base/carrera/autores/README.md#agregar-o-actualizar-una-ficha), con revisión, respaldo y fuentes; no duplicarlas en libros ni en esta materia. Conservar el comportamiento vigente de audio, búsqueda y UX; los planes de incrementos son antecedentes históricos.
+
 **Enriquecer un artículo o libro MD:** seguir [`../uba-filo-base/docs/agent-contratos/enriquecer-fuente.md`](../uba-filo-base/docs/agent-contratos/enriquecer-fuente.md). «Enriquecer» incluye OCR cotejado, resaltados pertinentes, comentarios Markdown estructurados y desarrollados (resumen en el título, tablas/esquemas e imágenes verificadas cuando ayuden) y conceptos breves anclados a uno–cinco párrafos; guardar en `.meta/` y verificar en el viewer.
 
 **Listas de lectura por parcial:** seguir [contrato de lecturas](../uba-filo-base/docs/agent-contratos/lecturas-parcial.md) y el prompt compartido `uba-filo-base/prompts/READING_LIST_PROMPT.md`. Catálogo en `examenes/<instancia>/lecturas.json`; estados/criticidad personales en `.meta/reading_progress.json`. Preservar rangos, grupos, faltantes y progreso; no inferir aprendizaje ni alcance. Bookmarks: tecla `'`, quitar en HOME/popup sin borrar documentos.
