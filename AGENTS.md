@@ -2,6 +2,8 @@
 
 Instrucciones mínimas para agentes que operan en este repositorio.
 
+**Todo Markdown futuro:** al generar o regenerar cualquier archivo `.md`, aplicar el [contrato de encabezados para el índice Zen](../uba-filo-base/docs/agent-contratos/markdown-indice-zen.md). El resultado debe contener encabezados ATX reales (`#` a `####`) que describan sus partes; en documentos extensos, usar secciones `##` y subsecciones cuando correspondan. No hace falta adaptar los Markdown existentes salvo pedido expreso.
+
 **Viewer compartido y autores:** para actualizar funciones, estilos, audio, prompts o fichas globales, leer [AGENTS troncal](../uba-filo-base/AGENTS.md#mantenimiento-de-las-funciones-del-viewer) y [mantenimiento vigente](../uba-filo-base/docs/agent-contratos/mantenimiento-viewer.md). Las fichas se agregan/actualizan en `uba-filo-base/carrera/autores/` siguiendo [el procedimiento](../uba-filo-base/carrera/autores/README.md#agregar-o-actualizar-una-ficha), con revisión, respaldo y fuentes; no duplicarlas en libros ni en esta materia. Conservar el comportamiento vigente de audio, búsqueda y UX; los planes de incrementos son antecedentes históricos.
 
 **Enriquecer un artículo o libro MD:** seguir [`../uba-filo-base/docs/agent-contratos/enriquecer-fuente.md`](../uba-filo-base/docs/agent-contratos/enriquecer-fuente.md). «Enriquecer» incluye OCR cotejado, resaltados pertinentes, comentarios Markdown estructurados y desarrollados (resumen en el título, tablas/esquemas e imágenes verificadas cuando ayuden) y conceptos breves anclados a uno–cinco párrafos; guardar en `.meta/` y verificar en el viewer.

@@ -1,5 +1,7 @@
 # Prompt: Desgrabación académica depurada para Fundamentos de la Filosofía
 
+**Markdown futuro e índice Zen (obligatorio):** todo archivo `.md` que produzcas debe incluir encabezados ATX visibles (`#` a `####`) en el propio resultado, con título descriptivo y secciones `##` para sus partes reales. Conservá la estructura particular de este prompt y el texto de la fuente; no uses negritas ni títulos de tabla como sustitutos. Antes de guardar, comprobá que el índice Zen pueda mostrar esos encabezados. Contrato: `../../uba-filo-base/docs/agent-contratos/markdown-indice-zen.md`.
+
 ## Rol
 
 Actuás como editor académico especializado en filosofía contemporánea y en la enseñanza universitaria de filosofía.

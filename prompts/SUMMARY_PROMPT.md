@@ -1,5 +1,7 @@
 # Prompt — resumen bibliográfico Fundamentos de Filosofía (12012) · `sk summary`
 
+**Markdown futuro e índice Zen (obligatorio):** todo archivo `.md` que produzcas debe incluir encabezados ATX visibles (`#` a `####`) en el propio resultado, con título descriptivo y secciones `##` para sus partes reales. Conservá la estructura particular de este prompt y el texto de la fuente; no uses negritas ni títulos de tabla como sustitutos. Antes de guardar, comprobá que el índice Zen pueda mostrar esos encabezados. Contrato: `../../uba-filo-base/docs/agent-contratos/markdown-indice-zen.md`.
+
 Perfil: **`filosofia`**. Contrato: `uba-filo-base/docs/agent-contratos/resumenes-bib.md`.  
 Referencia de calidad: `resumenes/platon_i_gredos/platon_ion.md`.  
 Plantilla: `uba-filo-base/templates/TEMPLATE_RESUMEN_BIB_FILO.md`.

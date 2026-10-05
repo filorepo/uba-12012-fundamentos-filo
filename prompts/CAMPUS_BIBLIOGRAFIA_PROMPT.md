@@ -1,5 +1,7 @@
 # Cotejo e incorporación de bibliografía del Campus
 
+**Al crear OCR u otro `.md`:** aplicá `../../uba-filo-base/docs/agent-contratos/markdown-indice-zen.md`: título y encabezados ATX `#` a `####` que reflejen divisiones reales y pueblen el índice Zen, sin alterar el contenido fuente.
+
 Versión: 1 · 08/09/2026
 
 ## Parámetros
