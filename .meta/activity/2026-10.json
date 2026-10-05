@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "event_id": "d512d7b7-fbfa-45bd-9585-7d79796b80d3",
+      "session_id": "0d2d37a0-23ab-4957-9ab1-348278e6c86f",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/platon/platon_i_gredos.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T01:35:39.382Z",
+      "server_timestamp": "2026-10-05T01:35:42.107977+00:00",
+      "payload": {}
+    }
+  ]
+}
