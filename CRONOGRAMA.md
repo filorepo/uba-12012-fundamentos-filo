@@ -78,7 +78,7 @@ Fuente: [administracion/cronograma_practica.pdf](administracion/cronograma_pract
 | 5 | Lun 14/09/2026 | El conexionismo | Destéfano y Wajnerman Paz (Skidelsky cap. 4) |
 | 6 | Lun 21/09/2026 | Conciencia, autorreferencia y sistemas simbólicos: significado, isomorfismo parcial y traducción | Hofstadter, GEB cap. XII · [apunte](cursada/practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.md) · [desgrabado](cursada/practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.txt) · [audio](cursada/practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.m4a) · [notas](cursada/practico/2026-09-21/notas.md) |
 | 7 | Lun 28/09/2026 | Primer parcial | — |
-| 8 | Lun 05/10/2026 | Modelos normativos de la adicción | Puga González (2013) |
+| 8 | Lun 05/10/2026 | Modelos normativos de la adicción | Puga González (2013) · [grabación en video (3 partes)](cursada/practico/2026-10-05/notas.md) · material obligatorio provisto: [Zeller, *La importancia de llamar a las drogas por su nombre* (PDF)](bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.pdf) · [MD](bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md) |
 | — | Lun 12/10/2026 | Feriado | — |
 | 9 | Lun 19/10/2026 | Crítica al paradigma médico y la agencia | Szasz + Pickard |
 | 10 | Lun 26/10/2026 | Nombrar las drogas | Zeller (2024) |
