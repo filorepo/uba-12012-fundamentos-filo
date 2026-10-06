@@ -108,6 +108,66 @@
         "start": 1791258487.02,
         "end": 1791258497.727
       }
+    },
+    {
+      "event_id": "ddfd94c5-78b8-40ed-a880-affe9beca416",
+      "session_id": "488f3d26-7758-4bd4-9cb0-530ae54dcc52",
+      "repo": "12012",
+      "path": "bibliografia/teorico/unidad_1/derrida_la_diseminacion_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-06T03:59:58.284Z",
+      "server_timestamp": "2026-10-06T04:00:13.281080+00:00",
+      "payload": {
+        "start": 1791259189.637,
+        "end": 1791259198.273
+      }
+    },
+    {
+      "event_id": "96127562-2159-44e3-84ae-a270b5cf51a8",
+      "session_id": "488f3d26-7758-4bd4-9cb0-530ae54dcc52",
+      "repo": "12012",
+      "path": "bibliografia/teorico/unidad_1/derrida_la_diseminacion_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-06T04:00:13.274Z",
+      "server_timestamp": "2026-10-06T04:00:13.281447+00:00",
+      "payload": {
+        "start": 1791259198.273,
+        "end": 1791259213.274
+      }
+    },
+    {
+      "event_id": "18209fe9-4b54-41f7-a9d1-93e4c70c8604",
+      "session_id": "488f3d26-7758-4bd4-9cb0-530ae54dcc52",
+      "repo": "12012",
+      "path": "bibliografia/teorico/unidad_1/derrida_la_diseminacion_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-06T04:01:30.142Z",
+      "server_timestamp": "2026-10-06T04:01:33.211555+00:00",
+      "payload": {
+        "start": 1791259290.072,
+        "end": 1791259290.142
+      }
+    },
+    {
+      "event_id": "e53f6b51-13e8-4430-be30-14225aa8138e",
+      "session_id": "488f3d26-7758-4bd4-9cb0-530ae54dcc52",
+      "repo": "12012",
+      "path": "bibliografia/teorico/unidad_1/derrida_la_diseminacion_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-06T04:01:33.201Z",
+      "server_timestamp": "2026-10-06T04:01:33.212747+00:00",
+      "payload": {
+        "start": 1791259290.142,
+        "end": 1791259293.201
+      }
     }
   ]
 }
