@@ -12,6 +12,33 @@
       "client_timestamp": "2026-10-05T01:35:39.382Z",
       "server_timestamp": "2026-10-05T01:35:42.107977+00:00",
       "payload": {}
+    },
+    {
+      "event_id": "fccf3031-7035-4c30-998c-2ff7f9375b12",
+      "session_id": "488f3d26-7758-4bd4-9cb0-530ae54dcc52",
+      "repo": "12012",
+      "path": "bibliografia/teorico/unidad_1/derrida_la_diseminacion_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-06T03:36:04.127Z",
+      "server_timestamp": "2026-10-06T03:36:13.228011+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "6e04ecc6-2ca6-4b2b-acac-663fa178632a",
+      "session_id": "488f3d26-7758-4bd4-9cb0-530ae54dcc52",
+      "repo": "12012",
+      "path": "bibliografia/teorico/unidad_1/derrida_la_diseminacion_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-06T03:36:13.225Z",
+      "server_timestamp": "2026-10-06T03:36:13.228197+00:00",
+      "payload": {
+        "start": 1791257764.078,
+        "end": 1791257773.225
+      }
     }
   ]
 }
