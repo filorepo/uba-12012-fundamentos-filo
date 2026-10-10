@@ -168,6 +168,48 @@
         "start": 1791259290.142,
         "end": 1791259293.201
       }
+    },
+    {
+      "event_id": "54296c63-76c3-48ab-ac39-0c21b39b219a",
+      "session_id": "b24863d3-7a26-49df-ba67-90752f942333",
+      "repo": "12012",
+      "path": "bibliografia/teorico/unidad_1/deleuze_guattari_que_es_la_filosofia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-09T00:13:17.240Z",
+      "server_timestamp": "2026-10-09T00:13:18.923388+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "d9f3e984-0e3b-451f-8f3c-c758ee88aa52",
+      "session_id": "b24863d3-7a26-49df-ba67-90752f942333",
+      "repo": "12012",
+      "path": "bibliografia/teorico/unidad_1/deleuze_guattari_que_es_la_filosofia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-09T00:13:18.917Z",
+      "server_timestamp": "2026-10-09T00:13:18.923565+00:00",
+      "payload": {
+        "start": 1791504797.24,
+        "end": 1791504798.917
+      }
+    },
+    {
+      "event_id": "1d389547-4d3b-4d78-a3aa-c4cdf32614b0",
+      "session_id": "b24863d3-7a26-49df-ba67-90752f942333",
+      "repo": "12012",
+      "path": "bibliografia/teorico/unidad_1/deleuze_guattari_que_es_la_filosofia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-09T00:13:20.554Z",
+      "server_timestamp": "2026-10-09T00:13:20.582853+00:00",
+      "payload": {
+        "start": 1791504798.917,
+        "end": 1791504800.554
+      }
     }
   ]
 }

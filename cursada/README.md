@@ -4,6 +4,7 @@
 
 | Fecha | Tipo | Contenido | Notas |
 | --- | --- | --- | --- |
+| 2026-10-07 | teorico | [apunte](teorico/2026-10-07/teorico_hegel_reconocimiento_amo_siervo.md) · [desgrabado](teorico/2026-10-07/teorico_hegel_reconocimiento_amo_siervo.txt) · [audio](teorico/2026-10-07/teorico_hegel_reconocimiento_amo_siervo.m4a) | [notas.md](teorico/2026-10-07/notas.md) |
 | 2026-10-05 | practico | [video · parte 1](practico/2026-10-05/practico_modelos_normativos_adiccion_parte1.mp4) · [video · parte 2](practico/2026-10-05/practico_modelos_normativos_adiccion_parte2.mp4) · [video · parte 3](practico/2026-10-05/practico_modelos_normativos_adiccion_parte3.mp4) · [PDF obligatorio](../bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.pdf) · [MD](../bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md) | [notas.md](practico/2026-10-05/notas.md) |
 | 2026-09-23 | teorico | [apunte](teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.md) · [desgrabado](teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.txt) · [audio](teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.m4a) | [notas.md](teorico/2026-09-23/notas.md) |
 | 2026-09-21 | practico | [apunte](practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.md) · [desgrabado](practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.txt) · [audio](practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.m4a) | [notas.md](practico/2026-09-21/notas.md) |
@@ -23,6 +24,7 @@
 
 | Fecha | Contenido | Notas |
 | --- | --- | --- |
+| 2026-10-07 | [apunte](teorico/2026-10-07/teorico_hegel_reconocimiento_amo_siervo.md) · [desgrabado](teorico/2026-10-07/teorico_hegel_reconocimiento_amo_siervo.txt) · [audio](teorico/2026-10-07/teorico_hegel_reconocimiento_amo_siervo.m4a) | [notas.md](teorico/2026-10-07/notas.md) |
 | 2026-09-23 | [apunte](teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.md) · [desgrabado](teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.txt) · [audio](teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.m4a) | [notas.md](teorico/2026-09-23/notas.md) |
 | 2026-09-16 | [apunte](teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.md) · [desgrabado](teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.txt) · [audio](teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.m4a) · [lecture](teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.mp4) · [subtítulos](teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.vtt) | [notas.md](teorico/2026-09-16/notas.md) |
 | 2026-09-09 | [apunte](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.md) · [lecture](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.mp4) · [desgrabado](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.txt) · [audio](teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.m4a) | [notas.md](teorico/2026-09-09/notas.md) |
