@@ -10,6 +10,8 @@ Instrucciones mínimas para agentes que operan en este repositorio.
 
 **Listas de lectura por parcial:** seguir [contrato de lecturas](../uba-filo-base/docs/agent-contratos/lecturas-parcial.md) y el prompt compartido `uba-filo-base/prompts/READING_LIST_PROMPT.md`. Catálogo en `examenes/<instancia>/lecturas.json`; estados/criticidad personales en `.meta/reading_progress.json`. Preservar rangos, grupos, faltantes y progreso; no inferir aprendizaje ni alcance. Bookmarks: tecla `'`, quitar en HOME/popup sin borrar documentos.
 
+- **Formato visible de fechas:** toda columna Markdown de fecha —encabezada `Fecha`, `Fecha ...`, `Inicio` o equivalente— usa exclusivamente `DDD DD/MM/AA` en español (por ejemplo, `Jue 08/10/26`), sin horarios anexos; los rangos llevan el día de la semana en ambos extremos. Excepciones técnicas: `cursada/README.md` y `examenes/fechas.md` conservan ISO `YYYY-MM-DD` porque el viewer los parsea.
+
 ## Qué es este repo
 
 Repositorio personal de cursada de **Fundamentos de Filosofía** (FI UBA, código 12012, cátedra Lucero). Espacio de trabajo del estudiante; no reemplaza el campus ni el programa oficial.

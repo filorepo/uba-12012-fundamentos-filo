@@ -210,6 +210,48 @@
         "start": 1791504798.917,
         "end": 1791504800.554
       }
+    },
+    {
+      "event_id": "f6913a75-ebf4-414a-a79b-b0646d25dbfc",
+      "session_id": "076cf160-ff70-4ca5-aa0e-46581948ba14",
+      "repo": "12012",
+      "path": "administracion/auditorias/2026-09-23-clase-teorico.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-13T01:48:42.622Z",
+      "server_timestamp": "2026-10-13T01:48:48.165679+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "2cba04ff-d79e-41f7-8a1c-4402f5813710",
+      "session_id": "076cf160-ff70-4ca5-aa0e-46581948ba14",
+      "repo": "12012",
+      "path": "administracion/auditorias/2026-09-23-clase-teorico.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-13T01:48:46.819Z",
+      "server_timestamp": "2026-10-13T01:48:48.166796+00:00",
+      "payload": {
+        "start": 1791856122.622,
+        "end": 1791856126.819
+      }
+    },
+    {
+      "event_id": "73a038ff-b2f3-4c37-a766-bad5fdfa2f48",
+      "session_id": "076cf160-ff70-4ca5-aa0e-46581948ba14",
+      "repo": "12012",
+      "path": "administracion/auditorias/2026-09-23-clase-teorico.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-13T01:48:48.153Z",
+      "server_timestamp": "2026-10-13T01:48:48.167078+00:00",
+      "payload": {
+        "start": 1791856126.819,
+        "end": 1791856128.153
+      }
     }
   ]
 }
