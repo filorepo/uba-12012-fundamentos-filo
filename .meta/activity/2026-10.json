@@ -252,6 +252,255 @@
         "start": 1791856126.819,
         "end": 1791856128.153
       }
+    },
+    {
+      "event_id": "c0cf0a97-1598-4d53-a7eb-5a8142b0652a",
+      "session_id": "817847cd-1b5e-44c3-880e-fb43d758648a",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-14T02:29:38.569Z",
+      "server_timestamp": "2026-10-14T02:29:41.578199+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "0e5237f8-a4d3-4d2c-aeeb-a65f5440a697",
+      "session_id": "817847cd-1b5e-44c3-880e-fb43d758648a",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-14T02:30:03.721Z",
+      "server_timestamp": "2026-10-14T02:30:04.231745+00:00",
+      "payload": {
+        "start": 1791945003.718,
+        "end": 1791945003.721
+      }
+    },
+    {
+      "event_id": "a4d065ab-f81b-4a2f-9302-17a08d5efdd0",
+      "session_id": "817847cd-1b5e-44c3-880e-fb43d758648a",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-14T02:30:04.229Z",
+      "server_timestamp": "2026-10-14T02:30:04.232003+00:00",
+      "payload": {
+        "start": 1791945003.721,
+        "end": 1791945004.229
+      }
+    },
+    {
+      "event_id": "3eb39974-4636-4cd5-a5e1-a0d327cd79bb",
+      "session_id": "a269481e-8789-4b5b-b00e-76066ab8f753",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-14T02:30:04.605Z",
+      "server_timestamp": "2026-10-14T02:30:07.277624+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "9de865e9-50a7-446d-b919-e028363fe572",
+      "session_id": "a269481e-8789-4b5b-b00e-76066ab8f753",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-14T02:30:07.231Z",
+      "server_timestamp": "2026-10-14T02:30:07.277778+00:00",
+      "payload": {
+        "start": 1791945004.576,
+        "end": 1791945007.231
+      }
+    },
+    {
+      "event_id": "e0da2210-8814-49fd-8f43-1450b752bf28",
+      "session_id": "778a5e88-1912-49f8-8d9d-a0e6e38e5904",
+      "repo": "12012",
+      "path": "bibliografia/teorico/unidad_2/hegel_fenomenologia_del_espiritu.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-14T02:34:13.706Z",
+      "server_timestamp": "2026-10-14T02:34:18.069090+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "205e4c72-e0ef-49fa-a8db-2e61a4efb316",
+      "session_id": "778a5e88-1912-49f8-8d9d-a0e6e38e5904",
+      "repo": "12012",
+      "path": "bibliografia/teorico/unidad_2/hegel_fenomenologia_del_espiritu.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-14T02:34:18.050Z",
+      "server_timestamp": "2026-10-14T02:34:18.069482+00:00",
+      "payload": {
+        "start": 1791945253.498,
+        "end": 1791945258.05
+      }
+    },
+    {
+      "event_id": "c157a090-f734-49fc-a285-69c902a81690",
+      "session_id": "778a5e88-1912-49f8-8d9d-a0e6e38e5904",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-14T02:34:21.542Z",
+      "server_timestamp": "2026-10-14T02:34:25.713141+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "00e70015-990e-4f5a-8589-3ff214f42a41",
+      "session_id": "778a5e88-1912-49f8-8d9d-a0e6e38e5904",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-14T02:34:21.663Z",
+      "server_timestamp": "2026-10-14T02:34:25.713530+00:00",
+      "payload": {
+        "start": 1791945261.542,
+        "end": 1791945261.663
+      }
+    },
+    {
+      "event_id": "7e0e0aa5-6e34-4efc-9d64-1de13aecbaf7",
+      "session_id": "778a5e88-1912-49f8-8d9d-a0e6e38e5904",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-14T02:34:25.698Z",
+      "server_timestamp": "2026-10-14T02:34:25.713881+00:00",
+      "payload": {
+        "start": 1791945261.663,
+        "end": 1791945265.698
+      }
+    },
+    {
+      "event_id": "f2d24edb-edbd-4159-afcc-965da19f2f88",
+      "session_id": "778a5e88-1912-49f8-8d9d-a0e6e38e5904",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-14T02:34:29.054Z",
+      "server_timestamp": "2026-10-14T02:34:36.411354+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "0b98ebc1-ed55-4afb-bd5c-58a434aba4bc",
+      "session_id": "778a5e88-1912-49f8-8d9d-a0e6e38e5904",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-14T02:34:36.408Z",
+      "server_timestamp": "2026-10-14T02:34:36.411537+00:00",
+      "payload": {
+        "start": 1791945269.054,
+        "end": 1791945276.408
+      }
+    },
+    {
+      "event_id": "85474915-9cf2-4bee-af96-27c81d47eb2c",
+      "session_id": "778a5e88-1912-49f8-8d9d-a0e6e38e5904",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-14T02:34:51.147Z",
+      "server_timestamp": "2026-10-14T02:34:51.161429+00:00",
+      "payload": {
+        "start": 1791945276.408,
+        "end": 1791945291.147
+      }
+    },
+    {
+      "event_id": "913c13da-483e-45e6-81c5-3ac7a0f73ebf",
+      "session_id": "778a5e88-1912-49f8-8d9d-a0e6e38e5904",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-14T02:34:52.840Z",
+      "server_timestamp": "2026-10-14T02:35:00.686933+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e08f13da-7ffe-413e-aac1-d89d2da4320e",
+      "session_id": "778a5e88-1912-49f8-8d9d-a0e6e38e5904",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-14T02:36:43.576Z",
+      "server_timestamp": "2026-10-14T02:36:43.626990+00:00",
+      "payload": {
+        "start": 1791945396.422,
+        "end": 1791945403.576
+      }
+    },
+    {
+      "event_id": "74c9c471-51f5-43bf-9cb1-6b7be5d7de66",
+      "session_id": "50f37d7e-061d-406a-9772-65f5cf9ec437",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-14T03:16:09.964Z",
+      "server_timestamp": "2026-10-14T03:16:24.689514+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "40ab0f32-72f4-4e15-9912-d37991a2191f",
+      "session_id": "50f37d7e-061d-406a-9772-65f5cf9ec437",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-14T03:16:10.390Z",
+      "server_timestamp": "2026-10-14T03:16:24.689818+00:00",
+      "payload": {
+        "start": 1791947769.912,
+        "end": 1791947770.39
+      }
+    },
+    {
+      "event_id": "0d0adafd-4657-42ac-a111-b163ae33d1d5",
+      "session_id": "50f37d7e-061d-406a-9772-65f5cf9ec437",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-14T03:16:24.675Z",
+      "server_timestamp": "2026-10-14T03:16:24.690230+00:00",
+      "payload": {
+        "start": 1791947770.39,
+        "end": 1791947784.675
+      }
     }
   ]
 }
