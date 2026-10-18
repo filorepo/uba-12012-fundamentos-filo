@@ -501,6 +501,186 @@
         "start": 1791947770.39,
         "end": 1791947784.675
       }
+    },
+    {
+      "event_id": "2d591aec-e226-46ff-94ed-88b3c983405b",
+      "session_id": "9e6be99b-8ca8-4181-aade-ed8b28b659ef",
+      "repo": "12012",
+      "path": "cursada/teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-16T13:15:40.549Z",
+      "server_timestamp": "2026-10-16T13:15:44.253153+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "61d8e5c7-3d62-43e5-8031-091f3c792719",
+      "session_id": "9e6be99b-8ca8-4181-aade-ed8b28b659ef",
+      "repo": "12012",
+      "path": "cursada/teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-16T13:15:44.213Z",
+      "server_timestamp": "2026-10-16T13:15:44.253453+00:00",
+      "payload": {
+        "start": 1792156540.549,
+        "end": 1792156544.213
+      }
+    },
+    {
+      "event_id": "b3a3ef6f-6fd9-4709-b870-8d45f9106c31",
+      "session_id": "9e6be99b-8ca8-4181-aade-ed8b28b659ef",
+      "repo": "12012",
+      "path": "cursada/practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-16T13:15:48.815Z",
+      "server_timestamp": "2026-10-16T13:15:52.521780+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "661ecc63-08c3-45e0-b9aa-4adb9d5e093a",
+      "session_id": "9e6be99b-8ca8-4181-aade-ed8b28b659ef",
+      "repo": "12012",
+      "path": "cursada/practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-16T13:15:52.483Z",
+      "server_timestamp": "2026-10-16T13:15:52.522206+00:00",
+      "payload": {
+        "start": 1792156548.815,
+        "end": 1792156552.483
+      }
+    },
+    {
+      "event_id": "292179f6-6eda-4c85-9077-2dc81527fd6e",
+      "session_id": "9e6be99b-8ca8-4181-aade-ed8b28b659ef",
+      "repo": "12012",
+      "path": "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-16T13:16:02.867Z",
+      "server_timestamp": "2026-10-16T13:16:05.546031+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "63beda2d-d58a-4f80-b363-076876fcdaaf",
+      "session_id": "9e6be99b-8ca8-4181-aade-ed8b28b659ef",
+      "repo": "12012",
+      "path": "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-16T13:16:05.512Z",
+      "server_timestamp": "2026-10-16T13:16:05.546148+00:00",
+      "payload": {
+        "start": 1792156562.867,
+        "end": 1792156565.512
+      }
+    },
+    {
+      "event_id": "5f81bede-67bc-4000-a168-5eff4b06b2c9",
+      "session_id": "9e6be99b-8ca8-4181-aade-ed8b28b659ef",
+      "repo": "12012",
+      "path": "cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-16T13:16:14.388Z",
+      "server_timestamp": "2026-10-16T13:16:14.894119+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "65911420-7147-4923-86a9-ee75215a9aec",
+      "session_id": "9e6be99b-8ca8-4181-aade-ed8b28b659ef",
+      "repo": "12012",
+      "path": "cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-16T13:16:14.892Z",
+      "server_timestamp": "2026-10-16T13:16:14.894498+00:00",
+      "payload": {
+        "start": 1792156574.388,
+        "end": 1792156574.892
+      }
+    },
+    {
+      "event_id": "f6c0b32d-4a97-493e-92c1-d468b5dd08a6",
+      "session_id": "9e6be99b-8ca8-4181-aade-ed8b28b659ef",
+      "repo": "12012",
+      "path": "cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-16T13:16:29.892Z",
+      "server_timestamp": "2026-10-16T13:16:37.598852+00:00",
+      "payload": {
+        "start": 1792156574.892,
+        "end": 1792156589.892
+      }
+    },
+    {
+      "event_id": "93d3e4fd-0ee3-4254-8b16-8a8e0b1e48a7",
+      "session_id": "9e6be99b-8ca8-4181-aade-ed8b28b659ef",
+      "repo": "12012",
+      "path": "cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-16T13:16:37.583Z",
+      "server_timestamp": "2026-10-16T13:16:37.617689+00:00",
+      "payload": {
+        "start": 1792156589.892,
+        "end": 1792156597.583
+      }
+    },
+    {
+      "event_id": "ce1c1291-4fd2-44d2-b0f4-fd9d6b5613c3",
+      "session_id": "e3f48ec4-d214-4a9e-9ca4-a406819a3913",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-18T14:45:56.581Z",
+      "server_timestamp": "2026-10-18T14:46:00.838898+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "158f0a6a-7e77-4e19-b538-d912575f1dde",
+      "session_id": "e3f48ec4-d214-4a9e-9ca4-a406819a3913",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-18T14:46:00.261Z",
+      "server_timestamp": "2026-10-18T14:46:00.839175+00:00",
+      "payload": {
+        "start": 1792334756.459,
+        "end": 1792334760.261
+      }
+    },
+    {
+      "event_id": "b5fe8f05-f19d-4bd1-ba5f-dfd8581fbd93",
+      "session_id": "e3f48ec4-d214-4a9e-9ca4-a406819a3913",
+      "repo": "12012",
+      "path": "bibliografia/teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-18T14:46:00.771Z",
+      "server_timestamp": "2026-10-18T14:46:00.839358+00:00",
+      "payload": {
+        "start": 1792334760.261,
+        "end": 1792334760.771
+      }
     }
   ]
 }
