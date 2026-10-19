@@ -565,6 +565,21 @@
       "path": "bibliografia/teorico/unidad_1/derrida_la_diseminacion_campus.md",
       "full": true,
       "ranges": []
+    },
+    {
+      "id": "clase-20261005-zeller-secundaria",
+      "tag_id": "secundaria",
+      "path": "cursada/practico/2026-10-05/practico_zeller_lenguaje_drogas_y_prohibicionismo.md",
+      "full": true,
+      "ranges": []
+    },
+    {
+      "id": "clase-20261005-zeller-segundo_parcial",
+      "tag_id": "segundo_parcial",
+      "path": "cursada/practico/2026-10-05/practico_zeller_lenguaje_drogas_y_prohibicionismo.md",
+      "full": true,
+      "ranges": [],
+      "title": "APUNTE: 05/10/2026 - Zeller: lenguaje, drogas y prohibicionismo"
     }
   ]
 }

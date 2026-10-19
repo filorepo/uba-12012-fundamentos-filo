@@ -106,36 +106,100 @@
       "priority": "Sin marcar"
     },
     "bibliografia/teorico/externos/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.md": {
-      "state": "Por leer",
+      "state": "Omitido",
       "priority": "★"
     },
     "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md": {
-      "state": "Por leer",
+      "state": "Aprendido",
       "priority": "★★★"
     },
     "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md": {
-      "state": "Por leer",
+      "state": "Omitido",
       "priority": "★★★"
     },
     "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md": {
-      "state": "Por leer",
+      "state": "Aprendido",
       "priority": "★★★"
     },
     "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md": {
-      "state": "Por leer",
+      "state": "Omitido",
       "priority": "★★"
     },
     "bibliografia/teorico/externos/susan_buck_morss/hegel_y_haiti_la_dialectica_amo_esclavo_una_interpretacion_revolucionaria.md": {
-      "state": "Por leer",
+      "state": "Omitido",
       "priority": "★"
     },
     "bibliografia/teorico/externos/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.md": {
-      "state": "Por leer",
+      "state": "Omitido",
       "priority": "★"
     },
     "bibliografia/teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md": {
-      "state": "Por leer",
+      "state": "Omitido",
       "priority": "★"
+    },
+    "bibliografia/practica/preciado_la_era_farmacopornografica.md": {
+      "state": "Omitido",
+      "priority": "★"
+    },
+    "bibliografia/practica/macnamara_soy_consumidor_de_heroina.md": {
+      "state": "Omitido",
+      "priority": "★"
+    },
+    "bibliografia/practica/herrera_ramos_droga_cultura_y_farmacolonialidad.md": {
+      "state": "Omitido",
+      "priority": "★★"
+    },
+    "bibliografia/practica/carneiro_la_fabricacion_del_vicio.md": {
+      "state": "Omitido",
+      "priority": "★★"
+    },
+    "bibliografia/practica/sedgwick_epidemias_de_la_voluntad.md": {
+      "state": "Omitido",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap04.md": {
+      "state": "Omitido",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap03.md": {
+      "state": "Omitido",
+      "priority": "★★"
+    },
+    "bibliografia/teorico/campus/blanchot_la_comunidad_inconfesable.md": {
+      "state": "Omitido",
+      "priority": "★★"
+    },
+    "cursada/practico/2026-10-05/practico_zeller_lenguaje_drogas_y_prohibicionismo.md": {
+      "state": "Aprendido",
+      "priority": "★★★"
+    },
+    "bibliografia/practica/pickard_la_adiccion_y_el_yo.md": {
+      "state": "Omitido",
+      "priority": "Sin marcar"
     }
+  },
+  "orders": {
+    "segundo_parcial": [
+      "bibliografia/teorico/unidad_2/hegel_fenomenologia_del_espiritu.md",
+      "bibliografia/teorico/externos/donna_j_haraway/testigo_modesto_segundo_milenio_hombrehembra_conoce_oncoraton_feminismo_y_tecnociencia.md",
+      "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md",
+      "cursada/practico/2026-10-05/practico_zeller_lenguaje_drogas_y_prohibicionismo.md",
+      "bibliografia/teorico/externos/donna_j_haraway/seguir_con_el_problema_generar_parentesco_en_el_chthuluceno.md",
+      "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "bibliografia/practica/preciado_la_era_farmacopornografica.md",
+      "bibliografia/practica/macnamara_soy_consumidor_de_heroina.md",
+      "bibliografia/practica/herrera_ramos_droga_cultura_y_farmacolonialidad.md",
+      "bibliografia/practica/carneiro_la_fabricacion_del_vicio.md",
+      "bibliografia/practica/sedgwick_epidemias_de_la_voluntad.md",
+      "bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap04.md",
+      "bibliografia/teorico/campus/valls_plana_del_yo_al_nosotros_cap03.md",
+      "bibliografia/teorico/campus/blanchot_la_comunidad_inconfesable.md",
+      "bibliografia/teorico/externos/georges_bataille/la_felicidad_el_erotismo_y_la_literatura_ensayos_1944_1961.md",
+      "bibliografia/teorico/externos/susan_buck_morss/hegel_y_haiti_la_dialectica_amo_esclavo_una_interpretacion_revolucionaria.md",
+      "bibliografia/teorico/externos/grada_kilomba/memorias_de_la_plantacion_episodios_de_racismo_cotidiano.md"
+    ]
   }
 }

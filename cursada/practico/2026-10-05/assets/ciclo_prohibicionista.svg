@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="860" viewBox="0 0 760 860" role="img" aria-labelledby="title desc">
+<title id="title">Circuito de significado y efectos sociales del prohibicionismo</title>
+<desc id="desc">Cinco pasos verticales conectan el uso social de droga con connotaciones, estereotipos, respuestas y efectos sociales. Una flecha lateral vuelve desde los efectos al uso inicial de la palabra.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#69538c" stroke-width="2"/></marker></defs>
+<rect width="760" height="860" rx="24" fill="#fbf9ff"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="44" fill="#251c36" font-size="25" font-weight="700">Cómo se reproduce la categoría social</text>
+<text x="32" y="77" fill="#514665" font-size="18">Un circuito de significado, juicios y prácticas</text>
+
+<rect x="120" y="111" width="584" height="96" rx="16" fill="#e9e0f5" stroke="#8065a8" stroke-width="2"/>
+<text x="146" y="148" fill="#322347" font-size="22" font-weight="700">1 · Se dice «droga»</text>
+<text x="146" y="181" fill="#322347" font-size="19">en el sentido social cotidiano</text>
+<path d="M412 209 V233" fill="none" stroke="#69538c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="120" y="241" width="584" height="96" rx="16" fill="#fbe7d2" stroke="#c2813f" stroke-width="2"/>
+<text x="146" y="278" fill="#693c16" font-size="22" font-weight="700">2 · Se activan connotaciones</text>
+<text x="146" y="311" fill="#693c16" font-size="19">ilegal · dañina · adictiva · inmoral</text>
+<path d="M412 339 V363" fill="none" stroke="#69538c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="120" y="371" width="584" height="96" rx="16" fill="#f4dfe5" stroke="#ad5e75" stroke-width="2"/>
+<text x="146" y="408" fill="#612a3b" font-size="22" font-weight="700">3 · Se infieren estereotipos</text>
+<text x="146" y="441" fill="#612a3b" font-size="19">peligro · delito · vicio · enfermedad</text>
+<path d="M412 469 V493" fill="none" stroke="#69538c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="120" y="501" width="584" height="96" rx="16" fill="#dcedec" stroke="#4a8984" stroke-width="2"/>
+<text x="146" y="538" fill="#21534f" font-size="22" font-weight="700">4 · Se legitiman respuestas</text>
+<text x="146" y="571" fill="#21534f" font-size="19">prohibición · castigo · estigma</text>
+<path d="M412 599 V623" fill="none" stroke="#69538c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="120" y="631" width="584" height="96" rx="16" fill="#e8e9f7" stroke="#737bb2" stroke-width="2"/>
+<text x="146" y="668" fill="#353c70" font-size="22" font-weight="700">5 · Se producen efectos</text>
+<text x="146" y="701" fill="#353c70" font-size="19">mercado clandestino · exclusión</text>
+<path d="M118 679 H58 Q42 679 42 663 V175 Q42 159 58 159 H110" fill="none" stroke="#69538c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="76" y="470" transform="rotate(-90 76 470)" text-anchor="middle" fill="#69538c" font-size="17">refuerza la asociación inicial</text>
+<g fill="#514665" font-size="18">
+<text x="32" y="782">Circuito de retroalimentación propuesto en la exposición.</text>
+<text x="32" y="812">No es una ley causal sobre toda persona o sustancia.</text>
+</g></g></svg>

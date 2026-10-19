@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="760" viewBox="0 0 760 760" role="img" aria-labelledby="title desc">
+<title id="title">Tres sentidos de droga según la clase</title>
+<desc id="desc">Tres categorías anidadas: Droga T incluye las sustancias psicoactivas; dentro de estas, Droga S corresponde al sentido social. Los ejemplos aparecen en espacios separados de cada definición.</desc>
+<rect width="760" height="760" rx="24" fill="#f7f5fc"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="44" fill="#231b35" font-size="25" font-weight="700">Tres criterios, una palabra cotidiana</text>
+<rect x="32" y="76" width="696" height="552" rx="20" fill="#e8e1f5" stroke="#7a62a5" stroke-width="2"/>
+<g fill="#382b52">
+<text x="56" y="116" font-size="23" font-weight="700">DROGA T · sentido técnico</text>
+<text x="56" y="149" font-size="19">Sustancia química con efecto corporal inmediato,</text>
+<text x="56" y="177" font-size="19">no alimentaria.</text>
+</g>
+<rect x="56" y="207" width="648" height="395" rx="18" fill="#d9eff0" stroke="#43898d" stroke-width="2"/>
+<g fill="#174f52">
+<text x="80" y="247" font-size="23" font-weight="700">SPA · sustancia psicoactiva</text>
+<text x="80" y="280" font-size="19">Actúa sobre el sistema nervioso central</text>
+<text x="80" y="308" font-size="19">y las funciones mentales.</text>
+<text x="80" y="350" font-size="18">SPA legales: alcohol, tabaco, cafeína.</text>
+<text x="80" y="378" font-size="18">SPA ilegalizadas: cannabis, cocaína, LSD.</text>
+</g>
+<rect x="80" y="406" width="600" height="172" rx="16" fill="#f9e5ce" stroke="#bc7531" stroke-width="2"/>
+<g fill="#703c13">
+<text x="104" y="446" font-size="23" font-weight="700">DROGA S · sentido social</text>
+<text x="104" y="480" font-size="19">SPA cuya tenencia o comercialización</text>
+<text x="104" y="508" font-size="19">se penaliza.</text>
+<text x="104" y="550" font-size="18">La frontera depende de convenciones y leyes.</text>
+</g>
+<g fill="#514665" font-size="18">
+<text x="32" y="662">Pertenecer a Droga S no se deduce</text>
+<text x="32" y="690">de una propiedad química compartida</text>
+<text x="32" y="718">por todas las sustancias de esa categoría.</text>
+</g></g></svg>
