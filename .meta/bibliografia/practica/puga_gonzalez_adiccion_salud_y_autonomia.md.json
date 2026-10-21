@@ -558,6 +558,29 @@
       "suffix": "\nPor razones de justicia, debería efectu",
       "created": "2026-10-19T13:49:29.587Z",
       "updated": "2026-10-19T13:49:29.587Z"
+    },
+    {
+      "id": "9ff98dd0-2d09-4612-acf7-67911725fef8",
+      "type": "comment",
+      "quote": "que el consumo de narcóticos está basado en un error material (Bennett, citado por Husak, 2000)",
+      "prefix": "o Espino, citado por Escohotado, 2005), ",
+      "suffix": ", y que su uso es inmoral (Wilson, 1990)",
+      "group_id": "6d6a55c0-c56b-4280-8f3a-6e26039d9865",
+      "title": "Respuesta del chat",
+      "tags": [
+        "chat"
+      ],
+      "order": 0,
+      "pinned": false,
+      "comment": "El argumento de que el consumo de narcóticos está basado en un error material sostiene que quienes consumen drogas recreativas creen erróneamente que estas sustancias les proporcionarán beneficios o placer sin efectos negativos significativos, cuando en realidad están mal informados o subestiman los riesgos y daños posibles. Es decir, el consumidor se equivoca respecto a la realidad del consumo, basando su preferencia en una falsa creencia sobre las consecuencias.",
+      "created": "2026-10-19T15:53:57.996Z",
+      "updated": "2026-10-19T15:53:57.996Z",
+      "provenance": {
+        "kind": "ai",
+        "source": "chat"
+      },
+      "concept_map": null,
+      "media": []
     }
   ]
 }

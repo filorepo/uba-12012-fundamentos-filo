@@ -80,7 +80,7 @@ Fuente: [administracion/cronograma_practica.pdf](administracion/cronograma_pract
 | 7 | Lun 28/09/26 | Primer parcial | — |
 | 8 | Lun 05/10/26 | Modelos normativos de la adicción · [apunte de clase](cursada/practico/2026-10-05/practico_zeller_lenguaje_drogas_y_prohibicionismo.md) | Puga González (2013) · [grabación en video (3 partes)](cursada/practico/2026-10-05/notas.md) · material obligatorio provisto: [Zeller, *La importancia de llamar a las drogas por su nombre* (PDF)](bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.pdf) · [MD](bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md) |
 | — | Lun 12/10/26 | Feriado | — |
-| 9 | Lun 19/10/26 | Crítica al paradigma médico y la agencia | Szasz + Pickard |
+| 9 | Lun 19/10/26 | [Crítica al paradigma médico y la agencia](cursada/practico/2026-10-19/practico_critica_paradigma_medico_agencia.md) | Szasz + Pickard |
 | 10 | Lun 26/10/26 | Nombrar las drogas | Zeller (2024) |
 | 11 | Lun 02/11/26 | Subjetividad en el régimen farmacológico | Escohotado + Preciado |
 | 12 | Lun 09/11/26 | Segundo parcial | — |

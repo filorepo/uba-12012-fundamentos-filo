@@ -8814,6 +8814,3541 @@
       "payload": {
         "state": "Aprendido"
       }
+    },
+    {
+      "event_id": "d8f54f7f-589b-4d81-9fc7-60c3fff28173",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-10-19T15:26:15.186Z",
+      "server_timestamp": "2026-10-19T15:26:20.022658+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "b78b8e36-e313-47db-a7a9-c499d9fe4571",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T15:26:20.039Z",
+      "server_timestamp": "2026-10-19T15:26:23.528796+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "a3dcba90-d10b-47ca-ae9e-8f2357bd5378",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T15:52:46.485Z",
+      "server_timestamp": "2026-10-19T15:52:48.950929+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "bc6853cc-609b-4175-b782-62da60eb8e00",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:53:45.165Z",
+      "server_timestamp": "2026-10-19T15:54:00.206537+00:00",
+      "payload": {
+        "start": 1792425210.166,
+        "end": 1792425225.165
+      }
+    },
+    {
+      "event_id": "d28f4d4a-7fd4-4076-8e2b-bc2716232748",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:54:00.165Z",
+      "server_timestamp": "2026-10-19T15:54:00.206854+00:00",
+      "payload": {
+        "start": 1792425225.165,
+        "end": 1792425240.165
+      }
+    },
+    {
+      "event_id": "7dfef582-2acb-4ff0-97a6-55078d000eeb",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:57:00.229Z",
+      "server_timestamp": "2026-10-19T15:57:00.233252+00:00",
+      "payload": {
+        "start": 1792425405.229,
+        "end": 1792425420.229
+      }
+    },
+    {
+      "event_id": "f919fd7c-7d0e-46bc-b65b-428dbefaf526",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:57:15.229Z",
+      "server_timestamp": "2026-10-19T15:57:30.273879+00:00",
+      "payload": {
+        "start": 1792425420.229,
+        "end": 1792425435.229
+      }
+    },
+    {
+      "event_id": "2c6a30a3-fa60-4e08-a464-aeecbb7a2573",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:57:30.229Z",
+      "server_timestamp": "2026-10-19T15:57:30.274283+00:00",
+      "payload": {
+        "start": 1792425435.229,
+        "end": 1792425450.229
+      }
+    },
+    {
+      "event_id": "fd1ea924-e743-441b-be63-49adf8b9eb64",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:57:45.230Z",
+      "server_timestamp": "2026-10-19T15:58:00.273017+00:00",
+      "payload": {
+        "start": 1792425450.229,
+        "end": 1792425465.23
+      }
+    },
+    {
+      "event_id": "042b2859-20df-4c4e-bbcc-290ceb46d282",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:58:00.228Z",
+      "server_timestamp": "2026-10-19T15:58:00.273215+00:00",
+      "payload": {
+        "start": 1792425465.23,
+        "end": 1792425480.228
+      }
+    },
+    {
+      "event_id": "59d18920-276e-4efc-a9be-64490ae05e3e",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:58:15.229Z",
+      "server_timestamp": "2026-10-19T15:58:30.274159+00:00",
+      "payload": {
+        "start": 1792425480.228,
+        "end": 1792425495.229
+      }
+    },
+    {
+      "event_id": "22c9dbb3-4429-4927-b746-bd4a8f6c72f3",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:58:30.229Z",
+      "server_timestamp": "2026-10-19T15:58:30.274534+00:00",
+      "payload": {
+        "start": 1792425495.229,
+        "end": 1792425510.229
+      }
+    },
+    {
+      "event_id": "877c6053-088f-4814-a3ad-332174847e35",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:58:45.230Z",
+      "server_timestamp": "2026-10-19T15:59:00.268801+00:00",
+      "payload": {
+        "start": 1792425510.229,
+        "end": 1792425525.23
+      }
+    },
+    {
+      "event_id": "38dcdbf3-8ff9-4651-9706-e71dbb9a4740",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:59:00.229Z",
+      "server_timestamp": "2026-10-19T15:59:00.269037+00:00",
+      "payload": {
+        "start": 1792425525.23,
+        "end": 1792425540.229
+      }
+    },
+    {
+      "event_id": "142066a4-1d44-4004-837e-5a1721e63faf",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:59:15.228Z",
+      "server_timestamp": "2026-10-19T15:59:30.273591+00:00",
+      "payload": {
+        "start": 1792425540.229,
+        "end": 1792425555.228
+      }
+    },
+    {
+      "event_id": "4ddc8094-a4f3-4315-9938-27beb4bdf6f7",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:59:30.229Z",
+      "server_timestamp": "2026-10-19T15:59:30.273771+00:00",
+      "payload": {
+        "start": 1792425555.228,
+        "end": 1792425570.229
+      }
+    },
+    {
+      "event_id": "1739e1f8-8a78-4abb-9c5e-e332c33c8719",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T15:59:45.229Z",
+      "server_timestamp": "2026-10-19T16:00:00.274567+00:00",
+      "payload": {
+        "start": 1792425570.229,
+        "end": 1792425585.229
+      }
+    },
+    {
+      "event_id": "7544def4-2949-4ed3-ac46-49490335e9b3",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:00:00.229Z",
+      "server_timestamp": "2026-10-19T16:00:00.274947+00:00",
+      "payload": {
+        "start": 1792425585.229,
+        "end": 1792425600.229
+      }
+    },
+    {
+      "event_id": "1be61f2c-9901-4716-b3ec-67d3da252386",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:00:15.229Z",
+      "server_timestamp": "2026-10-19T16:00:30.271373+00:00",
+      "payload": {
+        "start": 1792425600.229,
+        "end": 1792425615.229
+      }
+    },
+    {
+      "event_id": "0ec517c5-b1b3-4aff-8205-d86c4c56951e",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:00:30.229Z",
+      "server_timestamp": "2026-10-19T16:00:30.271687+00:00",
+      "payload": {
+        "start": 1792425615.229,
+        "end": 1792425630.229
+      }
+    },
+    {
+      "event_id": "dcacf852-52ac-44ec-9500-dcb628d51e5d",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:00:45.227Z",
+      "server_timestamp": "2026-10-19T16:01:00.273392+00:00",
+      "payload": {
+        "start": 1792425630.229,
+        "end": 1792425645.227
+      }
+    },
+    {
+      "event_id": "f6246873-e6b9-49a1-8761-9ea008aaad48",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:01:00.229Z",
+      "server_timestamp": "2026-10-19T16:01:00.273748+00:00",
+      "payload": {
+        "start": 1792425645.227,
+        "end": 1792425660.229
+      }
+    },
+    {
+      "event_id": "02cd6dbf-0387-4c04-927f-b663bbb71227",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:13:54.732Z",
+      "server_timestamp": "2026-10-19T16:13:54.740587+00:00",
+      "payload": {
+        "start": 1792426422.963,
+        "end": 1792426434.732
+      }
+    },
+    {
+      "event_id": "d8940c88-5479-4b12-8313-78f18cc59022",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:48:42.229Z",
+      "server_timestamp": "2026-10-19T16:48:57.234349+00:00",
+      "payload": {
+        "start": 1792428507.234,
+        "end": 1792428522.229
+      }
+    },
+    {
+      "event_id": "56939cd3-07d4-47b8-8b6a-05493163c73f",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:48:57.227Z",
+      "server_timestamp": "2026-10-19T16:48:57.234574+00:00",
+      "payload": {
+        "start": 1792428522.229,
+        "end": 1792428537.227
+      }
+    },
+    {
+      "event_id": "1796f34e-d3ac-4bc9-8024-59f516e82037",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:49:12.226Z",
+      "server_timestamp": "2026-10-19T16:49:22.426376+00:00",
+      "payload": {
+        "start": 1792428537.227,
+        "end": 1792428552.226
+      }
+    },
+    {
+      "event_id": "5fed64b8-28e2-49ef-9521-f5f02572e40b",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:50:12.223Z",
+      "server_timestamp": "2026-10-19T16:50:27.261194+00:00",
+      "payload": {
+        "start": 1792428597.224,
+        "end": 1792428612.223
+      }
+    },
+    {
+      "event_id": "5bb332d8-6828-410d-bc4b-31a15477968d",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:50:27.224Z",
+      "server_timestamp": "2026-10-19T16:50:27.261549+00:00",
+      "payload": {
+        "start": 1792428612.223,
+        "end": 1792428627.224
+      }
+    },
+    {
+      "event_id": "08bee87d-fdb4-4f6c-b741-eb046cd76628",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:50:42.224Z",
+      "server_timestamp": "2026-10-19T16:50:57.267682+00:00",
+      "payload": {
+        "start": 1792428627.224,
+        "end": 1792428642.224
+      }
+    },
+    {
+      "event_id": "ecdb747b-23bb-4399-9a80-468a835ed990",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:50:57.223Z",
+      "server_timestamp": "2026-10-19T16:50:57.267917+00:00",
+      "payload": {
+        "start": 1792428642.224,
+        "end": 1792428657.223
+      }
+    },
+    {
+      "event_id": "8c108aea-08a4-4a4c-866b-1adfac57dd80",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:51:12.222Z",
+      "server_timestamp": "2026-10-19T16:51:27.266660+00:00",
+      "payload": {
+        "start": 1792428657.223,
+        "end": 1792428672.222
+      }
+    },
+    {
+      "event_id": "d41a45f3-74ec-4b2e-b024-cd207e30e9ea",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:51:27.223Z",
+      "server_timestamp": "2026-10-19T16:51:27.267095+00:00",
+      "payload": {
+        "start": 1792428672.222,
+        "end": 1792428687.223
+      }
+    },
+    {
+      "event_id": "5e31e342-7f91-4134-9f10-cdfa9982cb4f",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:51:42.222Z",
+      "server_timestamp": "2026-10-19T16:51:57.269892+00:00",
+      "payload": {
+        "start": 1792428687.223,
+        "end": 1792428702.222
+      }
+    },
+    {
+      "event_id": "4f4e61d2-8d2f-420d-89c7-08b93fa8ecba",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:51:57.221Z",
+      "server_timestamp": "2026-10-19T16:51:57.270217+00:00",
+      "payload": {
+        "start": 1792428702.222,
+        "end": 1792428717.221
+      }
+    },
+    {
+      "event_id": "0e3e1df2-124a-4899-b2bc-48d272f56db3",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:52:12.221Z",
+      "server_timestamp": "2026-10-19T16:52:27.267155+00:00",
+      "payload": {
+        "start": 1792428717.221,
+        "end": 1792428732.221
+      }
+    },
+    {
+      "event_id": "a25209bc-f82e-4a95-95df-8db269d7e700",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:52:27.220Z",
+      "server_timestamp": "2026-10-19T16:52:27.267496+00:00",
+      "payload": {
+        "start": 1792428732.221,
+        "end": 1792428747.22
+      }
+    },
+    {
+      "event_id": "2ef42666-7ee3-40b3-8d01-9feb651ac0f8",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:52:42.220Z",
+      "server_timestamp": "2026-10-19T16:52:57.264626+00:00",
+      "payload": {
+        "start": 1792428747.22,
+        "end": 1792428762.22
+      }
+    },
+    {
+      "event_id": "7094fb3a-1021-4a8d-8754-fd2a3614bc0f",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:52:57.220Z",
+      "server_timestamp": "2026-10-19T16:52:57.265083+00:00",
+      "payload": {
+        "start": 1792428762.22,
+        "end": 1792428777.22
+      }
+    },
+    {
+      "event_id": "544644db-1674-4321-be26-787898a690f6",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:53:12.218Z",
+      "server_timestamp": "2026-10-19T16:53:23.859022+00:00",
+      "payload": {
+        "start": 1792428777.22,
+        "end": 1792428792.218
+      }
+    },
+    {
+      "event_id": "c29a7095-2281-4e22-bbf0-3701232c91d6",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:54:57.216Z",
+      "server_timestamp": "2026-10-19T16:54:57.219414+00:00",
+      "payload": {
+        "start": 1792428882.217,
+        "end": 1792428897.216
+      }
+    },
+    {
+      "event_id": "1dfc952f-e98f-4755-af1f-8f2dc31258b9",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:55:12.217Z",
+      "server_timestamp": "2026-10-19T16:55:27.254410+00:00",
+      "payload": {
+        "start": 1792428897.216,
+        "end": 1792428912.217
+      }
+    },
+    {
+      "event_id": "19148756-f414-4f74-8ffa-3ad478c86b59",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:55:27.215Z",
+      "server_timestamp": "2026-10-19T16:55:27.254726+00:00",
+      "payload": {
+        "start": 1792428912.217,
+        "end": 1792428927.215
+      }
+    },
+    {
+      "event_id": "bd6437c4-ec78-4f46-8076-10f97fa4c544",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:55:57.215Z",
+      "server_timestamp": "2026-10-19T16:55:57.218273+00:00",
+      "payload": {
+        "start": 1792428942.216,
+        "end": 1792428957.215
+      }
+    },
+    {
+      "event_id": "12a078d5-eaff-4cbc-b7f7-8986c27f2772",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:55:57.627Z",
+      "server_timestamp": "2026-10-19T16:55:57.675443+00:00",
+      "payload": {
+        "start": 1792428957.215,
+        "end": 1792428957.627
+      }
+    },
+    {
+      "event_id": "dde2dc0f-5332-4574-98c6-72c34b7b703c",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "reading_state_changed",
+      "client_timestamp": "2026-10-19T16:56:42.863Z",
+      "server_timestamp": "2026-10-19T16:56:46.287031+00:00",
+      "payload": {
+        "state": "Por leer"
+      }
+    },
+    {
+      "event_id": "189c90b8-7000-4511-92d7-e6fd903dadee",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T16:56:46.269Z",
+      "server_timestamp": "2026-10-19T16:56:57.804279+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "a44e3152-c43d-40a0-9f52-72a5f2befeee",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T16:56:49.444Z",
+      "server_timestamp": "2026-10-19T16:56:57.804426+00:00",
+      "payload": {
+        "start": 1792429006.269,
+        "end": 1792429009.444
+      }
+    },
+    {
+      "event_id": "38d77a99-09dd-4c01-b16b-6b0b9b241c42",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:53:39.324Z",
+      "server_timestamp": "2026-10-19T18:53:39.338867+00:00",
+      "payload": {
+        "start": 1792436016.676,
+        "end": 1792436019.324
+      }
+    },
+    {
+      "event_id": "6d0a2314-1f38-4edd-896b-838b4d592edb",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T18:53:46.508Z",
+      "server_timestamp": "2026-10-19T18:53:50.226182+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "b8526c48-fcd3-4fa4-838f-c08b7d6834bf",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:55:10.982Z",
+      "server_timestamp": "2026-10-19T18:55:11.027387+00:00",
+      "payload": {
+        "start": 1792436110.953,
+        "end": 1792436110.982
+      }
+    },
+    {
+      "event_id": "3f869c23-54cc-40f6-8dd6-d482a49441ee",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:55:19.645Z",
+      "server_timestamp": "2026-10-19T18:55:19.696156+00:00",
+      "payload": {
+        "start": 1792436110.982,
+        "end": 1792436119.645
+      }
+    },
+    {
+      "event_id": "6642ec00-3aef-4a41-b3dd-5ed03eb3d71d",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T18:55:23.307Z",
+      "server_timestamp": "2026-10-19T18:55:26.566079+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "68ad39b3-e4c4-44b0-8a96-67548bc48847",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:55:25.327Z",
+      "server_timestamp": "2026-10-19T18:55:26.566337+00:00",
+      "payload": {
+        "start": 1792436123.307,
+        "end": 1792436125.327
+      }
+    },
+    {
+      "event_id": "da8a2093-c3a1-462d-a050-5ce5ceba8bb8",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:55:26.553Z",
+      "server_timestamp": "2026-10-19T18:55:26.566530+00:00",
+      "payload": {
+        "start": 1792436125.327,
+        "end": 1792436126.553
+      }
+    },
+    {
+      "event_id": "3423069d-f7e4-4809-9a27-43756ebd406d",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T18:55:28.075Z",
+      "server_timestamp": "2026-10-19T18:55:32.711756+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "44f95dc4-d1ac-4a74-ae1c-5d10b531c4d8",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:56:10.326Z",
+      "server_timestamp": "2026-10-19T18:56:10.332175+00:00",
+      "payload": {
+        "start": 1792436159.844,
+        "end": 1792436170.326
+      }
+    },
+    {
+      "event_id": "29362bc0-4271-4bc1-91d2-714e69780efd",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:56:25.326Z",
+      "server_timestamp": "2026-10-19T18:56:35.062145+00:00",
+      "payload": {
+        "start": 1792436170.326,
+        "end": 1792436185.326
+      }
+    },
+    {
+      "event_id": "dcdbbea3-e6b3-4f84-a168-ab2687271d7f",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:56:55.325Z",
+      "server_timestamp": "2026-10-19T18:57:23.961561+00:00",
+      "payload": {
+        "start": 1792436205.618,
+        "end": 1792436215.325
+      }
+    },
+    {
+      "event_id": "2ba546c1-3188-4658-893e-0efd4689d27e",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:57:23.923Z",
+      "server_timestamp": "2026-10-19T18:57:23.961856+00:00",
+      "payload": {
+        "start": 1792436215.325,
+        "end": 1792436243.923
+      }
+    },
+    {
+      "event_id": "2c6a60db-fd5d-4cf9-8460-1686cbf6a5c4",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:57:25.324Z",
+      "server_timestamp": "2026-10-19T18:57:25.357031+00:00",
+      "payload": {
+        "start": 1792436243.923,
+        "end": 1792436245.324
+      }
+    },
+    {
+      "event_id": "de313edc-2197-4515-b239-2a9462e51f00",
+      "session_id": "1bf72edb-ed30-4a5b-b509-d9bcfc32f150",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:57:25.354Z",
+      "server_timestamp": "2026-10-19T18:57:25.357311+00:00",
+      "payload": {
+        "start": 1792436245.324,
+        "end": 1792436245.354
+      }
+    },
+    {
+      "event_id": "c03856e2-bf2f-45a4-b7c2-87f39fe8234d",
+      "session_id": "d71a123c-3df3-4172-b32a-4165bde8001e",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T18:57:25.740Z",
+      "server_timestamp": "2026-10-19T18:57:52.959252+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "4be40b2e-58e0-4844-a680-3e44f6ba6a7f",
+      "session_id": "d71a123c-3df3-4172-b32a-4165bde8001e",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:57:51.421Z",
+      "server_timestamp": "2026-10-19T18:57:52.959451+00:00",
+      "payload": {
+        "start": 1792436245.708,
+        "end": 1792436271.421
+      }
+    },
+    {
+      "event_id": "038015d1-c923-46fd-8013-efe06e648bae",
+      "session_id": "d71a123c-3df3-4172-b32a-4165bde8001e",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:59:10.484Z",
+      "server_timestamp": "2026-10-19T18:59:12.157639+00:00",
+      "payload": {
+        "start": 1792436335.485,
+        "end": 1792436350.484
+      }
+    },
+    {
+      "event_id": "941cec31-1290-4de7-b068-b5bb15f26db2",
+      "session_id": "d71a123c-3df3-4172-b32a-4165bde8001e",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T18:59:12.145Z",
+      "server_timestamp": "2026-10-19T18:59:12.157807+00:00",
+      "payload": {
+        "start": 1792436350.484,
+        "end": 1792436352.145
+      }
+    },
+    {
+      "event_id": "2eb62662-24d8-40ea-b132-1518ba67d754",
+      "session_id": "d71a123c-3df3-4172-b32a-4165bde8001e",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T18:59:54.119Z",
+      "server_timestamp": "2026-10-19T18:59:54.927211+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e575632f-4ba4-4aab-81c7-c2f53d8ebddf",
+      "session_id": "d71a123c-3df3-4172-b32a-4165bde8001e",
+      "repo": "12012",
+      "path": "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:00:01.497Z",
+      "server_timestamp": "2026-10-19T19:00:02.304388+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "cebf440b-6588-49c4-ada1-74b21dec739c",
+      "session_id": "d71a123c-3df3-4172-b32a-4165bde8001e",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:00:09.071Z",
+      "server_timestamp": "2026-10-19T19:00:10.059694+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "48167d4a-6af9-450c-b7fa-50370a95e70f",
+      "session_id": "d71a123c-3df3-4172-b32a-4165bde8001e",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:00:14.978Z",
+      "server_timestamp": "2026-10-19T19:00:15.962892+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "63d64f1c-112b-427e-80ff-9184032472d1",
+      "session_id": "d71a123c-3df3-4172-b32a-4165bde8001e",
+      "repo": "12012",
+      "path": "cursada/practico/2026-10-05/practico_zeller_lenguaje_drogas_y_prohibicionismo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:00:22.217Z",
+      "server_timestamp": "2026-10-19T19:00:25.476042+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "2f7bf96a-113a-47d5-8928-f72942f3d0c3",
+      "session_id": "7ffa3131-1a6b-4761-83f4-05203aad97e4",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:04:46.244Z",
+      "server_timestamp": "2026-10-19T19:04:48.301373+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "3913548b-c713-4b0f-85f2-30368277c99d",
+      "session_id": "7ffa3131-1a6b-4761-83f4-05203aad97e4",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T19:04:48.299Z",
+      "server_timestamp": "2026-10-19T19:04:48.301459+00:00",
+      "payload": {
+        "start": 1792436686.211,
+        "end": 1792436688.299
+      }
+    },
+    {
+      "event_id": "7dc1f5c7-52bd-4714-8fc0-141b8628233c",
+      "session_id": "7ffa3131-1a6b-4761-83f4-05203aad97e4",
+      "repo": "12012",
+      "path": "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:04:48.324Z",
+      "server_timestamp": "2026-10-19T19:04:49.707118+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e70a2c89-bf5d-4832-bb17-369ea5018b5a",
+      "session_id": "7ffa3131-1a6b-4761-83f4-05203aad97e4",
+      "repo": "12012",
+      "path": "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T19:04:49.705Z",
+      "server_timestamp": "2026-10-19T19:04:49.707185+00:00",
+      "payload": {
+        "start": 1792436688.324,
+        "end": 1792436689.705
+      }
+    },
+    {
+      "event_id": "b1f53e5f-7fc5-48d8-850e-0329d3b9d97c",
+      "session_id": "7ffa3131-1a6b-4761-83f4-05203aad97e4",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:04:49.723Z",
+      "server_timestamp": "2026-10-19T19:04:50.591590+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "59de73a6-2dd5-4cce-96b8-a0b4bc4c4d8b",
+      "session_id": "7ffa3131-1a6b-4761-83f4-05203aad97e4",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T19:04:50.560Z",
+      "server_timestamp": "2026-10-19T19:04:50.591652+00:00",
+      "payload": {
+        "start": 1792436689.723,
+        "end": 1792436690.56
+      }
+    },
+    {
+      "event_id": "9e19ef2c-c7d1-41cd-92f5-28daee1530d1",
+      "session_id": "7ffa3131-1a6b-4761-83f4-05203aad97e4",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:04:50.620Z",
+      "server_timestamp": "2026-10-19T19:04:52.654485+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "08605b4d-c308-45d6-89d7-394a128a8d19",
+      "session_id": "7ffa3131-1a6b-4761-83f4-05203aad97e4",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T19:04:52.652Z",
+      "server_timestamp": "2026-10-19T19:04:52.654538+00:00",
+      "payload": {
+        "start": 1792436690.62,
+        "end": 1792436692.652
+      }
+    },
+    {
+      "event_id": "8b773229-b4fd-4f10-a816-0b75fb19255e",
+      "session_id": "fef2533a-f121-4318-8b2b-dad81f483f33",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:05:02.921Z",
+      "server_timestamp": "2026-10-19T19:05:05.328039+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "77046b60-7f86-4126-87ae-9b016c529b95",
+      "session_id": "fef2533a-f121-4318-8b2b-dad81f483f33",
+      "repo": "12012",
+      "path": "bibliografia/practica/puga_gonzalez_adiccion_salud_y_autonomia.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T19:05:05.326Z",
+      "server_timestamp": "2026-10-19T19:05:05.328121+00:00",
+      "payload": {
+        "start": 1792436702.9,
+        "end": 1792436705.326
+      }
+    },
+    {
+      "event_id": "65d957ee-e674-4c04-9a4e-7ad72d68a1f3",
+      "session_id": "fef2533a-f121-4318-8b2b-dad81f483f33",
+      "repo": "12012",
+      "path": "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:05:05.351Z",
+      "server_timestamp": "2026-10-19T19:05:06.777289+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "660c4c83-042d-4c44-bf7c-19331d478f57",
+      "session_id": "fef2533a-f121-4318-8b2b-dad81f483f33",
+      "repo": "12012",
+      "path": "bibliografia/practica/zeller_la_importancia_de_llamar_a_las_drogas_por_su_nombre.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T19:05:06.774Z",
+      "server_timestamp": "2026-10-19T19:05:06.777344+00:00",
+      "payload": {
+        "start": 1792436705.351,
+        "end": 1792436706.774
+      }
+    },
+    {
+      "event_id": "a344cc1e-73f2-410f-9b73-8f0e516e922a",
+      "session_id": "fef2533a-f121-4318-8b2b-dad81f483f33",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:05:06.793Z",
+      "server_timestamp": "2026-10-19T19:05:07.699442+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "d0c59714-d1c8-489b-b5a9-75ad10317fa1",
+      "session_id": "fef2533a-f121-4318-8b2b-dad81f483f33",
+      "repo": "12012",
+      "path": "bibliografia/practica/szasz_drogas_y_ritual_prefacio_prologo_intro.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T19:05:07.667Z",
+      "server_timestamp": "2026-10-19T19:05:07.699507+00:00",
+      "payload": {
+        "start": 1792436706.793,
+        "end": 1792436707.667
+      }
+    },
+    {
+      "event_id": "c16bf7be-20d5-4f43-b59d-92fb8bb1e59f",
+      "session_id": "fef2533a-f121-4318-8b2b-dad81f483f33",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T19:05:07.726Z",
+      "server_timestamp": "2026-10-19T19:05:09.914989+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "c67c0f2d-c8fb-4c73-b95d-37b031fe6e51",
+      "session_id": "fef2533a-f121-4318-8b2b-dad81f483f33",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T19:05:09.913Z",
+      "server_timestamp": "2026-10-19T19:05:09.915053+00:00",
+      "payload": {
+        "start": 1792436707.726,
+        "end": 1792436709.913
+      }
+    },
+    {
+      "event_id": "24be6d00-5711-4db6-8837-6085c611ded6",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "cursada/practico/2026-10-05/practico_zeller_lenguaje_drogas_y_prohibicionismo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-19T20:24:42.179Z",
+      "server_timestamp": "2026-10-19T20:24:43.822523+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "21ad9b7a-3021-46b4-a3bb-715f82c18424",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "cursada/practico/2026-10-05/practico_zeller_lenguaje_drogas_y_prohibicionismo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-19T20:24:43.811Z",
+      "server_timestamp": "2026-10-19T20:24:43.822761+00:00",
+      "payload": {
+        "start": 1792441482.149,
+        "end": 1792441483.811
+      }
+    },
+    {
+      "event_id": "30910908-9afd-474d-8338-9663d83c6aa7",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T02:37:24.660Z",
+      "server_timestamp": "2026-10-20T02:38:04.996241+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "ba71f9f0-f02c-49fa-b042-54aa305d91b2",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:37:31.127Z",
+      "server_timestamp": "2026-10-20T02:38:04.996473+00:00",
+      "payload": {
+        "start": 1792463844.66,
+        "end": 1792463851.127
+      }
+    },
+    {
+      "event_id": "59c53d25-f20d-4922-aa19-111d7a3ddced",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:38:25.921Z",
+      "server_timestamp": "2026-10-20T02:38:25.923589+00:00",
+      "payload": {
+        "start": 1792463884.96,
+        "end": 1792463905.921
+      }
+    },
+    {
+      "event_id": "19502b99-72c3-4f63-bf2d-6ed89d1f2244",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:38:46.128Z",
+      "server_timestamp": "2026-10-20T02:38:46.133841+00:00",
+      "payload": {
+        "start": 1792463911.128,
+        "end": 1792463926.128
+      }
+    },
+    {
+      "event_id": "53e9deeb-1041-4f07-9b8f-ef1d6537aa8d",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:38:46.384Z",
+      "server_timestamp": "2026-10-20T02:38:46.425408+00:00",
+      "payload": {
+        "start": 1792463926.128,
+        "end": 1792463926.384
+      }
+    },
+    {
+      "event_id": "cc617f87-403c-4a76-aff0-761144b27aa9",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T02:38:48.137Z",
+      "server_timestamp": "2026-10-20T02:39:09.277649+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "a0c5257f-2c96-468f-9522-e461076bcee1",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:39:01.128Z",
+      "server_timestamp": "2026-10-20T02:39:09.277777+00:00",
+      "payload": {
+        "start": 1792463928.137,
+        "end": 1792463941.128
+      }
+    },
+    {
+      "event_id": "d58ff519-b7dd-4898-a422-2f76b359b517",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:39:09.264Z",
+      "server_timestamp": "2026-10-20T02:39:09.277873+00:00",
+      "payload": {
+        "start": 1792463941.128,
+        "end": 1792463949.264
+      }
+    },
+    {
+      "event_id": "1a42caa9-66c9-4dcf-874e-bcf25d53afdf",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T02:39:10.765Z",
+      "server_timestamp": "2026-10-20T02:39:16.130474+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "a9d84a37-02b3-4d49-939c-0284020a9f6d",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:39:16.128Z",
+      "server_timestamp": "2026-10-20T02:39:16.130642+00:00",
+      "payload": {
+        "start": 1792463950.765,
+        "end": 1792463956.128
+      }
+    },
+    {
+      "event_id": "c207dc4a-842c-4deb-b625-78a3c3a0846e",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:39:31.273Z",
+      "server_timestamp": "2026-10-20T02:39:33.138042+00:00",
+      "payload": {
+        "start": 1792463956.128,
+        "end": 1792463971.273
+      }
+    },
+    {
+      "event_id": "c42fd914-f53b-4d33-b6e7-48cacb1f4240",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:40:01.128Z",
+      "server_timestamp": "2026-10-20T02:40:03.654270+00:00",
+      "payload": {
+        "start": 1792463986.128,
+        "end": 1792464001.128
+      }
+    },
+    {
+      "event_id": "2b87f550-4a33-41dc-9b77-40f5d0ce3ee1",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T02:43:51.637Z",
+      "server_timestamp": "2026-10-20T02:43:53.414369+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "0315c001-e305-48ab-b7a9-5808d3d1f6b6",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:43:53.412Z",
+      "server_timestamp": "2026-10-20T02:43:53.414437+00:00",
+      "payload": {
+        "start": 1792464231.611,
+        "end": 1792464233.412
+      }
+    },
+    {
+      "event_id": "f6ebf584-0068-439e-8285-9179d7e50b72",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T02:43:53.430Z",
+      "server_timestamp": "2026-10-20T02:43:54.779794+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "fb6100f1-01ed-4fce-9cd3-1c1ce7cd6c9e",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_traduccion_parte1.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:43:54.777Z",
+      "server_timestamp": "2026-10-20T02:43:54.779859+00:00",
+      "payload": {
+        "start": 1792464233.43,
+        "end": 1792464234.777
+      }
+    },
+    {
+      "event_id": "0d1138ef-8872-4d89-8fe9-f19489047e6a",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T02:43:54.802Z",
+      "server_timestamp": "2026-10-20T02:43:58.657687+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e044bc28-14a1-4507-be25-a7eb2ded9781",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:43:58.656Z",
+      "server_timestamp": "2026-10-20T02:43:58.657755+00:00",
+      "payload": {
+        "start": 1792464234.802,
+        "end": 1792464238.656
+      }
+    },
+    {
+      "event_id": "b44f15fe-926f-4ccf-b274-3f43f2c6be12",
+      "session_id": "31ea45e9-55c7-4896-a751-c7818a3b7816",
+      "repo": "12012",
+      "path": "bibliografia/practica/searle_mentes_y_cerebros_sin_programas_campus.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:43:59.012Z",
+      "server_timestamp": "2026-10-20T02:43:59.022769+00:00",
+      "payload": {
+        "start": 1792464236.56,
+        "end": 1792464239.012
+      }
+    },
+    {
+      "event_id": "8e4b5007-f58e-4d10-a6cd-6ead69d04dbe",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_english.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T02:43:58.694Z",
+      "server_timestamp": "2026-10-20T02:44:00.396974+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "98fb3619-db2c-40b7-9d52-fb5df73962ec",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_test_stanford_encyclopedia_english.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:44:00.395Z",
+      "server_timestamp": "2026-10-20T02:44:00.397049+00:00",
+      "payload": {
+        "start": 1792464238.694,
+        "end": 1792464240.395
+      }
+    },
+    {
+      "event_id": "2cbce43c-22ea-43dc-815e-862f9a72e05d",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/dennett_can_machines_think.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T02:44:00.421Z",
+      "server_timestamp": "2026-10-20T02:44:01.431933+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "c72b03b2-89c2-45fc-9099-a91d192ff483",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/dennett_can_machines_think.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:44:01.430Z",
+      "server_timestamp": "2026-10-20T02:44:01.432036+00:00",
+      "payload": {
+        "start": 1792464240.421,
+        "end": 1792464241.43
+      }
+    },
+    {
+      "event_id": "12878213-81dc-4198-b8c2-17f83aa8d650",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/antony_thinking_traduccion.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T02:44:01.500Z",
+      "server_timestamp": "2026-10-20T02:44:04.212995+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "533a9804-a139-4978-9142-19db2dc321d2",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/antony_thinking_traduccion.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:44:04.210Z",
+      "server_timestamp": "2026-10-20T02:44:04.213056+00:00",
+      "payload": {
+        "start": 1792464241.5,
+        "end": 1792464244.21
+      }
+    },
+    {
+      "event_id": "01d44f65-5fa5-4721-a003-1059184cbdc9",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T02:44:04.251Z",
+      "server_timestamp": "2026-10-20T02:44:05.632649+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "83f53322-84f0-4dfd-99e5-9453408a67ec",
+      "session_id": "7b55dd4f-69da-4b77-a838-44f39dab6535",
+      "repo": "12012",
+      "path": "bibliografia/practica/destefano_wajnerman_paz_conexionismo_skidelsky_cap04.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T02:44:05.631Z",
+      "server_timestamp": "2026-10-20T02:44:05.632707+00:00",
+      "payload": {
+        "start": 1792464244.251,
+        "end": 1792464245.631
+      }
+    },
+    {
+      "event_id": "e0afeb92-7671-4a81-ab4b-6e268dac9075",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T03:28:32.180Z",
+      "server_timestamp": "2026-10-20T03:28:47.787530+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "dea4c9a6-9026-4c38-b949-03ccf4f4c223",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:28:32.784Z",
+      "server_timestamp": "2026-10-20T03:28:47.787755+00:00",
+      "payload": {
+        "start": 1792466912.154,
+        "end": 1792466912.784
+      }
+    },
+    {
+      "event_id": "a2af13ba-8189-4521-a1cc-3d62c1d77e6c",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:28:47.784Z",
+      "server_timestamp": "2026-10-20T03:28:47.787900+00:00",
+      "payload": {
+        "start": 1792466912.784,
+        "end": 1792466927.784
+      }
+    },
+    {
+      "event_id": "f9f2e34b-82c4-4c5a-b9a9-4ea57aee0af0",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:29:02.784Z",
+      "server_timestamp": "2026-10-20T03:29:14.718503+00:00",
+      "payload": {
+        "start": 1792466927.784,
+        "end": 1792466942.784
+      }
+    },
+    {
+      "event_id": "4efe3a35-ae19-4847-844c-df7da0fd5eb1",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:29:32.784Z",
+      "server_timestamp": "2026-10-20T03:29:47.789946+00:00",
+      "payload": {
+        "start": 1792466959.558,
+        "end": 1792466972.784
+      }
+    },
+    {
+      "event_id": "3fb4f8de-ca48-4120-9161-b3eec018fd49",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:29:47.784Z",
+      "server_timestamp": "2026-10-20T03:29:47.790138+00:00",
+      "payload": {
+        "start": 1792466972.784,
+        "end": 1792466987.784
+      }
+    },
+    {
+      "event_id": "7dcbe916-8465-465b-bf89-94611ae39a4a",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:30:02.784Z",
+      "server_timestamp": "2026-10-20T03:30:17.824659+00:00",
+      "payload": {
+        "start": 1792466987.784,
+        "end": 1792467002.784
+      }
+    },
+    {
+      "event_id": "696440e3-aca0-47e4-972d-b4186e4f4e78",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:30:17.784Z",
+      "server_timestamp": "2026-10-20T03:30:17.825105+00:00",
+      "payload": {
+        "start": 1792467002.784,
+        "end": 1792467017.784
+      }
+    },
+    {
+      "event_id": "aa3a1fbd-bf6a-4d9c-9cde-60f03deaaa59",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:30:32.784Z",
+      "server_timestamp": "2026-10-20T03:30:47.829368+00:00",
+      "payload": {
+        "start": 1792467017.784,
+        "end": 1792467032.783
+      }
+    },
+    {
+      "event_id": "70df83c7-05ec-4178-ad82-6bcb9e780eba",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:30:47.783Z",
+      "server_timestamp": "2026-10-20T03:30:47.829710+00:00",
+      "payload": {
+        "start": 1792467032.783,
+        "end": 1792467047.783
+      }
+    },
+    {
+      "event_id": "e45f446c-0f4c-456e-9426-0cd3b79578b1",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:31:02.784Z",
+      "server_timestamp": "2026-10-20T03:31:17.824088+00:00",
+      "payload": {
+        "start": 1792467047.783,
+        "end": 1792467062.784
+      }
+    },
+    {
+      "event_id": "61449c34-f7c1-4513-bbfd-2aa48d233f44",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:31:17.784Z",
+      "server_timestamp": "2026-10-20T03:31:17.824243+00:00",
+      "payload": {
+        "start": 1792467062.784,
+        "end": 1792467077.784
+      }
+    },
+    {
+      "event_id": "da3f50eb-af27-4530-9684-56ac1e091b66",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:31:32.784Z",
+      "server_timestamp": "2026-10-20T03:31:47.823543+00:00",
+      "payload": {
+        "start": 1792467077.784,
+        "end": 1792467092.784
+      }
+    },
+    {
+      "event_id": "a3319ddd-7014-4d80-ac7c-6adba275fc5b",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:31:47.784Z",
+      "server_timestamp": "2026-10-20T03:31:47.823687+00:00",
+      "payload": {
+        "start": 1792467092.784,
+        "end": 1792467107.784
+      }
+    },
+    {
+      "event_id": "bf8b7385-4e1a-4fd2-ba65-03bdce552731",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:32:02.785Z",
+      "server_timestamp": "2026-10-20T03:32:17.829213+00:00",
+      "payload": {
+        "start": 1792467107.784,
+        "end": 1792467122.785
+      }
+    },
+    {
+      "event_id": "374448cd-504d-40f4-bce6-9972fed2667b",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:32:17.784Z",
+      "server_timestamp": "2026-10-20T03:32:17.829572+00:00",
+      "payload": {
+        "start": 1792467122.785,
+        "end": 1792467137.784
+      }
+    },
+    {
+      "event_id": "bc12736b-cfd2-4a71-97d6-eb56df98b447",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T03:50:17.825Z",
+      "server_timestamp": "2026-10-20T03:50:17.833911+00:00",
+      "payload": {
+        "start": 1792468214.614,
+        "end": 1792468217.825
+      }
+    },
+    {
+      "event_id": "ac9079af-4091-4d60-8186-d1cb99eedc26",
+      "session_id": "0e622474-5c3b-4cf3-bb3a-b8ea3d126677",
+      "repo": "12012",
+      "path": "tps/02_intencionalidad_colectiva_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T16:02:59.034Z",
+      "server_timestamp": "2026-10-20T16:02:59.046428+00:00",
+      "payload": {
+        "start": 1792512177.655,
+        "end": 1792512179.034
+      }
+    },
+    {
+      "event_id": "8d6852b3-4e80-473f-9518-32e0a00796af",
+      "session_id": "8138ea85-abe7-48a2-a096-414cf282ac3e",
+      "repo": "12012",
+      "path": "tps/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T23:48:56.235Z",
+      "server_timestamp": "2026-10-20T23:49:01.208088+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "9d3471e1-2c2c-4474-a07b-7270a437c665",
+      "session_id": "8138ea85-abe7-48a2-a096-414cf282ac3e",
+      "repo": "12012",
+      "path": "tps/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:48:59.757Z",
+      "server_timestamp": "2026-10-20T23:49:01.209783+00:00",
+      "payload": {
+        "start": 1792540136.195,
+        "end": 1792540139.757
+      }
+    },
+    {
+      "event_id": "b5dd9f2e-a047-464c-85b5-7c705c4ad4f1",
+      "session_id": "8138ea85-abe7-48a2-a096-414cf282ac3e",
+      "repo": "12012",
+      "path": "tps/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:49:01.190Z",
+      "server_timestamp": "2026-10-20T23:49:01.209999+00:00",
+      "payload": {
+        "start": 1792540139.757,
+        "end": 1792540141.19
+      }
+    },
+    {
+      "event_id": "f4d811b2-b993-4a27-b8d7-23ce01cc39d8",
+      "session_id": "8138ea85-abe7-48a2-a096-414cf282ac3e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T23:49:03.935Z",
+      "server_timestamp": "2026-10-20T23:49:14.764459+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "ddaef8a5-ce36-4188-b399-084d9edbda44",
+      "session_id": "8138ea85-abe7-48a2-a096-414cf282ac3e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:49:14.757Z",
+      "server_timestamp": "2026-10-20T23:49:14.764827+00:00",
+      "payload": {
+        "start": 1792540143.935,
+        "end": 1792540154.756
+      }
+    },
+    {
+      "event_id": "7d8cf1da-661a-4e0d-b80c-032f9aca32f2",
+      "session_id": "8138ea85-abe7-48a2-a096-414cf282ac3e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:49:29.756Z",
+      "server_timestamp": "2026-10-20T23:49:32.709461+00:00",
+      "payload": {
+        "start": 1792540154.756,
+        "end": 1792540169.756
+      }
+    },
+    {
+      "event_id": "d7381cc6-c2bd-45da-be96-59ca54255e89",
+      "session_id": "8138ea85-abe7-48a2-a096-414cf282ac3e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:49:44.756Z",
+      "server_timestamp": "2026-10-20T23:49:44.763460+00:00",
+      "payload": {
+        "start": 1792540172.654,
+        "end": 1792540184.756
+      }
+    },
+    {
+      "event_id": "38d71b34-f386-49d4-a5f8-94709e893fba",
+      "session_id": "8138ea85-abe7-48a2-a096-414cf282ac3e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:51:29.757Z",
+      "server_timestamp": "2026-10-20T23:51:32.821870+00:00",
+      "payload": {
+        "start": 1792540274.757,
+        "end": 1792540289.757
+      }
+    },
+    {
+      "event_id": "2a8314ba-33eb-4832-8cc9-59d056b10508",
+      "session_id": "8138ea85-abe7-48a2-a096-414cf282ac3e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:51:50.550Z",
+      "server_timestamp": "2026-10-20T23:51:50.553136+00:00",
+      "payload": {
+        "start": 1792540304.758,
+        "end": 1792540310.55
+      }
+    },
+    {
+      "event_id": "d46127a9-d459-466d-8d5e-72a16dd6d615",
+      "session_id": "da0c7659-e5f7-44ce-ae1e-d650180c2d8f",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T23:51:50.825Z",
+      "server_timestamp": "2026-10-20T23:51:53.363943+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "a3a675aa-4a22-414c-b908-cc6e2504068e",
+      "session_id": "da0c7659-e5f7-44ce-ae1e-d650180c2d8f",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:52:35.445Z",
+      "server_timestamp": "2026-10-20T23:52:35.452356+00:00",
+      "payload": {
+        "start": 1792540340.702,
+        "end": 1792540355.445
+      }
+    },
+    {
+      "event_id": "468995b6-cfa7-4a1b-b661-51b5391701eb",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-20T23:52:35.724Z",
+      "server_timestamp": "2026-10-20T23:53:05.607279+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "c2284bfc-beea-4b14-a158-649a2e8e152d",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:52:50.566Z",
+      "server_timestamp": "2026-10-20T23:53:05.607634+00:00",
+      "payload": {
+        "start": 1792540355.69,
+        "end": 1792540370.565
+      }
+    },
+    {
+      "event_id": "40ce52bc-f7d4-4c8b-9d7c-a99b087414ba",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:53:05.564Z",
+      "server_timestamp": "2026-10-20T23:53:05.607898+00:00",
+      "payload": {
+        "start": 1792540370.565,
+        "end": 1792540385.564
+      }
+    },
+    {
+      "event_id": "51fad2c1-62df-4e68-ae06-559c2fac3db5",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:53:20.565Z",
+      "server_timestamp": "2026-10-20T23:53:35.610338+00:00",
+      "payload": {
+        "start": 1792540385.564,
+        "end": 1792540400.565
+      }
+    },
+    {
+      "event_id": "45d06a9f-eefe-4e4a-85a7-31f5505db1a9",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:53:35.565Z",
+      "server_timestamp": "2026-10-20T23:53:35.610596+00:00",
+      "payload": {
+        "start": 1792540400.565,
+        "end": 1792540415.565
+      }
+    },
+    {
+      "event_id": "bb61586d-7d2b-4d6c-bc7a-df7d48bfd0c9",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:53:50.565Z",
+      "server_timestamp": "2026-10-20T23:54:05.609862+00:00",
+      "payload": {
+        "start": 1792540415.565,
+        "end": 1792540430.565
+      }
+    },
+    {
+      "event_id": "e794285a-5c17-46c1-a4db-92be73971055",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:54:05.564Z",
+      "server_timestamp": "2026-10-20T23:54:05.610120+00:00",
+      "payload": {
+        "start": 1792540430.565,
+        "end": 1792540445.564
+      }
+    },
+    {
+      "event_id": "716fe8a6-561e-4c46-93e4-e66a7cbbba07",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:54:20.565Z",
+      "server_timestamp": "2026-10-20T23:54:35.610579+00:00",
+      "payload": {
+        "start": 1792540445.564,
+        "end": 1792540460.565
+      }
+    },
+    {
+      "event_id": "19dc5277-dea2-4dbe-992b-8c6ccb467cbe",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:54:35.565Z",
+      "server_timestamp": "2026-10-20T23:54:35.610928+00:00",
+      "payload": {
+        "start": 1792540460.565,
+        "end": 1792540475.565
+      }
+    },
+    {
+      "event_id": "7224cf0c-a4fc-4a65-9836-c1ffabc1d9b6",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:54:50.565Z",
+      "server_timestamp": "2026-10-20T23:55:05.607394+00:00",
+      "payload": {
+        "start": 1792540475.565,
+        "end": 1792540490.565
+      }
+    },
+    {
+      "event_id": "513b8d79-2f0e-4802-bbbd-ea37fcc400c7",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:55:05.566Z",
+      "server_timestamp": "2026-10-20T23:55:05.607852+00:00",
+      "payload": {
+        "start": 1792540490.565,
+        "end": 1792540505.566
+      }
+    },
+    {
+      "event_id": "a441ab86-c325-4d67-8312-3d5ecfbdebf7",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:55:20.566Z",
+      "server_timestamp": "2026-10-20T23:55:35.614715+00:00",
+      "payload": {
+        "start": 1792540505.566,
+        "end": 1792540520.566
+      }
+    },
+    {
+      "event_id": "e0dfc741-1e07-4fa0-92a7-c5a63faa0540",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:55:35.566Z",
+      "server_timestamp": "2026-10-20T23:55:35.615104+00:00",
+      "payload": {
+        "start": 1792540520.566,
+        "end": 1792540535.566
+      }
+    },
+    {
+      "event_id": "019741f9-2cb4-492f-91a6-69ca62cbdaf2",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-20T23:55:50.566Z",
+      "server_timestamp": "2026-10-20T23:56:04.286419+00:00",
+      "payload": {
+        "start": 1792540535.566,
+        "end": 1792540550.566
+      }
+    },
+    {
+      "event_id": "f560b256-fd6c-47a3-8bde-6ff74436813a",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:09:55.412Z",
+      "server_timestamp": "2026-10-21T00:10:05.019944+00:00",
+      "payload": {
+        "start": 1792541391.144,
+        "end": 1792541395.412
+      }
+    },
+    {
+      "event_id": "1d468944-7cc6-4510-a4c9-ca3701914ffe",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:15:46.043Z",
+      "server_timestamp": "2026-10-21T00:15:46.116370+00:00",
+      "payload": {
+        "start": 1792541742.052,
+        "end": 1792541746.043
+      }
+    },
+    {
+      "event_id": "44e7c473-6540-4b44-a64f-cbcfe183087b",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T00:21:27.962Z",
+      "server_timestamp": "2026-10-21T00:21:29.788997+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "ca1f7d9c-b6a7-49f4-952e-ee467ad41a05",
+      "session_id": "86f8467d-9e6b-42a6-9633-823034c256f0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:21:29.786Z",
+      "server_timestamp": "2026-10-21T00:21:29.789218+00:00",
+      "payload": {
+        "start": 1792542087.962,
+        "end": 1792542089.786
+      }
+    },
+    {
+      "event_id": "3755dc76-b489-4649-b50f-cbed62204761",
+      "session_id": "8d5bd85b-06f2-489c-93ef-8473ef8bfc14",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T00:21:30.135Z",
+      "server_timestamp": "2026-10-21T00:21:36.997409+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "baf001ee-cba8-4be3-a54d-45260d10b51d",
+      "session_id": "8d5bd85b-06f2-489c-93ef-8473ef8bfc14",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:21:36.959Z",
+      "server_timestamp": "2026-10-21T00:21:36.997727+00:00",
+      "payload": {
+        "start": 1792542090.114,
+        "end": 1792542096.959
+      }
+    },
+    {
+      "event_id": "2ffcf739-ae00-453f-8a1b-305c9e0dcd0d",
+      "session_id": "ed6bc95a-f926-4c02-8ed7-6c93d74e3af0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T00:35:46.797Z",
+      "server_timestamp": "2026-10-21T00:35:56.304573+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "bc6e0e0d-c7ff-4837-85f6-f26aa3a9bf12",
+      "session_id": "ed6bc95a-f926-4c02-8ed7-6c93d74e3af0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:35:56.302Z",
+      "server_timestamp": "2026-10-21T00:35:56.304715+00:00",
+      "payload": {
+        "start": 1792542946.771,
+        "end": 1792542956.302
+      }
+    },
+    {
+      "event_id": "4868c761-d194-4b37-a44e-96bd2b4294cb",
+      "session_id": "ddf9110d-48ce-40d7-aa23-709845cde996",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T00:42:17.913Z",
+      "server_timestamp": "2026-10-21T00:42:29.922870+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "3698f883-900b-4458-b43e-67d2f6f78e8d",
+      "session_id": "ddf9110d-48ce-40d7-aa23-709845cde996",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:42:29.918Z",
+      "server_timestamp": "2026-10-21T00:42:29.923194+00:00",
+      "payload": {
+        "start": 1792543337.895,
+        "end": 1792543349.918
+      }
+    },
+    {
+      "event_id": "6002f86d-366f-4e06-92d8-f0a0fe30f9f4",
+      "session_id": "3c7f86bb-0048-4e72-864b-729d96a46abf",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T00:51:40.952Z",
+      "server_timestamp": "2026-10-21T00:51:41.723203+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "7c3552af-5a36-4622-a469-f76f45c548d1",
+      "session_id": "3c7f86bb-0048-4e72-864b-729d96a46abf",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:51:41.721Z",
+      "server_timestamp": "2026-10-21T00:51:41.723333+00:00",
+      "payload": {
+        "start": 1792543900.915,
+        "end": 1792543901.721
+      }
+    },
+    {
+      "event_id": "934cd7d8-ff62-4bb9-9611-3f465afc2b98",
+      "session_id": "26fa9993-9db0-48bf-be89-0c4458b5655b",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T00:51:41.945Z",
+      "server_timestamp": "2026-10-21T00:51:43.714798+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "7ccb3f40-713b-4283-be1d-76cc1e5d2f5f",
+      "session_id": "26fa9993-9db0-48bf-be89-0c4458b5655b",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:51:43.670Z",
+      "server_timestamp": "2026-10-21T00:51:43.715041+00:00",
+      "payload": {
+        "start": 1792543901.927,
+        "end": 1792543903.67
+      }
+    },
+    {
+      "event_id": "d99a4df2-1e0c-4588-9c04-03a14e04b306",
+      "session_id": "07233894-521c-430c-8f72-c62da403bb1b",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T00:51:45.785Z",
+      "server_timestamp": "2026-10-21T00:51:46.730064+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "2aabcce9-5ddd-4da4-8528-183a4ad24d6a",
+      "session_id": "07233894-521c-430c-8f72-c62da403bb1b",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:51:46.728Z",
+      "server_timestamp": "2026-10-21T00:51:46.730349+00:00",
+      "payload": {
+        "start": 1792543905.752,
+        "end": 1792543906.728
+      }
+    },
+    {
+      "event_id": "d7cb3a54-3648-4885-b424-f303b1639e9a",
+      "session_id": "b28ebac1-50b0-4e45-98ce-5ab6dc49f8fd",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T00:51:46.974Z",
+      "server_timestamp": "2026-10-21T00:51:48.408866+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "0f8bc799-cce2-41df-af89-2880997c29b6",
+      "session_id": "b28ebac1-50b0-4e45-98ce-5ab6dc49f8fd",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:51:48.378Z",
+      "server_timestamp": "2026-10-21T00:51:48.409005+00:00",
+      "payload": {
+        "start": 1792543906.949,
+        "end": 1792543908.378
+      }
+    },
+    {
+      "event_id": "5f7471f0-d257-4bab-a7c3-a15aa3a8be95",
+      "session_id": "ce85ce52-dce1-45c1-abce-54ea19de306c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T00:51:52.425Z",
+      "server_timestamp": "2026-10-21T00:51:55.051646+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "09aa3795-bb17-4588-b5b2-a11afa81d3dd",
+      "session_id": "ce85ce52-dce1-45c1-abce-54ea19de306c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:51:55.048Z",
+      "server_timestamp": "2026-10-21T00:51:55.051946+00:00",
+      "payload": {
+        "start": 1792543912.398,
+        "end": 1792543915.048
+      }
+    },
+    {
+      "event_id": "360213a6-3b73-4faf-9419-91a74181424d",
+      "session_id": "8c20b5cb-1f88-47df-bbef-74c8088aed4c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T00:51:55.298Z",
+      "server_timestamp": "2026-10-21T00:52:25.134795+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "1bd26c9a-7a82-4c8e-9892-9bbdda4a3e8d",
+      "session_id": "8c20b5cb-1f88-47df-bbef-74c8088aed4c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:52:10.104Z",
+      "server_timestamp": "2026-10-21T00:52:25.134927+00:00",
+      "payload": {
+        "start": 1792543915.275,
+        "end": 1792543930.104
+      }
+    },
+    {
+      "event_id": "2f9af5d5-50a0-4fe4-bd02-a9062b5f7595",
+      "session_id": "8c20b5cb-1f88-47df-bbef-74c8088aed4c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:52:25.104Z",
+      "server_timestamp": "2026-10-21T00:52:25.135032+00:00",
+      "payload": {
+        "start": 1792543930.104,
+        "end": 1792543945.104
+      }
+    },
+    {
+      "event_id": "abb47a42-fd7e-4e80-b91e-c0be4119d0e4",
+      "session_id": "8c20b5cb-1f88-47df-bbef-74c8088aed4c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:55:40.105Z",
+      "server_timestamp": "2026-10-21T00:55:43.506471+00:00",
+      "payload": {
+        "start": 1792544125.105,
+        "end": 1792544140.104
+      }
+    },
+    {
+      "event_id": "c8b50269-70ed-4213-ae31-6a31aedfa9c5",
+      "session_id": "8c20b5cb-1f88-47df-bbef-74c8088aed4c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:14:18.805Z",
+      "server_timestamp": "2026-10-21T01:14:18.808645+00:00",
+      "payload": {
+        "start": 1792545257.712,
+        "end": 1792545258.805
+      }
+    },
+    {
+      "event_id": "b39d9121-5f33-41b3-aa03-0f440f0696cc",
+      "session_id": "5d928e7e-aef7-4186-adf0-09955680d299",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T01:14:19.150Z",
+      "server_timestamp": "2026-10-21T01:14:26.423696+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "c304e9f0-ef0c-4e24-9c0f-1bfee4f26c91",
+      "session_id": "5d928e7e-aef7-4186-adf0-09955680d299",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:14:26.388Z",
+      "server_timestamp": "2026-10-21T01:14:26.424010+00:00",
+      "payload": {
+        "start": 1792545259.128,
+        "end": 1792545266.388
+      }
+    },
+    {
+      "event_id": "caf15e86-290e-43c5-ac32-46c6d1902113",
+      "session_id": "129e7f11-0432-4993-882e-4f214def2904",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T01:15:13.396Z",
+      "server_timestamp": "2026-10-21T01:15:14.468145+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "511faa84-7c39-4ae0-b6d7-e05724695ce2",
+      "session_id": "129e7f11-0432-4993-882e-4f214def2904",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:15:28.255Z",
+      "server_timestamp": "2026-10-21T01:15:34.952780+00:00",
+      "payload": {
+        "start": 1792545314.162,
+        "end": 1792545328.255
+      }
+    },
+    {
+      "event_id": "6d9336f0-a126-46d9-a4ba-527906eec13d",
+      "session_id": "129e7f11-0432-4993-882e-4f214def2904",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:16:13.256Z",
+      "server_timestamp": "2026-10-21T01:16:13.259398+00:00",
+      "payload": {
+        "start": 1792545371.281,
+        "end": 1792545373.256
+      }
+    },
+    {
+      "event_id": "f7bf1383-070a-45ca-aef3-4eea58494f1e",
+      "session_id": "129e7f11-0432-4993-882e-4f214def2904",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:16:28.256Z",
+      "server_timestamp": "2026-10-21T01:16:43.304020+00:00",
+      "payload": {
+        "start": 1792545373.256,
+        "end": 1792545388.256
+      }
+    },
+    {
+      "event_id": "c4a4d3a6-165d-4e88-976f-7cb61b9dcf5a",
+      "session_id": "129e7f11-0432-4993-882e-4f214def2904",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:16:43.258Z",
+      "server_timestamp": "2026-10-21T01:16:43.304294+00:00",
+      "payload": {
+        "start": 1792545388.256,
+        "end": 1792545403.258
+      }
+    },
+    {
+      "event_id": "54009738-3e6b-4479-a2b8-e8b021a5c1c1",
+      "session_id": "129e7f11-0432-4993-882e-4f214def2904",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:16:58.257Z",
+      "server_timestamp": "2026-10-21T01:17:10.748640+00:00",
+      "payload": {
+        "start": 1792545403.258,
+        "end": 1792545418.257
+      }
+    },
+    {
+      "event_id": "f60bf412-3098-45d7-a023-7e3b868c240e",
+      "session_id": "129e7f11-0432-4993-882e-4f214def2904",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:17:16.844Z",
+      "server_timestamp": "2026-10-21T01:17:16.846988+00:00",
+      "payload": {
+        "start": 1792545434.762,
+        "end": 1792545436.844
+      }
+    },
+    {
+      "event_id": "bcb40945-c7af-4ff0-846a-201af6d86930",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T01:17:17.108Z",
+      "server_timestamp": "2026-10-21T01:17:17.533798+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e8da6fc0-a647-4568-ac11-83dc5e187cae",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:17:17.500Z",
+      "server_timestamp": "2026-10-21T01:17:17.533959+00:00",
+      "payload": {
+        "start": 1792545437.076,
+        "end": 1792545437.5
+      }
+    },
+    {
+      "event_id": "b85c22a5-c6ec-45b3-898a-281176b6d625",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T01:17:18.583Z",
+      "server_timestamp": "2026-10-21T01:17:19.144521+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "8951d629-3d13-4510-82f6-a42970605dcc",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:17:19.140Z",
+      "server_timestamp": "2026-10-21T01:17:19.144687+00:00",
+      "payload": {
+        "start": 1792545438.583,
+        "end": 1792545439.14
+      }
+    },
+    {
+      "event_id": "1a09c69b-b53e-41a6-aaa3-82682e92f524",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T01:17:35.800Z",
+      "server_timestamp": "2026-10-21T01:17:36.507599+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "b53a0f46-1574-487c-8051-1124dd4acd20",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:17:36.501Z",
+      "server_timestamp": "2026-10-21T01:17:36.507825+00:00",
+      "payload": {
+        "start": 1792545455.8,
+        "end": 1792545456.501
+      }
+    },
+    {
+      "event_id": "a507408f-25d8-4f76-bbf9-29a176b492c5",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T01:17:37.051Z",
+      "server_timestamp": "2026-10-21T01:17:37.450845+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "539916a4-4a78-4e36-b0e7-23ffd6223dd4",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:17:37.444Z",
+      "server_timestamp": "2026-10-21T01:17:37.451062+00:00",
+      "payload": {
+        "start": 1792545457.051,
+        "end": 1792545457.444
+      }
+    },
+    {
+      "event_id": "37e27cd2-acfa-46ec-af5f-3b9b6d4eee94",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T01:17:37.876Z",
+      "server_timestamp": "2026-10-21T01:17:46.943473+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "284fe5b4-c3a1-46d6-a1be-4eb80c1a6e86",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:17:46.904Z",
+      "server_timestamp": "2026-10-21T01:17:46.943745+00:00",
+      "payload": {
+        "start": 1792545457.876,
+        "end": 1792545466.904
+      }
+    },
+    {
+      "event_id": "44712b00-e40d-4fac-a77b-417ac209df06",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:18:01.903Z",
+      "server_timestamp": "2026-10-21T01:18:10.779275+00:00",
+      "payload": {
+        "start": 1792545466.904,
+        "end": 1792545481.903
+      }
+    },
+    {
+      "event_id": "47c8b859-d469-44d3-adfb-529d2a092f1a",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:18:31.904Z",
+      "server_timestamp": "2026-10-21T01:18:33.398517+00:00",
+      "payload": {
+        "start": 1792545496.904,
+        "end": 1792545511.904
+      }
+    },
+    {
+      "event_id": "7e377a3f-2ea6-4777-8925-d8c89aa7ae6b",
+      "session_id": "2293297c-5fa4-4b4c-9126-2e5b4fa677e1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:18:33.391Z",
+      "server_timestamp": "2026-10-21T01:18:33.398700+00:00",
+      "payload": {
+        "start": 1792545511.904,
+        "end": 1792545513.391
+      }
+    },
+    {
+      "event_id": "963aab70-408a-4e4d-a948-1a7322ec8f7e",
+      "session_id": "974e9c8a-4492-4f19-9239-de8d6de1570f",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T01:49:37.015Z",
+      "server_timestamp": "2026-10-21T01:49:56.909716+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "89a6389c-1911-4cbc-b296-410e2a050482",
+      "session_id": "974e9c8a-4492-4f19-9239-de8d6de1570f",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:49:51.890Z",
+      "server_timestamp": "2026-10-21T01:49:56.909804+00:00",
+      "payload": {
+        "start": 1792547376.995,
+        "end": 1792547391.89
+      }
+    },
+    {
+      "event_id": "c58aded5-b1e1-491a-a6af-6da25346a980",
+      "session_id": "974e9c8a-4492-4f19-9239-de8d6de1570f",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:50:21.173Z",
+      "server_timestamp": "2026-10-21T01:50:21.175727+00:00",
+      "payload": {
+        "start": 1792547406.89,
+        "end": 1792547421.173
+      }
+    },
+    {
+      "event_id": "eb5effb5-2f5e-4f2a-bec1-931d8ad87b35",
+      "session_id": "da06870b-f169-4add-a10c-8140aa544306",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T01:51:53.266Z",
+      "server_timestamp": "2026-10-21T01:52:12.853133+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "df724203-a36d-4b55-aab5-92a61ad6237a",
+      "session_id": "da06870b-f169-4add-a10c-8140aa544306",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:52:08.137Z",
+      "server_timestamp": "2026-10-21T01:52:12.853402+00:00",
+      "payload": {
+        "start": 1792547513.247,
+        "end": 1792547528.137
+      }
+    },
+    {
+      "event_id": "27fdd5d9-a130-463a-b1ad-a27d7b1f2b5b",
+      "session_id": "da06870b-f169-4add-a10c-8140aa544306",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T01:52:12.848Z",
+      "server_timestamp": "2026-10-21T01:52:12.853524+00:00",
+      "payload": {
+        "start": 1792547528.137,
+        "end": 1792547532.848
+      }
+    },
+    {
+      "event_id": "e763412b-7456-4bc6-9caf-2fea53c8b20a",
+      "session_id": "da06870b-f169-4add-a10c-8140aa544306",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T02:40:59.975Z",
+      "server_timestamp": "2026-10-21T02:41:03.181373+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "86c95b6e-06df-413b-a1f1-b057839667f3",
+      "session_id": "da06870b-f169-4add-a10c-8140aa544306",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T02:41:03.179Z",
+      "server_timestamp": "2026-10-21T02:41:03.181568+00:00",
+      "payload": {
+        "start": 1792550459.975,
+        "end": 1792550463.179
+      }
+    },
+    {
+      "event_id": "dddcc61a-6c94-473d-bde2-705e95aef92e",
+      "session_id": "471173d9-f454-4f4c-bb9e-ec908b7fb64a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T11:31:11.485Z",
+      "server_timestamp": "2026-10-21T11:31:20.609643+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "b49a8921-3a2a-4254-b8b0-e82ab1021d2a",
+      "session_id": "471173d9-f454-4f4c-bb9e-ec908b7fb64a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T11:31:20.607Z",
+      "server_timestamp": "2026-10-21T11:31:20.609795+00:00",
+      "payload": {
+        "start": 1792582271.463,
+        "end": 1792582280.607
+      }
+    },
+    {
+      "event_id": "8318dceb-c17f-439a-9121-cd2dfa17973b",
+      "session_id": "471173d9-f454-4f4c-bb9e-ec908b7fb64a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T11:31:24.342Z",
+      "server_timestamp": "2026-10-21T11:31:24.351443+00:00",
+      "payload": {
+        "start": 1792582280.607,
+        "end": 1792582284.342
+      }
+    },
+    {
+      "event_id": "c8ac1285-1620-46ef-a87d-0d550a99cd66",
+      "session_id": "471173d9-f454-4f4c-bb9e-ec908b7fb64a",
+      "repo": "12012",
+      "path": "bibliografia/practica/externos/melanie_mitchell/artificial_intelligence_a_guide_for_thinking_humans.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T11:35:10.229Z",
+      "server_timestamp": "2026-10-21T11:35:15.505865+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "b3e00233-1aa9-49a4-9c71-0098cd36eab9",
+      "session_id": "471173d9-f454-4f4c-bb9e-ec908b7fb64a",
+      "repo": "12012",
+      "path": "bibliografia/practica/externos/melanie_mitchell/artificial_intelligence_a_guide_for_thinking_humans.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T11:35:15.493Z",
+      "server_timestamp": "2026-10-21T11:35:15.506685+00:00",
+      "payload": {
+        "start": 1792582510.229,
+        "end": 1792582515.493
+      }
+    },
+    {
+      "event_id": "aa23a0d7-f126-43a2-b220-cc84838b0af2",
+      "session_id": "471173d9-f454-4f4c-bb9e-ec908b7fb64a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T11:35:29.170Z",
+      "server_timestamp": "2026-10-21T11:35:50.611054+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "2244bb3d-87b3-46c0-9d16-3c9515ada1cd",
+      "session_id": "471173d9-f454-4f4c-bb9e-ec908b7fb64a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T11:35:35.603Z",
+      "server_timestamp": "2026-10-21T11:35:50.611299+00:00",
+      "payload": {
+        "start": 1792582529.17,
+        "end": 1792582535.603
+      }
+    },
+    {
+      "event_id": "7a87cc87-7813-4d89-af97-5ea43ea96c88",
+      "session_id": "471173d9-f454-4f4c-bb9e-ec908b7fb64a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T11:35:50.604Z",
+      "server_timestamp": "2026-10-21T11:35:50.611460+00:00",
+      "payload": {
+        "start": 1792582535.603,
+        "end": 1792582550.603
+      }
+    },
+    {
+      "event_id": "c3cef76f-13e3-41bc-8952-7b073a0f5d4f",
+      "session_id": "471173d9-f454-4f4c-bb9e-ec908b7fb64a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T11:37:20.601Z",
+      "server_timestamp": "2026-10-21T11:37:20.603811+00:00",
+      "payload": {
+        "start": 1792582625.602,
+        "end": 1792582640.601
+      }
+    },
+    {
+      "event_id": "a6d9ced7-9047-4d7b-9ff2-32b9ff6aebc2",
+      "session_id": "471173d9-f454-4f4c-bb9e-ec908b7fb64a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T11:37:21.457Z",
+      "server_timestamp": "2026-10-21T11:37:21.459875+00:00",
+      "payload": {
+        "start": 1792582640.601,
+        "end": 1792582641.457
+      }
+    },
+    {
+      "event_id": "a501e5a4-be79-41ea-a05c-794297521582",
+      "session_id": "b0a60903-05e2-46e8-b83f-24c8487736b6",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T12:09:02.807Z",
+      "server_timestamp": "2026-10-21T12:09:03.274973+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "20e2b865-2d07-47cc-9e1f-9152bc62c829",
+      "session_id": "b0a60903-05e2-46e8-b83f-24c8487736b6",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:12:17.226Z",
+      "server_timestamp": "2026-10-21T12:12:17.228582+00:00",
+      "payload": {
+        "start": 1792584734.21,
+        "end": 1792584737.226
+      }
+    },
+    {
+      "event_id": "bcc34ae7-60af-42e9-b19a-22b9950a1eca",
+      "session_id": "cd0a77f8-a81c-43b2-b843-4383fd6ff3b0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T12:12:17.556Z",
+      "server_timestamp": "2026-10-21T12:12:20.663250+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e5cafcdc-98c7-4f9e-9f42-031e99a1d059",
+      "session_id": "cd0a77f8-a81c-43b2-b843-4383fd6ff3b0",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:12:20.661Z",
+      "server_timestamp": "2026-10-21T12:12:20.663384+00:00",
+      "payload": {
+        "start": 1792584737.531,
+        "end": 1792584740.661
+      }
+    },
+    {
+      "event_id": "66d883ad-cb08-45ac-9b6b-b79d7a406b1e",
+      "session_id": "999a1d8b-bdb2-40cd-9151-1965479e04bd",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T12:12:20.821Z",
+      "server_timestamp": "2026-10-21T12:12:21.238648+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "48c7a999-870b-4366-9edc-b0a0a4062c0b",
+      "session_id": "999a1d8b-bdb2-40cd-9151-1965479e04bd",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:12:21.236Z",
+      "server_timestamp": "2026-10-21T12:12:21.238961+00:00",
+      "payload": {
+        "start": 1792584740.809,
+        "end": 1792584741.236
+      }
+    },
+    {
+      "event_id": "6a99011a-389f-44d8-babc-2bdf295d1c0f",
+      "session_id": "999a1d8b-bdb2-40cd-9151-1965479e04bd",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T12:13:44.952Z",
+      "server_timestamp": "2026-10-21T12:13:49.858911+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "65649b00-45da-4695-8585-5afe99c6f413",
+      "session_id": "999a1d8b-bdb2-40cd-9151-1965479e04bd",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:13:49.857Z",
+      "server_timestamp": "2026-10-21T12:13:49.859145+00:00",
+      "payload": {
+        "start": 1792584824.952,
+        "end": 1792584829.856
+      }
+    },
+    {
+      "event_id": "0d35749b-9849-4351-bd55-94c90c68e6b9",
+      "session_id": "8b052a05-abab-4e31-8fbe-6e573430675c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T12:13:50.035Z",
+      "server_timestamp": "2026-10-21T12:14:00.926300+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "3b044a24-4561-43dc-b34c-262052624962",
+      "session_id": "8b052a05-abab-4e31-8fbe-6e573430675c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:14:00.924Z",
+      "server_timestamp": "2026-10-21T12:14:00.926587+00:00",
+      "payload": {
+        "start": 1792584830.015,
+        "end": 1792584840.924
+      }
+    },
+    {
+      "event_id": "d144306a-386d-4781-905c-711f62b9113f",
+      "session_id": "16a41741-5ff2-4769-b990-76f51476a7ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T12:19:19.308Z",
+      "server_timestamp": "2026-10-21T12:19:20.967638+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "6aad4fa5-3a94-4de4-becd-ac27dd523bb1",
+      "session_id": "16a41741-5ff2-4769-b990-76f51476a7ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:19:20.961Z",
+      "server_timestamp": "2026-10-21T12:19:20.967896+00:00",
+      "payload": {
+        "start": 1792585159.285,
+        "end": 1792585160.961
+      }
+    },
+    {
+      "event_id": "ee4efb77-b9e0-49d8-a1d1-9db727188e18",
+      "session_id": "469b49a3-561a-4b5a-ad9c-b4c5e2a7b5bf",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T12:29:38.810Z",
+      "server_timestamp": "2026-10-21T12:29:43.282729+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "bd3c654d-87c9-473f-9625-04585b08c34d",
+      "session_id": "469b49a3-561a-4b5a-ad9c-b4c5e2a7b5bf",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:29:43.276Z",
+      "server_timestamp": "2026-10-21T12:29:43.282924+00:00",
+      "payload": {
+        "start": 1792585778.784,
+        "end": 1792585783.276
+      }
+    },
+    {
+      "event_id": "19f8b7a3-942e-47e1-8042-7318455cc7c3",
+      "session_id": "80d9001b-0750-4339-8981-49382fae7948",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T12:39:29.392Z",
+      "server_timestamp": "2026-10-21T12:39:36.161045+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "42df9cdd-1964-4784-8090-f632ae1b2405",
+      "session_id": "80d9001b-0750-4339-8981-49382fae7948",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:39:36.157Z",
+      "server_timestamp": "2026-10-21T12:39:36.161354+00:00",
+      "payload": {
+        "start": 1792586369.371,
+        "end": 1792586376.157
+      }
+    },
+    {
+      "event_id": "082a1cd9-a598-4f48-9fc7-86d7b64692b1",
+      "session_id": "80d9001b-0750-4339-8981-49382fae7948",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T12:40:56.563Z",
+      "server_timestamp": "2026-10-21T12:40:59.229453+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "c648ca2a-8bb2-46fb-8b40-31456004885a",
+      "session_id": "80d9001b-0750-4339-8981-49382fae7948",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:40:59.222Z",
+      "server_timestamp": "2026-10-21T12:40:59.229683+00:00",
+      "payload": {
+        "start": 1792586456.563,
+        "end": 1792586459.222
+      }
+    },
+    {
+      "event_id": "2cd2b52b-db38-40a0-abb5-b915e300d441",
+      "session_id": "80d9001b-0750-4339-8981-49382fae7948",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:41:01.267Z",
+      "server_timestamp": "2026-10-21T12:41:01.337546+00:00",
+      "payload": {
+        "start": 1792586459.222,
+        "end": 1792586461.267
+      }
+    },
+    {
+      "event_id": "b210d1e0-f8c9-4a1b-a879-bcc351222358",
+      "session_id": "80d9001b-0750-4339-8981-49382fae7948",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T12:41:45.866Z",
+      "server_timestamp": "2026-10-21T12:41:47.406266+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "58771ad0-4025-4bb2-8bfc-0b040a75a2e1",
+      "session_id": "80d9001b-0750-4339-8981-49382fae7948",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:41:47.398Z",
+      "server_timestamp": "2026-10-21T12:41:47.406676+00:00",
+      "payload": {
+        "start": 1792586505.866,
+        "end": 1792586507.398
+      }
+    },
+    {
+      "event_id": "0aef7e7e-ae41-49d5-9a1a-00eda5edf2fa",
+      "session_id": "9ad129fc-de71-4182-9582-8c71be3cedd7",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T13:59:53.810Z",
+      "server_timestamp": "2026-10-21T13:59:56.129189+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "3d1aff95-c55c-439c-a433-896eac5bfd97",
+      "session_id": "9ad129fc-de71-4182-9582-8c71be3cedd7",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T14:05:23.588Z",
+      "server_timestamp": "2026-10-21T14:05:23.594819+00:00",
+      "payload": {
+        "start": 1792591508.588,
+        "end": 1792591523.587
+      }
+    },
+    {
+      "event_id": "729f9172-dcbf-4140-afef-94589f9fb885",
+      "session_id": "9ad129fc-de71-4182-9582-8c71be3cedd7",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T14:15:11.452Z",
+      "server_timestamp": "2026-10-21T14:15:11.466760+00:00",
+      "payload": {
+        "start": 1792592108.828,
+        "end": 1792592111.452
+      }
+    },
+    {
+      "event_id": "6b6961a4-9ad4-4861-a6ce-863518642665",
+      "session_id": "2770b235-0b00-4a9c-b025-5d87e0be8b3f",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T14:18:57.561Z",
+      "server_timestamp": "2026-10-21T14:19:09.367264+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "16c9ac19-9d29-42ba-8c85-d4a852940675",
+      "session_id": "2770b235-0b00-4a9c-b025-5d87e0be8b3f",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T14:19:05.224Z",
+      "server_timestamp": "2026-10-21T14:19:09.367472+00:00",
+      "payload": {
+        "start": 1792592337.537,
+        "end": 1792592345.224
+      }
+    },
+    {
+      "event_id": "96c7ee7d-69e2-4944-b3b4-7babd726c475",
+      "session_id": "2770b235-0b00-4a9c-b025-5d87e0be8b3f",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T14:19:09.361Z",
+      "server_timestamp": "2026-10-21T14:19:09.367620+00:00",
+      "payload": {
+        "start": 1792592345.224,
+        "end": 1792592349.361
+      }
     }
   ]
 }

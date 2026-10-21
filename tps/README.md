@@ -11,3 +11,4 @@
 | Id | Enunciado | Entrega | Tema | Estado | Path |
 | --- | --- | --- | --- | --- | --- |
 | 01 | [consigna](01_balance/entrega.md#consigna) | [entrega](01_balance/entrega.md) | *Balance* — deseo, interdependencia y naturaleza humana | pendiente | `tps/01_balance/` |
+| 02 | [consigna](02_hugging_face_mente_ia/entrega.md#consigna) | 2026-11-06 | **TP 2 alternativo** — Incidente OpenAI–Hugging Face: capacidades, comprensión y conciencia | pendiente | [tps/02_hugging_face_mente_ia/entrega.md](02_hugging_face_mente_ia/entrega.md) |
