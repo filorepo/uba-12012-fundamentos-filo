@@ -15286,6 +15286,60 @@
         "start": 1792791876.624,
         "end": 1792791878.105
       }
+    },
+    {
+      "event_id": "39b6bf9d-27fe-4f1c-8b0f-9b8442d5d3f6",
+      "session_id": "aae8e314-9177-4601-9833-f3dee04113a1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T22:22:24.632Z",
+      "server_timestamp": "2026-10-23T22:22:26.896632+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "33fec4ae-10c8-4842-9399-169a3a293d90",
+      "session_id": "aae8e314-9177-4601-9833-f3dee04113a1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T22:22:26.891Z",
+      "server_timestamp": "2026-10-23T22:22:26.897370+00:00",
+      "payload": {
+        "start": 1792794144.608,
+        "end": 1792794146.891
+      }
+    },
+    {
+      "event_id": "16c85f09-1902-44f5-bbf5-f66fcd2f862c",
+      "session_id": "aae8e314-9177-4601-9833-f3dee04113a1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T22:22:41.107Z",
+      "server_timestamp": "2026-10-23T22:22:41.891857+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "df636144-6d5a-4ba5-a9c9-5d39e48625db",
+      "session_id": "aae8e314-9177-4601-9833-f3dee04113a1",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T22:22:41.886Z",
+      "server_timestamp": "2026-10-23T22:22:41.892026+00:00",
+      "payload": {
+        "start": 1792794161.107,
+        "end": 1792794161.886
+      }
     }
   ]
 }
