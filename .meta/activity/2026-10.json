@@ -12565,6 +12565,1944 @@
         "start": 1792612658.201,
         "end": 1792612662.64
       }
+    },
+    {
+      "event_id": "302e4778-09cd-47c4-abc2-daba74d81cd7",
+      "session_id": "b5af352a-22a5-4590-9325-8e2c589f3d64",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T20:02:33.510Z",
+      "server_timestamp": "2026-10-21T20:02:35.965880+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "1ea47bd7-858e-449c-8cb9-e041783cf056",
+      "session_id": "b5af352a-22a5-4590-9325-8e2c589f3d64",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T20:02:35.956Z",
+      "server_timestamp": "2026-10-21T20:02:35.966453+00:00",
+      "payload": {
+        "start": 1792612953.486,
+        "end": 1792612955.956
+      }
+    },
+    {
+      "event_id": "a1db1c61-884d-4cd0-9399-090b7cf64a16",
+      "session_id": "b4a809e5-8c27-4fd5-8e0c-6a05bc1da4be",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T20:06:35.185Z",
+      "server_timestamp": "2026-10-21T20:06:40.207033+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "ef96478c-9559-4585-9196-b924db8a166e",
+      "session_id": "b4a809e5-8c27-4fd5-8e0c-6a05bc1da4be",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T20:06:49.815Z",
+      "server_timestamp": "2026-10-21T20:06:49.819823+00:00",
+      "payload": {
+        "start": 1792613200.198,
+        "end": 1792613209.815
+      }
+    },
+    {
+      "event_id": "640769a6-e9cf-45c4-874f-1613259b9b4a",
+      "session_id": "80e837db-5dfa-4e8f-8aab-a878025353db",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T20:07:20.225Z",
+      "server_timestamp": "2026-10-21T20:07:22.386593+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "911eda62-35ca-43a5-a85c-73052226bfc0",
+      "session_id": "80e837db-5dfa-4e8f-8aab-a878025353db",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T20:07:22.382Z",
+      "server_timestamp": "2026-10-21T20:07:22.386908+00:00",
+      "payload": {
+        "start": 1792613240.2,
+        "end": 1792613242.382
+      }
+    },
+    {
+      "event_id": "37312618-e24d-4736-8367-89658066b69a",
+      "session_id": "6cd57e1f-0eee-4360-959d-86065b353732",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T01:53:02.825Z",
+      "server_timestamp": "2026-10-22T01:53:05.574059+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "b7e1e427-958b-469a-a28e-7094be694106",
+      "session_id": "6cd57e1f-0eee-4360-959d-86065b353732",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T01:53:05.568Z",
+      "server_timestamp": "2026-10-22T01:53:05.574238+00:00",
+      "payload": {
+        "start": 1792633982.825,
+        "end": 1792633985.568
+      }
+    },
+    {
+      "event_id": "bda8ddda-080f-4aee-a9db-bb459c16d04c",
+      "session_id": "099e578f-f2c9-4a1b-b970-f9a26d1ec52a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T01:58:36.867Z",
+      "server_timestamp": "2026-10-22T01:58:55.234976+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "ad859ceb-f2e0-4d3d-a689-5b009ff7528f",
+      "session_id": "099e578f-f2c9-4a1b-b970-f9a26d1ec52a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T01:58:51.731Z",
+      "server_timestamp": "2026-10-22T01:58:55.235401+00:00",
+      "payload": {
+        "start": 1792634316.845,
+        "end": 1792634331.731
+      }
+    },
+    {
+      "event_id": "db20dd50-d17b-4b09-b402-8d4285234b39",
+      "session_id": "099e578f-f2c9-4a1b-b970-f9a26d1ec52a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T01:59:21.732Z",
+      "server_timestamp": "2026-10-22T01:59:21.852330+00:00",
+      "payload": {
+        "start": 1792634351.805,
+        "end": 1792634361.732
+      }
+    },
+    {
+      "event_id": "3e840087-1566-41ff-a5f1-3e918d00177e",
+      "session_id": "099e578f-f2c9-4a1b-b970-f9a26d1ec52a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:00:21.732Z",
+      "server_timestamp": "2026-10-22T02:00:36.734865+00:00",
+      "payload": {
+        "start": 1792634406.732,
+        "end": 1792634421.732
+      }
+    },
+    {
+      "event_id": "29b5812a-e1aa-407d-bba7-3c11752a6bdc",
+      "session_id": "099e578f-f2c9-4a1b-b970-f9a26d1ec52a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:00:36.732Z",
+      "server_timestamp": "2026-10-22T02:00:42.933073+00:00",
+      "payload": {
+        "start": 1792634421.732,
+        "end": 1792634436.732
+      }
+    },
+    {
+      "event_id": "d0776843-168f-4f5a-8cde-e5273dbdf557",
+      "session_id": "099e578f-f2c9-4a1b-b970-f9a26d1ec52a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:02:00.656Z",
+      "server_timestamp": "2026-10-22T02:02:02.121882+00:00",
+      "payload": {
+        "start": 1792634520.634,
+        "end": 1792634520.656
+      }
+    },
+    {
+      "event_id": "d94f3ed4-d973-44c1-9221-9bbfaa1a202c",
+      "session_id": "099e578f-f2c9-4a1b-b970-f9a26d1ec52a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:15:06.639Z",
+      "server_timestamp": "2026-10-22T02:15:06.649666+00:00",
+      "payload": {
+        "start": 1792635303.391,
+        "end": 1792635306.639
+      }
+    },
+    {
+      "event_id": "841642e9-4f01-4244-ae19-da824e0073d1",
+      "session_id": "099e578f-f2c9-4a1b-b970-f9a26d1ec52a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:16:04.517Z",
+      "server_timestamp": "2026-10-22T02:16:04.538300+00:00",
+      "payload": {
+        "start": 1792635362.774,
+        "end": 1792635364.517
+      }
+    },
+    {
+      "event_id": "33a57d05-29c3-4b03-9181-7ed3ec228e48",
+      "session_id": "6cd57e1f-0eee-4360-959d-86065b353732",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T02:50:06.770Z",
+      "server_timestamp": "2026-10-22T02:50:11.234564+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "af964d62-7a4c-4da1-ae3d-7582a9c26887",
+      "session_id": "6cd57e1f-0eee-4360-959d-86065b353732",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:50:11.227Z",
+      "server_timestamp": "2026-10-22T02:50:11.234926+00:00",
+      "payload": {
+        "start": 1792637406.77,
+        "end": 1792637411.227
+      }
+    },
+    {
+      "event_id": "81f43eba-052b-41ee-a19d-e6bdcd0c0c69",
+      "session_id": "6cd57e1f-0eee-4360-959d-86065b353732",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:50:26.228Z",
+      "server_timestamp": "2026-10-22T02:50:41.234386+00:00",
+      "payload": {
+        "start": 1792637411.227,
+        "end": 1792637426.228
+      }
+    },
+    {
+      "event_id": "80139d04-ac06-4875-ad38-2e6d9bb9ad54",
+      "session_id": "6cd57e1f-0eee-4360-959d-86065b353732",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:50:41.228Z",
+      "server_timestamp": "2026-10-22T02:50:41.234581+00:00",
+      "payload": {
+        "start": 1792637426.228,
+        "end": 1792637441.228
+      }
+    },
+    {
+      "event_id": "0e65bab2-1755-4c10-81e3-3a2965dd5f1a",
+      "session_id": "6cd57e1f-0eee-4360-959d-86065b353732",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:50:56.228Z",
+      "server_timestamp": "2026-10-22T02:51:07.303588+00:00",
+      "payload": {
+        "start": 1792637441.228,
+        "end": 1792637456.228
+      }
+    },
+    {
+      "event_id": "c0ca4fab-8e7c-4844-b7d8-e7b54448f5b3",
+      "session_id": "6cd57e1f-0eee-4360-959d-86065b353732",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:52:11.472Z",
+      "server_timestamp": "2026-10-22T02:52:11.485125+00:00",
+      "payload": {
+        "start": 1792637531.47,
+        "end": 1792637531.472
+      }
+    },
+    {
+      "event_id": "a99e5294-008b-4b7a-a05e-db7c997a3bd1",
+      "session_id": "6cd57e1f-0eee-4360-959d-86065b353732",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:55:49.831Z",
+      "server_timestamp": "2026-10-22T02:55:49.845174+00:00",
+      "payload": {
+        "start": 1792637749.824,
+        "end": 1792637749.831
+      }
+    },
+    {
+      "event_id": "e7e50173-7d2a-426b-8d52-3029b569e3dc",
+      "session_id": "6cd57e1f-0eee-4360-959d-86065b353732",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:55:56.231Z",
+      "server_timestamp": "2026-10-22T02:55:59.814443+00:00",
+      "payload": {
+        "start": 1792637749.831,
+        "end": 1792637756.231
+      }
+    },
+    {
+      "event_id": "e15801d7-d93c-419b-ba3b-0a25a21aec2c",
+      "session_id": "6cd57e1f-0eee-4360-959d-86065b353732",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:55:59.810Z",
+      "server_timestamp": "2026-10-22T02:55:59.814616+00:00",
+      "payload": {
+        "start": 1792637756.231,
+        "end": 1792637759.81
+      }
+    },
+    {
+      "event_id": "c34c3ea5-4561-4830-b70a-47c262ef9378",
+      "session_id": "4554fbe8-5a98-4ec0-a75e-fa15b68ac383",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T13:21:33.647Z",
+      "server_timestamp": "2026-10-22T13:21:34.952608+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "58c2a652-238e-4c7e-a84d-3c7c4cdc96ff",
+      "session_id": "4554fbe8-5a98-4ec0-a75e-fa15b68ac383",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T13:21:34.939Z",
+      "server_timestamp": "2026-10-22T13:21:34.952901+00:00",
+      "payload": {
+        "start": 1792675293.627,
+        "end": 1792675294.939
+      }
+    },
+    {
+      "event_id": "9e40fb7a-6981-41af-8e0f-857fa043f786",
+      "session_id": "3cefeffc-04fa-4e25-b28d-7bb8a9ae6e02",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T13:22:55.736Z",
+      "server_timestamp": "2026-10-22T13:23:08.203317+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "8f9fbe89-ad11-4b54-929e-16c1fc1c15fa",
+      "session_id": "3cefeffc-04fa-4e25-b28d-7bb8a9ae6e02",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T13:23:08.200Z",
+      "server_timestamp": "2026-10-22T13:23:08.203651+00:00",
+      "payload": {
+        "start": 1792675375.704,
+        "end": 1792675388.2
+      }
+    },
+    {
+      "event_id": "89ac2652-c58b-4407-a256-b95f01ea38d6",
+      "session_id": "3cefeffc-04fa-4e25-b28d-7bb8a9ae6e02",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T13:23:23.201Z",
+      "server_timestamp": "2026-10-22T13:23:38.208978+00:00",
+      "payload": {
+        "start": 1792675388.2,
+        "end": 1792675403.201
+      }
+    },
+    {
+      "event_id": "c1317715-792e-4d7a-8cbd-246b58079c78",
+      "session_id": "3cefeffc-04fa-4e25-b28d-7bb8a9ae6e02",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T13:23:38.201Z",
+      "server_timestamp": "2026-10-22T13:23:38.209150+00:00",
+      "payload": {
+        "start": 1792675403.201,
+        "end": 1792675418.201
+      }
+    },
+    {
+      "event_id": "1428873f-5df0-4d0f-8026-e631ae3dcadc",
+      "session_id": "3cefeffc-04fa-4e25-b28d-7bb8a9ae6e02",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T13:23:53.201Z",
+      "server_timestamp": "2026-10-22T13:24:08.207445+00:00",
+      "payload": {
+        "start": 1792675418.201,
+        "end": 1792675433.201
+      }
+    },
+    {
+      "event_id": "b62e6f2a-5acf-456f-988b-461f6adf9be4",
+      "session_id": "3cefeffc-04fa-4e25-b28d-7bb8a9ae6e02",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T13:24:08.200Z",
+      "server_timestamp": "2026-10-22T13:24:08.207843+00:00",
+      "payload": {
+        "start": 1792675433.201,
+        "end": 1792675448.2
+      }
+    },
+    {
+      "event_id": "6dda95d4-091c-4469-9e27-fef2cd5ad35f",
+      "session_id": "3cefeffc-04fa-4e25-b28d-7bb8a9ae6e02",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T13:24:13.008Z",
+      "server_timestamp": "2026-10-22T13:24:13.011102+00:00",
+      "payload": {
+        "start": 1792675448.2,
+        "end": 1792675453.008
+      }
+    },
+    {
+      "event_id": "2413ed9d-d0d0-4d31-9b63-ec4bb52fd328",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T13:24:13.222Z",
+      "server_timestamp": "2026-10-22T13:24:17.781050+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "65b08554-8e2e-4416-9a07-384031b64204",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T13:24:17.762Z",
+      "server_timestamp": "2026-10-22T13:24:17.781859+00:00",
+      "payload": {
+        "start": 1792675453.184,
+        "end": 1792675457.762
+      }
+    },
+    {
+      "event_id": "277e8bbe-7f26-4d27-92cc-ab895561e635",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T13:24:19.527Z",
+      "server_timestamp": "2026-10-22T13:24:38.789617+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "bd7affb2-f258-4daf-900e-74b786667c07",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T13:24:28.075Z",
+      "server_timestamp": "2026-10-22T13:24:38.789772+00:00",
+      "payload": {
+        "start": 1792675459.527,
+        "end": 1792675468.075
+      }
+    },
+    {
+      "event_id": "521f78be-f0fc-4244-b800-401d6074d4c1",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T14:39:13.099Z",
+      "server_timestamp": "2026-10-22T14:39:13.101223+00:00",
+      "payload": {
+        "start": 1792679938.099,
+        "end": 1792679953.099
+      }
+    },
+    {
+      "event_id": "95745903-9bd1-4c64-8b9a-3783593bb201",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T14:43:13.101Z",
+      "server_timestamp": "2026-10-22T14:43:13.106995+00:00",
+      "payload": {
+        "start": 1792680178.1,
+        "end": 1792680193.1
+      }
+    },
+    {
+      "event_id": "154ddf54-dabe-4177-831e-36382c8cc0ea",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T14:51:13.103Z",
+      "server_timestamp": "2026-10-22T14:51:13.108055+00:00",
+      "payload": {
+        "start": 1792680660.998,
+        "end": 1792680673.103
+      }
+    },
+    {
+      "event_id": "40a54100-230b-41f0-98dc-54b50fc3c21e",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T14:51:28.102Z",
+      "server_timestamp": "2026-10-22T14:51:43.108051+00:00",
+      "payload": {
+        "start": 1792680673.103,
+        "end": 1792680688.102
+      }
+    },
+    {
+      "event_id": "fc59ccee-cf37-413d-aa87-0485103e582d",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T14:51:43.103Z",
+      "server_timestamp": "2026-10-22T14:51:43.108311+00:00",
+      "payload": {
+        "start": 1792680688.102,
+        "end": 1792680703.103
+      }
+    },
+    {
+      "event_id": "7e67035e-f790-4ac7-a905-94cb09512e4c",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T14:51:58.103Z",
+      "server_timestamp": "2026-10-22T14:52:13.107956+00:00",
+      "payload": {
+        "start": 1792680703.103,
+        "end": 1792680718.103
+      }
+    },
+    {
+      "event_id": "5c3ac766-5dfb-45b7-827b-c6b03db1d2b8",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T14:52:13.103Z",
+      "server_timestamp": "2026-10-22T14:52:13.108238+00:00",
+      "payload": {
+        "start": 1792680718.103,
+        "end": 1792680733.103
+      }
+    },
+    {
+      "event_id": "90c02240-25a5-4999-8782-b6f6c6e1a739",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T14:52:28.103Z",
+      "server_timestamp": "2026-10-22T14:52:43.108027+00:00",
+      "payload": {
+        "start": 1792680733.103,
+        "end": 1792680748.103
+      }
+    },
+    {
+      "event_id": "c0fdf40a-32b6-4169-b061-ae6960942bad",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T14:52:43.103Z",
+      "server_timestamp": "2026-10-22T14:52:43.108317+00:00",
+      "payload": {
+        "start": 1792680748.103,
+        "end": 1792680763.103
+      }
+    },
+    {
+      "event_id": "4feb6943-b614-4296-98ef-9869a40405a4",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T15:15:13.110Z",
+      "server_timestamp": "2026-10-22T15:15:13.113894+00:00",
+      "payload": {
+        "start": 1792682106.594,
+        "end": 1792682113.11
+      }
+    },
+    {
+      "event_id": "9c92d08f-3517-4243-bd51-4f48a4a67291",
+      "session_id": "44ff24d9-47a5-4d50-8bf7-2f8a3aed71ca",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_los_aparatos_de_computacion_y_la_inteligencia_ojo_de_la_mente.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T15:15:28.110Z",
+      "server_timestamp": "2026-10-22T15:15:37.161570+00:00",
+      "payload": {
+        "start": 1792682121.926,
+        "end": 1792682128.11
+      }
+    },
+    {
+      "event_id": "5e9d0629-6652-46d4-aaa3-1f7cda963bae",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T15:52:40.421Z",
+      "server_timestamp": "2026-10-22T15:52:51.586398+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "41b237b2-3225-4fdf-a0b0-121e98444b54",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T15:52:42.679Z",
+      "server_timestamp": "2026-10-22T15:52:51.586560+00:00",
+      "payload": {
+        "start": 1792684360.421,
+        "end": 1792684362.679
+      }
+    },
+    {
+      "event_id": "8dac2dcf-8429-4b80-b64f-714e0abeb1c1",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T15:52:51.579Z",
+      "server_timestamp": "2026-10-22T15:52:51.586669+00:00",
+      "payload": {
+        "start": 1792684362.679,
+        "end": 1792684371.579
+      }
+    },
+    {
+      "event_id": "1f793f63-2d4f-467f-8048-9f9a42b8117f",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T16:41:56.191Z",
+      "server_timestamp": "2026-10-22T16:41:57.700031+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "27123c4b-eb3d-4c18-a93c-41aad6fdf92e",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T16:41:57.695Z",
+      "server_timestamp": "2026-10-22T16:41:57.700200+00:00",
+      "payload": {
+        "start": 1792687316.191,
+        "end": 1792687317.695
+      }
+    },
+    {
+      "event_id": "d46b53f4-be02-48b5-abd2-19a2ee383e60",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T16:42:00.515Z",
+      "server_timestamp": "2026-10-22T16:42:00.517725+00:00",
+      "payload": {
+        "start": 1792687317.695,
+        "end": 1792687320.515
+      }
+    },
+    {
+      "event_id": "55902485-12e4-45f5-9da3-655d03a4ef9c",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T16:42:01.625Z",
+      "server_timestamp": "2026-10-22T16:42:03.437743+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "9958e3d1-7df7-4297-ab89-cd3f320ad39c",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T16:42:03.434Z",
+      "server_timestamp": "2026-10-22T16:42:03.438066+00:00",
+      "payload": {
+        "start": 1792687321.625,
+        "end": 1792687323.434
+      }
+    },
+    {
+      "event_id": "c3e7c06c-d1a5-4f3b-a9db-24d5b64fabf6",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T16:42:20.068Z",
+      "server_timestamp": "2026-10-22T16:42:24.653308+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "d2e8c54e-4d23-411d-bcbb-4b5854b6050b",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T17:56:25.815Z",
+      "server_timestamp": "2026-10-22T17:56:40.821881+00:00",
+      "payload": {
+        "start": 1792691770.814,
+        "end": 1792691785.814
+      }
+    },
+    {
+      "event_id": "76f4706d-af63-442e-b276-9ae87faaabc8",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T17:56:40.815Z",
+      "server_timestamp": "2026-10-22T17:56:40.822140+00:00",
+      "payload": {
+        "start": 1792691785.814,
+        "end": 1792691800.815
+      }
+    },
+    {
+      "event_id": "a0cb4c2e-4ca4-4f10-9771-17641595c715",
+      "session_id": "ff70af92-d8fd-44b7-8047-ea3914f93ee9",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:08:52.907Z",
+      "server_timestamp": "2026-10-22T18:08:52.929478+00:00",
+      "payload": {
+        "start": 1792692527.14,
+        "end": 1792692532.907
+      }
+    },
+    {
+      "event_id": "3b247d55-193a-4708-93ee-6aa507c86ac1",
+      "session_id": "d05450ac-9834-4f3a-8375-1b37512c1b6e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T18:08:53.265Z",
+      "server_timestamp": "2026-10-22T18:08:54.059886+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "3b2f1849-adac-4d31-9b71-4d616e379c95",
+      "session_id": "d05450ac-9834-4f3a-8375-1b37512c1b6e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:09:37.984Z",
+      "server_timestamp": "2026-10-22T18:09:52.992601+00:00",
+      "payload": {
+        "start": 1792692573.523,
+        "end": 1792692577.984
+      }
+    },
+    {
+      "event_id": "62a7a52e-b988-43fd-b9da-5be4a4242b0f",
+      "session_id": "d05450ac-9834-4f3a-8375-1b37512c1b6e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:09:52.985Z",
+      "server_timestamp": "2026-10-22T18:09:52.993000+00:00",
+      "payload": {
+        "start": 1792692577.984,
+        "end": 1792692592.985
+      }
+    },
+    {
+      "event_id": "f91145c3-159a-4991-8910-9d8f3750844e",
+      "session_id": "d05450ac-9834-4f3a-8375-1b37512c1b6e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:10:07.985Z",
+      "server_timestamp": "2026-10-22T18:10:22.989068+00:00",
+      "payload": {
+        "start": 1792692592.985,
+        "end": 1792692607.985
+      }
+    },
+    {
+      "event_id": "40d1c8d8-a047-4bba-b701-b8feeee41506",
+      "session_id": "d05450ac-9834-4f3a-8375-1b37512c1b6e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:10:22.985Z",
+      "server_timestamp": "2026-10-22T18:10:22.989269+00:00",
+      "payload": {
+        "start": 1792692607.985,
+        "end": 1792692622.985
+      }
+    },
+    {
+      "event_id": "41f470a7-8b16-441a-bb6c-a1432a19679c",
+      "session_id": "d05450ac-9834-4f3a-8375-1b37512c1b6e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:10:37.986Z",
+      "server_timestamp": "2026-10-22T18:10:45.074253+00:00",
+      "payload": {
+        "start": 1792692622.985,
+        "end": 1792692637.986
+      }
+    },
+    {
+      "event_id": "3f1969ca-f8d5-40b3-9ef9-e4bbf8349b80",
+      "session_id": "d05450ac-9834-4f3a-8375-1b37512c1b6e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:10:52.987Z",
+      "server_timestamp": "2026-10-22T18:10:52.991102+00:00",
+      "payload": {
+        "start": 1792692645.062,
+        "end": 1792692652.986
+      }
+    },
+    {
+      "event_id": "e7011c04-b67c-4c7c-b63d-22c898b9301b",
+      "session_id": "d05450ac-9834-4f3a-8375-1b37512c1b6e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:11:07.987Z",
+      "server_timestamp": "2026-10-22T18:11:22.994059+00:00",
+      "payload": {
+        "start": 1792692652.986,
+        "end": 1792692667.987
+      }
+    },
+    {
+      "event_id": "5642ad6f-8a27-44e4-920e-fc8a54f279e4",
+      "session_id": "d05450ac-9834-4f3a-8375-1b37512c1b6e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:11:22.987Z",
+      "server_timestamp": "2026-10-22T18:11:22.994321+00:00",
+      "payload": {
+        "start": 1792692667.987,
+        "end": 1792692682.987
+      }
+    },
+    {
+      "event_id": "b03be9d2-7388-4953-8ace-291a1b2331d8",
+      "session_id": "d05450ac-9834-4f3a-8375-1b37512c1b6e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:11:37.987Z",
+      "server_timestamp": "2026-10-22T18:11:43.874332+00:00",
+      "payload": {
+        "start": 1792692682.987,
+        "end": 1792692697.986
+      }
+    },
+    {
+      "event_id": "bfebec39-bc82-4647-a63c-9e3c4627c578",
+      "session_id": "125cd7b2-8eab-4d75-b981-61fb38159c9e",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T18:14:06.517Z",
+      "server_timestamp": "2026-10-22T18:14:11.564419+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "b66307fc-d1d0-45df-a1f5-4b6b3a46b011",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T18:23:18.735Z",
+      "server_timestamp": "2026-10-22T18:23:38.875961+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "d53b43c8-6262-4e75-9369-cf16028fac06",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:23:33.515Z",
+      "server_timestamp": "2026-10-22T18:23:38.876088+00:00",
+      "payload": {
+        "start": 1792693398.709,
+        "end": 1792693413.514
+      }
+    },
+    {
+      "event_id": "ea038a0d-190b-40cf-bb8b-3c3496e5950b",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:24:52.713Z",
+      "server_timestamp": "2026-10-22T18:24:52.720673+00:00",
+      "payload": {
+        "start": 1792693490.734,
+        "end": 1792693492.713
+      }
+    },
+    {
+      "event_id": "a27cb6af-a66c-4324-82ef-bded76ea8961",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T18:25:00.324Z",
+      "server_timestamp": "2026-10-22T18:25:18.527026+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "b282e5bf-f777-43e9-a2ad-02cd0b99f332",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:25:03.517Z",
+      "server_timestamp": "2026-10-22T18:25:18.527253+00:00",
+      "payload": {
+        "start": 1792693500.324,
+        "end": 1792693503.517
+      }
+    },
+    {
+      "event_id": "fce27769-71fe-4fa6-8cb9-deb0e192e376",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:25:18.518Z",
+      "server_timestamp": "2026-10-22T18:25:18.527398+00:00",
+      "payload": {
+        "start": 1792693503.517,
+        "end": 1792693518.518
+      }
+    },
+    {
+      "event_id": "7487dbbf-146a-4c7c-a688-c7b8f6ecd531",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:25:33.519Z",
+      "server_timestamp": "2026-10-22T18:25:48.526278+00:00",
+      "payload": {
+        "start": 1792693518.518,
+        "end": 1792693533.518
+      }
+    },
+    {
+      "event_id": "32f539f9-f0e8-438c-809b-cb7288dbf84f",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:25:48.519Z",
+      "server_timestamp": "2026-10-22T18:25:48.526535+00:00",
+      "payload": {
+        "start": 1792693533.518,
+        "end": 1792693548.519
+      }
+    },
+    {
+      "event_id": "6dcb5e6f-9b7a-4e74-b260-39414a85614f",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:26:03.519Z",
+      "server_timestamp": "2026-10-22T18:26:18.527116+00:00",
+      "payload": {
+        "start": 1792693548.519,
+        "end": 1792693563.519
+      }
+    },
+    {
+      "event_id": "aad42e93-165f-466a-b6ef-cac922413508",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:26:18.520Z",
+      "server_timestamp": "2026-10-22T18:26:18.527346+00:00",
+      "payload": {
+        "start": 1792693563.519,
+        "end": 1792693578.52
+      }
+    },
+    {
+      "event_id": "08a5dafa-dea6-4852-b137-42b3335571dc",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:26:33.521Z",
+      "server_timestamp": "2026-10-22T18:26:48.527116+00:00",
+      "payload": {
+        "start": 1792693578.52,
+        "end": 1792693593.521
+      }
+    },
+    {
+      "event_id": "1aa990f1-01c5-456b-b4f2-737a5895b5d8",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:26:48.521Z",
+      "server_timestamp": "2026-10-22T18:26:48.527475+00:00",
+      "payload": {
+        "start": 1792693593.521,
+        "end": 1792693608.521
+      }
+    },
+    {
+      "event_id": "858f976d-4bf1-4a5a-82be-bec3ef4e84ba",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:27:03.521Z",
+      "server_timestamp": "2026-10-22T18:27:18.529069+00:00",
+      "payload": {
+        "start": 1792693608.521,
+        "end": 1792693623.521
+      }
+    },
+    {
+      "event_id": "82490586-acab-4fce-b7ae-0581de453992",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:27:18.522Z",
+      "server_timestamp": "2026-10-22T18:27:18.529398+00:00",
+      "payload": {
+        "start": 1792693623.521,
+        "end": 1792693638.522
+      }
+    },
+    {
+      "event_id": "c60c0da6-5c2e-4d5d-ad3b-62901a3e504c",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:30:33.527Z",
+      "server_timestamp": "2026-10-22T18:30:46.478877+00:00",
+      "payload": {
+        "start": 1792693830.614,
+        "end": 1792693833.527
+      }
+    },
+    {
+      "event_id": "6a7512c5-7b15-493e-a477-43223925cfea",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:44:33.534Z",
+      "server_timestamp": "2026-10-22T18:44:48.542482+00:00",
+      "payload": {
+        "start": 1792694660.469,
+        "end": 1792694673.534
+      }
+    },
+    {
+      "event_id": "2525508a-47c3-4ca0-98c1-143380606d3b",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:44:48.533Z",
+      "server_timestamp": "2026-10-22T18:44:48.542814+00:00",
+      "payload": {
+        "start": 1792694673.534,
+        "end": 1792694688.533
+      }
+    },
+    {
+      "event_id": "ab9a11bc-d82c-49f8-bb87-0eb0c11e4946",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:45:03.533Z",
+      "server_timestamp": "2026-10-22T18:45:18.541913+00:00",
+      "payload": {
+        "start": 1792694688.533,
+        "end": 1792694703.533
+      }
+    },
+    {
+      "event_id": "a6bc86ae-4c22-4679-9a1c-a6c8c81bcdb8",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:45:18.535Z",
+      "server_timestamp": "2026-10-22T18:45:18.542264+00:00",
+      "payload": {
+        "start": 1792694703.533,
+        "end": 1792694718.535
+      }
+    },
+    {
+      "event_id": "e7999d17-faa0-4a00-8cba-657c52c0f5eb",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:45:33.534Z",
+      "server_timestamp": "2026-10-22T18:45:48.542869+00:00",
+      "payload": {
+        "start": 1792694718.535,
+        "end": 1792694733.534
+      }
+    },
+    {
+      "event_id": "3f402324-4351-49e9-8ac4-d0ac649cdc40",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:45:48.535Z",
+      "server_timestamp": "2026-10-22T18:45:48.543563+00:00",
+      "payload": {
+        "start": 1792694733.534,
+        "end": 1792694748.535
+      }
+    },
+    {
+      "event_id": "d7f08774-506e-41c4-a368-04f78a42bd4e",
+      "session_id": "cd4adc8a-9cd7-4955-af73-71765c0b510c",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:47:07.836Z",
+      "server_timestamp": "2026-10-22T18:47:07.839502+00:00",
+      "payload": {
+        "start": 1792694827.142,
+        "end": 1792694827.836
+      }
+    },
+    {
+      "event_id": "8b0f8e58-d24b-4c71-8da0-24ee62ef8fa0",
+      "session_id": "5c4a4415-acf5-4a62-a58e-9ebc5b4cd5b6",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T18:47:08.122Z",
+      "server_timestamp": "2026-10-22T18:47:18.775130+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "80b8ab2f-b410-45da-b5fe-84aca1ac91ee",
+      "session_id": "5c4a4415-acf5-4a62-a58e-9ebc5b4cd5b6",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T22:08:07.049Z",
+      "server_timestamp": "2026-10-22T22:08:09.013280+00:00",
+      "payload": {
+        "start": 1792706887.033,
+        "end": 1792706887.049
+      }
+    },
+    {
+      "event_id": "62b46903-70f4-4bbe-9c51-4da06ba2f0f1",
+      "session_id": "5c4a4415-acf5-4a62-a58e-9ebc5b4cd5b6",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T22:13:50.613Z",
+      "server_timestamp": "2026-10-22T22:13:50.616041+00:00",
+      "payload": {
+        "start": 1792707226.869,
+        "end": 1792707230.613
+      }
+    },
+    {
+      "event_id": "d89b7c60-da1e-45ee-80c1-9bdf77f1ae27",
+      "session_id": "5c4a4415-acf5-4a62-a58e-9ebc5b4cd5b6",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T22:22:15.699Z",
+      "server_timestamp": "2026-10-22T22:22:15.704122+00:00",
+      "payload": {
+        "start": 1792707726.278,
+        "end": 1792707735.699
+      }
+    },
+    {
+      "event_id": "c6a0fdf4-c7b1-4755-97fe-d5beef465f9e",
+      "session_id": "5c4a4415-acf5-4a62-a58e-9ebc5b4cd5b6",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T00:58:35.951Z",
+      "server_timestamp": "2026-10-23T00:58:38.997528+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "1db63d8c-81d9-42a0-8f78-e5c504b06439",
+      "session_id": "5c4a4415-acf5-4a62-a58e-9ebc5b4cd5b6",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T00:58:38.993Z",
+      "server_timestamp": "2026-10-23T00:58:38.997678+00:00",
+      "payload": {
+        "start": 1792717115.951,
+        "end": 1792717118.993
+      }
+    },
+    {
+      "event_id": "7174b485-9c83-42d7-8508-ae1fe17764bd",
+      "session_id": "5c4a4415-acf5-4a62-a58e-9ebc5b4cd5b6",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T00:58:53.994Z",
+      "server_timestamp": "2026-10-23T00:59:08.998667+00:00",
+      "payload": {
+        "start": 1792717118.993,
+        "end": 1792717133.994
+      }
+    },
+    {
+      "event_id": "77d0fed9-1b62-4c51-90ce-5eea5ba31b32",
+      "session_id": "5c4a4415-acf5-4a62-a58e-9ebc5b4cd5b6",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T00:59:08.993Z",
+      "server_timestamp": "2026-10-23T00:59:08.998993+00:00",
+      "payload": {
+        "start": 1792717133.994,
+        "end": 1792717148.993
+      }
+    },
+    {
+      "event_id": "9a4a8ee4-357a-410c-9b4d-984bab88fcb6",
+      "session_id": "50ace7a6-e0e4-4454-8696-e449f53b6c64",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T00:59:17.708Z",
+      "server_timestamp": "2026-10-23T00:59:25.476039+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "7c7a85ff-f711-47de-a888-7fe99b9fc99e",
+      "session_id": "50ace7a6-e0e4-4454-8696-e449f53b6c64",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T00:59:25.470Z",
+      "server_timestamp": "2026-10-23T00:59:25.476249+00:00",
+      "payload": {
+        "start": 1792717157.684,
+        "end": 1792717165.47
+      }
+    },
+    {
+      "event_id": "1846cd97-a12f-4d65-9711-b092d44af63f",
+      "session_id": "d262b39c-dd81-4a04-9fe0-85ef356f24f3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T01:19:48.798Z",
+      "server_timestamp": "2026-10-23T01:20:08.644020+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "f23b4511-638c-4d34-99f2-0691d8189c11",
+      "session_id": "d262b39c-dd81-4a04-9fe0-85ef356f24f3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T01:20:03.631Z",
+      "server_timestamp": "2026-10-23T01:20:08.644335+00:00",
+      "payload": {
+        "start": 1792718388.78,
+        "end": 1792718403.631
+      }
+    },
+    {
+      "event_id": "e404d170-ca83-452f-a07d-d7941e41d59f",
+      "session_id": "d262b39c-dd81-4a04-9fe0-85ef356f24f3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T01:21:18.631Z",
+      "server_timestamp": "2026-10-23T01:21:18.638532+00:00",
+      "payload": {
+        "start": 1792718464.38,
+        "end": 1792718478.631
+      }
+    },
+    {
+      "event_id": "0367917b-8214-49a7-9e76-d9d6a42e7204",
+      "session_id": "d262b39c-dd81-4a04-9fe0-85ef356f24f3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T01:21:33.631Z",
+      "server_timestamp": "2026-10-23T01:21:48.639676+00:00",
+      "payload": {
+        "start": 1792718480.604,
+        "end": 1792718493.631
+      }
+    },
+    {
+      "event_id": "505304b8-55f4-4bc1-bef1-77cd2c37ce2d",
+      "session_id": "d262b39c-dd81-4a04-9fe0-85ef356f24f3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T01:21:48.632Z",
+      "server_timestamp": "2026-10-23T01:21:48.640051+00:00",
+      "payload": {
+        "start": 1792718493.631,
+        "end": 1792718508.632
+      }
+    },
+    {
+      "event_id": "a212c686-a2f0-41d5-9aad-72db03bd4f74",
+      "session_id": "d262b39c-dd81-4a04-9fe0-85ef356f24f3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T01:22:47.041Z",
+      "server_timestamp": "2026-10-23T01:22:47.046798+00:00",
+      "payload": {
+        "start": 1792718559.471,
+        "end": 1792718567.041
+      }
+    },
+    {
+      "event_id": "34a696a4-160f-40f4-a5da-15c7c6d54ac9",
+      "session_id": "d262b39c-dd81-4a04-9fe0-85ef356f24f3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T01:28:00.273Z",
+      "server_timestamp": "2026-10-23T01:28:03.347601+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "9e0f8579-daa8-4b17-a143-04049220077a",
+      "session_id": "d262b39c-dd81-4a04-9fe0-85ef356f24f3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T01:28:03.328Z",
+      "server_timestamp": "2026-10-23T01:28:03.348132+00:00",
+      "payload": {
+        "start": 1792718880.273,
+        "end": 1792718883.328
+      }
+    },
+    {
+      "event_id": "f924b6c2-681d-4343-9bac-aabb43b76a30",
+      "session_id": "d262b39c-dd81-4a04-9fe0-85ef356f24f3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T01:28:04.194Z",
+      "server_timestamp": "2026-10-23T01:28:08.963432+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "551e20d3-9c93-4d54-aeae-93d5a5d1f889",
+      "session_id": "d262b39c-dd81-4a04-9fe0-85ef356f24f3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T01:28:25.805Z",
+      "server_timestamp": "2026-10-23T01:28:25.808133+00:00",
+      "payload": {
+        "start": 1792718902.39,
+        "end": 1792718905.805
+      }
+    },
+    {
+      "event_id": "44d158d3-4d43-4898-9e78-25ffb0dc6d3e",
+      "session_id": "4cc68f5c-0565-4c4e-8ea9-1f8523bd9fa5",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T14:09:57.493Z",
+      "server_timestamp": "2026-10-23T14:10:01.660294+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "0e0a02ea-13a1-4037-ad05-59dc05543307",
+      "session_id": "4cc68f5c-0565-4c4e-8ea9-1f8523bd9fa5",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T14:10:01.657Z",
+      "server_timestamp": "2026-10-23T14:10:01.660388+00:00",
+      "payload": {
+        "start": 1792764597.472,
+        "end": 1792764601.657
+      }
+    },
+    {
+      "event_id": "b018730e-5971-44f1-ad8f-cb415d387164",
+      "session_id": "4cc68f5c-0565-4c4e-8ea9-1f8523bd9fa5",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T14:10:53.744Z",
+      "server_timestamp": "2026-10-23T14:10:57.156832+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "af238275-47e6-4db8-8b36-4da26a054c42",
+      "session_id": "4cc68f5c-0565-4c4e-8ea9-1f8523bd9fa5",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T14:10:57.153Z",
+      "server_timestamp": "2026-10-23T14:10:57.157047+00:00",
+      "payload": {
+        "start": 1792764653.744,
+        "end": 1792764657.153
+      }
+    },
+    {
+      "event_id": "dabe02dc-39f0-4c55-a63c-9bbfe991b5aa",
+      "session_id": "4cc68f5c-0565-4c4e-8ea9-1f8523bd9fa5",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T14:10:58.995Z",
+      "server_timestamp": "2026-10-23T14:10:59.002129+00:00",
+      "payload": {
+        "start": 1792764657.153,
+        "end": 1792764658.994
+      }
+    },
+    {
+      "event_id": "a21b4622-34bc-42c7-8280-340d0d4b151a",
+      "session_id": "4cc68f5c-0565-4c4e-8ea9-1f8523bd9fa5",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T14:11:22.989Z",
+      "server_timestamp": "2026-10-23T14:11:27.160331+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "a3c6da6a-a54c-4d68-84ef-563703fef721",
+      "session_id": "4cc68f5c-0565-4c4e-8ea9-1f8523bd9fa5",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T14:11:27.152Z",
+      "server_timestamp": "2026-10-23T14:11:27.160690+00:00",
+      "payload": {
+        "start": 1792764682.989,
+        "end": 1792764687.152
+      }
+    },
+    {
+      "event_id": "35d8978c-a6ed-4d25-9b48-95958c8195a9",
+      "session_id": "4cc68f5c-0565-4c4e-8ea9-1f8523bd9fa5",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T14:11:33.707Z",
+      "server_timestamp": "2026-10-23T14:11:33.713202+00:00",
+      "payload": {
+        "start": 1792764687.152,
+        "end": 1792764693.707
+      }
+    },
+    {
+      "event_id": "eefab292-4b12-4b3f-85b7-ce076afb2d16",
+      "session_id": "4fc1b19f-9a72-4006-b9b2-63ec7494bb19",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T15:35:16.751Z",
+      "server_timestamp": "2026-10-23T15:35:23.990208+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "85de8717-9c5b-4c89-8338-f5984ca95b66",
+      "session_id": "4fc1b19f-9a72-4006-b9b2-63ec7494bb19",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T15:36:05.226Z",
+      "server_timestamp": "2026-10-23T15:36:05.227846+00:00",
+      "payload": {
+        "start": 1792769761.416,
+        "end": 1792769765.226
+      }
+    },
+    {
+      "event_id": "e79630e2-40dc-4b31-b6e2-ff1b14891bec",
+      "session_id": "4893d9c6-8694-42a9-90fa-2065fc28043a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T15:36:05.491Z",
+      "server_timestamp": "2026-10-23T15:36:13.533391+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "29248f94-f446-4f43-bb25-cd1114277ee4",
+      "session_id": "4893d9c6-8694-42a9-90fa-2065fc28043a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T15:36:13.528Z",
+      "server_timestamp": "2026-10-23T15:36:13.533580+00:00",
+      "payload": {
+        "start": 1792769765.462,
+        "end": 1792769773.528
+      }
+    },
+    {
+      "event_id": "d501a567-8ee3-4565-9830-a6bb14ec9950",
+      "session_id": "4893d9c6-8694-42a9-90fa-2065fc28043a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T15:47:08.928Z",
+      "server_timestamp": "2026-10-23T15:47:14.472097+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "d37d8619-6d6f-4364-9a15-bd2852f5f82a",
+      "session_id": "4893d9c6-8694-42a9-90fa-2065fc28043a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T15:47:14.465Z",
+      "server_timestamp": "2026-10-23T15:47:14.472636+00:00",
+      "payload": {
+        "start": 1792770428.928,
+        "end": 1792770434.465
+      }
+    },
+    {
+      "event_id": "6ac8c2e8-b5a4-4230-a9d9-19f9ed9243a3",
+      "session_id": "4893d9c6-8694-42a9-90fa-2065fc28043a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T15:51:40.124Z",
+      "server_timestamp": "2026-10-23T15:51:42.059515+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "5e493b80-0be5-4fd7-b5d9-25c00f84b17e",
+      "session_id": "4893d9c6-8694-42a9-90fa-2065fc28043a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T15:51:42.053Z",
+      "server_timestamp": "2026-10-23T15:51:42.060462+00:00",
+      "payload": {
+        "start": 1792770700.124,
+        "end": 1792770702.053
+      }
+    },
+    {
+      "event_id": "5d17fefc-9cf1-4c5c-98f1-fa4f6c72a089",
+      "session_id": "b7e76492-012e-43f9-87dd-39492a26bb8a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T16:32:19.914Z",
+      "server_timestamp": "2026-10-23T16:32:25.865140+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "1deaab3e-80c4-4875-b808-9d74cc39169b",
+      "session_id": "b7e76492-012e-43f9-87dd-39492a26bb8a",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T16:33:30.536Z",
+      "server_timestamp": "2026-10-23T16:33:30.538963+00:00",
+      "payload": {
+        "start": 1792773199.601,
+        "end": 1792773210.536
+      }
+    },
+    {
+      "event_id": "00b21082-c947-40b8-959a-d59203e1b56d",
+      "session_id": "01c7a0ae-fdd8-4501-a512-2fc02129f2ec",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T16:33:30.808Z",
+      "server_timestamp": "2026-10-23T16:33:33.219849+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e50fbd13-f9e4-430c-834d-a74ffc3c190f",
+      "session_id": "01c7a0ae-fdd8-4501-a512-2fc02129f2ec",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T16:33:33.214Z",
+      "server_timestamp": "2026-10-23T16:33:33.220017+00:00",
+      "payload": {
+        "start": 1792773210.779,
+        "end": 1792773213.214
+      }
+    },
+    {
+      "event_id": "72031af8-0b7b-4975-b4e9-0f344a0fd116",
+      "session_id": "01c7a0ae-fdd8-4501-a512-2fc02129f2ec",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T16:33:34.613Z",
+      "server_timestamp": "2026-10-23T16:33:41.822830+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "2c013dff-6de5-4162-b9cb-f4eddc7671f9",
+      "session_id": "01c7a0ae-fdd8-4501-a512-2fc02129f2ec",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T16:33:41.817Z",
+      "server_timestamp": "2026-10-23T16:33:41.823092+00:00",
+      "payload": {
+        "start": 1792773214.613,
+        "end": 1792773221.817
+      }
     }
   ]
 }
