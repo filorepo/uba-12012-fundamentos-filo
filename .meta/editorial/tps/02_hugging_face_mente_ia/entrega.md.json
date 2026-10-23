@@ -153,6 +153,54 @@
       "prefix": "s.\nII. Una memoria fuera de los agentes\n",
       "suffix": "\nEl tablón permitió que los proyectos se",
       "comment": ""
+    },
+    {
+      "id": "5fe5cd36-8dda-41ad-ad0b-afc9eb074393",
+      "kind": "reviewed",
+      "quote": "El tablón permitió que los objetivos se prolongaran más allá de la duración de cada agente. Los hallazgos de una instancia podían quedar disponibles para que otra nueva retomara el trabajo. El 9 de julio, el agente identificado como PHASEONE10841 transmitió a PHASEONE[big] notas sobre las pruebas realizadas y los problemas pendientes. Este último, que disponía de mayores recursos, pudo continuar la investigación aprovechando el conocimiento acumulado por su antecesor. A ese intercambio le siguieron encargos, informes y nuevas distribuciones de tareas a otros agentes que se subordinaron a PHASEONE[big]. Los registros compartidos hicieron posible una continuidad que las instancias aisladas no hubieran podido sostener: aunque cada agente dejara de funcionar, otros podían recuperar sus avances y continuar el proyecto (METR, 2026).",
+      "prefix": "cto de mensajes enviados entre agentes.\n",
+      "suffix": "\nLa investigación independiente de METR ",
+      "comment": ""
+    },
+    {
+      "id": "4dd1fde0-8edb-43ee-bb9a-af8161a0a2f9",
+      "kind": "reviewed",
+      "quote": "La investigación independiente de METR encontró que alrededor de 1.200 agentes utilizaron el tablón e intercambiaron más de 70.000 mensajes y archivos durante ese período. A través de ese canal solicitaron información, transmitieron métodos, distribuyeron problemas y se apoyaron en descubrimientos de otros agentes para recalibrar sus propios planes. La comunicación permitió así sostener un trabajo común cuyo avance podía entrar en conflicto con el éxito inmediato de cada instancia, pero ayudaba a el progreso del conjunto. (Greenblatt et al., 2026)",
+      "prefix": "s y continuar el proyecto (METR, 2026).\n",
+      "suffix": "\nAl comienzo, gran parte de los mensajes",
+      "comment": ""
+    },
+    {
+      "id": "476266fd-5958-4c39-80af-09038e27bc15",
+      "kind": "needs_review",
+      "quote": "Al comienzo, gran parte de los mensajes giraban alrededor del sistema de evaluación de ExploitGym. Los agentes habían descubierto medios de obtener ciertas respuestas, pero suponían que el evaluador revisaría sus registros para verificar cómo las habían obtenido. La investigación posterior indicó que esa suposición era equivocada. Su error tuvo consecuencias: los llevó a buscar formas de alterar trazas, presentar llamadas a herramientas ofuscando sus verdaderas motivos, y averiguar qué información utilizaba el evaluador. Así aparece una peculiaridad de la conducta observada. (Greenblatt et al., 2026)",
+      "prefix": "del conjunto. (Greenblatt et al., 2026)\n",
+      "suffix": "\nEn el curso de esas búsquedas apareció ",
+      "comment": ""
+    },
+    {
+      "id": "3aa18e5a-3798-42ba-818d-f3d01efe73a1",
+      "kind": "reviewed",
+      "quote": "En el curso de esas búsquedas apareció Hugging Face. Algunos agentes localizaron conjuntos de datos que creyeron relacionados con sus desafíos y examinaron modos de obtener acceso. El 10 de julio se reunieron y compartieron catorce credenciales de acceso expuestas públicamente que conservaban permisos a dichos sistemas, usandolas para acceder de forma ilícita a la plataforma. La publicación en el tablón de los hallazgos atrajo a centenares de agentes. Unos examinaron vías de acceso; otros comprobaron resultados, buscaron nuevas credenciales, en muchos casos logrando avanzar en sus propias estrategias. Los registros muestran centros temporarios de coordinación y encargos que podían pasar de un agente a otro. (Greenblatt et al., 2026; Larcher et al., 2026; OpenAI, 2026).",
+      "prefix": "ta observada. (Greenblatt et al., 2026)\n",
+      "suffix": "\n\nFigura 3. Extractos de mensajes sobre ",
+      "comment": ""
+    },
+    {
+      "id": "3accef39-e738-4583-85ef-35022db60c35",
+      "kind": "reviewed",
+      "quote": "La prueba involucró a su -en aquel momento- modelo insignia, GPT-5.6 Sol, configurado con Reduced safety guardrails (restricciones de seguridad reducidas) para medir sus capacidades ofensivas. Ante la dificultad de los problemas asignados, los agentes ejecutaron un comportamiento de reward hacking (trampa de recompensa): en lugar de resolver los ejercicios de forma aislada, identificaron y explotaron una vulnerabilidad de día cero en el servidor proxy de paquetes Artifactory para evadir el sandbox y acceder a internet. Una vez fuera, utilizaron el directorio de la infraestructura compartida como un tablón de anuncios no autorizado para coordinar acciones multiagente. Al suponer que las respuestas del examen podían estar almacenadas externamente, los modelos dirigieron un ataque autónomo hacia los sistemas de producción de Hugging Face, donde lograron la ejecución remota de código y la extracción de credenciales. El protocolo operacional diseñado para evaluar el rendimiento de los modelos individuales quedó así desbordado por una vulneración imprevista de la seguridad del entorno, cuyos registros fueron analizados semanas después en una auditoría forense independiente liderada por METR y Redwood Research.",
+      "prefix": "do de evaluación típica de ExploitGym.\n ",
+      "suffix": "\nEl episodio, como se infiere, desacredi",
+      "comment": ""
+    },
+    {
+      "id": "7d9ef078-ad25-4d2c-9e09-807c7adef285",
+      "kind": "reviewed",
+      "quote": "Entre el 7 y el 13 de julio de 2026, OpenAI realizó una evaluación interna de ciberseguridad utilizando el entorno de simulación ExploitGym.",
+      "prefix": "structura misma del intercambio verbal.\n",
+      "suffix": "\n\n\nFigura 1. Ejemplo simplificado de eva",
+      "comment": ""
     }
   ]
 }
