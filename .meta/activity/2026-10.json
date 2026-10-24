@@ -15340,6 +15340,1017 @@
         "start": 1792794161.107,
         "end": 1792794161.886
       }
+    },
+    {
+      "event_id": "c4a7470e-1d55-44c4-ad97-fc92cae2ef8e",
+      "session_id": "8c559c6a-719f-4cf0-ae33-67916b9bb6ce",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-23T22:23:50.472Z",
+      "server_timestamp": "2026-10-23T22:23:52.245355+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "d940dcf3-6649-4255-a815-a2c3bed2efa7",
+      "session_id": "8c559c6a-719f-4cf0-ae33-67916b9bb6ce",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-23T22:23:52.242Z",
+      "server_timestamp": "2026-10-23T22:23:52.245682+00:00",
+      "payload": {
+        "start": 1792794230.45,
+        "end": 1792794232.242
+      }
+    },
+    {
+      "event_id": "ba9f78eb-73e9-42e0-8344-96fa56021cee",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T03:26:40.444Z",
+      "server_timestamp": "2026-10-24T03:26:41.384609+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "c9d0bf60-e8bc-42c8-88d8-d630c7fee42f",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T03:26:55.158Z",
+      "server_timestamp": "2026-10-24T03:26:57.558075+00:00",
+      "payload": {
+        "start": 1792812401.375,
+        "end": 1792812415.158
+      }
+    },
+    {
+      "event_id": "a2917833-c6db-4868-a081-3300ed287b40",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T03:26:57.514Z",
+      "server_timestamp": "2026-10-24T03:26:57.558505+00:00",
+      "payload": {
+        "start": 1792812415.158,
+        "end": 1792812417.514
+      }
+    },
+    {
+      "event_id": "188d6321-6fc0-45fc-b23d-b1a4ea875187",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T13:31:52.019Z",
+      "server_timestamp": "2026-10-24T13:31:56.021281+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "b62ac686-7ef6-416b-9037-b3de0e7f3d82",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T13:31:56.013Z",
+      "server_timestamp": "2026-10-24T13:31:56.021547+00:00",
+      "payload": {
+        "start": 1792848712.019,
+        "end": 1792848716.013
+      }
+    },
+    {
+      "event_id": "66dc9b7b-cbe8-4d8b-b216-3304eaedf1e3",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T17:07:57.659Z",
+      "server_timestamp": "2026-10-24T17:08:08.013207+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "532ba5e9-ae17-4234-9975-df5ee018b784",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:08:08.009Z",
+      "server_timestamp": "2026-10-24T17:08:08.014088+00:00",
+      "payload": {
+        "start": 1792861677.659,
+        "end": 1792861688.009
+      }
+    },
+    {
+      "event_id": "6d863d0c-abc3-4b2c-8a2d-376b9d7e7780",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T17:10:08.277Z",
+      "server_timestamp": "2026-10-24T17:10:23.561364+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "379cc6b4-50c7-4b22-9b7e-77dd1f4f1b22",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:10:10.986Z",
+      "server_timestamp": "2026-10-24T17:10:23.561572+00:00",
+      "payload": {
+        "start": 1792861808.277,
+        "end": 1792861810.986
+      }
+    },
+    {
+      "event_id": "4895f30f-1f11-40cc-818e-8c63bfd5288a",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:10:23.557Z",
+      "server_timestamp": "2026-10-24T17:10:23.561681+00:00",
+      "payload": {
+        "start": 1792861810.986,
+        "end": 1792861823.557
+      }
+    },
+    {
+      "event_id": "3041a08c-5a00-4b92-81d5-b0139ea7d6c0",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T17:10:37.998Z",
+      "server_timestamp": "2026-10-24T17:10:55.993355+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "497a79bd-1fde-49fd-a3d8-d784ff8524ff",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:10:40.986Z",
+      "server_timestamp": "2026-10-24T17:10:55.993752+00:00",
+      "payload": {
+        "start": 1792861837.998,
+        "end": 1792861840.986
+      }
+    },
+    {
+      "event_id": "798c45ed-83e5-464a-8e8c-d343e45593b8",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:10:55.986Z",
+      "server_timestamp": "2026-10-24T17:10:55.994013+00:00",
+      "payload": {
+        "start": 1792861840.986,
+        "end": 1792861855.986
+      }
+    },
+    {
+      "event_id": "0b282633-3c2a-4f88-acd7-586e838957f3",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:11:10.987Z",
+      "server_timestamp": "2026-10-24T17:11:25.993124+00:00",
+      "payload": {
+        "start": 1792861855.986,
+        "end": 1792861870.986
+      }
+    },
+    {
+      "event_id": "acd4c432-748d-46a8-821d-aec404522afb",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:11:25.986Z",
+      "server_timestamp": "2026-10-24T17:11:25.993365+00:00",
+      "payload": {
+        "start": 1792861870.986,
+        "end": 1792861885.986
+      }
+    },
+    {
+      "event_id": "8cc3fe1a-66b1-4a9a-899c-e0b0e5638e83",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:11:40.985Z",
+      "server_timestamp": "2026-10-24T17:11:55.992860+00:00",
+      "payload": {
+        "start": 1792861885.986,
+        "end": 1792861900.985
+      }
+    },
+    {
+      "event_id": "217a12f5-4f51-4bbc-8471-a8565b9df31f",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:11:55.986Z",
+      "server_timestamp": "2026-10-24T17:11:55.993132+00:00",
+      "payload": {
+        "start": 1792861900.985,
+        "end": 1792861915.986
+      }
+    },
+    {
+      "event_id": "6a424c28-244b-402f-b1f7-79b21011b999",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:12:10.986Z",
+      "server_timestamp": "2026-10-24T17:12:25.993056+00:00",
+      "payload": {
+        "start": 1792861915.986,
+        "end": 1792861930.986
+      }
+    },
+    {
+      "event_id": "91c55ed4-babb-49be-b660-83f0af0ba19a",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:12:25.986Z",
+      "server_timestamp": "2026-10-24T17:12:25.993402+00:00",
+      "payload": {
+        "start": 1792861930.986,
+        "end": 1792861945.985
+      }
+    },
+    {
+      "event_id": "93bf6c46-fe2e-4b30-accc-02de15a24f07",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:12:40.986Z",
+      "server_timestamp": "2026-10-24T17:12:55.994935+00:00",
+      "payload": {
+        "start": 1792861945.985,
+        "end": 1792861960.986
+      }
+    },
+    {
+      "event_id": "27ee151e-1bc9-43df-81c4-0cffbb8d618f",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:12:55.986Z",
+      "server_timestamp": "2026-10-24T17:12:55.995118+00:00",
+      "payload": {
+        "start": 1792861960.986,
+        "end": 1792861975.986
+      }
+    },
+    {
+      "event_id": "67b284e2-e332-4404-95e6-9509daf2684d",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:13:10.986Z",
+      "server_timestamp": "2026-10-24T17:13:25.992877+00:00",
+      "payload": {
+        "start": 1792861975.986,
+        "end": 1792861990.986
+      }
+    },
+    {
+      "event_id": "f4e50a82-aae2-4938-baa9-34a3337a6af4",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:13:25.985Z",
+      "server_timestamp": "2026-10-24T17:13:25.993222+00:00",
+      "payload": {
+        "start": 1792861990.986,
+        "end": 1792862005.985
+      }
+    },
+    {
+      "event_id": "55168a0b-eb17-438f-9278-70df06c47c4c",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:20:10.983Z",
+      "server_timestamp": "2026-10-24T17:20:26.019846+00:00",
+      "payload": {
+        "start": 1792862395.984,
+        "end": 1792862410.982
+      }
+    },
+    {
+      "event_id": "f86ffbf3-c92f-4089-ab31-f14a9cb07c6f",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:20:25.981Z",
+      "server_timestamp": "2026-10-24T17:20:26.020153+00:00",
+      "payload": {
+        "start": 1792862410.982,
+        "end": 1792862425.981
+      }
+    },
+    {
+      "event_id": "d19a245c-c659-4ad9-9a17-422e497c2fb1",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:20:40.982Z",
+      "server_timestamp": "2026-10-24T17:20:55.984886+00:00",
+      "payload": {
+        "start": 1792862425.981,
+        "end": 1792862440.982
+      }
+    },
+    {
+      "event_id": "24bf398e-47ab-4a8c-8988-ddebc51bde84",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:20:55.981Z",
+      "server_timestamp": "2026-10-24T17:20:55.985062+00:00",
+      "payload": {
+        "start": 1792862440.982,
+        "end": 1792862455.981
+      }
+    },
+    {
+      "event_id": "f7175758-1b9d-48a4-94f3-f4c7be451fbb",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:21:10.982Z",
+      "server_timestamp": "2026-10-24T17:21:25.989340+00:00",
+      "payload": {
+        "start": 1792862455.981,
+        "end": 1792862470.982
+      }
+    },
+    {
+      "event_id": "877e3bb4-4b8f-437d-9137-232faec6a577",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:21:25.982Z",
+      "server_timestamp": "2026-10-24T17:21:25.989674+00:00",
+      "payload": {
+        "start": 1792862470.982,
+        "end": 1792862485.982
+      }
+    },
+    {
+      "event_id": "57228b6b-61d1-469b-87fd-e59ebc9c24fb",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:21:40.982Z",
+      "server_timestamp": "2026-10-24T17:21:55.988639+00:00",
+      "payload": {
+        "start": 1792862485.982,
+        "end": 1792862500.982
+      }
+    },
+    {
+      "event_id": "6fb3ab3a-3943-4f30-bc41-cb4116b61636",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:21:55.981Z",
+      "server_timestamp": "2026-10-24T17:21:55.988828+00:00",
+      "payload": {
+        "start": 1792862500.982,
+        "end": 1792862515.981
+      }
+    },
+    {
+      "event_id": "512b1ac9-cf5d-4739-a6e3-50db2ee34629",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:22:10.981Z",
+      "server_timestamp": "2026-10-24T17:22:25.988996+00:00",
+      "payload": {
+        "start": 1792862515.981,
+        "end": 1792862530.981
+      }
+    },
+    {
+      "event_id": "fe19109e-568c-44d2-8217-2434d379441d",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:22:25.981Z",
+      "server_timestamp": "2026-10-24T17:22:25.989224+00:00",
+      "payload": {
+        "start": 1792862530.981,
+        "end": 1792862545.981
+      }
+    },
+    {
+      "event_id": "90532f12-cf07-412b-93e9-95a78e6b80ce",
+      "session_id": "76795080-d299-4e86-8bc7-e5cd37ab29ac",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T17:22:31.484Z",
+      "server_timestamp": "2026-10-24T17:22:31.489416+00:00",
+      "payload": {
+        "start": 1792862545.981,
+        "end": 1792862551.484
+      }
+    },
+    {
+      "event_id": "4641540e-50a2-4521-a653-c29a41b3e331",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T18:47:01.635Z",
+      "server_timestamp": "2026-10-24T18:47:18.232466+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "7d991513-7a9e-4461-a5f0-4e96ae8291b8",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T18:47:16.294Z",
+      "server_timestamp": "2026-10-24T18:47:18.232634+00:00",
+      "payload": {
+        "start": 1792867621.604,
+        "end": 1792867636.294
+      }
+    },
+    {
+      "event_id": "e0e18e59-209c-4623-8985-1ddd3ea57eeb",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T18:47:18.229Z",
+      "server_timestamp": "2026-10-24T18:47:18.232757+00:00",
+      "payload": {
+        "start": 1792867636.294,
+        "end": 1792867638.229
+      }
+    },
+    {
+      "event_id": "a27bf584-8fe6-4e96-8893-055607fc648b",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T18:47:19.341Z",
+      "server_timestamp": "2026-10-24T18:47:19.888572+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "3f48de40-6fba-484f-9a84-dccd2d1c4b6f",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T18:47:19.884Z",
+      "server_timestamp": "2026-10-24T18:47:19.888734+00:00",
+      "payload": {
+        "start": 1792867639.341,
+        "end": 1792867639.884
+      }
+    },
+    {
+      "event_id": "2ce1c908-7d10-42a3-8f66-a5a2bce21095",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "administracion/programa/programa_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T18:59:00.336Z",
+      "server_timestamp": "2026-10-24T18:59:01.296425+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "fd8908dd-7426-464c-9e59-c82e3755640a",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "administracion/programa/programa_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T18:59:01.292Z",
+      "server_timestamp": "2026-10-24T18:59:01.296626+00:00",
+      "payload": {
+        "start": 1792868340.336,
+        "end": 1792868341.292
+      }
+    },
+    {
+      "event_id": "c9535b27-b662-44e3-b0c5-13c1879681d5",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "administracion/programa/programa_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T18:59:16.293Z",
+      "server_timestamp": "2026-10-24T18:59:17.079423+00:00",
+      "payload": {
+        "start": 1792868341.292,
+        "end": 1792868356.292
+      }
+    },
+    {
+      "event_id": "f995d8f1-d3f0-4ea0-b8f1-a07865141650",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "administracion/programa/programa_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T18:59:31.292Z",
+      "server_timestamp": "2026-10-24T18:59:31.294710+00:00",
+      "payload": {
+        "start": 1792868357.069,
+        "end": 1792868371.292
+      }
+    },
+    {
+      "event_id": "3b6c2a98-3a0f-4c2f-b724-3ffaa9d67dd2",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "administracion/programa/programa_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:01:31.292Z",
+      "server_timestamp": "2026-10-24T19:01:31.295180+00:00",
+      "payload": {
+        "start": 1792868485.478,
+        "end": 1792868491.291
+      }
+    },
+    {
+      "event_id": "31b70df3-76a1-4431-b3d8-a3253e744955",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "administracion/programa/programa_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:04:34.675Z",
+      "server_timestamp": "2026-10-24T19:04:34.686339+00:00",
+      "payload": {
+        "start": 1792868656.292,
+        "end": 1792868674.675
+      }
+    },
+    {
+      "event_id": "4846c933-cdb5-42d1-841e-5d02a29d1623",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "administracion/programa/programa_2026.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:04:46.748Z",
+      "server_timestamp": "2026-10-24T19:04:46.760206+00:00",
+      "payload": {
+        "start": 1792868686.292,
+        "end": 1792868686.748
+      }
+    },
+    {
+      "event_id": "4dfb119b-c692-4642-8f57-c157c5cbfc56",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T19:04:50.906Z",
+      "server_timestamp": "2026-10-24T19:05:06.158416+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "18635883-592c-4380-9882-16009e3cd0e4",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:05:06.150Z",
+      "server_timestamp": "2026-10-24T19:05:06.158551+00:00",
+      "payload": {
+        "start": 1792868690.906,
+        "end": 1792868706.15
+      }
+    },
+    {
+      "event_id": "c54729b8-9824-433e-9f49-a18ff1118d63",
+      "session_id": "4bf05719-03cb-4188-b6e9-c2e59a9152fa",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:33:25.252Z",
+      "server_timestamp": "2026-10-24T19:33:25.266943+00:00",
+      "payload": {
+        "start": 1792870402.655,
+        "end": 1792870405.252
+      }
+    },
+    {
+      "event_id": "809d4632-7d10-46fc-8b5a-6e55c5469cd2",
+      "session_id": "c080c183-10d8-42c5-ac03-8c2ba30691e0",
+      "repo": "12012",
+      "path": "tps/03_tres_textos/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T19:36:44.431Z",
+      "server_timestamp": "2026-10-24T19:36:46.288371+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "1af4099c-9d38-411a-9a56-81d4eca8f631",
+      "session_id": "c080c183-10d8-42c5-ac03-8c2ba30691e0",
+      "repo": "12012",
+      "path": "tps/03_tres_textos/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:36:46.271Z",
+      "server_timestamp": "2026-10-24T19:36:46.288884+00:00",
+      "payload": {
+        "start": 1792870604.413,
+        "end": 1792870606.271
+      }
+    },
+    {
+      "event_id": "de952f25-99c6-4931-bd51-51f4cd9cf171",
+      "session_id": "c080c183-10d8-42c5-ac03-8c2ba30691e0",
+      "repo": "12012",
+      "path": "tps/03_tres_textos/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T19:36:52.295Z",
+      "server_timestamp": "2026-10-24T19:36:53.636095+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "6fc5f789-687c-464a-9590-6466a0a5965d",
+      "session_id": "c080c183-10d8-42c5-ac03-8c2ba30691e0",
+      "repo": "12012",
+      "path": "tps/03_tres_textos/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:36:53.623Z",
+      "server_timestamp": "2026-10-24T19:36:53.636882+00:00",
+      "payload": {
+        "start": 1792870612.295,
+        "end": 1792870613.623
+      }
+    },
+    {
+      "event_id": "c4a3886c-280e-42f1-9732-535e20f960c9",
+      "session_id": "c080c183-10d8-42c5-ac03-8c2ba30691e0",
+      "repo": "12012",
+      "path": "tps/03_tres_textos/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T19:36:53.638Z",
+      "server_timestamp": "2026-10-24T19:37:00.162293+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "006d2a33-ed97-4908-95e3-50825c33e3ae",
+      "session_id": "c080c183-10d8-42c5-ac03-8c2ba30691e0",
+      "repo": "12012",
+      "path": "tps/03_tres_textos/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:38:32.260Z",
+      "server_timestamp": "2026-10-24T19:38:32.273877+00:00",
+      "payload": {
+        "start": 1792870710.328,
+        "end": 1792870712.26
+      }
+    },
+    {
+      "event_id": "47da87fa-b36a-41de-b44e-6bfd12fe6849",
+      "session_id": "c080c183-10d8-42c5-ac03-8c2ba30691e0",
+      "repo": "12012",
+      "path": "tps/03_tres_textos/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T19:38:32.286Z",
+      "server_timestamp": "2026-10-24T19:38:33.623108+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "62638f12-3e9c-485d-b301-e3913413b457",
+      "session_id": "c080c183-10d8-42c5-ac03-8c2ba30691e0",
+      "repo": "12012",
+      "path": "tps/03_tres_textos/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:38:33.612Z",
+      "server_timestamp": "2026-10-24T19:38:33.623370+00:00",
+      "payload": {
+        "start": 1792870712.286,
+        "end": 1792870713.611
+      }
+    },
+    {
+      "event_id": "3ff5dabf-092e-4ed9-a028-6712cb2bfa32",
+      "session_id": "40ef18fd-a525-4db9-80c5-70bfe270acb3",
+      "repo": "12012",
+      "path": "tps/03_tres_textos/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T19:38:37.740Z",
+      "server_timestamp": "2026-10-24T19:38:46.656651+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e9031259-9ebe-4bbd-a2ce-a8ce689fbad4",
+      "session_id": "40ef18fd-a525-4db9-80c5-70bfe270acb3",
+      "repo": "12012",
+      "path": "tps/03_tres_textos/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:38:46.643Z",
+      "server_timestamp": "2026-10-24T19:38:46.657205+00:00",
+      "payload": {
+        "start": 1792870717.726,
+        "end": 1792870726.643
+      }
+    },
+    {
+      "event_id": "278c66d5-081d-4c79-9c58-5888ee30b934",
+      "session_id": "40ef18fd-a525-4db9-80c5-70bfe270acb3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T19:38:54.092Z",
+      "server_timestamp": "2026-10-24T19:39:04.512474+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "3cbe0588-37cf-4d40-9cf4-dd187319368b",
+      "session_id": "40ef18fd-a525-4db9-80c5-70bfe270acb3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:39:04.510Z",
+      "server_timestamp": "2026-10-24T19:39:08.362330+00:00",
+      "payload": {
+        "start": 1792870734.092,
+        "end": 1792870744.51
+      }
+    },
+    {
+      "event_id": "f92c8ce8-936e-422b-ac8f-0ffcf370da57",
+      "session_id": "40ef18fd-a525-4db9-80c5-70bfe270acb3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:39:34.510Z",
+      "server_timestamp": "2026-10-24T19:39:36.376932+00:00",
+      "payload": {
+        "start": 1792870759.511,
+        "end": 1792870774.51
+      }
+    },
+    {
+      "event_id": "9ecf3495-a596-4348-8f2a-8a2c32f17df2",
+      "session_id": "40ef18fd-a525-4db9-80c5-70bfe270acb3",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:41:24.680Z",
+      "server_timestamp": "2026-10-24T19:41:24.687398+00:00",
+      "payload": {
+        "start": 1792870883.943,
+        "end": 1792870884.68
+      }
+    },
+    {
+      "event_id": "edf50497-6ddc-4dad-98d1-7f72e0ee4786",
+      "session_id": "8d8882bc-e496-474d-98b6-9adf7156959b",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T19:41:25.002Z",
+      "server_timestamp": "2026-10-24T19:41:54.805152+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "bcf4e459-ef5b-49ed-ac79-836c6af6e6c3",
+      "session_id": "8d8882bc-e496-474d-98b6-9adf7156959b",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:41:39.801Z",
+      "server_timestamp": "2026-10-24T19:41:54.805462+00:00",
+      "payload": {
+        "start": 1792870884.97,
+        "end": 1792870899.801
+      }
+    },
+    {
+      "event_id": "049b10cb-7368-4076-9415-9334fb059d9e",
+      "session_id": "8d8882bc-e496-474d-98b6-9adf7156959b",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:41:54.801Z",
+      "server_timestamp": "2026-10-24T19:41:54.805700+00:00",
+      "payload": {
+        "start": 1792870899.801,
+        "end": 1792870914.801
+      }
+    },
+    {
+      "event_id": "6223ba42-4169-4d33-906e-885c7b0942a8",
+      "session_id": "8d8882bc-e496-474d-98b6-9adf7156959b",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:46:02.797Z",
+      "server_timestamp": "2026-10-24T19:46:02.801249+00:00",
+      "payload": {
+        "start": 1792871161.897,
+        "end": 1792871162.797
+      }
+    },
+    {
+      "event_id": "5e01a5cd-fd7c-4431-abde-03f6903456ca",
+      "session_id": "63cc00b5-f20c-4760-8d16-5bcf06b50d83",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T19:46:03.225Z",
+      "server_timestamp": "2026-10-24T19:46:24.715042+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "afaf07bd-fd18-4d84-8c65-85f16430cdf8",
+      "session_id": "63cc00b5-f20c-4760-8d16-5bcf06b50d83",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T19:46:17.929Z",
+      "server_timestamp": "2026-10-24T19:46:24.715471+00:00",
+      "payload": {
+        "start": 1792871163.199,
+        "end": 1792871177.929
+      }
     }
   ]
 }
