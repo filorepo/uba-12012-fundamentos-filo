@@ -16810,6 +16810,1164 @@
         "start": 1792941018.257,
         "end": 1792941022.241
       }
+    },
+    {
+      "event_id": "288bf765-5cf2-4e90-a06e-afc4055823db",
+      "session_id": "2fbec876-d640-4609-b605-b8b3427d9fda",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-25T19:16:49.303Z",
+      "server_timestamp": "2026-10-25T19:17:15.033553+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "0e314587-a4b2-458b-84ef-1800131e49dd",
+      "session_id": "2fbec876-d640-4609-b605-b8b3427d9fda",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-25T19:17:03.974Z",
+      "server_timestamp": "2026-10-25T19:17:15.034118+00:00",
+      "payload": {
+        "start": 1792955809.277,
+        "end": 1792955823.974
+      }
+    },
+    {
+      "event_id": "4fca1ae1-1c63-474f-951d-83e8392cecf7",
+      "session_id": "19a3cb20-77a1-41a1-8748-9939f07ac915",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-25T19:20:58.116Z",
+      "server_timestamp": "2026-10-25T19:21:00.830365+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "76f8978d-9403-4f4d-92fe-3f7767619b2a",
+      "session_id": "19a3cb20-77a1-41a1-8748-9939f07ac915",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-25T19:21:00.827Z",
+      "server_timestamp": "2026-10-25T19:21:00.830639+00:00",
+      "payload": {
+        "start": 1792956058.085,
+        "end": 1792956060.827
+      }
+    },
+    {
+      "event_id": "65812e63-5607-48f9-8dbe-bb0aa88cb9b8",
+      "session_id": "19a3cb20-77a1-41a1-8748-9939f07ac915",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-25T19:21:53.950Z",
+      "server_timestamp": "2026-10-25T19:21:57.829223+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "711bac21-d23b-4682-a307-d83592d12040",
+      "session_id": "19a3cb20-77a1-41a1-8748-9939f07ac915",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-25T19:21:57.826Z",
+      "server_timestamp": "2026-10-25T19:21:57.829360+00:00",
+      "payload": {
+        "start": 1792956113.95,
+        "end": 1792956117.826
+      }
+    },
+    {
+      "event_id": "45d9d1d2-f4a8-4ddf-a584-53253e18b82d",
+      "session_id": "19a3cb20-77a1-41a1-8748-9939f07ac915",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-25T19:21:58.007Z",
+      "server_timestamp": "2026-10-25T19:21:58.010350+00:00",
+      "payload": {
+        "start": 1792956117.826,
+        "end": 1792956118.007
+      }
+    },
+    {
+      "event_id": "d4180c7a-7fc1-4ed7-bac0-e42b4feb368e",
+      "session_id": "bc531160-0904-47a9-882b-7af63b2b6f19",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-25T19:23:53.814Z",
+      "server_timestamp": "2026-10-25T19:23:57.642466+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "23e155e2-890a-4e0d-a0f0-dbad52202ced",
+      "session_id": "bc531160-0904-47a9-882b-7af63b2b6f19",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-25T20:10:23.061Z",
+      "server_timestamp": "2026-10-25T20:10:23.066892+00:00",
+      "payload": {
+        "start": 1792959018.628,
+        "end": 1792959023.061
+      }
+    },
+    {
+      "event_id": "8bcd4de5-330e-42c3-9b76-69cc1cb6c457",
+      "session_id": "bc531160-0904-47a9-882b-7af63b2b6f19",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-26T03:30:48.201Z",
+      "server_timestamp": "2026-10-26T03:30:50.567957+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e530644f-455c-4010-841c-264c3e7b6b5b",
+      "session_id": "bc531160-0904-47a9-882b-7af63b2b6f19",
+      "repo": "12012",
+      "path": "tps/02_hugging_face_mente_ia/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T03:30:50.561Z",
+      "server_timestamp": "2026-10-26T03:30:50.568708+00:00",
+      "payload": {
+        "start": 1792985448.201,
+        "end": 1792985450.561
+      }
+    },
+    {
+      "event_id": "f6a2c914-3afb-47d8-a733-7068ff09ee5e",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-26T16:16:11.023Z",
+      "server_timestamp": "2026-10-26T16:16:30.490434+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "8c12348d-47e4-4c1f-8f60-7723273f3fa1",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:16:15.485Z",
+      "server_timestamp": "2026-10-26T16:16:30.490749+00:00",
+      "payload": {
+        "start": 1793031370.992,
+        "end": 1793031375.485
+      }
+    },
+    {
+      "event_id": "5473b61d-e6ba-460d-9b46-4940c681d0b8",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:16:30.486Z",
+      "server_timestamp": "2026-10-26T16:16:30.490993+00:00",
+      "payload": {
+        "start": 1793031375.485,
+        "end": 1793031390.486
+      }
+    },
+    {
+      "event_id": "7b7d1fae-a17a-4681-be38-63e79e129b2f",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:16:45.487Z",
+      "server_timestamp": "2026-10-26T16:17:00.529081+00:00",
+      "payload": {
+        "start": 1793031390.486,
+        "end": 1793031405.487
+      }
+    },
+    {
+      "event_id": "fee17872-d862-4ef6-916b-117090828ee8",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:17:00.487Z",
+      "server_timestamp": "2026-10-26T16:17:00.529285+00:00",
+      "payload": {
+        "start": 1793031405.487,
+        "end": 1793031420.487
+      }
+    },
+    {
+      "event_id": "9dda2967-a124-4fab-a4ac-87f12c1a8bc0",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:17:15.487Z",
+      "server_timestamp": "2026-10-26T16:17:30.494706+00:00",
+      "payload": {
+        "start": 1793031420.487,
+        "end": 1793031435.487
+      }
+    },
+    {
+      "event_id": "16143e7c-0bd1-4caf-8911-d6b8f89d13a0",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:17:30.487Z",
+      "server_timestamp": "2026-10-26T16:17:30.494921+00:00",
+      "payload": {
+        "start": 1793031435.487,
+        "end": 1793031450.487
+      }
+    },
+    {
+      "event_id": "98e7a1a1-0a17-426d-90ff-02855734c848",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:18:00.488Z",
+      "server_timestamp": "2026-10-26T16:18:00.494974+00:00",
+      "payload": {
+        "start": 1793031465.488,
+        "end": 1793031480.488
+      }
+    },
+    {
+      "event_id": "0197bd14-b579-4ab4-ba37-3ec83d786410",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:18:15.489Z",
+      "server_timestamp": "2026-10-26T16:18:30.494885+00:00",
+      "payload": {
+        "start": 1793031480.488,
+        "end": 1793031495.489
+      }
+    },
+    {
+      "event_id": "9e890522-1211-4837-9311-4df35b19bd74",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:18:30.488Z",
+      "server_timestamp": "2026-10-26T16:18:30.495178+00:00",
+      "payload": {
+        "start": 1793031495.489,
+        "end": 1793031510.488
+      }
+    },
+    {
+      "event_id": "7d9e0a51-5dad-4c79-9a8c-aa60392a7da8",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:18:45.487Z",
+      "server_timestamp": "2026-10-26T16:19:00.497279+00:00",
+      "payload": {
+        "start": 1793031510.488,
+        "end": 1793031525.487
+      }
+    },
+    {
+      "event_id": "c1fed6df-13e5-4a76-9941-6b016b8b886a",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:19:00.489Z",
+      "server_timestamp": "2026-10-26T16:19:00.497662+00:00",
+      "payload": {
+        "start": 1793031525.487,
+        "end": 1793031540.489
+      }
+    },
+    {
+      "event_id": "468f217a-4930-4329-b4a8-8e2d3dbe4770",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:19:15.488Z",
+      "server_timestamp": "2026-10-26T16:19:30.495799+00:00",
+      "payload": {
+        "start": 1793031540.489,
+        "end": 1793031555.488
+      }
+    },
+    {
+      "event_id": "b0f71c46-4d75-4feb-9c59-f031445b651e",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:19:30.488Z",
+      "server_timestamp": "2026-10-26T16:19:30.496151+00:00",
+      "payload": {
+        "start": 1793031555.488,
+        "end": 1793031570.488
+      }
+    },
+    {
+      "event_id": "3198608e-f855-4fe4-909e-7407c66417db",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:19:45.489Z",
+      "server_timestamp": "2026-10-26T16:19:45.986480+00:00",
+      "payload": {
+        "start": 1793031583.572,
+        "end": 1793031585.489
+      }
+    },
+    {
+      "event_id": "3231fcd6-d1a0-4798-baa8-569786f6045e",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/escohotado_carta_a_la_madre_de_un_toxicomano.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:20:05.205Z",
+      "server_timestamp": "2026-10-26T16:20:05.219919+00:00",
+      "payload": {
+        "start": 1793031602.283,
+        "end": 1793031605.205
+      }
+    },
+    {
+      "event_id": "403ef9cb-a40b-4e6b-a186-b58664aa46bc",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-26T16:20:08.962Z",
+      "server_timestamp": "2026-10-26T16:20:30.495002+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "1efa1425-aeb0-4d79-b512-b90a46f683d5",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:20:15.488Z",
+      "server_timestamp": "2026-10-26T16:20:30.495386+00:00",
+      "payload": {
+        "start": 1793031608.962,
+        "end": 1793031615.488
+      }
+    },
+    {
+      "event_id": "3660dc6b-14ce-4377-b66c-c98305ad56b3",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:20:30.488Z",
+      "server_timestamp": "2026-10-26T16:20:30.495622+00:00",
+      "payload": {
+        "start": 1793031615.488,
+        "end": 1793031630.488
+      }
+    },
+    {
+      "event_id": "8f2b1f0e-0035-4577-a32f-a0138512c6f1",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:20:45.417Z",
+      "server_timestamp": "2026-10-26T16:20:45.431507+00:00",
+      "payload": {
+        "start": 1793031642.563,
+        "end": 1793031645.417
+      }
+    },
+    {
+      "event_id": "f435fdbe-c316-4f33-a99b-e7dae3b25346",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-26T16:20:53.251Z",
+      "server_timestamp": "2026-10-26T16:20:56.459692+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "a41f538f-ca45-46ca-8410-f82523c45e9b",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:21:30.488Z",
+      "server_timestamp": "2026-10-26T16:21:30.495328+00:00",
+      "payload": {
+        "start": 1793031675.488,
+        "end": 1793031690.488
+      }
+    },
+    {
+      "event_id": "a96f7a13-9afc-44bf-81a0-ed35a9a637bd",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:21:45.491Z",
+      "server_timestamp": "2026-10-26T16:22:00.498239+00:00",
+      "payload": {
+        "start": 1793031690.488,
+        "end": 1793031705.491
+      }
+    },
+    {
+      "event_id": "f23eb73e-6ce9-4702-b218-7dfc1f3502ac",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:22:00.490Z",
+      "server_timestamp": "2026-10-26T16:22:00.498708+00:00",
+      "payload": {
+        "start": 1793031705.491,
+        "end": 1793031720.49
+      }
+    },
+    {
+      "event_id": "b4687ff4-ca9e-4b71-b8bc-cd6b61dac927",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:22:15.489Z",
+      "server_timestamp": "2026-10-26T16:22:30.498583+00:00",
+      "payload": {
+        "start": 1793031720.49,
+        "end": 1793031735.489
+      }
+    },
+    {
+      "event_id": "d1d310ee-bf34-4cbc-a96c-2111b9bf1200",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:22:30.491Z",
+      "server_timestamp": "2026-10-26T16:22:30.498826+00:00",
+      "payload": {
+        "start": 1793031735.489,
+        "end": 1793031750.491
+      }
+    },
+    {
+      "event_id": "333dae01-ff3e-4709-a606-13e1263b2f64",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:22:45.491Z",
+      "server_timestamp": "2026-10-26T16:23:00.496928+00:00",
+      "payload": {
+        "start": 1793031750.491,
+        "end": 1793031765.49
+      }
+    },
+    {
+      "event_id": "570797dd-44f5-48a6-b327-581459d94d3a",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:23:00.490Z",
+      "server_timestamp": "2026-10-26T16:23:00.497130+00:00",
+      "payload": {
+        "start": 1793031765.49,
+        "end": 1793031780.49
+      }
+    },
+    {
+      "event_id": "7c35bc90-0fb8-434a-b8e8-ee5111afc437",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:23:15.491Z",
+      "server_timestamp": "2026-10-26T16:23:30.498706+00:00",
+      "payload": {
+        "start": 1793031780.49,
+        "end": 1793031795.491
+      }
+    },
+    {
+      "event_id": "0eb22ef2-1b1b-4a58-a818-ca3d9579b499",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:42:50.443Z",
+      "server_timestamp": "2026-10-26T16:42:50.447813+00:00",
+      "payload": {
+        "start": 1793032963.734,
+        "end": 1793032970.443
+      }
+    },
+    {
+      "event_id": "0124f42d-165b-4d3f-a2eb-d2a563b10353",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:43:05.443Z",
+      "server_timestamp": "2026-10-26T16:43:20.452639+00:00",
+      "payload": {
+        "start": 1793032970.443,
+        "end": 1793032985.443
+      }
+    },
+    {
+      "event_id": "9ad04b9e-cf59-455d-826e-a54ca7c418e4",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T16:43:20.444Z",
+      "server_timestamp": "2026-10-26T16:43:20.453001+00:00",
+      "payload": {
+        "start": 1793032985.443,
+        "end": 1793033000.444
+      }
+    },
+    {
+      "event_id": "21c7953a-cb51-416f-8e8b-4e97b0f1069b",
+      "session_id": "25a6cc91-0c4f-4241-941e-fb7f338b3b46",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "comments",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-26T17:14:38.854Z",
+      "server_timestamp": "2026-10-26T17:14:38.865464+00:00",
+      "payload": {
+        "start": 1793034876.537,
+        "end": 1793034878.854
+      }
+    },
+    {
+      "event_id": "da3bc69d-e420-4d39-860e-a029548fa548",
+      "session_id": "ba5b180c-f098-4abc-84c0-17589b4569de",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-27T12:34:32.969Z",
+      "server_timestamp": "2026-10-27T12:34:57.495572+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "8f02ea4f-a155-463f-932f-c6c1d0d9bb43",
+      "session_id": "ba5b180c-f098-4abc-84c0-17589b4569de",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-27T12:34:42.487Z",
+      "server_timestamp": "2026-10-27T12:34:57.496020+00:00",
+      "payload": {
+        "start": 1793104472.969,
+        "end": 1793104482.487
+      }
+    },
+    {
+      "event_id": "0c0165be-9d75-4262-b310-1993ee97672b",
+      "session_id": "ba5b180c-f098-4abc-84c0-17589b4569de",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-27T12:34:57.487Z",
+      "server_timestamp": "2026-10-27T12:34:57.496350+00:00",
+      "payload": {
+        "start": 1793104482.487,
+        "end": 1793104497.486
+      }
+    },
+    {
+      "event_id": "fe481833-1103-471f-9d0e-e52c95ba85a4",
+      "session_id": "ba5b180c-f098-4abc-84c0-17589b4569de",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-27T12:35:12.487Z",
+      "server_timestamp": "2026-10-27T12:35:27.489373+00:00",
+      "payload": {
+        "start": 1793104497.486,
+        "end": 1793104512.487
+      }
+    },
+    {
+      "event_id": "3e45d7fc-ff1e-47d4-9dd5-90bda321c003",
+      "session_id": "ba5b180c-f098-4abc-84c0-17589b4569de",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-27T12:35:27.486Z",
+      "server_timestamp": "2026-10-27T12:35:27.489568+00:00",
+      "payload": {
+        "start": 1793104512.487,
+        "end": 1793104527.486
+      }
+    },
+    {
+      "event_id": "2e04d3fc-4e56-4e3e-adbe-3f20b8c6b780",
+      "session_id": "ba5b180c-f098-4abc-84c0-17589b4569de",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-27T12:35:37.939Z",
+      "server_timestamp": "2026-10-27T12:35:37.941783+00:00",
+      "payload": {
+        "start": 1793104527.486,
+        "end": 1793104537.939
+      }
+    },
+    {
+      "event_id": "8006d9fd-3cc4-4ea6-ac2d-41e054e39afa",
+      "session_id": "ba5b180c-f098-4abc-84c0-17589b4569de",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-27T18:26:45.373Z",
+      "server_timestamp": "2026-10-27T18:26:47.301466+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "6c0edb6b-3209-4c7c-b25e-39de585e5372",
+      "session_id": "ba5b180c-f098-4abc-84c0-17589b4569de",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-27T18:26:47.297Z",
+      "server_timestamp": "2026-10-27T18:26:47.301801+00:00",
+      "payload": {
+        "start": 1793125605.373,
+        "end": 1793125607.297
+      }
+    },
+    {
+      "event_id": "d8899642-170e-4294-8b9d-713b84459c8a",
+      "session_id": "b45cdff9-c480-4daa-96a9-be54c14613a7",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-28T17:06:01.467Z",
+      "server_timestamp": "2026-10-28T17:06:03.785045+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "c7e4049b-3ee8-40b5-b17b-7063ca1fba02",
+      "session_id": "b45cdff9-c480-4daa-96a9-be54c14613a7",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:06:03.779Z",
+      "server_timestamp": "2026-10-28T17:06:03.785494+00:00",
+      "payload": {
+        "start": 1793207161.43,
+        "end": 1793207163.779
+      }
+    },
+    {
+      "event_id": "c5da2669-72c8-4866-9ec6-7eb07072b81c",
+      "session_id": "9bf7216c-0c4e-47c2-8e15-500f15d21fca",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-28T17:12:30.333Z",
+      "server_timestamp": "2026-10-28T17:12:32.534513+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "92817200-cf71-4244-a309-7dc49b5fa695",
+      "session_id": "9bf7216c-0c4e-47c2-8e15-500f15d21fca",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:13:43.338Z",
+      "server_timestamp": "2026-10-28T17:13:43.341470+00:00",
+      "payload": {
+        "start": 1793207609.973,
+        "end": 1793207623.338
+      }
+    },
+    {
+      "event_id": "8f0435cb-6930-4cb1-9d22-95991f4154f5",
+      "session_id": "b9c0f0c3-d440-4c54-b1ba-4abe7b188ab7",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-28T17:13:43.632Z",
+      "server_timestamp": "2026-10-28T17:13:49.157509+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "5bdd4a20-9e69-4a45-b823-6dc870d12060",
+      "session_id": "b9c0f0c3-d440-4c54-b1ba-4abe7b188ab7",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:14:53.851Z",
+      "server_timestamp": "2026-10-28T17:14:53.854791+00:00",
+      "payload": {
+        "start": 1793207692.035,
+        "end": 1793207693.851
+      }
+    },
+    {
+      "event_id": "0a418a2e-afe1-4272-9fd7-b7451c7c12f7",
+      "session_id": "c3103b27-ffcf-4200-bcab-89ba1dd722c6",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-28T17:14:54.119Z",
+      "server_timestamp": "2026-10-28T17:14:55.778021+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "4556378b-8fa7-40ad-a67d-f6b21f58d4b2",
+      "session_id": "c3103b27-ffcf-4200-bcab-89ba1dd722c6",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:14:55.775Z",
+      "server_timestamp": "2026-10-28T17:14:55.778307+00:00",
+      "payload": {
+        "start": 1793207694.095,
+        "end": 1793207695.775
+      }
+    },
+    {
+      "event_id": "2d1d021d-28b6-45d0-a785-9c9e0c934f79",
+      "session_id": "1c613557-6fd3-4725-a82d-1108d07b01a2",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-28T17:14:56.049Z",
+      "server_timestamp": "2026-10-28T17:14:59.239341+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "09cd1c36-86a9-47ff-a3b1-d264f1394632",
+      "session_id": "1c613557-6fd3-4725-a82d-1108d07b01a2",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:15:55.837Z",
+      "server_timestamp": "2026-10-28T17:15:55.845276+00:00",
+      "payload": {
+        "start": 1793207742.383,
+        "end": 1793207755.837
+      }
+    },
+    {
+      "event_id": "996d5e21-f00b-45c9-909e-3b6589584f10",
+      "session_id": "1c613557-6fd3-4725-a82d-1108d07b01a2",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:16:40.837Z",
+      "server_timestamp": "2026-10-28T17:16:53.568659+00:00",
+      "payload": {
+        "start": 1793207785.836,
+        "end": 1793207800.837
+      }
+    },
+    {
+      "event_id": "bbe30cb0-141d-43c1-b0f4-ca440e7ca234",
+      "session_id": "1c613557-6fd3-4725-a82d-1108d07b01a2",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:17:18.891Z",
+      "server_timestamp": "2026-10-28T17:17:18.893103+00:00",
+      "payload": {
+        "start": 1793207830.838,
+        "end": 1793207838.891
+      }
+    },
+    {
+      "event_id": "0461461d-e84a-4b18-a3cb-a40250d44ea7",
+      "session_id": "77d840e8-a411-49e7-a065-ccebe724ad5a",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-28T17:17:19.183Z",
+      "server_timestamp": "2026-10-28T17:17:44.324673+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "511f96d4-4e37-4bc1-9abe-a12120ed8056",
+      "session_id": "77d840e8-a411-49e7-a065-ccebe724ad5a",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:17:33.964Z",
+      "server_timestamp": "2026-10-28T17:17:44.324813+00:00",
+      "payload": {
+        "start": 1793207839.15,
+        "end": 1793207853.964
+      }
+    },
+    {
+      "event_id": "833b0569-3ad7-464f-829b-d2e49cd67ab5",
+      "session_id": "77d840e8-a411-49e7-a065-ccebe724ad5a",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:17:44.319Z",
+      "server_timestamp": "2026-10-28T17:17:44.324919+00:00",
+      "payload": {
+        "start": 1793207853.964,
+        "end": 1793207864.319
+      }
+    },
+    {
+      "event_id": "98807ef8-bf19-4f01-83d5-c327795bbe5f",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-28T17:26:39.538Z",
+      "server_timestamp": "2026-10-28T17:27:09.220613+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "31209080-742e-421c-9ce9-3519f9e85ac9",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:26:54.216Z",
+      "server_timestamp": "2026-10-28T17:27:09.220820+00:00",
+      "payload": {
+        "start": 1793208399.48,
+        "end": 1793208414.216
+      }
+    },
+    {
+      "event_id": "117857e0-8090-455a-b660-45958ff282cb",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:27:09.217Z",
+      "server_timestamp": "2026-10-28T17:27:09.220962+00:00",
+      "payload": {
+        "start": 1793208414.216,
+        "end": 1793208429.217
+      }
+    },
+    {
+      "event_id": "bbe799a9-62f8-48e2-a065-22d1b44b8afa",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:27:24.216Z",
+      "server_timestamp": "2026-10-28T17:27:27.379905+00:00",
+      "payload": {
+        "start": 1793208429.217,
+        "end": 1793208444.216
+      }
+    },
+    {
+      "event_id": "4a57fbe1-7280-4c5f-b85e-a72b3038b09e",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:28:18.149Z",
+      "server_timestamp": "2026-10-28T17:28:18.153452+00:00",
+      "payload": {
+        "start": 1793208489.218,
+        "end": 1793208498.149
+      }
+    },
+    {
+      "event_id": "013124b3-07a7-4472-827b-fe3ddeb03af3",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-28T17:33:21.294Z",
+      "server_timestamp": "2026-10-28T17:33:39.227565+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "4f685fb2-d865-469a-84cf-daf58d97d435",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:33:24.224Z",
+      "server_timestamp": "2026-10-28T17:33:39.227949+00:00",
+      "payload": {
+        "start": 1793208801.294,
+        "end": 1793208804.224
+      }
+    },
+    {
+      "event_id": "afc06f0b-7a3d-46d1-8272-4023cd58ae64",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:33:39.224Z",
+      "server_timestamp": "2026-10-28T17:33:39.228198+00:00",
+      "payload": {
+        "start": 1793208804.224,
+        "end": 1793208819.224
+      }
+    },
+    {
+      "event_id": "86b53e43-2eb4-4a34-a4d6-27e9dd3e62cb",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:33:54.224Z",
+      "server_timestamp": "2026-10-28T17:34:09.231983+00:00",
+      "payload": {
+        "start": 1793208819.224,
+        "end": 1793208834.224
+      }
+    },
+    {
+      "event_id": "40f1fe10-2c57-4501-bebf-762a3900a6e0",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:34:09.224Z",
+      "server_timestamp": "2026-10-28T17:34:09.232229+00:00",
+      "payload": {
+        "start": 1793208834.224,
+        "end": 1793208849.224
+      }
+    },
+    {
+      "event_id": "2e83d5b6-5460-42cc-b0f2-54cbc4f5a400",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:34:24.225Z",
+      "server_timestamp": "2026-10-28T17:34:37.059996+00:00",
+      "payload": {
+        "start": 1793208849.224,
+        "end": 1793208864.224
+      }
+    },
+    {
+      "event_id": "0581f657-8cce-4d14-81cd-56cf8524a66e",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:34:37.054Z",
+      "server_timestamp": "2026-10-28T17:34:37.061109+00:00",
+      "payload": {
+        "start": 1793208864.224,
+        "end": 1793208877.054
+      }
+    },
+    {
+      "event_id": "97703d32-e80a-4152-b806-af94b81c4f44",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-28T17:36:27.103Z",
+      "server_timestamp": "2026-10-28T17:36:32.119274+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "bb70de68-4937-406f-ac1c-c5b384bad942",
+      "session_id": "efe6e3e2-3f83-46c6-80d3-dbd2e0b0a59f",
+      "repo": "12012",
+      "path": "tps/ensayo_adiccion_identidad/entrega.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-28T17:36:32.112Z",
+      "server_timestamp": "2026-10-28T17:36:32.120118+00:00",
+      "payload": {
+        "start": 1793208987.103,
+        "end": 1793208992.112
+      }
     }
   ]
 }
