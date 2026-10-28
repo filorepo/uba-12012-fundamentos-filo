@@ -8,11 +8,11 @@ Escriba 3 tesis (fragmentos, aforismos, anécdotas al estilo de los textos sobre
 
 ### I. La adicción invisible
 
-Un magistrado se detuvo ante un pobre tipo que yacía en el suelo, con el cuerpo roto por la abstinencia. Mientras los transeúntes lo esquivaban, le recriminó su falta de voluntad y cordura. Le aconsejó que aprendiera a gobernarse.
+Un magistrado se detuvo ante un pobre viejo que yacía en el suelo, con el cuerpo roto por la abstinencia. Mientras los transeúntes lo esquivaban, le recriminó su falta de voluntad y cordura. Le aconsejó que aprendiera a gobernarse.
 
 El sujeto levantó la mirada hacia el bello traje que lucía aquel hombre, que había obtenido tras una vida de servidumbre estatal y le respondió:
 
-—Tú me llamas enfermo porque mi dependencia es visible y no genera ganancias. Mi cuerpo tiembla y molesta; tus temores, en cambio, tienen un despacho y reciben honores. Necesitas tu dosis diaria de orden, obediencia y aprobación del soberano para no derrumbarte. Si mañana te quitaran el cargo, los honores y la mirada reverente de aquellos que te rodean, ¿seguirías sabiendo quién eres? A mí me condenan por no poder vivir sin una sustancia; a ti te llaman virtuoso por no saber vivir sin un amo.
+—Tú me llamas enfermo porque mi dependencia es visible y no genera ganancias. Mi cuerpo tiembla y molesta; tus temores, en cambio, tienen un despacho en los tribunales y reciben honores. Necesitas tu dosis diaria de orden, obediencia y aprobación del soberano para sostenerte. Si mañana te quitaran el cargo, los honores y la mirada reverente de aquellos que te rodean, ¿seguirías sabiendo quién eres? A mí me condenan por no poder vivir sin mi licor; a ti te llaman virtuoso por no saber vivir sin un amo.
 
 ### II. El intruso en el banquete
 
@@ -20,7 +20,7 @@ Un ilustrado profesor comentaba La fenomenología del espíritu y afirmaba que s
 
 Un estudiante extranjero, hasta entonces silencioso, arrojó un cuenco de barro al suelo. El estruendo interrumpió la clase, y el profesor le exigió una explicación.
 
-—Confundes tu propia geografía con lo universal porque tienes las armas para borrar las demás. Tu filosofía no es el espejo de la humanidad; es el diario de viaje de un conquistador que olvidó que su pureza conceptual se financió con el oro de mis ancestros.
+—Confundes tu propia geografía con lo universal porque tienes las armas para borrar las demás. Tu filosofía no es el espejo de la humanidad; es el diario de viaje de un conquistador que olvidó que se financió con el oro de mis ancestros.
 
 ### III. El diagnóstico invertido
 
@@ -28,7 +28,7 @@ Un alienista del siglo XIX exhibía en su cátedra a una mujer diagnosticada con
 
 Al pedirle que demostrara su delirio ante los estudiantes, ella tomó la tiza y se volvió hacia el auditorio.
 
-—Si callo, dirán que mi silencio revela un trastorno. Si les respondo, que mi resistencia demuestra su gravedad. Han construido una ciencia en la que siempre tengo que estar enferma para que ustedes puedan tener razón.
+—Si callo, dirán que mi silencio revela mi trastorno. Si les respondo, que mi resistencia demuestra su gravedad. Han construido una ciencia en la que siempre tengo que estar enferma para que ustedes puedan tener razón.
 
 Después escribió en la pizarra, bajo el nombre de la enfermedad:
 
