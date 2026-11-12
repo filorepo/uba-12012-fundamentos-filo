@@ -1,10 +1,3 @@
-# Universidad de Buenos Aires
-
-Facultad de Filosofía y Letras · Departamento de Filosofía  
-Licenciatura en Filosofía
-
-<div class="page-break" aria-hidden="true"></div>
-
 # Las condiciones de posibilidad de ser otro
 
 ## Clasificación, adicción e identidad
