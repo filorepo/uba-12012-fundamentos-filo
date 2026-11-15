@@ -1,0 +1,58 @@
+{
+  "subject": "12012",
+  "folder": "uba-12012-fundamentos-filo",
+  "indices": [
+    {
+      "path": "BIBLIOGRAFIA.md",
+      "sha256": "db1973aa35247a11eaba6414984065ac1b291aed67d1e13132da3368aac09ce4",
+      "bytes": 36785,
+      "equivalence": "not proven; keep original"
+    },
+    {
+      "path": "CALIFICACIONES.md",
+      "sha256": "c33be0c657c8865c69625aaae6fa091be87d7fa952b61c19dcc42e6187031ac5",
+      "bytes": 771,
+      "equivalence": "differs"
+    },
+    {
+      "path": "CRONOGRAMA.md",
+      "sha256": "ea994e9f8839c29efbbcdf74f41e7ad826bf5edd81fb60a45a926d0f29c871c5",
+      "bytes": 12759,
+      "equivalence": "structured equality"
+    },
+    {
+      "path": "README.md",
+      "sha256": "308bf19c9fa43f56b087c9d7db6c1129e72b74ee48491ed8e4047d3e65fb873f",
+      "bytes": 11797,
+      "equivalence": "exact content"
+    },
+    {
+      "path": "TODO.md",
+      "sha256": "5cac03f0e65338b59ba07b4d4375189b7b9fb02bf54c03dd069574a882004bea",
+      "bytes": 4180,
+      "equivalence": "structured equality"
+    },
+    {
+      "path": "cursada/README.md",
+      "sha256": "20345a1da15426a6e61abca7fa5e8e255824c6018394394716dc9b1545b85ff2",
+      "bytes": 11171,
+      "equivalence": "not proven; keep original"
+    },
+    {
+      "path": "examenes/fechas.md",
+      "sha256": "b4c1b03abf68023e0e5222bfd7688a240e66c2a8ed33ed61b607d95cdd10f838",
+      "bytes": 870,
+      "equivalence": "not proven; keep original"
+    },
+    {
+      "path": "tps/README.md",
+      "sha256": "40c2e9b547c694b0c16d2bd1c83a516cad3bbad608def4b4d08775f0817e9b13",
+      "bytes": 1362,
+      "equivalence": "not proven; keep original"
+    }
+  ],
+  "inventory_rows_removed": 3,
+  "applied": true,
+  "physical_files_deleted": 0,
+  "archive": ".meta/retired-data-indices/7d7ef5710be6c2db6cd55e5f7b9a0a1db7aecac3a4668c971073cd0960070db4"
+}
