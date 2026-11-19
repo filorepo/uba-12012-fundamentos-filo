@@ -3,8 +3,7 @@
   "course": {
     "name": "Fundamentos de Filosofía",
     "institution": "Universidad de Buenos Aires",
-    "career": "Filosofía",
-    "presentation": "# Fundamentos de Filosofía\n\n> Repositorio personal de cursada. Actualizar con programa oficial, bibliografía definitiva, links del campus, notas de clase y evaluaciones a medida que avance el cuatrimestre.\n\nPendientes: [`TODO.md`](TODO.md) · cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md) · TPs: [`tps/README.md`](tps/README.md) · calificaciones: [`CALIFICACIONES.md`](CALIFICACIONES.md) · bibliografía: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).\n\nEl programa reconstruye la complejidad de la pregunta filosófica y las constantes de los modos de hacer filosofía, invitando a trazar coordenadas más allá del canon. Las unidades se agrupan en tres zonas problemáticas:\n1. filosofía, práctica y técnica\n2. filosofía y ser con otrxs\n3. filosofía y fronteras: normalización y categorías marcadas\n\npensadas como tramas figurales o zonas híbridas en las que los problemas se reconstruyen a través de las palabras, los modos de hacer, los conceptos, las imágenes y las fabulaciones.\nAdemás de las lecturas, cada unidad propone materiales (imágenes visuales y audiovisuales, relatos literarios, etc.) para el análisis filosófico con materiales heterogéneos.\nCarga horaria: 6 hs semanales (96 hs cuatrimestrales), teóricas + trabajos prácticos. Los ítems marcados con `*` en el programa se trabajan y evalúan en prácticos.\n\n## Datos generales\n\n| Campo                          | Dato                            |\n| ------------------------------ | ------------------------------- |\n| Materia                        | Fundamentos de Filosofía        |\n| Código                         | 12012                           |\n| Carrera                        | Licenciatura en Filosofía, FI   |\n| Período lectivo                | 2º Cuatrimestre 2026            |\n| Modalidad / régimen            | Presencial / Promoción directa (PD) |\n| Carga horaria                  | 96 hs (6 hs semanales)          |\n| Cátedra / profesor responsable | Lucero, Guadalupe               |\n\n## Evaluación y regularidad\n\nFuente: campus (últ. mod. 4/08/2026) y [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf). Reglamento Académico Res. (CD) Nº 4428/17.\n\nSe toma asistencia en teóricos y en prácticos. Tres instancias de evaluación parcial (arts. 39º y 40º del Reglamento).\n\n**Cómo se evalúa (campus)**\n\n- **Teóricos:** 2 TP (a elegir entre 3 consignas) subidos al campus; de la evaluación conjunta sale la nota de teóricos.\n- **Prácticos:** 2 evaluaciones — una presencial y una domiciliaria (progresiva en la 2ª mitad del cuatrimestre).\n- De los segundos parciales se seleccionan algunos trabajos para las Jornadas de Estudiantes de Fundamentos de Filosofía.\n\n**Opción A (promoción directa sin final)**\n\n- Asistir al 80% de cada instancia (teóricos, prácticos, etc.).\n- Aprobar las 3 instancias parciales con promedio ≥ 7 y sin aplazos.\n\n**Opción B (regular + final)**\n\n- Asistir al 75% de las clases de trabajos prácticos o equivalentes.\n- Aprobar las 3 instancias parciales (o recuperatorios) con mínimo 4 en cada una y promedio ≥ 4 y < 7.\n- Examen final con mínimo 4.\n\n**Recuperatorio**\n\n- 1 recuperatorio por ausencia o desaprobación de un parcial.\n- Desaprobar más de un parcial = pérdida de regularidad.\n\n## Docentes y comisiones\n\n| Tipo | Día / horario | Aula | Docente(s) |\n| --- | --- | --- | --- |\n| Teórico | Miércoles 8-12 | B-101 | Lucero, Guadalupe |\n| Práctico — Comisión 1 | Lunes 12-14 | 131 | Zeller, Maximiliano |\n| Práctico — Comisión 2 | Martes 10-12 | 154 | — |\n| Práctico — Comisión 3 | Jueves 10-12 | 134 | — |\n\nEquipo (programa): JTPs Balmaceda, Tomás; Bianchini, Eduardo; Ayudante Zeller, Maximiliano.\n\n- **Práctico elegido:** Comisión 1, lunes 12-14, aula 131 (Zeller). Confirmado.\n\n## Calendario de la materia\n\nHorario semanal, fechas de clases/parciales y PDFs de cronograma: [`CRONOGRAMA.md`](CRONOGRAMA.md).\nTPs: [`tps/README.md`](tps/README.md). Notas: [`CALIFICACIONES.md`](CALIFICACIONES.md).\n\n## Super Guía\n\n[`super_guia/README.md`](super_guia/README.md) organiza los 10 núcleos del programa oficial como banco exhaustivo de preguntas de examen y respuestas trazables a bibliografía, resúmenes y clases. Los exámenes de ejemplo calibran la forma de las consignas sin funcionar como fuente doctrinal. Cada consigna admite respuesta oral: se transcribe, se evalúa con la rúbrica estricta de [`prompts/study_questions.json`](prompts/study_questions.json) y se registra en PROGRESO como Nivel parcial. Los prompts independientes y versionados están en [`prompts/super_guia.json`](prompts/super_guia.json).\n\n## Lecturas por parcial\n\nCada página de parcial permite abrir los materiales y elegir **Por leer → Iniciado → Leído → Aprendido → Incorporado → Omitido** (gris), además de criticidad **★★★ / ★★ / ★** (inicialmente sin marcar). Son estados personales, no evaluaciones automáticas. El [primer parcial](examenes/primer_parcial/lecturas.json) contiene únicamente las ocho lecturas prácticas confirmadas por el estudiante; el [segundo parcial](examenes/segundo_parcial/lecturas.json) muestra títulos normalizados. La tecla `'` abre los bookmarks de la materia; HOME y popup permiten quitarlos sin borrar el documento. [Persistencia y mantenimiento](../uba-filo-base/docs/agent-contratos/lecturas-parcial.md).\n\n## Bibliografía\n\nListado del programa (fuentes / obligatoria / complementaria) y links a PDFs: [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).\nÍndice de archivos en [`bibliografia/README.md`](bibliografia/README.md).\n\n## Links útiles\n\n- [Filo UBA](https://www.filo.uba.ar/)\n- [Campus Virtual Filo UBA](https://campus.filo.uba.ar/)\n- [SUIGA / inscripción a materias](https://www.filo.uba.ar/)\n- [Departamento de Filosofía](https://www.filo.uba.ar/contenidos/carreras/filosofia)\n- [Contacto SUIGA / Actas](mailto:departamentodeactas@filo.uba.ar)\n\n## Resúmenes\n\nRaíz: [`resumenes/`](resumenes/). Perfil **filosofía**. Contrato: [`../uba-filo-base/docs/agent-contratos/resumenes-bib.md`](../uba-filo-base/docs/agent-contratos/resumenes-bib.md) · plantilla: [`TEMPLATE_RESUMEN_BIB_FILO.md`](../uba-filo-base/templates/TEMPLATE_RESUMEN_BIB_FILO.md).\n\n| Lectura | Archivo |\n| --- | --- |\n| Platón, *Ion* | [resumenes/platon_i_gredos/platon_ion.md](resumenes/platon_i_gredos/platon_ion.md) |\n| Turing (1950), *Computing Machinery and Intelligence* | [resumenes/turing_maquinas/turing_maquinas.md](resumenes/turing_maquinas/turing_maquinas.md) |\n| SEP — *The Turing Test* (trad. ES, parte 1) | [resumenes/…/sep_turing_test_parte1.md](resumenes/turing_test_stanford_encyclopedia_traduccion_parte1/sep_turing_test_parte1.md) |\n| Searle, «Mentes y cerebros sin programas» | [resumenes/searle_mentes_y_cerebros_sin_programas/…](resumenes/searle_mentes_y_cerebros_sin_programas/mentes_cerebros_sin_programas.md) |\n| Forciniti, «Para leer a Platón» (apunte de cátedra, 2023) | [resumenes/forciniti_para_leer_a_platon_apunte_de_catedra/para_leer_a_platon.md](resumenes/forciniti_para_leer_a_platon_apunte_de_catedra/para_leer_a_platon.md) |\n\n## Apuntes de clase\n\nÍndice: [`cursada/README.md`](cursada/README.md).  \nLos artefactos de una clase van en `cursada/<tipo>/<YYYY-MM-DD>/`: audio, `.txt` desgrabado, `.md` apunte, `notas.md` corto y lecture `.mp4` con `.vtt` homónimo verificado cuando corresponda; `assets/` es opcional. Las partes de una misma grabación se unen antes de transcribir y se indexan como una única clase, conservando originales y procedencia. El resultado publicado es **un único TXT con el desgrabado completo y un único MD**, nunca uno por corte del audio; los segmentos de procesamiento quedan como intermedios. Contrato: [`../uba-filo-base/docs/agent-contratos/apuntes-clase.md`](../uba-filo-base/docs/agent-contratos/apuntes-clase.md) · prompt: [`prompts/TRANSCRIPT_PROMPT.md`](prompts/TRANSCRIPT_PROMPT.md). Preferir `sk transcribe` / `sk lecture`.\n\nFormato: `cursada/teorico|practico/<YYYY-MM-DD>/<tipo>_<tema>.{md,txt,mp4}` · notas: `…/notas.md`.\n\nPara lectures de clase: [`prompts/LECTURE_PROMPT.md`](prompts/LECTURE_PROMPT.md), aplicado con `--prompt` sobre el apunte revisado. La duración real y los subtítulos se verifican antes de dar el video por terminado.\n\n| Fecha | Tipo | Tema | Archivo |\n| --- | --- | --- | --- |\n| Mié 23/09/26 | Teórico | Hegel: autoconciencia, apetencia y vida | [apunte](cursada/teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.md) · [desgrabado](cursada/teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.txt) · [audio](cursada/teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.m4a) · [notas](cursada/teorico/2026-09-23/notas.md) |\n| Lun 21/09/26 | Práctico (Zeller) | Hofstadter: símbolos, significado y traducción | [apunte](cursada/practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.md) · [desgrabado](cursada/practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.txt) · [audio](cursada/practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.m4a) · [notas](cursada/practico/2026-09-21/notas.md) |\n| Mié 16/09/26 | Teórico | Platón, *Banquete*: deseo, discursos y comunidad | [apunte](cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.md) · [desgrabado](cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.txt) · [audio](cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.m4a) · [lecture](cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.mp4) · [subtítulos](cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.vtt) · [notas y recursos](cursada/teorico/2026-09-16/notas.md) |\n| Mié 09/09/26 | Teórico (Lucero) | Cierre de unidad 1: técnica, tecnologías del yo y sociedades de control | [apunte](cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.md) · [lecture](cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.mp4) · [desgrabado completo](cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.txt) · [audio único](cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.m4a) · [notas y recursos](cursada/teorico/2026-09-09/notas.md) |\n| Mié 05/08/26 | Teórico | Práctica filosófica, gesto, comunes; *Ion* (téchne / inspiración) | [cursada/teorico/2026-08-05/…](cursada/teorico/2026-08-05/teorico_practica_filosofica_gesto_ion.md) · [resumen *Ion*](resumenes/platon_i_gredos/platon_ion.md) |\n| Lun 10/08/26 | Práctico (Zeller) | ¿Pueden pensar las máquinas? (Turing / test de Turing) | [apunte](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.md) · [lecture mp4](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.mp4) · [txt](cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.txt) |\n| Lun 24/08/26 | Práctico (Zeller) | Crítica de Searle al funcionalismo (habitación china) | [apunte](cursada/practico/2026-08-24/practico_searle_habitacion_china.md) · [txt](cursada/practico/2026-08-24/practico_searle_habitacion_china.txt) · [notas](cursada/practico/2026-08-24/notas.md) |\n\n## Bibliografía del Campus — actualización 08/09/2026\n\nCotejadas las carpetas de teóricos y las dos partes del práctico de lunes. Todo el material bibliográfico inventariado se considera obligatorio por indicación del estudiante, conservando recortes e instancias de evaluación. Nuevas copias PDF + MD y diferencias de edición en [BIBLIOGRAFIA](BIBLIOGRAFIA.md); [informe de control](administracion/auditorias/2026-09-08-campus-bibliografia.md). Flujo repetible: [prompt de incorporación](prompts/CAMPUS_BIBLIOGRAFIA_PROMPT.md). Los conceptos, audios y Super Guía existentes no se regeneran automáticamente al incorporar fuentes.\n"
+    "career": "Filosofía"
   },
   "tasks": [
     {
@@ -253,37 +252,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-10-21",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico filosofia cinica y practica filosofica",
-        "folder": "cursada/teorico/2026-10-21",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-10-21/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_filosofia_cinica_y_practica_filosofica.m4a",
-            "path": "cursada/teorico/2026-10-21/teorico_filosofia_cinica_y_practica_filosofica.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_filosofia_cinica_y_practica_filosofica.md",
-            "path": "cursada/teorico/2026-10-21/teorico_filosofia_cinica_y_practica_filosofica.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_filosofia_cinica_y_practica_filosofica.txt",
-            "path": "cursada/teorico/2026-10-21/teorico_filosofia_cinica_y_practica_filosofica.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-10-19/practico",
@@ -325,37 +294,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-10-19",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico critica paradigma medico agencia",
-        "folder": "cursada/practico/2026-10-19",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-10-19/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_critica_paradigma_medico_agencia.m4a",
-            "path": "cursada/practico/2026-10-19/practico_critica_paradigma_medico_agencia.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "practico_critica_paradigma_medico_agencia.md",
-            "path": "cursada/practico/2026-10-19/practico_critica_paradigma_medico_agencia.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_critica_paradigma_medico_agencia.txt",
-            "path": "cursada/practico/2026-10-19/practico_critica_paradigma_medico_agencia.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-10-07/teorico",
@@ -397,37 +336,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-10-07",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico hegel reconocimiento amo siervo",
-        "folder": "cursada/teorico/2026-10-07",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-10-07/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_hegel_reconocimiento_amo_siervo.m4a",
-            "path": "cursada/teorico/2026-10-07/teorico_hegel_reconocimiento_amo_siervo.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_hegel_reconocimiento_amo_siervo.md",
-            "path": "cursada/teorico/2026-10-07/teorico_hegel_reconocimiento_amo_siervo.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_hegel_reconocimiento_amo_siervo.txt",
-            "path": "cursada/teorico/2026-10-07/teorico_hegel_reconocimiento_amo_siervo.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-10-05/practico",
@@ -500,47 +409,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-10-05",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico zeller lenguaje drogas y prohibicionismo",
-        "folder": "cursada/practico/2026-10-05",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-10-05/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_modelos_normativos_adiccion_parte1.mp4",
-            "path": "cursada/practico/2026-10-05/practico_modelos_normativos_adiccion_parte1.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "practico_modelos_normativos_adiccion_parte2.mp4",
-            "path": "cursada/practico/2026-10-05/practico_modelos_normativos_adiccion_parte2.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "practico_modelos_normativos_adiccion_parte3.mp4",
-            "path": "cursada/practico/2026-10-05/practico_modelos_normativos_adiccion_parte3.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "practico_zeller_lenguaje_drogas_y_prohibicionismo.md",
-            "path": "cursada/practico/2026-10-05/practico_zeller_lenguaje_drogas_y_prohibicionismo.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_zeller_lenguaje_drogas_y_prohibicionismo.txt",
-            "path": "cursada/practico/2026-10-05/practico_zeller_lenguaje_drogas_y_prohibicionismo.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-09-23/teorico",
@@ -582,37 +451,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-23",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico hegel autoconciencia apetencia y vida",
-        "folder": "cursada/teorico/2026-09-23",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-09-23/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_hegel_autoconciencia_apetencia_y_vida.m4a",
-            "path": "cursada/teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_hegel_autoconciencia_apetencia_y_vida.md",
-            "path": "cursada/teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_hegel_autoconciencia_apetencia_y_vida.txt",
-            "path": "cursada/teorico/2026-09-23/teorico_hegel_autoconciencia_apetencia_y_vida.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-09-21/practico",
@@ -654,37 +493,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-21",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico hofstadter simbolos significado y traduccion",
-        "folder": "cursada/practico/2026-09-21",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-09-21/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_hofstadter_simbolos_significado_y_traduccion.m4a",
-            "path": "cursada/practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "practico_hofstadter_simbolos_significado_y_traduccion.md",
-            "path": "cursada/practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_hofstadter_simbolos_significado_y_traduccion.txt",
-            "path": "cursada/practico/2026-09-21/practico_hofstadter_simbolos_significado_y_traduccion.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-09-16/teorico",
@@ -742,42 +551,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-16",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico banquete deseo y comunidad",
-        "folder": "cursada/teorico/2026-09-16",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-09-16/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_banquete_deseo_y_comunidad.m4a",
-            "path": "cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_banquete_deseo_y_comunidad.md",
-            "path": "cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_banquete_deseo_y_comunidad.mp4",
-            "path": "cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "teorico_banquete_deseo_y_comunidad.txt",
-            "path": "cursada/teorico/2026-09-16/teorico_banquete_deseo_y_comunidad.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-09-09/teorico",
@@ -827,42 +601,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-09",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico foucault deleuze subjetividad y control",
-        "folder": "cursada/teorico/2026-09-09",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-09-09/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_foucault_deleuze_subjetividad_y_control.m4a",
-            "path": "cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "teorico_foucault_deleuze_subjetividad_y_control.md",
-            "path": "cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_foucault_deleuze_subjetividad_y_control.mp4",
-            "path": "cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "teorico_foucault_deleuze_subjetividad_y_control.txt",
-            "path": "cursada/teorico/2026-09-09/teorico_foucault_deleuze_subjetividad_y_control.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-09-07/practico",
@@ -912,42 +651,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-09-07",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico turing descartes intencionalidad",
-        "folder": "cursada/practico/2026-09-07",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-09-07/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_turing_descartes_intencionalidad.m4a",
-            "path": "cursada/practico/2026-09-07/practico_turing_descartes_intencionalidad.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "practico_turing_descartes_intencionalidad.md",
-            "path": "cursada/practico/2026-09-07/practico_turing_descartes_intencionalidad.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_turing_descartes_intencionalidad.mp4",
-            "path": "cursada/practico/2026-09-07/practico_turing_descartes_intencionalidad.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "practico_turing_descartes_intencionalidad.txt",
-            "path": "cursada/practico/2026-09-07/practico_turing_descartes_intencionalidad.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-08-31/practico",
@@ -997,42 +701,7 @@
           "anchor": "",
           "label": "audio"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-31",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico respuestas a searle",
-        "folder": "cursada/practico/2026-08-31",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-08-31/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_respuestas_a_searle.m4a",
-            "path": "cursada/practico/2026-08-31/practico_respuestas_a_searle.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "practico_respuestas_a_searle.md",
-            "path": "cursada/practico/2026-08-31/practico_respuestas_a_searle.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_respuestas_a_searle.mp4",
-            "path": "cursada/practico/2026-08-31/practico_respuestas_a_searle.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "practico_respuestas_a_searle.txt",
-            "path": "cursada/practico/2026-08-31/practico_respuestas_a_searle.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-08-26/teorico",
@@ -1073,37 +742,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-26",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico ideologia tecnica redes sociales y subjetividad",
-        "folder": "cursada/teorico/2026-08-26",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-08-26/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_ideologia_tecnica_redes_sociales_y_subjetividad.md",
-            "path": "cursada/teorico/2026-08-26/teorico_ideologia_tecnica_redes_sociales_y_subjetividad.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_ideologia_tecnica_redes_sociales_y_subjetividad.mp4",
-            "path": "cursada/teorico/2026-08-26/teorico_ideologia_tecnica_redes_sociales_y_subjetividad.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "teorico_ideologia_tecnica_redes_sociales_y_subjetividad.txt",
-            "path": "cursada/teorico/2026-08-26/teorico_ideologia_tecnica_redes_sociales_y_subjetividad.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-08-24/practico",
@@ -1145,37 +784,7 @@
           "anchor": "",
           "label": "practico_searle_habitacion_china.m4a"
         }
-      ],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-24",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico searle habitacion china",
-        "folder": "cursada/practico/2026-08-24",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-08-24/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_searle_habitacion_china.m4a",
-            "path": "cursada/practico/2026-08-24/practico_searle_habitacion_china.m4a",
-            "ext": ".m4a"
-          },
-          {
-            "name": "practico_searle_habitacion_china.md",
-            "path": "cursada/practico/2026-08-24/practico_searle_habitacion_china.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_searle_habitacion_china.txt",
-            "path": "cursada/practico/2026-08-24/practico_searle_habitacion_china.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "2026-08-19/teorico",
@@ -1208,32 +817,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-19",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico educacion tecnica lenguaje e imagen",
-        "folder": "cursada/teorico/2026-08-19",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-08-19/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_educacion_tecnica_lenguaje_e_imagen.md",
-            "path": "cursada/teorico/2026-08-19/teorico_educacion_tecnica_lenguaje_e_imagen.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_educacion_tecnica_lenguaje_e_imagen_parte_2.txt",
-            "path": "cursada/teorico/2026-08-19/teorico_educacion_tecnica_lenguaje_e_imagen_parte_2.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-08-10/practico",
@@ -1274,37 +858,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-10",
-        "kind": "clase",
-        "tipo": "practico",
-        "title": "practico pueden pensar las maquinas",
-        "folder": "cursada/practico/2026-08-10",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/practico/2026-08-10/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_pueden_pensar_las_maquinas.md",
-            "path": "cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "practico_pueden_pensar_las_maquinas.mp4",
-            "path": "cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.mp4",
-            "ext": ".mp4"
-          },
-          {
-            "name": "practico_pueden_pensar_las_maquinas.txt",
-            "path": "cursada/practico/2026-08-10/practico_pueden_pensar_las_maquinas.txt",
-            "ext": ".txt"
-          }
-        ]
-      }
+      "audio": []
     },
     {
       "id": "2026-08-05/teorico",
@@ -1329,27 +883,7 @@
         "anchor": "",
         "label": "notas.md"
       },
-      "audio": [],
-      "calendar_visible": true,
-      "calendar": {
-        "date": "2026-08-05",
-        "kind": "clase",
-        "tipo": "teorico",
-        "title": "teorico practica filosofica gesto ion",
-        "folder": "cursada/teorico/2026-08-05",
-        "files": [
-          {
-            "name": "notas.md",
-            "path": "cursada/teorico/2026-08-05/notas.md",
-            "ext": ".md"
-          },
-          {
-            "name": "teorico_practica_filosofica_gesto_ion.md",
-            "path": "cursada/teorico/2026-08-05/teorico_practica_filosofica_gesto_ion.md",
-            "ext": ".md"
-          }
-        ]
-      }
+      "audio": []
     }
   ],
   "assignments": [
@@ -4593,7 +4127,9 @@
       "status": "confirmada",
       "days_until": -47,
       "id": "date-0",
-      "title": "1º parcial (práctica, lunes)"
+      "title": "1º parcial (práctica, lunes)",
+      "exam_id": "primer_parcial",
+      "milestone_label": "Práctica, lunes"
     },
     {
       "instance": "2º parcial (ventana teóricos/práctica)",
@@ -4603,7 +4139,9 @@
       "status": "tentativa",
       "days_until": -10,
       "id": "date-1",
-      "title": "2º parcial (ventana teóricos/práctica)"
+      "title": "2º parcial (ventana teóricos/práctica)",
+      "exam_id": "segundo_parcial",
+      "milestone_label": "Ventana teóricos/práctica"
     },
     {
       "instance": "2º parcial (práctica, lunes)",
@@ -4613,7 +4151,9 @@
       "status": "tentativa",
       "days_until": -5,
       "id": "date-2",
-      "title": "2º parcial (práctica, lunes)"
+      "title": "2º parcial (práctica, lunes)",
+      "exam_id": "segundo_parcial",
+      "milestone_label": "Práctica, lunes"
     },
     {
       "instance": "Final",
@@ -4630,7 +4170,6 @@
     {
       "id": "primer_parcial",
       "label": "1º parcial",
-      "date": {},
       "has_tag": true,
       "tag": {
         "id": "primer_parcial",
@@ -4685,12 +4224,12 @@
         ],
         "note": "Lista exacta del primer parcial indicada por el estudiante: ocho textos del práctico. Los demás materiales permanecen disponibles en la bibliografía, fuera de esta lista."
       },
-      "examples": []
+      "examples": [],
+      "kind": "parcial"
     },
     {
       "id": "segundo_parcial",
       "label": "2º parcial",
-      "date": {},
       "has_tag": true,
       "tag": {
         "id": "segundo_parcial",
@@ -4805,7 +4344,8 @@
         ],
         "note": "Títulos normalizados para la lista del segundo parcial. Se mantienen las rutas y el alcance previamente etiquetados; el estado de lectura de cada documento es personal."
       },
-      "examples": []
+      "examples": [],
+      "kind": "parcial"
     }
   ],
   "program": [
@@ -4838,9 +4378,10 @@
         "12-14",
         "Práctico",
         "131",
-        "Comisión 1 (Zeller)"
+        ""
       ],
-      "title": "Lunes"
+      "title": "Lunes",
+      "observations": "Comisión 1 (Zeller)"
     },
     {
       "id": "table-1-9",
@@ -4857,9 +4398,10 @@
         "8-12",
         "Teórico",
         "B-101",
-        "Comisión única"
+        ""
       ],
-      "title": "Miércoles"
+      "title": "Miércoles",
+      "observations": "Comisión única"
     },
     {
       "id": "text-3",
@@ -4951,11 +4493,12 @@
         "Origen"
       ],
       "cells": [
-        "1º parcial (práctica, lunes)",
-        "Lun 28/09/26",
+        "",
+        "",
         "Confirmado por el estudiante el 08/09/2026; reemplaza la ventana tentativa"
       ],
-      "title": "1º parcial (práctica, lunes)"
+      "title": "1º parcial (práctica, lunes)",
+      "date_id": "date-0"
     },
     {
       "id": "table-2-32",
@@ -6931,7 +6474,8 @@
         "date": "Lun 28/09/26",
         "grade": "9/10",
         "observations": "Nota informada por el estudiante el 13/10/2026",
-        "graded": true
+        "graded": true,
+        "exam_id": "primer_parcial"
       },
       {
         "instance": "2º parcial (ventana teóricos/práctica)",
@@ -6939,7 +6483,8 @@
         "date": "Mié 04/11/26",
         "grade": "9/10",
         "observations": "Tentativa",
-        "graded": true
+        "graded": true,
+        "exam_id": "segundo_parcial"
       }
     ],
     "pass_mark": 4.0
@@ -7275,5 +6820,67 @@
         "instruction": "Generá una pregunta breve de recuperación activa exclusivamente sobre el fragmento escuchado incluido como AUDIO. No preguntes sobre partes posteriores ni sobre información que el fragmento no aporta. Pedí reconstruir la idea o relación central con palabras propias. El resto de fuentes sólo ayuda a contrastar, no amplía el alcance de la consigna."
       }
     }
+  },
+  "presentation": {
+    "sections": [
+      {
+        "id": "resumen",
+        "title": "Resumen",
+        "body": "El programa reconstruye la complejidad de la pregunta filosófica y las constantes de los modos de hacer filosofía, invitando a trazar coordenadas más allá del canon. Las unidades se agrupan en tres zonas problemáticas:\n1. filosofía, práctica y técnica\n2. filosofía y ser con otrxs\n3. filosofía y fronteras: normalización y categorías marcadas\n\npensadas como tramas figurales o zonas híbridas en las que los problemas se reconstruyen a través de las palabras, los modos de hacer, los conceptos, las imágenes y las fabulaciones.\nAdemás de las lecturas, cada unidad propone materiales (imágenes visuales y audiovisuales, relatos literarios, etc.) para el análisis filosófico con materiales heterogéneos.\nCarga horaria: 6 hs semanales (96 hs cuatrimestrales), teóricas + trabajos prácticos. Los ítems marcados con `*` en el programa se trabajan y evalúan en prácticos."
+      },
+      {
+        "id": "datos-generales",
+        "title": "Datos generales",
+        "body": "| Campo                          | Dato                            |\n| ------------------------------ | ------------------------------- |\n| Materia                        | Fundamentos de Filosofía        |\n| Código                         | 12012                           |\n| Carrera                        | Licenciatura en Filosofía, FI   |\n| Período lectivo                | 2º Cuatrimestre 2026            |\n| Modalidad / régimen            | Presencial / Promoción directa (PD) |\n| Carga horaria                  | 96 hs (6 hs semanales)          |\n| Cátedra / profesor responsable | Lucero, Guadalupe               |"
+      },
+      {
+        "id": "evaluacion-y-regularidad",
+        "title": "Evaluación y regularidad",
+        "body": "Fuente: campus (últ. mod. 4/08/2026) y [programa oficial 2ºc 2026](administracion/programa/programa_2026.pdf). Reglamento Académico Res. (CD) Nº 4428/17.\n\nSe toma asistencia en teóricos y en prácticos. Tres instancias de evaluación parcial (arts. 39º y 40º del Reglamento).\n\n**Cómo se evalúa (campus)**\n\n- **Teóricos:** 2 TP (a elegir entre 3 consignas) subidos al campus; de la evaluación conjunta sale la nota de teóricos.\n- **Prácticos:** 2 evaluaciones — una presencial y una domiciliaria (progresiva en la 2ª mitad del cuatrimestre).\n- De los segundos parciales se seleccionan algunos trabajos para las Jornadas de Estudiantes de Fundamentos de Filosofía.\n\n**Opción A (promoción directa sin final)**\n\n- Asistir al 80% de cada instancia (teóricos, prácticos, etc.).\n- Aprobar las 3 instancias parciales con promedio ≥ 7 y sin aplazos.\n\n**Opción B (regular + final)**\n\n- Asistir al 75% de las clases de trabajos prácticos o equivalentes.\n- Aprobar las 3 instancias parciales (o recuperatorios) con mínimo 4 en cada una y promedio ≥ 4 y < 7.\n- Examen final con mínimo 4.\n\n**Recuperatorio**\n\n- 1 recuperatorio por ausencia o desaprobación de un parcial.\n- Desaprobar más de un parcial = pérdida de regularidad.",
+        "exam_ids": [
+          "primer_parcial",
+          "segundo_parcial"
+        ]
+      },
+      {
+        "id": "docentes-y-comisiones",
+        "title": "Docentes y comisiones",
+        "body": "| Tipo | Día / horario | Aula | Docente(s) |\n| --- | --- | --- | --- |\n| Teórico | Miércoles 8-12 | B-101 | Lucero, Guadalupe |\n| Práctico — Comisión 1 | Lunes 12-14 | 131 | Zeller, Maximiliano |\n| Práctico — Comisión 2 | Martes 10-12 | 154 | — |\n| Práctico — Comisión 3 | Jueves 10-12 | 134 | — |\n\nEquipo (programa): JTPs Balmaceda, Tomás; Bianchini, Eduardo; Ayudante Zeller, Maximiliano.\n\n- **Práctico elegido:** Comisión 1, lunes 12-14, aula 131 (Zeller). Confirmado."
+      },
+      {
+        "id": "links-utiles",
+        "title": "Links útiles",
+        "body": "- [Filo UBA](https://www.filo.uba.ar/)\n- [Campus Virtual Filo UBA](https://campus.filo.uba.ar/)\n- [SUIGA / inscripción a materias](https://www.filo.uba.ar/)\n- [Departamento de Filosofía](https://www.filo.uba.ar/contenidos/carreras/filosofia)\n- [Contacto SUIGA / Actas](mailto:departamentodeactas@filo.uba.ar)"
+      }
+    ],
+    "shortcuts": [
+      {
+        "target": "todo",
+        "label": "Pendientes"
+      },
+      {
+        "target": "schedule",
+        "label": "Cronograma"
+      },
+      {
+        "target": "assignments",
+        "label": "TPs"
+      },
+      {
+        "target": "grades",
+        "label": "Calificaciones"
+      },
+      {
+        "target": "library",
+        "label": "Bibliografía"
+      }
+    ]
+  },
+  "schedule_options": {
+    "practical_heading": "Práctico com. 1 (Zeller) — clases",
+    "practical_label": "Práctico",
+    "hide_context_quotes": true,
+    "hide_practical_sources": true,
+    "practical_pdf_placement": "practical"
   }
 }

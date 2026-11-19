@@ -336,6 +336,177 @@
         "start": 1794017665.592,
         "end": 1794017671.938
       }
+    },
+    {
+      "event_id": "1208f0db-b104-438c-82fd-369351ed1bb3",
+      "session_id": "29d47377-fd60-49be-b112-7803a7ee35d3",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-15T23:06:37.759Z",
+      "server_timestamp": "2026-11-15T23:06:49.456767+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "80dd7845-fb3a-48b1-a64d-a60fc38b3dad",
+      "session_id": "29d47377-fd60-49be-b112-7803a7ee35d3",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-15T23:06:49.422Z",
+      "server_timestamp": "2026-11-15T23:07:19.459978+00:00",
+      "payload": {
+        "start": 1794783997.759,
+        "end": 1794784009.422
+      }
+    },
+    {
+      "event_id": "81e43f14-c27e-4a27-b5cc-0bd757e489f5",
+      "session_id": "29d47377-fd60-49be-b112-7803a7ee35d3",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-15T23:07:04.426Z",
+      "server_timestamp": "2026-11-15T23:07:19.460034+00:00",
+      "payload": {
+        "start": 1794784009.422,
+        "end": 1794784024.426
+      }
+    },
+    {
+      "event_id": "b0b42a68-450b-415e-bfaa-b3a5593b9467",
+      "session_id": "29d47377-fd60-49be-b112-7803a7ee35d3",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-15T23:07:19.430Z",
+      "server_timestamp": "2026-11-15T23:07:21.415570+00:00",
+      "payload": {
+        "start": 1794784024.426,
+        "end": 1794784039.43
+      }
+    },
+    {
+      "event_id": "ab349ae0-45ec-40d8-b955-574ccf45d7b9",
+      "session_id": "29d47377-fd60-49be-b112-7803a7ee35d3",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-15T23:08:04.442Z",
+      "server_timestamp": "2026-11-15T23:08:19.461774+00:00",
+      "payload": {
+        "start": 1794784069.438,
+        "end": 1794784084.442
+      }
+    },
+    {
+      "event_id": "c4a272fb-7349-4626-b8c9-53f73513a39e",
+      "session_id": "29d47377-fd60-49be-b112-7803a7ee35d3",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-15T23:08:19.445Z",
+      "server_timestamp": "2026-11-15T23:08:33.591348+00:00",
+      "payload": {
+        "start": 1794784084.442,
+        "end": 1794784099.445
+      }
+    },
+    {
+      "event_id": "74fbc960-463d-43f9-b2f0-61191532d26a",
+      "session_id": "29d47377-fd60-49be-b112-7803a7ee35d3",
+      "repo": "12012",
+      "path": "bibliografia/practica/pickard_la_adiccion_y_el_yo.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-15T23:08:33.097Z",
+      "server_timestamp": "2026-11-15T23:08:33.591419+00:00",
+      "payload": {
+        "start": 1794784099.445,
+        "end": 1794784113.097
+      }
+    },
+    {
+      "event_id": "38b4b7b4-80ed-4a97-bdd9-97290b577bb6",
+      "session_id": "6666630d-02e3-44fa-89d8-bc2428624583",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_maquinaria_computacional_e_inteligencia_es.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-18T01:37:13.133Z",
+      "server_timestamp": "2026-11-18T01:37:17.087806+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e47878ff-fcd9-486d-b86e-4f323bcbfa0d",
+      "session_id": "6666630d-02e3-44fa-89d8-bc2428624583",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_maquinaria_computacional_e_inteligencia_es.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-18T01:37:13.207Z",
+      "server_timestamp": "2026-11-18T01:37:17.088386+00:00",
+      "payload": {
+        "start": 1794965833.133,
+        "end": 1794965833.207
+      }
+    },
+    {
+      "event_id": "777ca656-11e7-4fd6-a69f-d6b7805f4963",
+      "session_id": "6666630d-02e3-44fa-89d8-bc2428624583",
+      "repo": "12012",
+      "path": "bibliografia/practica/turing_maquinaria_computacional_e_inteligencia_es.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-18T01:37:15.376Z",
+      "server_timestamp": "2026-11-18T01:37:17.089505+00:00",
+      "payload": {
+        "start": 1794965833.207,
+        "end": 1794965835.376
+      }
+    },
+    {
+      "event_id": "b8905006-7773-4dd1-9621-b7d3ed3820cb",
+      "session_id": "6666630d-02e3-44fa-89d8-bc2428624583",
+      "repo": "12012",
+      "path": "bibliografia/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-11-18T01:38:34.929Z",
+      "server_timestamp": "2026-11-18T01:38:38.435182+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "45303a46-964f-4435-ae0b-925ca5c0b9e1",
+      "session_id": "6666630d-02e3-44fa-89d8-bc2428624583",
+      "repo": "12012",
+      "path": "bibliografia/README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-11-18T01:38:36.706Z",
+      "server_timestamp": "2026-11-18T01:38:38.435668+00:00",
+      "payload": {
+        "start": 1794965914.929,
+        "end": 1794965916.706
+      }
     }
   ]
 }
