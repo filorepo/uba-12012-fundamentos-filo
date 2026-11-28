@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "12012",
+  "name": "Fundamentos",
+  "institution": {
+    "name": "Universidad de Buenos Aires",
+    "emblem_url": "/uba-logo.svg"
+  },
+  "image": {
+    "source": "app",
+    "path": "/home_banners/fundamentos-death-of-socrates.jpg"
+  },
+  "files": {
+    "manifest": "filo.subject.json",
+    "data": "subject.json",
+    "readme": "README.md"
+  },
+  "dependency": {
+    "id": "base",
+    "version": "1.0.0",
+    "repository_url": "https://github.com/filorepo/uba-filo-base"
+  }
+}
